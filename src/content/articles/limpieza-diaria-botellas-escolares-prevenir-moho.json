@@ -1,0 +1,186 @@
+{
+  "id": 150,
+  "slug": "limpieza-diaria-botellas-escolares-prevenir-moho",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-infantiles-bebes",
+  "title": "Rutina Semanal de Limpieza de Botellas Escolares (Adiós al Moho)",
+  "metaDescription": "Paso a paso en 3 minutos para desmontar válvula, pajita interna y anillo de silicona de botellas infantiles y evitar infecciones bucales o mal olor.",
+  "primaryKeyword": "como limpiar botella agua colegio niños moho pajita",
+  "secondaryKeywords": [
+    "moho negro botella infantil",
+    "desinfectar pajita colegio",
+    "cada cuanto lavar botella niños"
+  ],
+  "searchIntentSummary": "Guía de higiene escolar de muy alta demanda.",
+  "amazonBrandsModels": [
+    "OXO Good Grips Cepillo Pajitas",
+    "Cepillos Limpieza Biberon Silicona"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Compatible con botellas de 350–500 ml",
+    "hotColdHours": "Mantiene válvulas libres de biofilm",
+    "materialGrade": "Silicona alimentaria + acero 18/8",
+    "lidType": "Pajitas abatibles, válvulas antimordida y roscas",
+    "cupHolderFit": "No aplica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las botellas escolares con boquilla de silicona y pajita interna desarrollan moho negro en menos de una semana si solo se rellenan y enjuagan por fuera. Para prevenirlo, aplica un aclarado diario con jabón neutro y una rutina semanal de 3 minutos desmontando la boquilla, la pajita y la junta de la tapa, cepillando el tubo por dentro con un limpiapajitas fino y sumergiendo las gomas en agua tibia con bicarbonato o percarbonato.",
+  "comparisonTable": {
+    "caption": "Calendario de higiene recomendado para botellas térmicas infantiles",
+    "headers": [
+      "Frecuencia",
+      "Pieza a limpiar",
+      "Método recomendado",
+      "Tiempo estimado",
+      "Qué previene"
+    ],
+    "rows": [
+      [
+        "Diaria (al volver del cole)",
+        "Vaso de acero + exterior boquilla",
+        "Agua caliente + jabón neutro + secado abierto",
+        "1 minuto",
+        "Saliva estancada y mal olor"
+      ],
+      [
+        "Cada 3 días / Semanal",
+        "Pajita interna + válvula + junta tapa",
+        "Desmontaje total + cepillo fino de pajitas",
+        "3 minutos",
+        "Moho negro (Aspergillus / biofilm)"
+      ],
+      [
+        "Mensual (o tras enfermedad)",
+        "Todas las piezas de silicona",
+        "Baño 20 min en agua tibia + percarbonato/bicarbonato",
+        "20 min (sin esfuerzo)",
+        "Desinfección profunda sin lejía"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OXO Good Grips Set Cepillos Pajita y Boquilla",
+      "badge": "Imprescindible para botellas escolares",
+      "bestFor": "Limpiar el interior de pajitas de silicona en Thermos FUNtainer, Owala Kids o Contigo",
+      "capacitySpec": "Cepillo fino de pajitas + cepillo de roscas + extractor de juntas",
+      "thermalSpec": "Cerdas de nylon duraderas resistentes al agua caliente",
+      "priceRange": "9 € – 14 €",
+      "keySpecs": [
+        "Alambre flexible de acero recubierto que no pincha la silicona",
+        "Diámetro fino adaptado a pajitas de 5–8 mm",
+        "Anilla agrupadora para tenerlos a mano junto al fregadero"
+      ],
+      "pros": [
+        "Arrastra el biofilm transparente antes de que se vuelva moho negro visible",
+        "Dura varios cursos escolares sin deformarse"
+      ],
+      "cons": [
+        "Hay que aclarar el propio cepillo con jabón tras usarlo"
+      ],
+      "analysis": "El agua a presión del grifo no despega la película mucosa que sube por la pajita desde la boca del niño. Pasar un cepillo fino como el de OXO Good Grips por el interior del tubo de silicona tarda diez segundos y elimina por completo el entorno donde crece el moho.",
+      "queryES": "OXO Good Grips cepillo pajitas botellas",
+      "queryUS": "OXO Good Grips straw cleaning brush set"
+    },
+    {
+      "name": "Set Cepillos de Silicona para Botellas y Biberones",
+      "badge": "Sin arañazos en el acero",
+      "bestFor": "Fregar el fondo de botellas infantiles de cuello estrecho o medio",
+      "capacitySpec": "Mango largo 30 cm",
+      "thermalSpec": "Cabezal de silicona higiénica que no retiene bacterias",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Cabezal de silicona alimentaria que no acumula humedad ni olores como las esponjas",
+        "Flexible para entrar por bocas de 40–50 mm",
+        "Apto para hervir o meter en lavavajillas"
+      ],
+      "pros": [
+        "Mucho más higiénico que un estropajo de cocina usado para platos con grasa",
+        "No raya el interior del acero inoxidable"
+      ],
+      "cons": [
+        "Genera algo menos de espuma que una esponja clásica"
+      ],
+      "analysis": "Usar el mismo estropajo con el que acabas de fregar una sartén para lavar la botella del colegio transfiere grasa y bacterias al recipiente de agua del niño. Un cepillo exclusivo de silicona de mango largo se aclara al instante y no cría moho.",
+      "queryES": "cepillo silicona limpiar botellas biberones largo",
+      "queryUS": "silicone bottle brush long handle kids"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sale-moho-en-botellas-solo-agua",
+      "heading": "Por qué aparece moho negro si la botella solo lleva agua",
+      "level": 2,
+      "paragraphs": [
+        "Una duda muy frecuente entre padres es cómo puede crecer moho en una botella que jamás ha llevado zumo ni leche. La respuesta está en la boquilla: cada vez que el niño bebe después del almuerzo del recreo, migas microscópicas de pan, azúcar de la fruta y bacterias de la saliva retroceden por la válvula hacia la pajita interna.",
+        "Cuando esa botella vuelve a casa y se queda cerrada en la mochila hasta el día siguiente —o peor, todo el fin de semana—, el ambiente oscuro y húmedo del interior de la silicona se convierte en una incubadora perfecta. A los pocos días aparecen esos puntos negros pegados a la pared interna de la pajita o bajo el anillo de la tapa."
+      ],
+      "callout": {
+        "label": "Regla de oro del viernes",
+        "text": "Nunca dejes la botella escolar cerrada durante el fin de semana con un resto de agua dentro. Vacíala el viernes por la tarde, desmonta la pajita y déjala secar abierta."
+      }
+    },
+    {
+      "id": "rutina-semanal-3-minutos-desmontaje",
+      "heading": "Rutina semanal en 3 minutos: qué piezas debes soltar",
+      "level": 2,
+      "paragraphs": [
+        "Tanto si usas una Thermos FUNtainer como una Owala Kids, CamelBak Eddy+ o Laken Jannu, todas las botellas infantiles con pajita tienen cuatro puntos ocultos que debes separar una vez por semana (o cada 3 días en verano):",
+        "Desencaja el tubo rígido o blando inferior de la tapa tirando suavemente; empuja la boquilla de silicona hacia abajo o hacia fuera según el modelo; retira la junta tórica de goma de la rosca de la tapa; y pasa el cepillo limpiapajitas por ambos extremos con agua caliente y jabón neutro."
+      ],
+      "bullets": [
+        "No olvides cepillar la pequeña válvula de aire (ese minúsculo orificio en la tapa que deja entrar aire al succionar): si se obstruye, la botella hace vacío y el niño no puede beber.",
+        "Enjuaga todo con agua abundante para que no quede sabor a detergente en la silicona.",
+        "Coloca las piezas desmontadas en un escurridor ventilado durante la noche; nunca las montes húmedas."
+      ]
+    },
+    {
+      "id": "que-hacer-si-ya-tiene-moho-negro",
+      "heading": "Qué hacer si ya ves puntos negros en la boquilla de silicona",
+      "level": 2,
+      "paragraphs": [
+        "Si el moho negro ya ha penetrado dentro de la silicona traslúcida y no sale al frotar con el cepillo ni tras un baño de 30 minutos en agua caliente con percarbonato sódico o bicarbonato y vinagre, no intentes rescatarla con lejía: las hifas del hongo quedan ancladas en los microporos de la goma.",
+        "En ese caso, la solución más segura y barata es comprar un pack de boquillas y pajitas de repuesto en Amazon (suelen costar entre 6 y 10 euros para marcas como Thermos, CamelBak o Contigo) y estrenar silicona limpia."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-lavavajillas-infantil",
+      "heading": "Por qué el lavavajillas no sustituye al cepillo de pajitas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque muchas tapas infantiles indican ser aptas para la bandeja superior del lavavajillas, los aspersores de agua no logran generar flujo suficiente a través de un tubo estrecho de 6 mm colocado en horizontal. Además, los aromas intensos de las pastillas del lavavajillas acaban impregnando la silicona blanda y provocan que el niño rechace el sabor del agua al día siguiente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar las pajitas de silicona de las botellas escolares?",
+      "answer": "Si se limpian y secan bien cada semana, una boquilla de silicona suele durar un curso escolar completo (8–9 meses). Conviene cambiarla antes si el niño la muerde y la rasga, si se vuelve pegajosa o si aparecen manchas oscuras que no desaparecen."
+    },
+    {
+      "question": "¿Puedo esterilizar las boquillas hirviéndolas en una olla?",
+      "answer": "La silicona alimentaria pura soporta agua hirviendo durante 3–5 minutos sin problemas, pero las piezas plásticas de la tapa (polipropileno o Tritan) pueden deformarse si tocan el fondo metálico de la cazuela. Es más seguro sumergirlas en un bol con agua recién hervida retirada del fuego."
+    },
+    {
+      "question": "¿El bicarbonato sódico quita el olor a humedad de la botella?",
+      "answer": "Sí. Llenar la botella de acero con agua tibia y una cucharadita de bicarbonato durante 30 minutos neutraliza los ácidos y elimina el olor a agua estancada sin dejar gusto residual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-infantiles-colegio",
+    "mejores-termos-papillas-biberon-bebe",
+    "thermos-funtainer-botella-infantil-analisis",
+    "thermos-funtainer-food-jar-infantil-analisis"
+  ]
+}

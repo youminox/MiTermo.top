@@ -1,0 +1,259 @@
+{
+  "id": 147,
+  "slug": "vasos-termicos-infusor-te-hoja-suelta",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "termos-cafe-viaje",
+  "title": "Termos y Botellas Térmicas con Infusor de Té Integrado",
+  "metaDescription": "Comparativa de termos de acero inoxidable y doble cristal con filtro microperforado para infusionar té verde, rooibos o hierbas sin hojas flotando.",
+  "primaryKeyword": "vasos termicos infusor te hoja suelta",
+  "secondaryKeywords": [
+    "termo con filtro para te",
+    "botella termica infusiones",
+    "termo te hoja suelta amazon"
+  ],
+  "searchIntentSummary": "Subcategoría comercial para termos con infusor de té.",
+  "amazonBrandsModels": [
+    "Laken Thermo Infusor",
+    "Samadoyo Termo Te",
+    "Pure Zen Tea Tumbler",
+    "Kambukka Etna + Infusor"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "350 ml – 500 ml",
+    "hotColdHours": "6–12 h calor / 12–24 h frío",
+    "materialGrade": "Acero 18/8 o doble vidrio borosilicato + malla 304",
+    "lidType": "Rosca hermética con cesta filtrante extraíble",
+    "cupHolderFit": "Sí (70–75 mm de diámetro)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1470,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar té en hoja suelta sin que amargue por sobreextracción, el mejor sistema es un termo con cesta filtrante extraíble o cámara invertida, no un filtro fijo sumergido todo el día. En acero inoxidable hermético para mochila, la Kambukka Etna con accesorio infusor y la Laken Thermo Infusor ofrecen el mejor equilibrio entre retención térmica y limpieza. Si prefieres ver el color de la infusión en el escritorio, el Samadoyo de doble cristal borosilicato es la referencia.",
+  "comparisonTable": {
+    "caption": "Comparativa de termos y botellas con infusor de té en Amazon",
+    "headers": [
+      "Modelo",
+      "Material cuerpo",
+      "Capacidad",
+      "Tipo de infusor",
+      "Retención calor",
+      "Hermético mochila"
+    ],
+    "rows": [
+      [
+        "Laken Thermo Infusor",
+        "Acero inoxidable 18/8",
+        "450 ml",
+        "Cesta larga extraíble",
+        "10 h calor / 24 h frío",
+        "Sí (rosca estanca)"
+      ],
+      [
+        "Samadoyo Termo Té",
+        "Doble vidrio borosilicato",
+        "350 ml",
+        "Cámara superior / filtro",
+        "2–3 h calor",
+        "Sí (en vertical)"
+      ],
+      [
+        "Pure Zen Tea Tumbler",
+        "Acero 18/8 (o bambú exterior)",
+        "450 ml",
+        "Doble filtro (cesta + rejilla)",
+        "8–12 h calor",
+        "Sí"
+      ],
+      [
+        "Kambukka Etna + Infusor",
+        "Acero inoxidable 18/8",
+        "300 ml / 500 ml",
+        "Cesta acoplable a tapa 3 en 1",
+        "5–9 h calor",
+        "Sí (100 % antifugas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kambukka Etna + Infusor de Té (500 ml)",
+      "badge": "Mejor para llevar en mochila",
+      "bestFor": "Trayectos diarios donde necesitas abrir, beber con una mano y cero fugas",
+      "capacitySpec": "500 ml (también 300 ml)",
+      "thermalSpec": "9 h calor / 18 h frío (acero 18/8)",
+      "priceRange": "28 € – 36 € (con accesorio infusor)",
+      "keySpecs": [
+        "Cesta infusora de acero microperforado que se acopla bajo la tapa",
+        "Tapa 3 en 1 hermética con mecanismo Snapclean desmontable",
+        "Base antideslizante de silicona integrada",
+        "Compatible con portavasos de coche"
+      ],
+      "pros": [
+        "Cero goteos garantizados incluso si la metes tumbada en el bolso",
+        "La tapa Snapclean se desmonta por completo para limpiar restos de té",
+        "Puedes retirar la cesta tras 3 minutos de infusión y usarla como taza normal"
+      ],
+      "cons": [
+        "El accesorio infusor a veces se vende aparte según el pack de Amazon"
+      ],
+      "analysis": "La combinación de la taza Kambukka Etna con su infusor acoplable resuelve los dos mayores problemas de los termos de té: el goteo en la mochila y la limpieza de la tapa. Su cesta de malla fina retiene incluso hojas rotas de rooibos o té negro sin dejar poso en la boca. Una vez que el té alcanza la intensidad deseada, desenroscas la tapa, sueltas la cesta en un segundo y mantienes la bebida caliente hasta nueve horas con cierre 100 % estanco.",
+      "queryES": "Kambukka Etna infusor te 500 ml",
+      "queryUS": "Kambukka Etna tea infuser 500ml"
+    },
+    {
+      "name": "Laken Thermo Infusor (450 ml)",
+      "badge": "Mejor filtro profundo en acero",
+      "bestFor": "Infusiones de hierbas enteras, menta, manzanilla y tés de hoja grande",
+      "capacitySpec": "450 ml",
+      "thermalSpec": "10 h calor / 24 h frío",
+      "priceRange": "24 € – 30 €",
+      "keySpecs": [
+        "Filtro largo de acero inoxidable 18/8 con asa superior para extraerlo",
+        "Doble pared al vacío libre de BPA",
+        "Boca ancha de limpieza sencilla",
+        "Tapa de rosca hermética"
+      ],
+      "pros": [
+        "Cesta larga que permite que las hojas de té oolong se expandan bien",
+        "Conserva el calor durante toda la jornada laboral",
+        "Muy robusta frente a golpes en mochila o excursiones"
+      ],
+      "cons": [
+        "Requiere desenroscar el tapón completo cada vez que quieres beber"
+      ],
+      "analysis": "El Laken Thermo Infusor apuesta por la sencillez mecánica y un filtro generoso. Al tener una cesta profunda de acero inoxidable, las hojas sueltas disponen de espacio real para hidratarse y liberar aroma, algo que no ocurre en los filtros diminutos de bola. Su boca ancha permite introducir la esponja para eliminar manchas de taninos sin esfuerzo.",
+      "queryES": "Laken termo infusor te 450 ml",
+      "queryUS": "Laken stainless steel tea infuser bottle"
+    },
+    {
+      "name": "Samadoyo Termo Té Doble Cristal (350 ml)",
+      "badge": "Mejor para ritual en escritorio",
+      "bestFor": "Puristas del té verde, blanco o oolong que controlan la infusión a la vista",
+      "capacitySpec": "350 ml",
+      "thermalSpec": "2–3 h calor (doble pared de vidrio borosilicato)",
+      "priceRange": "22 € – 29 €",
+      "keySpecs": [
+        "Doble pared de vidrio borosilicato transparente resistente al choque térmico",
+        "Cámara infusora superior separada con filtro de acero 304",
+        "No quema la mano por fuera aunque el agua esté a 90 °C",
+        "Cero transferencia de sabor metálico"
+      ],
+      "pros": [
+        "Permite separar el agua de las hojas simplemente girando la botella sin abrirla",
+        "Pureza total del sabor en tés delicados como Sencha o Pai Mu Tan",
+        "Fácil de limpiar y ver que no quedan restos"
+      ],
+      "cons": [
+        "Retención térmica mucho menor (2–3 horas) que el acero al vacío",
+        "Más frágil ante caídas fuertes en la calle"
+      ],
+      "analysis": "El Samadoyo de doble cristal es un favorito absoluto en mesas de oficina. Su genialidad reside en el compartimento superior para las hojas: llenas el cuerpo de agua caliente, colocas el té en la cápsula superior, pones la tapa y pones la botella boca abajo el tiempo exacto de infusión (2 o 3 minutos). Al volver a ponerla derecha, el té ya infusionado cae abajo y las hojas quedan arriba en seco sin amargar.",
+      "queryES": "Samadoyo botella te doble cristal infusor",
+      "queryUS": "Samadoyo double wall glass tea infuser bottle"
+    },
+    {
+      "name": "Pure Zen Tea Tumbler (450 ml)",
+      "badge": "Versatilidad 2 en 1 (frío y calor)",
+      "bestFor": "Cold brew de té helado en verano e infusiones con fruta",
+      "capacitySpec": "450 ml",
+      "thermalSpec": "8–12 h calor / 24 h frío",
+      "priceRange": "25 € – 32 €",
+      "keySpecs": [
+        "Incluye cesta corta para retener hielo/fruta y cesta larga para hojas de té",
+        "Acero inoxidable 18/8 con revestimiento exterior de bambú o mate",
+        "Boca ancha de 60 mm",
+        "Tapa estanca de rosca"
+      ],
+      "pros": [
+        "El doble filtro permite infusionar en frío (cold brew) con hielo y fruta sin que suban trozos",
+        "Buena retención térmica para todo el día"
+      ],
+      "cons": [
+        "El modelo exterior de bambú natural no debe sumergirse en agua mucho tiempo"
+      ],
+      "analysis": "El Pure Zen Tea Tumbler destaca por su sistema de filtro modular en dos piezas. Puedes usar la rejilla plana superior para mantener fresas, menta y hielo sumergidos mientras bebes agua fría infusionada, o acoplar la cesta completa para preparar té caliente en invierno.",
+      "queryES": "Pure Zen termo te bambu infusor",
+      "queryUS": "Pure Zen Tea Tumbler infuser bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-sobreextraccion-te-amargo",
+      "heading": "El error de dejar las hojas dentro del termo todo el día",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual al comprar un termo con infusor es meter las hojas de té verde o negro en la cesta, cerrar la tapa y marcharse a trabajar con ellas sumergidas durante cuatro horas. A partir del minuto 4 o 5, las hojas siguen liberando taninos y catequinas amargas que estropean la infusión.",
+        "Para obtener un té equilibrado fuera de casa tienes dos opciones: preparar la infusión en la cesta durante 2–4 minutos antes de salir y retirarla antes de cerrar el termo, o elegir un sistema de doble cámara (como el Samadoyo) donde las hojas quedan aisladas en seco al girar el envase."
+      ],
+      "callout": {
+        "label": "Temperaturas recomendadas",
+        "text": "El té verde japonés se quema a 95 °C y amarga en segundos; llévalo en el termo con agua a 70–75 °C. Las infusiones de rooibos, manzanilla o frutas sí agradecen agua a 90–95 °C."
+      }
+    },
+    {
+      "id": "malla-microperforada-vs-rejilla-ancha",
+      "heading": "Malla microperforada frente a rejilla troquelada",
+      "level": 2,
+      "paragraphs": [
+        "No todos los filtros de acero sirven para el mismo tipo de té. Las rejillas con agujeros grandes (1,5–2 mm) funcionan bien con manzanilla entera o té oolong enrollado, pero dejan pasar todas las agujas finas del rooibos o el té negro partido (tipo English Breakfast).",
+        "Busca siempre cestas de acero 304 microperforado por láser o malla tejida fina si sueles tomar rooibos, té chai con especias molidas o mezclas herbales."
+      ]
+    },
+    {
+      "id": "acero-vs-doble-cristal-para-te",
+      "heading": "Acero inoxidable 18/8 o doble cristal borosilicato",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas que el té llegue caliente a media tarde en invierno o vas a meter el termo en la mochila junto al portátil, el acero inoxidable de doble pared al vacío es obligatorio (8 a 12 horas de calor). Si trabajas en escritorio y tomas el té en la siguiente hora o dos horas, el doble cristal borosilicato ofrece una neutralidad gustativa superior y te permite disfrutar del color ámbar o verde esmeralda de la infusión."
+      ]
+    },
+    {
+      "id": "cold-brew-te-frio-verano",
+      "heading": "Infusión en frío (Cold Brew) dentro del termo en verano",
+      "level": 2,
+      "paragraphs": [
+        "Los termos con infusor no son solo para invierno. Llenar el termo por la noche con agua fría filtrada, añadir una cucharada de té blanco o té verde con menta en la cesta y dejarlo en la nevera 6 horas produce un té helado dulce, sin amargor y con menos cafeína que dura frío todo el día siguiente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu vaso o termo con infusor de té",
+    "paragraphs": [
+      "Piensa primero en tu rutina real de consumo. Si caminas rápido, conduces o vas en metro, necesitas apertura rápida y cierre estanco total: la Kambukka Etna con infusor es la opción más práctica porque se abre con un clic y no gotea en el bolso. Si prefieres preparar infusiones largas de hierbas para ir bebiendo a sorbos en la oficina o en excursiones, la Laken Thermo Infusor te da 10 horas de calor con un filtro amplio.",
+      "Revisa también que el filtro pueda extraerse con facilidad estando caliente (con un asa abatible o gancho superior) para no quemarte los dedos cuando saques las hojas tras los primeros minutos de infusión."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo preparar infusiones de frutas o rooibos sin que pasen trocitos?",
+      "answer": "Sí, siempre que el infusor sea de malla microperforada fina (como los de Kambukka, Laken o Samadoyo). El rooibos tiene hojas muy finas tipo aguja que se cuelan en los coladores de agujeros grandes, así que conviene elegir mallas tupidas."
+    },
+    {
+      "question": "¿Coge mal olor el termo de acero si alterno té verde y café?",
+      "answer": "El acero 18/8 no absorbe sabores, pero los aceites del café sí quedan adheridos a la junta de silicona del tapón y arruinan el aroma delicado de un té blanco o verde. Si eres muy exigente con el té, dedica un termo o una tapa exclusiva para infusiones."
+    },
+    {
+      "question": "¿Se puede meter el filtro de acero en el lavavajillas?",
+      "answer": "Sí. Las cestas filtrantes de acero inoxidable 304 soportan perfectamente el lavavajillas, aunque conviene aclarar primero las hojas sueltas en el fregadero para que no atasquen el desagüe de la máquina."
+    },
+    {
+      "question": "¿Cuánto tiempo aguanta caliente el té en un termo de doble vidrio?",
+      "answer": "Entre 2 y 3 horas en condiciones de oficina. El doble vidrio borosilicato tiene aire o un vacío parcial entre paredes, pero pierde calor mucho más rápido que el acero inoxidable al vacío con cámara sellada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "por-que-cafe-cambia-sabor-acido-termo-acero",
+    "temperatura-exacta-echar-cafe-en-termo-viaje"
+  ]
+}

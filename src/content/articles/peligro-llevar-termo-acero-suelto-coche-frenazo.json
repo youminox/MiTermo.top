@@ -1,0 +1,183 @@
+{
+  "id": 74,
+  "slug": "peligro-llevar-termo-acero-suelto-coche-frenazo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vasos-termicos-tumblers",
+  "title": "Por Qué Nunca Llevar un Termo de 1,5 kg Suelto en el Coche",
+  "metaDescription": "Física del efecto proyectil a 50 km/h (más de 35 kg de fuerza de impacto) y cómo sujetar correctamente tumblers y botellas metálicas en el habitáculo.",
+  "primaryKeyword": "seguridad vial llevar botella acero suelta coche",
+  "secondaryKeywords": [
+    "botella acero accidente coche",
+    "donde guardar termo en el coche",
+    "seguridad vial objetos sueltos"
+  ],
+  "searchIntentSummary": "Guía de seguridad vial y transporte en automóvil.",
+  "amazonBrandsModels": [
+    "Adaptador Posavasos Antivibracion",
+    "Contigo West Loop"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Termo lleno de 1 L ≈ 1,4–1,8 kg en vacío+líquido",
+    "hotColdHours": "No aplica",
+    "materialGrade": "Acero inoxidable rígido de alta densidad",
+    "lidType": "Cualquier botella o tumbler metálico",
+    "cupHolderFit": "Clave: usar posavasos profundo o guantera cerrada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Llevar un termo de acero lleno (1,4 a 1,8 kg) suelto sobre el asiento o la bandeja trasera convierte la botella en un proyectil de acero durante un frenazo brusco o colisión. A apenas 50 km/h, un objeto de 1,5 kg multiplica su fuerza de impacto por unas 25–30 veces, golpeando con una fuerza equivalente a 35–45 kg. Además, una botella rodando en el suelo puede bloquear el pedal del freno.",
+  "comparisonTable": {
+    "caption": "Fuerza equivalente de impacto (efecto elefante) de un termo lleno según velocidad",
+    "headers": [
+      "Peso del termo lleno",
+      "A 50 km/h (ciudad)",
+      "A 90 km/h (carretera)",
+      "Riesgo principal en habitáculo"
+    ],
+    "rows": [
+      [
+        "0,8 kg (termo café 470 ml)",
+        "~20 kg de empuje",
+        "~36 kg de empuje",
+        "Golpe facial o bloqueo bajo pedales"
+      ],
+      [
+        "1,5 kg (botella 1 L / Tumbler 40 oz)",
+        "~38 kg de empuje",
+        "~68 kg de empuje",
+        "Traumatismo grave en cabeza o cuello"
+      ],
+      [
+        "2,1 kg (termo montaña 1,5 L)",
+        "~52 kg de empuje",
+        "~95 kg de empuje",
+        "Proyectil letal desde asiento trasero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Adaptador Expansor de Posavasos Antivibración para Coche",
+      "badge": "Sujeción firme en consola",
+      "bestFor": "Sujetar termos grandes de 900 ml a 1,2 L que no caben en el hueco original",
+      "capacitySpec": "Compatible con botellas de 72 a 102 mm de diámetro",
+      "thermalSpec": "Base expandible con zapatas de goma antideslizantes",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "Anclaje mecánico giratorio dentro del portavasos original",
+        "Pestañas elásticas superiores que abrazan el cuerpo del termo",
+        "Ranura lateral para asas de tumblers tipo Stanley o Simple Modern"
+      ],
+      "pros": [
+        "Evita que el termo salga despedido en frenazos de emergencia o curvas",
+        "Elimina ruidos y golpes metálicos en la consola central"
+      ],
+      "cons": [
+        "No sustituye a guardar termos gigantes de 1,5 L en el maletero",
+        "Ocupa espacio en la consola central"
+      ],
+      "analysis": "Muchos conductores dejan su botella de 1 litro sobre el asiento del acompañante porque es demasiado ancha para el hueco de la consola. Un adaptador expansor con base bloqueable y pestañas de goma sujeta el cilindro por fricción y profundidad, evitando que ruede hacia los pedales o salga proyectado.",
+      "queryES": "adaptador posavasos coche antivibracion",
+      "queryUS": "car cup holder expander heavy duty"
+    },
+    {
+      "name": "Contigo West Loop Autoseal 2.0 (470 ml)",
+      "badge": "Termo seguro para portavasos",
+      "bestFor": "Conducción diaria con encaje directo en consola y cero derrames",
+      "capacitySpec": "470 ml (peso lleno ~795 g)",
+      "thermalSpec": "5–7 h caliente / 12 h frío",
+      "priceRange": "26 € – 32 €",
+      "keySpecs": [
+        "Base estrecha de 75 mm que baja hasta el fondo del posavasos",
+        "Cierre automático Autoseal al soltar el botón",
+        "Operación a una mano sin quitar la vista de la vía"
+      ],
+      "pros": [
+        "Encaja hondo en casi cualquier coche europeo sin adaptadores",
+        "No suelta café hirviendo si el vehículo sufre una sacudida"
+      ],
+      "cons": [
+        "Capacidad limitada a 470 ml frente a tumblers de 1,2 L",
+        "Debe ir igualmente bloqueado si se guarda en mochila"
+      ],
+      "analysis": "Además del riesgo de impacto sólido, un vaso térmico abierto o con tapa mal cerrada lleno de café a 75 °C puede provocar quemaduras al conductor en un frenazo. El Contigo West Loop encaja hondo en el portavasos estándar (75 mm) y mantiene la válvula sellada salvo en el instante exacto en que pulsas el botón.",
+      "queryES": "Contigo West Loop Autoseal 470 ml",
+      "queryUS": "Contigo West Loop Autoseal 16 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-efecto-elefante-y-pedales",
+      "heading": "El doble peligro: proyectil en colisión y bloqueo del pedal de freno",
+      "level": 2,
+      "paragraphs": [
+        "Las campañas de seguridad vial suelen advertir sobre maletas o mochilas sueltas, pero pocas personas reparan en un cilindro macizo de acero inoxidable de 1,5 kg apoyado en el asiento del copiloto o en el suelo trasero. En una deceleración brusca a 50 km/h, la inercia multiplica su masa aparente entre 25 y 30 veces.",
+        "Pero el escenario más frecuente ni siquiera requiere un accidente previo: basta una rotonda o un frenazo urbano para que una botella que iba en el suelo detrás del asiento del conductor ruede hacia delante y quede encajada justo debajo del pedal del freno, impidiendo detener el coche a tiempo."
+      ]
+    },
+    {
+      "id": "donde-colocar-el-termo-de-forma-segura",
+      "heading": "Dónde guardar cada tipo de termo dentro del vehículo",
+      "level": 2,
+      "paragraphs": [
+        "La regla básica de estiba en el habitáculo es que ningún objeto rígido de más de 300 gramos debe viajar sin sujeción por encima de la línea de los hombros ni suelto junto a los pies del conductor:"
+      ],
+      "bullets": [
+        "Termos de 350–750 ml (base <= 76 mm): siempre encajados hasta el fondo en el portavasos de la consola central.",
+        "Botellas en bolsa lateral de puerta: solo si el hueco de la puerta es profundo y la botella entra ajustada sin sobresalir.",
+        "Termos grandes de 1 a 1,9 L (camping/obra): dentro de una mochila cerrada tras el respaldo delantero o sujetos en el maletero con red de carga.",
+        "Nunca en la bandeja trasera ni sobre el salpicadero."
+      ],
+      "callout": {
+        "label": "Precaución con líquidos hirviendo en coche",
+        "text": "Evita los vasos sin cierre hermético si llevas bebidas a más de 65 °C en el portavasos delantero: en un impacto lateral o despliegue de airbag, las salpicaduras calientes agravan las lesiones."
+      }
+    },
+    {
+      "id": "riesgo-adicional-de-botellas-bajo-el-asiento",
+      "heading": "Por qué no debes dejar botellas en el suelo del copiloto o atrás",
+      "level": 2,
+      "paragraphs": [
+        "En muchos coches, el espacio bajo los asientos delanteros comunica directamente con la zona de los pedales del conductor. Una botella cilíndrica caída en los asientos traseros puede deslizarse por debajo de la banqueta del conductor en la primera frenada fuerte y colarse entre la alfombrilla y el pedalier."
+      ]
+    },
+    {
+      "id": "checklist-rapido-antes-de-arrancar",
+      "heading": "Comprobación de 5 segundos antes de iniciar la marcha",
+      "level": 2,
+      "paragraphs": [
+        "Antes de arrancar, verifica que tu vaso térmico apoya hasta el fondo del portavasos sin balancearse al girar la consola y que la tapa está bloqueada. Si viajas con acompañantes o niños atrás, guarda las botellas adicionales en los bolsillos rígidos de las puertas o dentro de una mochila cerrada en el suelo tras el copiloto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es legal llevar un termo suelto en el asiento del coche o pueden multarte?",
+      "answer": "El Reglamento General de Circulación exige que la carga y objetos transportados en el habitáculo estén dispuestos de forma que no puedan desplazarse peligrosamente ni interferir en los mandos del conductor. Un objeto suelto junto a los pedales o en la bandeja trasera es motivo de sanción."
+    },
+    {
+      "question": "¿Es seguro llevar un tumbler grande con pajita rígida en el portavasos delantero?",
+      "answer": "Si encaja hondo y firme en el portavasos, es estable en conducción normal; sin embargo, conviene asegurarse de que no estorbe al cambiar de marcha ni quede justo frente a la zona de despliegue del airbag frontal."
+    },
+    {
+      "question": "¿Qué hago si mi botella de 1 litro no cabe en ningún portavasos del coche?",
+      "answer": "Usa un adaptador expansor de consola con sujeción de goma o guárdala dentro de una mochila en el suelo detrás del asiento del copiloto, donde queda frenada por el propio respaldo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vasos-termicos-asa-sorbete-tumblers",
+    "mejores-vasos-termicos-antifugas-para-coche",
+    "stanley-quencher-h20-flowstate-analisis-opiniones",
+    "stanley-quencher-protour-flip-straw-analisis"
+  ]
+}

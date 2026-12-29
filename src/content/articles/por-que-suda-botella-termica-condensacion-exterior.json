@@ -1,0 +1,183 @@
+{
+  "id": 8,
+  "slug": "por-que-suda-botella-termica-condensacion-exterior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-termicas-deportivas",
+  "title": "Por Qué Suda una Botella Térmica por Fuera y Cómo Diagnosticarlo",
+  "metaDescription": "Descubre cuándo la condensación en el cuello es normal y cuándo indica rotura del vacío por golpe o defecto de fábrica con prueba casera en 2 minutos.",
+  "primaryKeyword": "por que suda botella termica condensacion exterior",
+  "secondaryKeywords": [
+    "mi termo se moja por fuera",
+    "condensacion botella acero inoxidable",
+    "como saber si termo perdio vacio"
+  ],
+  "searchIntentSummary": "Diagnóstico técnico de condensación y pérdida de aislamiento al vacío.",
+  "amazonBrandsModels": [
+    "Hydro Flask Wide Mouth",
+    "Owala FreeSip"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Diagnóstico universal (todas las capacidades)",
+    "hotColdHours": "Verificación de integridad del vacío",
+    "materialGrade": "Acero inoxidable 18/8 doble pared",
+    "lidType": "Tapones roscados y con pajita",
+    "cupHolderFit": "No aplica (guía diagnóstica)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una botella térmica de doble pared al vacío jamás debería sudar por el cuerpo ni por la base. Si aparecen gotas de condensación en el cilindro principal, significa que la cámara de vacío se ha roto (por una caída o un fallo de sellado) y el acero conduce el frío hacia fuera. En cambio, una ligera humedad exclusiva en la tapa de plástico o en el anillo superior de la rosca sí puede ser normal en días muy húmedos, ya que ahí se unen ambas paredes.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según la zona donde aparece la condensación",
+    "headers": [
+      "Zona con gotas de agua",
+      "Causa física",
+      "¿Es normal?",
+      "Solución"
+    ],
+    "rows": [
+      [
+        "Solo en la tapa o boquilla de plástico",
+        "El plástico no tiene cámara de vacío; se enfría por contacto",
+        "Sí, en climas con >70 % humedad",
+        "Normal; verifica que el cierre sea firme"
+      ],
+      [
+        "Aro metálico justo bajo la rosca",
+        "Puente térmico donde se sueldan las dos paredes",
+        "Leve, sí en uso con hielo extremo",
+        "Normal si no baja por el cuerpo"
+      ],
+      [
+        "Cuerpo central o base metálica",
+        "Pérdida del vacío interior por grieta o golpe",
+        "No (aislamiento roto)",
+        "Tramitar garantía o sustituir botella"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hydro Flask Wide Mouth",
+      "badge": "Garantía térmica fiable",
+      "bestFor": "Sustituir una botella que perdió el vacío por un modelo con control de calidad contrastado",
+      "capacitySpec": "710 ml (24 oz) / 946 ml (32 oz)",
+      "thermalSpec": "24 h frío / 12 h calor (TempShield)",
+      "priceRange": "40 € – 52 €",
+      "keySpecs": [
+        "Doble pared al vacío con recubrimiento exterior seco Color Last",
+        "Garantía limitada de por vida frente a fallos de aislamiento",
+        "Compatible con fundas de silicona inferior antigolpes"
+      ],
+      "pros": [
+        "Cero condensación exterior incluso en verano costero",
+        "Fácil de proteger en la base con boot de silicona"
+      ],
+      "cons": [
+        "Requiere evitar caídas fuertes sin protector"
+      ],
+      "analysis": "Cuando una botella económica empieza a sudar al tercer mes, suele deberse a una microfisura en la soldadura inferior del sello de vacío. Modelos con control de calidad estricto como la Hydro Flask Wide Mouth mantienen la cámara sellada durante años y, si falla sin golpe estructural evidente, cuentan con respaldo de garantía oficial.",
+      "queryES": "Hydro Flask Wide Mouth",
+      "queryUS": "Hydro Flask Wide Mouth"
+    },
+    {
+      "name": "Owala FreeSip",
+      "badge": "Triple capa anticondensación",
+      "bestFor": "Uso diario en mochila junto a libros o electrónica sin humedad",
+      "capacitySpec": "710 ml (24 oz) / 946 ml (32 oz)",
+      "thermalSpec": "24 h fría con hielo",
+      "priceRange": "30 € – 40 €",
+      "keySpecs": [
+        "Aislamiento de triple capa libre de sudoración exterior",
+        "Tapa cerrada que aísla también la boquilla húmeda",
+        "Cierre hermético con asa bloqueable"
+      ],
+      "pros": [
+        "Mantiene seca la mochila incluso cargada de hielo",
+        "Excelente relación calidad-precio"
+      ],
+      "cons": [
+        "No apta para líquidos calientes en la prueba de agua hirviendo si lleva pajita puesta"
+      ],
+      "analysis": "La Owala FreeSip protege especialmente bien frente a la humedad en mochilas porque combina un cuerpo aislado sin condensación con una tapa que encierra la boquilla, evitando también el goteo residual que dejan otras pajitas descubiertas.",
+      "queryES": "Owala FreeSip",
+      "queryUS": "Owala FreeSip"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-es-normal-condensacion",
+      "heading": "Cuándo es normal que sude una botella térmica (y dónde)",
+      "level": 2,
+      "paragraphs": [
+        "La condensación se produce cuando el vapor de agua del aire entra en contacto con una superficie que está por debajo del punto de rocío. En una botella térmica sana, el vacío entre las dos láminas de acero impide que el frío del agua helada llegue a la pared exterior, por lo que esta permanece a temperatura ambiente y completamente seca.",
+        "Sin embargo, existen dos puntos donde las paredes se tocan necesariamente: la zona superior del cuello (donde la pared interna y la externa se sueldan) y la propia tapa de polipropileno. Si llenas la botella con hielo en una tarde de agosto con 80 % de humedad relativa, es normal notar un ligero halo húmedo en la tapa o justo en el primer centímetro metálico bajo la rosca."
+      ]
+    },
+    {
+      "id": "por-que-se-rompe-el-vacio",
+      "heading": "Por qué pierde el vacío una botella térmica y empieza a sudar",
+      "level": 2,
+      "paragraphs": [
+        "Si la humedad cubre los laterales del cuerpo o deja un cerco de agua sobre la mesa bajo la base, el vacío ha desaparecido. Esto ocurre por dos motivos principales:",
+        "El primero es mecánico: un golpe seco en la base abolla la chapa exterior hacia dentro hasta tocar la pared interior (puente térmico) o agrieta la soldadura del disco inferior donde se selló el vacío en fábrica. El segundo motivo es meter la botella repetidamente en ciclos de lavado industrial muy calientes o someterla a congelación llena de agua, cuya expansión al convertirse en hielo deforma las paredes."
+      ],
+      "bullets": [
+        "Abolladura profunda en la base: une físicamente ambas paredes y transmite frío.",
+        "Microfisura en el sello inferior: deja entrar aire en la cámara de vacío.",
+        "Congelar la botella llena: el hielo se expande y rompe las soldaduras internas."
+      ]
+    },
+    {
+      "id": "prueba-casera-2-minutos",
+      "heading": "Prueba casera en 2 minutos para confirmar si el vacío está roto",
+      "level": 2,
+      "paragraphs": [
+        "Si dudas de si tu botella suda por humedad ambiental o porque se ha estropeado el aislamiento, puedes comprobarlo en dos minutos con agua caliente (no hace falta que sea en una botella con pajita puesta; quita la tapa si es de ese tipo):",
+        "Vierte agua recién hervida o muy caliente del grifo (70–90 °C) hasta llenar tres cuartos de la botella y espera 90 segundos. Pasa la palma de la mano por el centro del cuerpo metálico y por la base. Si el exterior sigue a temperatura ambiente, el vacío está intacto. Si notas una zona claramente tibia o caliente al tacto, el aislamiento está roto y la botella ha pasado a funcionar como un simple envase metálico de pared simple."
+      ],
+      "callout": {
+        "label": "Regla de oro del diagnóstico",
+        "text": "Una botella con el vacío intacto jamás se calienta por fuera al llenarla de agua hirviendo (salvo el borde superior del cuello). Si quema o está tibia en el lateral, el vacío se ha perdido."
+      }
+    },
+    {
+      "id": "garantia-y-prevencion",
+      "heading": "Qué hacer si falla: garantía y cómo evitar que vuelva a pasar",
+      "level": 2,
+      "paragraphs": [
+        "Si la prueba del agua caliente confirma la pérdida de vacío y la botella no tiene abolladuras graves por caída, contacta con el soporte de la marca o con Amazon si está dentro del periodo legal de garantía: marcas como Stanley, YETI o Hydro Flask sustituyen los defectos de sellado de fábrica.",
+        "Si el fallo se produjo tras un golpe en la base, la única solución térmica real es reemplazarla. En tu próxima botella, coloca un protector de silicona en la base y evita congelarla llena."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi botella térmica solo suda cerca de la tapa?",
+      "answer": "Porque la tapa de plástico y el anillo superior donde se sueldan las dos paredes de acero no tienen cámara de vacío en medio. En días húmedos y con agua muy fría, esa pequeña zona se enfría y condensa humedad del aire sin que signifique avería."
+    },
+    {
+      "question": "¿Puedo arreglar una botella térmica que ha perdido el vacío?",
+      "answer": "No de forma casera. El vacío industrial se genera en cámaras cerradas a alta temperatura y se sella con soldadura de precisión. Una vez entra aire entre las dos paredes, no es posible restaurar el aislamiento."
+    },
+    {
+      "question": "¿Una pequeña abolladura estropea siempre el aislamiento al vacío?",
+      "answer": "No siempre. Si la abolladura es superficial y las dos paredes metálicas no llegan a tocarse ni se ha fisurado el sello inferior, la botella seguirá aislando con normalidad. La prueba del agua caliente en 2 minutos te sacará de dudas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-acero-inoxidable",
+    "mejores-botellas-termicas-deportivas-gimnasio-ciclismo",
+    "owala-freesip-analisis-opiniones",
+    "yeti-rambler-chug-bottle-analisis-opiniones"
+  ]
+}

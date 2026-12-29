@@ -1,0 +1,195 @@
+{
+  "id": 82,
+  "slug": "ergonomia-vaso-40-oz-peso-muneca-escritorio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vasos-termicos-tumblers",
+  "title": "Vasos de 40 oz vs 30 oz: Ergonomía del Asa y Peso Real en Mano",
+  "metaDescription": "Cuánto pesa un tumbler de 1,18 L lleno con hielo (~1,7 kg), qué usuarios prefieren 30 oz (890 ml) y cómo elegir una empuñadura cómoda para estudiar o trabajar.",
+  "primaryKeyword": "peso vaso 40 oz lleno dolor muneca ergonomia",
+  "secondaryKeywords": [
+    "stanley 30 oz o 40 oz cual elegir",
+    "vaso 40 oz demasiado pesado",
+    "peso vaso termico lleno"
+  ],
+  "searchIntentSummary": "Guía ergonómica para decidir entre formatos de 30 oz y 40 oz.",
+  "amazonBrandsModels": [
+    "Stanley Quencher 30 oz",
+    "Simple Modern Trek 30 oz"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "887 ml (30 oz) vs 1,18 L (40 oz)",
+    "hotColdHours": "11–48 h frío con hielo según talla",
+    "materialGrade": "Acero 18/8 doble pared al vacío",
+    "lidType": "Tapa con pajita / sorbete y asa lateral",
+    "cupHolderFit": "Sí en ambas (base cónica ~76 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un vaso tumbler de 40 oz (1,18 litros) vacío pesa entre 600 y 650 g, lo que significa que lleno con agua y hielo alcanza entre 1,65 y 1,80 kg en una sola mano. Si tienes manos pequeñas, sufres molestias en muñeca o antebrazo, o te levantas a menudo en la oficina, la talla de 30 oz (887 ml, ~1,35 kg lleno) ofrece una ergonomía mucho más cómoda sin perder compatibilidad con el portavasos del coche.",
+  "comparisonTable": {
+    "caption": "Comparativa de peso real en vacío, lleno con hielo y carga en muñeca: 30 oz vs 40 oz",
+    "headers": [
+      "Formato de vaso",
+      "Capacidad real",
+      "Peso vacío aprox.",
+      "Peso lleno (agua + hielo)",
+      "Altura total aprox.",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Tumbler 30 oz (ej. Stanley / Simple Modern)",
+        "887 ml",
+        "490 – 540 g",
+        "1,30 – 1,40 kg",
+        "24 – 25 cm",
+        "Uso diario en coche, estudio y manos medianas/pequeñas"
+      ],
+      [
+        "Tumbler 40 oz (ej. Stanley Quencher H2.0)",
+        "1.182 ml",
+        "600 – 650 g",
+        "1,65 – 1,80 kg",
+        "26,5 – 27,5 cm",
+        "Escritorio fijo, jornadas largas sin fuente cercana"
+      ],
+      [
+        "Tumbler 20 oz (sin asa lateral)",
+        "591 ml",
+        "320 – 380 g",
+        "0,88 – 0,95 kg",
+        "18 – 20 cm",
+        "Café largo, trayectos cortos y portavasos bajos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stanley Quencher H2.0 FlowState 30 oz (887 ml)",
+      "badge": "Mejor equilibrio ergonómico",
+      "bestFor": "Quienes quieren la estética y comodidad del asa Stanley reduciendo ~400 g de carga en muñeca",
+      "capacitySpec": "887 ml (30 oz)",
+      "thermalSpec": "9 h frío / 40 h hielo",
+      "priceRange": "38 € – 46 €",
+      "keySpecs": [
+        "Peso vacío contenido de ~510 g frente a 635 g del 40 oz",
+        "Asa lateral recubierta de silicona suave Comfort-Grip",
+        "Base estrecha de 76 mm compatible con portavasos de coche",
+        "Tapa giratoria FlowState de 3 posiciones"
+      ],
+      "pros": [
+        "Se levanta con una mano sin forzar el tendón de la muñeca",
+        "Cabe mejor debajo de dispensadores de agua y hielo de nevera"
+      ],
+      "cons": [
+        "La tapa FlowState no es 100 % antifugas si se vuelca",
+        "300 ml menos de autonomía que la versión de 40 oz"
+      ],
+      "analysis": "El Stanley Quencher H2.0 en talla de 30 oz es el punto dulce para la mayoría de usuarios que trabajan en oficina o conducen a diario. Aunque la versión de 40 oz domina las redes sociales, pasar de 1,8 kg a 1,35 kg lleno marca una diferencia notable cuando levantas el vaso treinta veces al día para beber. Mantiene exactamente la misma empuñadura recubierta de silicona blanda y la base estrecha para el coche, pero con un centro de gravedad más bajo y manejable.",
+      "queryES": "Stanley Quencher 30 oz",
+      "queryUS": "Stanley Quencher H2.0 30 oz"
+    },
+    {
+      "name": "Simple Modern Trek Tumbler 30 oz / 40 oz",
+      "badge": "Más ligero por capacidad",
+      "bestFor": "Quienes buscan reducir el peso en vacío del acero y tener tapa con rosca más estable",
+      "capacitySpec": "887 ml (30 oz) / 1,18 L (40 oz)",
+      "thermalSpec": "24+ h hielo",
+      "priceRange": "28 € – 36 €",
+      "keySpecs": [
+        "Peso ligeramente inferior al Stanley equivalente en ambas tallas",
+        "Asa ancha ergonómica y base de silicona integrada según versión",
+        "Pajita en ángulo recto más discreta y fácil de limpiar",
+        "Compatible con portavasos estándar"
+      ],
+      "pros": [
+        "Reduce la fatiga en mano gracias a un cuerpo algo más liviano",
+        "Precio más económico que Stanley en Amazon"
+      ],
+      "cons": [
+        "El asa no lleva inserto de goma blanda en todas las ediciones",
+        "Colores muy demandados suelen agotarse rápido"
+      ],
+      "analysis": "El Simple Modern Trek es una alternativa muy inteligente si te preocupa el peso del tumbler. En talla de 30 oz ofrece casi 900 ml de hidratación con un peso total más contenido, un asa amplia donde entran cuatro dedos sin rozar los nudillos contra el acero y un precio habitualmente 10 € inferior.",
+      "queryES": "Simple Modern Trek 30 oz",
+      "queryUS": "Simple Modern Trek 30 oz tumbler"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-palanca-asa-muneca",
+      "heading": "El efecto palanca del asa lateral cuando el vaso pesa 1,75 kg",
+      "level": 2,
+      "paragraphs": [
+        "Levantar una botella de agua de 1,2 litros agarrándola directamente por el centro del cuerpo reparte el peso en línea vertical con el antebrazo. En cambio, un vaso tumbler ancho de 40 oz se sujeta por un asa desplazada hacia un lateral, creando un brazo de palanca de unos 6 a 8 centímetros respecto al centro de masa del líquido.",
+        "Cuando el vaso está lleno hasta arriba con agua y hielo (1,70–1,80 kg), cada inclinación hacia la boca genera un par de torsión considerable sobre los tendones extensores de la muñeca. Si pasas ocho horas frente al ordenador y tienes manos pequeñas o antecedentes de tendinitis, ese esfuerzo repetido se nota al final de la semana."
+      ],
+      "callout": {
+        "label": "Ventaja oculta de la pajita en vasos pesados",
+        "text": "La razón por la que los tumblers de 40 oz llevan pajita no es solo estética: el sorbete te permite beber en el escritorio o en el coche sin tener que levantar ni inclinar los 1,75 kilos de peso."
+      }
+    },
+    {
+      "id": "problemas-altura-dispensadores-coche",
+      "heading": "Altura en el coche, palanca de cambios y dispensadores de agua",
+      "level": 2,
+      "paragraphs": [
+        "Otro factor ergonómico poco comentado es la altura de 27 cm de un vaso de 40 oz más los 4 cm extra que sobresale la pajita. En coches compactos donde el portavasos está junto al reposabrazos o delante de la palanca de cambios, un vaso tan alto puede estorbar al cambiar de marcha o golpear el codo.",
+        "Además, muchos dispensadores de agua fría en oficinas o refrigeradores de puerta americana tienen un hueco vertical de 23 a 25 cm: el vaso de 30 oz cabe inclinado sin problema, mientras que el de 40 oz obliga a llenarlo con otra jarra o quitar la bandeja inferior."
+      ]
+    },
+    {
+      "id": "cuando-si-compensa-40-oz",
+      "heading": "Cuándo sí compensa elegir el formato grande de 40 oz",
+      "level": 2,
+      "paragraphs": [
+        "El formato de 40 oz (1,18 L) tiene pleno sentido si trabajas en turnos donde no puedes levantarte a rellenar agua (por ejemplo, enfermería, conducción de larga distancia, peluquería o estudio intensivo en biblioteca) o si bebes más de 2,5 litros diarios y quieres limitarte a dos cargas al día.",
+        "También ofrece una ventaja térmica directa: al contener un 33 % más de masa de hielo y agua, mantiene el hielo sólido varias horas más bajo el sol de verano que el mismo modelo en 30 oz."
+      ],
+      "bullets": [
+        "Elige 30 oz (887 ml) si te mueves mucho, tienes coche compacto o priorizas ligereza en mano.",
+        "Elige 40 oz (1,18 L) si el vaso pasa el 90 % del tiempo apoyado en una mesa fija.",
+        "Comprueba que el hueco entre el asa y el cuerpo del vaso sea amplio para tus nudillos."
+      ]
+    },
+    {
+      "id": "material-asa-y-agarre",
+      "heading": "Asa recubierta de silicona vs asa de acero o plástico duro",
+      "level": 2,
+      "paragraphs": [
+        "No todas las asas soportan igual los 1,7 kilos de carga. Las asas estrechas de plástico rígido sin goma tienden a clavarse en la cara interna del dedo índice y el corazón cuando el vaso va lleno hasta el borde.",
+        "Modelos como el Stanley Quencher H2.0 incorporan un inserto interno de silicona texturizada (Comfort-Grip) que amortigua la presión sobre los dedos y evita que el vaso resbale si tienes las manos húmedas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos pesa exactamente un Stanley Quencher de 40 oz lleno?",
+      "answer": "El vaso vacío pesa alrededor de 635 gramos. Si lo llenas con 1,18 litros de agua (o una mezcla de agua y hielo), el peso total en mano oscila entre 1.720 y 1.815 gramos, prácticamente lo mismo que una botella familiar de refresco de 1,75 litros."
+    },
+    {
+      "question": "¿El vaso de 30 oz cabe en cualquier portavasos de coche europeo?",
+      "answer": "En la gran mayoría sí. La base cónica mide unos 76 mm de diámetro, encajando en portavasos estándar de turismos europeos y SUV. Solo algunos coches muy antiguos con huecos de menos de 72 mm pueden requerir un adaptador expansor."
+    },
+    {
+      "question": "¿Se puede beber del vaso de 40 oz sin pajita si me duele la muñeca?",
+      "answer": "No es lo más cómodo cuando está lleno del todo, porque inclinar casi 1,8 kg con una sola mano desde un asa lateral exige bastante fuerza de muñeca. Precisamente la pajita permite hidratarse apoyado sobre la mesa o sujetando el vaso con ambas manos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vasos-termicos-asa-sorbete-tumblers",
+    "mejores-vasos-termicos-antifugas-para-coche",
+    "stanley-quencher-h20-flowstate-analisis-opiniones",
+    "stanley-quencher-protour-flip-straw-analisis"
+  ]
+}

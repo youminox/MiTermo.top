@@ -1,0 +1,189 @@
+{
+  "id": 120,
+  "slug": "como-quitar-sarro-cal-blanca-fondo-termo-acero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-repuestos-termos",
+  "title": "Cómo Eliminar el Sarro y Manchas Blancas de Cal del Fondo del Termo",
+  "metaDescription": "Qué son los depósitos minerales de calcio y magnesio en aguas duras y cómo disolverlos en 15 minutos usando ácido cítrico alimentario o vinagre templado.",
+  "primaryKeyword": "como quitar cal manchas blancas fondo termo acero",
+  "secondaryKeywords": [
+    "manchas blancas dentro botella acero",
+    "quitar cal termo agua",
+    "sarro acero inoxidable solucion"
+  ],
+  "searchIntentSummary": "Tutorial de mantenimiento para zonas de agua dura.",
+  "amazonBrandsModels": [
+    "Acido Citrico Alimentario",
+    "OXO Good Grips Cepillo"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Válido para termos y botellas de 350 ml a 1,5 L",
+    "hotColdHours": "Limpieza en 15 minutos sin rayar el acero",
+    "materialGrade": "Acero inoxidable 18/8 y 18/10",
+    "lidType": "Compatible con cualquier boca ancha o estrecha",
+    "cupHolderFit": "No aplica (guía de limpieza)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las manchas blancas o costras ásperas en el fondo de un termo de acero inoxidable no son óxido ni defecto del metal: son depósitos minerales de calcio y magnesio (cal) procedentes del agua dura del grifo, especialmente al calentarla. Para eliminarlas sin rayar el acero en 15 minutos, disuelve una cucharadita de ácido cítrico alimentario (o dos cucharadas de vinagre blanco) en agua caliente a 60–70 °C dentro del termo destapado, deja actuar, frota suavemente con un cepillo de nailon y aclara bien.",
+  "comparisonTable": {
+    "caption": "Métodos seguros frente a errores comunes para quitar la cal en acero 18/8",
+    "headers": [
+      "Método",
+      "Eficacia contra cal",
+      "Olor residual",
+      "Seguridad para el acero"
+    ],
+    "rows": [
+      [
+        "Ácido cítrico alimentario + agua tibia",
+        "Máxima (disuelve en 15 min)",
+        "Nulo",
+        "100 % seguro"
+      ],
+      [
+        "Vinagre blanco de limpieza / cocina",
+        "Alta (20–30 min)",
+        "Leve (requiere buen aclarado)",
+        "Seguro en exposiciones cortas"
+      ],
+      [
+        "Pastillas limpiadoras efervescentes",
+        "Media-Alta (ideal para manchas de té/café)",
+        "Nulo",
+        "100 % seguro"
+      ],
+      [
+        "Lejía o estropajo metálico",
+        "Baja contra cal mineral",
+        "Fuerte",
+        "Peligroso (corroe y raya el acero)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ácido Cítrico Alimentario en Polvo",
+      "badge": "Descalcificador más limpio",
+      "bestFor": "Disolver cal incrustada en termos, hervidores y cafeteras sin dejar olor a vinagre",
+      "capacitySpec": "Bote de 500 g – 1 kg (dura decenas de limpiezas)",
+      "thermalSpec": "Soluble en agua templada/caliente",
+      "priceRange": "7 € – 11 €",
+      "keySpecs": [
+        "100 % grado alimentario sin perfumes ni aditivos",
+        "No deja olor residual en juntas de silicona",
+        "Dosis de apenas 5–10 g por litro de agua"
+      ],
+      "pros": [
+        "Mucho más rápido e inodoro que el vinagre blanco",
+        "Sirve también para descalcificar el hervidor y la cafetera"
+      ],
+      "cons": [
+        "No debe mezclarse nunca con lejía"
+      ],
+      "analysis": "El ácido cítrico en polvo es el secreto de los baristas para mantener el acero inoxidable como un espejo en ciudades con agua dura (como la costa mediterránea o Madrid/Zaragoza según zona). Con una sola cucharadita de postre en agua caliente deshace las costras blancas del fondo en un cuarto de hora sin dejar ningún rastro aromático.",
+      "queryES": "acido citrico alimentario 1kg",
+      "queryUS": "food grade citric acid powder"
+    },
+    {
+      "name": "OXO Good Grips Cepillo para Botellas",
+      "badge": "Cepillo antiarañazos",
+      "bestFor": "Frotar el fondo y las esquinas curvas del termo sin rayar el acero",
+      "capacitySpec": "Mango largo de 31 cm",
+      "thermalSpec": "Cerdas de nailon suaves + punta esponjosa",
+      "priceRange": "10 € – 14 €",
+      "keySpecs": [
+        "Cerdas firmes en la punta para desprender depósitos minerales",
+        "Mango antideslizante apto para bocas estrechas y anchas",
+        "No raya el acero ni recubrimientos cerámicos"
+      ],
+      "pros": [
+        "Llega al rincón inferior donde se acumula la cal",
+        "Dura años sin deformarse"
+      ],
+      "cons": [
+        "Un poco ancho para cuellos muy estrechos (< 35 mm)"
+      ],
+      "analysis": "Combinar el descalcificante con un cepillo de cerdas de nailon como el OXO Good Grips permite arrastrar en segundos la capa blanda de calcio sin recurrir jamás a estropajos verdes abrasivos que rayarían el interior.",
+      "queryES": "OXO Good Grips cepillo botellas",
+      "queryUS": "OXO Good Grips bottle brush"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-son-manchas-blancas-cal",
+      "heading": "Por qué salen manchas blancas en el fondo de un termo de acero",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en una zona con agua calcárea (aguas duras ricas en bicarbonato de calcio y magnesio), cada vez que hierves agua para una infusión o dejas secar gotas en el fondo del termo, los minerales precipitan formando puntos blancos o una película grisácea mate.",
+        "No es un defecto del acero inoxidable 18/8 ni libera sustancias tóxicas, pero esa superficie rugosa facilita que se adhieran después posos de café o bacterias, por lo que conviene eliminarla cada 3 o 4 semanas."
+      ],
+      "callout": {
+        "label": "Prohibido usar lejía o estropajos metálicos",
+        "text": "La lejía (hipoclorito sódico) no disuelve la cal mineral y además ataca la capa pasiva de óxido de cromo que protege al acero inoxidable 18/8, provocando picaduras de óxido irreversibles."
+      }
+    },
+    {
+      "id": "protocolo-descalcificacion-15-min",
+      "heading": "Paso a paso: descalcificar con ácido cítrico o vinagre en 15 minutos",
+      "level": 2,
+      "paragraphs": [
+        "El proceso es idéntico tanto si usas ácido cítrico como vinagre blanco de limpieza o cocina, manteniendo siempre el termo destapado:"
+      ],
+      "bullets": [
+        "1. Llena el termo hasta la mitad con agua caliente (unos 60–70 °C).",
+        "2. Añade 1 cucharadita rasa de ácido cítrico alimentario (o 3 cucharadas soperas de vinagre blanco).",
+        "3. Deja reposar el termo SIN tapa durante 15–20 minutos (si tapas mientras burbujea el ácido con la cal se genera ligera presión de CO2).",
+        "4. Pasa un cepillo suave de nailon por el fondo, vacía y aclara con abundante agua tibia."
+      ]
+    },
+    {
+      "id": "prevenir-aparicion-sarro",
+      "heading": "Cómo evitar que vuelva a salir cal en el fondo",
+      "level": 2,
+      "paragraphs": [
+        "La forma más eficaz de espaciar estas limpiezas es utilizar agua filtrada (de jarra filtrante o ósmosis) cuando hiervas agua para llevar en el termo, ya que la precipitación de cal se multiplica a partir de los 65 °C.",
+        "Además, en el lavado diario, escurre el termo boca abajo sobre un escurridor ventilado para que no quede un charquito de agua del grifo evaporándose lentamente en el fondo."
+      ]
+    },
+    {
+      "id": "diferenciar-cal-de-oxido-o-moho",
+      "heading": "Cómo distinguir la cal blanca del óxido o del biofilm",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar un descalcificador, conviene identificar qué hay exactamente en el fondo de la botella. La cal mineral se ve como motas blancas o una película grisácea mate y dura al tacto que no sale frotando solo con jabón normal; al aplicar ácido cítrico o vinagre, suele desprender microburbujas y desaparece en pocos minutos.",
+        "En cambio, si las manchas son rojizas o anaranjadas en las uniones soldadas, se trata de oxidación superficial (habitual tras haber usado lejía), mientras que una capa viscosa verdosa o negra en las gomas de la tapa indica biofilm u hongos por humedad estancada, que se elimina mejor con bicarbonato, oxígeno activo y cepillo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las manchas blancas dentro del termo son peligrosas para la salud?",
+      "answer": "No. Son simplemente sales minerales naturales de calcio y magnesio presentes en el agua potable. Aun así, conviene limpiarlas periódicamente porque su textura rugosa retiene olores si alternas agua con café o té."
+    },
+    {
+      "question": "¿Sirve el bicarbonato sódico para quitar la cal del termo?",
+      "answer": "No muy bien. El bicarbonato es alcalino y funciona excelente para quitar olores y grasa, pero para disolver depósitos minerales de cal necesitas un ácido suave como el ácido cítrico o el vinagre."
+    },
+    {
+      "question": "¿Puedo usar zumo de limón natural en lugar de ácido cítrico en polvo?",
+      "answer": "Sí, el zumo de medio limón en agua caliente ayuda con manchas leves de cal, aunque tiene menor concentración que el ácido cítrico puro y deja restos de pulpa o azúcares que obligan a lavar con jabón después."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-repuestos-stanley-owala-hydro-flask",
+    "mejores-kits-cepillos-limpiar-botellas-termicas",
+    "oxo-good-grips-set-limpieza-botellas-analisis",
+    "bottle-bright-pastillas-limpiadoras-termos-analisis"
+  ]
+}

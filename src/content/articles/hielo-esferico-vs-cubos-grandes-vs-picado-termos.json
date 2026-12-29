@@ -1,0 +1,187 @@
+{
+  "id": 154,
+  "slug": "hielo-esferico-vs-cubos-grandes-vs-picado-termos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vasos-termicos-tumblers",
+  "title": "Hielo en Bloque vs Cubitos vs Picado: Cuál Dura Más en tu Vaso",
+  "metaDescription": "Explicación geométrica de la relación superficie-volumen del hielo y cómo elegir moldes cilíndricos de silicona para botellas y tumblers de 40 oz.",
+  "primaryKeyword": "que tipo de hielo dura mas tiempo en termo",
+  "secondaryKeywords": [
+    "hielo que menos se derrite",
+    "moldes hielo para stanley",
+    "hielo hueco botella termica"
+  ],
+  "searchIntentSummary": "Guía física práctica sobre tipos de hielo y retención térmica.",
+  "amazonBrandsModels": [
+    "Moldes Hielo Cilindricos Silicona 40 oz",
+    "Stanley Quencher H2.0"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Compatible con tumblers de 20–40 oz y botellas boca ancha",
+    "hotColdHours": "Hasta 36–48 h con anillos/bloques grandes",
+    "materialGrade": "Moldes de silicona alimentaria sin BPA",
+    "lidType": "Apto para tapas con pajita y rosca",
+    "cupHolderFit": "No aplica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El hielo en bloque grande (anillos cilíndricos de silicona o esferas macizas de 5–6 cm) dura hasta tres veces más que el hielo picado dentro de un vaso térmico o botella porque presenta mucha menos superficie expuesta al agua por cada gramo de masa congelada. El hielo picado o en escamas enfría el agua al instante, pero se derrite rápido y agua la bebida; los moldes cilíndricos huecos diseñados para tumblers de 40 oz ofrecen el mejor equilibrio.",
+  "comparisonTable": {
+    "caption": "Velocidad de fusión y uso ideal según la geometría del hielo",
+    "headers": [
+      "Tipo de hielo",
+      "Relación superficie / volumen",
+      "Velocidad de enfriado inicial",
+      "Duración en vaso térmico",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Anillos / cilindros grandes (40 oz)",
+        "Muy baja (mínimo contacto)",
+        "Moderada (5–10 min)",
+        "24–48 horas",
+        "Stanley Quencher, YETI, excursiones"
+      ],
+      [
+        "Esferas macizas / cubos XXL (5 cm)",
+        "Baja",
+        "Moderada",
+        "18–30 horas",
+        "Café frío, cócteles, boca ancha"
+      ],
+      [
+        "Cubitos domésticos estándar (3 cm)",
+        "Media",
+        "Rápida",
+        "10–18 horas",
+        "Uso diario en oficina y gimnasio"
+      ],
+      [
+        "Hielo picado / en escamas / hueco fino",
+        "Muy alta (máximo contacto)",
+        "Instantánea (< 30 s)",
+        "3–6 horas",
+        "Granizados o enfriar rápido al momento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Moldes de Hielo Cilíndricos de Silicona para 40 oz (3 anillos)",
+      "badge": "Diseñados para Stanley Quencher y YETI",
+      "bestFor": "Mantener agua helada 24–48 horas en vasos térmicos de 30 y 40 oz con pajita",
+      "capacitySpec": "3 cilindros apilables huecos en el centro para pasar la pajita",
+      "thermalSpec": "Silicona alimentaria flexible libre de BPA (-40 °C a 230 °C)",
+      "priceRange": "11 € – 15 €",
+      "keySpecs": [
+        "Orificio central calibrado para que la pajita atraviese los bloques sin atascos",
+        "Tapa de silicona para evitar que el hielo absorba olores del congelador",
+        "Desmoldado fácil presionando la base flexible"
+      ],
+      "pros": [
+        "Duran el doble que los cubitos pequeños sin diluir la bebida rápido",
+        "Evitan que el bloque de hielo golpee o doble la pajita al cerrar la tapa"
+      ],
+      "cons": [
+        "Ocupan algo más de espacio horizontal en congeladores pequeños"
+      ],
+      "analysis": "El problema clásico de meter cubitos grandes en un Stanley Quencher es que chocan con la pajita central e impiden cerrar la tapa FlowState. Estos moldes cilíndricos de silicona fabrican tres anillos macizos apilables que encajan exactos en la silueta cónica de 20, 30 y 40 oz, dejando un túnel central limpio para el sorbete.",
+      "queryES": "molde hielo cilindrico silicona stanley 40 oz",
+      "queryUS": "silicone ice mold cylinder 40 oz tumbler"
+    },
+    {
+      "name": "Stanley Quencher H2.0 FlowState (40 oz / 1,18 L)",
+      "badge": "Vaso de referencia para hielo prolongado",
+      "bestFor": "Mantener hielo sólido hasta 48 horas en oficina, coche o playa",
+      "capacitySpec": "1,18 L (40 oz)",
+      "thermalSpec": "48 h con hielo / 11 h frío / 7 h calor",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 reciclado de doble pared al vacío",
+        "Boca superior de 98 mm ideal para bloques y anillos grandes",
+        "Asa ergonómica y base de 75 mm apta para portavasos"
+      ],
+      "pros": [
+        "Boca amplísima donde entran bloques grandes sin romperlos",
+        "Conserva hielo dos días enteros si se combina con bloques cilíndricos"
+      ],
+      "cons": [
+        "La tapa giratoria no es hermética si se tumba en la mochila"
+      ],
+      "analysis": "Gracias a su boca superior de casi 10 cm, el Stanley Quencher H2.0 aprovecha al máximo los moldes cilíndricos grandes. Lleno con tres anillos congelados y agua fría de nevera, mantiene hielo intacto durante todo un fin de semana de verano.",
+      "queryES": "Stanley Quencher H2.0 40 oz",
+      "queryUS": "Stanley Quencher H2.0 FlowState 40 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-superficie-volumen-hielo",
+      "heading": "La geometría manda: por qué el hielo grande tarda el triple en fundirse",
+      "level": 2,
+      "paragraphs": [
+        "La transferencia de calor entre el agua líquida (a 4–10 °C) y el hielo (a 0 °C) ocurre exclusivamente a través de la superficie externa del hielo que toca el líquido. Si congelas 200 gramos de agua en un único bloque cilíndrico, su superficie de contacto es pequeña; si congelas esos mismos 200 gramos en 80 fragmentos de hielo picado, multiplicas por más de cuatro el área expuesta.",
+        "Por eso el hielo picado enfría una bebida templada en segundos, pero desaparece en pocas horas y la agua enseguida. En cambio, un bloque macizo o una esfera de 5 cm absorbe calor lentamente desde el exterior, manteniendo el agua cerca de 1–2 °C durante 24 a 48 horas con mínima dilución."
+      ],
+      "callout": {
+        "label": "Agua fría antes que hielo sobre agua del tiempo",
+        "text": "Si llenas el termo con agua del grifo a 22 °C sobre hielo, gastarás la mitad del hielo solo para bajar el agua a 2 °C. Usa agua ya fría de nevera (4 °C) para duplicar la duración del hielo."
+      }
+    },
+    {
+      "id": "hielo-hueco-maquinas-por-que-dura-menos",
+      "heading": "El engaño del hielo hueco de gasolinera o máquina doméstica",
+      "level": 2,
+      "paragraphs": [
+        "Las máquinas de cubitos domésticas y muchas bolsas de bar fabrican cubitos con forma de dedal hueco en el centro para acelerar la congelación industrial. Ese hueco interior permite que el agua entre por dentro y derrita el cubito desde ambas caras simultáneamente.",
+        "Si compras hielo en bolsa o usas cubiteras en casa para tus excursiones de verano, elige siempre cubos macizos, bastones para botella estrecha o anillos de silicona gruesa sin cavidades innecesarias."
+      ]
+    },
+    {
+      "id": "bastones-hielo-para-botellas-boca-estrecha",
+      "heading": "Qué hielo usar en botellas de boca estrecha (33–35 mm)",
+      "level": 2,
+      "paragraphs": [
+        "En botellas urbanas como la Chilly's Original o la Laken Classic, los cubitos normales no pasan por el cuello de 33 mm. La solución más práctica son las cubiteras de silicona en formato «bastón» o barrita alargada (de unos 2 cm de grosor por 10 cm de largo): entran limpios por cualquier boca estrecha y, al tener buena masa en una sola pieza, aguantan mucho más que el hielo picado."
+      ]
+    },
+    {
+      "id": "proteger-interior-acero-golpes-hielo",
+      "heading": "Cómo meter bloques grandes sin abollar el fondo del termo",
+      "level": 2,
+      "paragraphs": [
+        "Dejar caer un bloque congelado de 150 gramos desde arriba en una botella vacía de pared fina (como una 24Bottles Clima) puede marcar pequeños hoyuelos en el fondo interior. Introduce siempre el hielo deslizando la botella inclinada o vierte primero un dedo de agua en la base para amortiguar el golpe."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto dura el hielo en un vaso térmico con moldes cilíndricos de 40 oz?",
+      "answer": "En un vaso de doble pared al vacío como el Stanley Quencher o el YETI Rambler lleno con agua fría de nevera y los tres anillos cilíndricos de silicona, el hielo suele durar entre 30 y 48 horas a temperatura ambiente interior."
+    },
+    {
+      "question": "¿El hielo hecho con agua filtrada dura más que el de agua del grifo?",
+      "answer": "Ligeramente sí, y además se derrite más transparente y sin dejar copos blancos de cal en el fondo del vaso. Al tener menos aire disuelto y menos minerales, el bloque es más compacto y no altera el sabor del café frío o del té."
+    },
+    {
+      "question": "¿Es mejor llenar el vaso primero de hielo o primero de agua?",
+      "answer": "Primero introduce el hielo (inclinando ligeramente el vaso para no golpear el fondo) y después vierte el agua fría poco a poco. Así aprovechas mejor el volumen útil sin desbordamientos al cerrar la tapa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vasos-termicos-asa-sorbete-tumblers",
+    "mejores-vasos-termicos-antifugas-para-coche",
+    "stanley-quencher-h20-flowstate-analisis-opiniones",
+    "stanley-quencher-protour-flip-straw-analisis"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": 253,
+  "slug": "llevar-comida-caliente-turnos-nocturnos-obra-camion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "Cómo Mantener Comida Caliente 10 Horas en Obra, Camión o Turnos",
+  "metaDescription": "Protocolo combinado de termo ≥ 700 ml precalentado, llenado al 95%, funda de neopreno exterior y transporte vertical lejos del suelo frío.",
+  "primaryKeyword": "como mantener comida caliente 10 horas obra camion",
+  "secondaryKeywords": [
+    "termo comida aguanta 10 horas",
+    "trucos calor maximo termo comida",
+    "comida caliente turno noche"
+  ],
+  "searchIntentSummary": "Protocolo técnico avanzado para lograr 10 horas de comida caliente por encima de 60 °C.",
+  "amazonBrandsModels": [
+    "Stanley Classic Food Jar 700 ml",
+    "Thermos Stainless King 710 ml"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Mínimo 700 ml – 750 ml (mayor inercia térmica)",
+    "hotColdHours": "Protocolo optimizado para 9-10 h ≥ 60 °C",
+    "materialGrade": "Acero 18/8 + funda aislante exterior opcional",
+    "lidType": "Tapa roscada ancha sin aperturas intermedias",
+    "cupHolderFit": "No aplica (protocolo de transporte)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que un guiso o crema llegue por encima de los 60 °C de seguridad alimentaria tras 10 horas en un camión, obra o turno nocturno de invierno, no basta con meter la comida en cualquier termo. Debes combinar cuatro pasos: usar un termo de sólidos de al menos 700 ml, precalentarlo 5 minutos con agua hirviendo, introducir el alimento hirviendo (≥ 92 °C) llenando al 90-95 % sin aire arriba y guardarlo en vertical dentro de una bolsa o funda de neopreno lejos del suelo frío.",
+  "comparisonTable": {
+    "caption": "Impacto real en la temperatura final a las 10 horas según el protocolo aplicado",
+    "headers": [
+      "Protocolo aplicado",
+      "Temperatura estimada a las 10 h (ambiente 8 °C)",
+      "Seguridad alimentaria (≥ 60 °C)",
+      "Diferencia clave"
+    ],
+    "rows": [
+      [
+        "Termo 470 ml sin precalentar + comida a 75 °C",
+        "44 °C – 49 °C (tibio)",
+        "Riesgo (zona tibia bacteriana)",
+        "Falla por masa pequeña y robo inicial"
+      ],
+      [
+        "Termo 470 ml precalentado + comida a 92 °C",
+        "54 °C – 58 °C",
+        "Justo en el límite",
+        "Mejor para jornadas de 6-7 horas"
+      ],
+      [
+        "Termo ≥ 700 ml precalentado + lleno 95 % + funda",
+        "62 °C – 68 °C (caliente seguro)",
+        "Sí (por encima de 60 °C)",
+        "Protocolo obligatorio para 10 horas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stanley Classic Legendary Food Jar 700 ml (24 oz)",
+      "badge": "Blindado para obra y camión",
+      "bestFor": "Jornadas de 9-10 horas en ambientes fríos con golpes frecuentes",
+      "capacitySpec": "700 ml (24 oz)",
+      "thermalSpec": "15 h calor / 18 h frío (acero 18/8 grueso)",
+      "priceRange": "38 € – 46 €",
+      "keySpecs": [
+        "Capacidad de 700 ml con alta masa térmica para guisos",
+        "Tapa exterior aislada que sirve de cuenco hondo",
+        "Asa lateral o perfil robusto antideslizante",
+        "Garantía de por vida del fabricante"
+      ],
+      "pros": [
+        "Supera fácilmente las 10 horas caliente si se precalienta bien",
+        "Resiste caídas en cabina de camión o caseta de obra",
+        "Boca ancha fácil de lavar al volver a casa"
+      ],
+      "cons": [
+        "Pesado y voluminoso en mochilas pequeñas",
+        "Sin cuchara integrada en la versión europea de 700 ml"
+      ],
+      "analysis": "Para alcanzar 10 horas reales de comida caliente en invierno, un tarro pequeño de 350 o 470 ml se queda corto por pura física. El Stanley Classic Food Jar de 700 ml aporta la masa térmica suficiente y una tapa gruesa muy bien aislada para llegar a la pausa de madrugada por encima de los 62 °C.",
+      "queryES": "Stanley Classic Food Jar 700 ml",
+      "queryUS": "Stanley Classic Vacuum Food Jar 24 oz"
+    },
+    {
+      "name": "Thermos Stainless King Food Jar 710 ml (24 oz)",
+      "badge": "Máxima eficiencia térmica",
+      "bestFor": "Turnos nocturnos de hospital, fábrica o carretera sin microondas",
+      "capacitySpec": "710 ml (24 oz)",
+      "thermalSpec": "14 h calor / 24 h frío (Thermax)",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Tecnología de vacío Thermax líder en retención",
+        "Acero inoxidable 18/8 libre de BPA",
+        "Tapa-bol amplia de acero exterior",
+        "Cierre hermético fiable para caldos"
+      ],
+      "pros": [
+        "Retención térmica excepcional a 10 horas con el protocolo completo",
+        "Algo más ligero y económico que Stanley 700 ml",
+        "Acabado mate fácil de limpiar"
+      ],
+      "cons": [
+        "El modelo de 710 ml no trae cuchara plegable integrada",
+        "Conviene protegerlo en funda si va en caja de herramientas"
+      ],
+      "analysis": "El Thermos Stainless King de 710 ml es el favorito entre transportistas y operarios de turno nocturno porque aprovecha la tecnología Thermax en un volumen generoso. Precalentado 5 minutos y guardado dentro de una mochila o bolsa térmica, mantiene lentejas o estofados humeantes hasta las 4 de la mañana.",
+      "queryES": "Thermos Stainless King Food Jar 710 ml",
+      "queryUS": "Thermos Stainless King 24 oz Food Jar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importan-los-700-ml-para-10-horas",
+      "heading": "Por qué necesitas al menos 700 ml si vas a tardar 10 horas en comer",
+      "level": 2,
+      "paragraphs": [
+        "Cuanto mayor es el volumen de alimento caliente dentro del termo, menor es la relación entre la superficie de pérdida (la tapa) y la energía almacenada en la comida.",
+        "Un tarro de 470 ml es excelente para 6 horas de oficina, pero a las 10 horas en un camión frío suele caer por debajo de los 55 °C. Pasar a un formato de 700-750 ml añade masa térmica suficiente para ganar 3 a 4 horas extra de temperatura segura."
+      ]
+    },
+    {
+      "id": "protocolo-cuatro-pasos-10-horas",
+      "heading": "El protocolo exacto en 4 pasos para llegar humeante a las 10 horas",
+      "level": 2,
+      "paragraphs": [
+        "Sigue esta rutina al pie de la letra antes de salir de casa:"
+      ],
+      "bullets": [
+        "1. Precalentamiento largo (5 minutos): llena el termo hasta el borde con agua hirviendo, apoya la tapa encima y déjalo 5 minutos mientras calientas la comida al fuego. Así la pared interior de acero sube a ~90 °C y no roba calor al guiso.",
+        "2. Comida hirviendo (≥ 92 °C): lleva la sopa, crema o estofado a ebullición suave en el cazo (no en microondas a medias, que calienta por zonas).",
+        "3. Llenado al 90-95 %: vacía el agua de precalentamiento, rellena rápido dejando apenas 1,5 cm libres bajo la rosca para minimizar la cámara de aire superior y cierra fuerte.",
+        "4. Doble barrera exterior: mete el termo en posición vertical dentro de una funda de neopreno o envuelto en una sudadera dentro de la mochila, y nunca lo dejes apoyado directamente sobre la chapa helada del camión o el suelo de cemento de la obra."
+      ],
+      "callout": {
+        "label": "No abras el termo antes de comer",
+        "text": "Cada vez que desenroscas la tapa «para comprobar si sigue caliente» escapa el vapor superior y entra aire frío, restando entre 4 °C y 6 °C de temperatura final."
+      }
+    },
+    {
+      "id": "que-comidas-aguantan-10-horas",
+      "heading": "Platos que mejor aguantan 10 horas (y cuáles evitar)",
+      "level": 2,
+      "paragraphs": [
+        "Las legumbres con caldo espeso (lentejas, fabada, garbanzos), los guisos de carne con patata y las cremas densas tienen la mayor capacidad calorífica y llegan perfectas a las 10 horas.",
+        "Evita en turnos de 10 horas pastas finas, arroces secos o carne a la plancha sin salsa: además de enfriarse antes por los huecos de aire, la textura empeora tras tantas horas de calor."
+      ]
+    },
+    {
+      "id": "seguridad-alimentaria-regla-60-grados",
+      "heading": "Seguridad alimentaria: la frontera de los 60 °C",
+      "level": 2,
+      "paragraphs": [
+        "Las autoridades sanitarias marcan los 60 °C como temperatura mínima segura para mantener alimentos cocinados en caliente sin proliferación bacteriana. Si al abrir tu termo tras 10 horas notas la comida simplemente tibia (< 55 °C), ajusta el protocolo (más precalentamiento o termo de 710 ml) para los próximos turnos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo llenar un termo de 700 ml solo hasta la mitad y que aguante 10 horas?",
+      "answer": "No. Si llenas un termo de 700 ml solo hasta la mitad, el medio termo superior lleno de aire absorbe calor rápido y la comida llegará tibia a las 10 horas. Si comes menos cantidad, rellena el guiso con algo más de caldo o usa funda térmica gruesa."
+    },
+    {
+      "question": "¿Calentar la comida en microondas antes de meterla sirve igual que en cazo?",
+      "answer": "El microondas calienta de forma desigual. Si lo usas, remueve bien la comida a mitad de tiempo y asegúrate de que toda la ración esté humeante y muy caliente (~90 °C) antes de pasarla al termo."
+    },
+    {
+      "question": "¿Sirve llevar una funda de neopreno por fuera de un termo al vacío?",
+      "answer": "Sí. Aunque el vacío ya hace el 90 % del trabajo, la funda de neopreno añade un extra de aislamiento sobre la tapa y el cuello (donde más calor se escapa) y protege el termo de corrientes de aire frío."
+    },
+    {
+      "question": "¿Qué hago si el termo de sólidos cuesta mucho de abrir tras 10 horas?",
+      "answer": "Al enfriarse ligeramente el vapor interior, se crea vacío dentro. Si tu modelo tiene botón despresurizador (como Valira o Zojirushi), púlsalo primero; si no, sujeta la base con un paño de goma para hacer palanca firme en la tapa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "thermos-stainless-king-food-jar-analisis-opiniones",
+    "stanley-classic-food-jar-spork-analisis"
+  ]
+}

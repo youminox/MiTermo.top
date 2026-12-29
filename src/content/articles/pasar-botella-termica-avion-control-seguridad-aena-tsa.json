@@ -1,0 +1,192 @@
+{
+  "id": 295,
+  "slug": "pasar-botella-termica-avion-control-seguridad-aena-tsa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-diseno-materiales-especiales",
+  "title": "Llevar Botella Térmica en el Avión: Control AENA y TSA sin Problemas",
+  "metaDescription": "Regla exacta para pasar controles de seguridad aeroportuarios (100% vacía, sin hielo derretido), fuentes de rellenado tras el escáner y truco de cabina.",
+  "primaryKeyword": "se puede llevar botella termica en el avion equipaje mano",
+  "secondaryKeywords": [
+    "pasar termo vacio aeropuerto",
+    "botella acero control seguridad avion",
+    "hielo en termo aeropuerto"
+  ],
+  "searchIntentSummary": "Tendencia permanente en Google Trends para viajeros.",
+  "amazonBrandsModels": [
+    "24Bottles Clima 500 ml",
+    "Owala FreeSip 24 oz"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Cualquier capacidad (500 ml – 1 L) en equipaje de mano",
+    "hotColdHours": "Debe pasar el arco 100 % vacía de líquido y hielo fundido",
+    "materialGrade": "Acero 18/8 o titanio (permitidos en cabina)",
+    "lidType": "Preferible tapón de rosca simple o seguro mecánico por presión",
+    "cupHolderFit": "Compatible con bolsillo de mochila bajo asiento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, puedes llevar tu botella térmica o termo de acero inoxidable en el equipaje de mano del avión sin límite de mililitros (500 ml, 750 ml o 1 litro), tanto en aeropuertos españoles (AENA) como internacionales (TSA), siempre que esté completamente vacía al pasar el control de seguridad. Una vez superado el escáner, puedes rellenarla en las fuentes de agua gratuita de la terminal o pedir agua en el vuelo, ahorrando el sobrecoste de las botellas de plástico del aeropuerto.",
+  "comparisonTable": {
+    "caption": "Qué pasa en el control de seguridad del aeropuerto según el estado de tu termo",
+    "headers": [
+      "Estado de la botella en el escáner",
+      "Normativa AENA (Europa)",
+      "Normativa TSA (EE. UU.)",
+      "Qué hacer para evitar retrasos"
+    ],
+    "rows": [
+      [
+        "100 % vacía y abierta/destapada",
+        "Permitida sin restricción",
+        "Permitida sin restricción",
+        "Sácala a la bandeja si te lo piden para agilizar"
+      ],
+      [
+        "Con agua (>100 ml)",
+        "Prohibida (te harán vaciarla o tirarla)",
+        "Prohibida (debes vaciarla antes)",
+        "Bebe o vacía en los puntos previos al arco"
+      ],
+      [
+        "Con cubitos de hielo sólidos",
+        "A criterio del agente (si hay agua fundida, no pasa)",
+        "Permitida solo si el hielo está 100 % sólido",
+        "Mejor vacía del todo en Europa para evitar problemas"
+      ],
+      [
+        "Con agua caliente para biberón de bebé",
+        "Permitida como excepción infantil (sujeta a test)",
+        "Permitida (declárala al agente)",
+        "Avisa antes de pasar la bandeja"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "24Bottles Clima Bottle 500 ml",
+      "badge": "Favorita para equipaje de mano ligero",
+      "bestFor": "Viajeros de cabina con mochila pequeña buscando peso mínimo y cero fugas en vuelo",
+      "capacitySpec": "500 ml",
+      "thermalSpec": "12 h calor / 24 h frío",
+      "priceRange": "34 € – 40 €",
+      "keySpecs": [
+        "Solo 274 gramos en vacío y 73 mm de diámetro para bolsillo lateral de mochila",
+        "Tapón de rosca simple sin pajita interna (no escupe agua por cambios de presión en cabina)",
+        "Acero inoxidable 18/8 libre de BPA"
+      ],
+      "pros": [
+        "Al no llevar pajita sumergida, nunca salpica al abrirla en pleno vuelo a 10.000 metros",
+        "Muy ligera y fácil de vaciar por completo en segundos antes del control"
+      ],
+      "cons": [
+        "Boca algo estrecha (33 mm) para meter hielo en destino"
+      ],
+      "analysis": "Para viajar en avión, la simplicidad de una rosca clásica como la de la 24Bottles Clima de 500 ml es una ventaja enorme frente a botellas con botones y pajitas. Además de pesar apenas 274 gramos vacía en el equipaje de mano, elimina cualquier riesgo de chorro por despresurización de cabina al abrirla durante el vuelo.",
+      "queryES": "24Bottles Clima 500 ml",
+      "queryUS": "24Bottles Clima Bottle 500 ml"
+    },
+    {
+      "name": "Owala FreeSip Insulated 24 oz (710 ml)",
+      "badge": "Mejor si quieres boca ancha y gran capacidad",
+      "bestFor": "Vuelos largos transoceánicos rellenando tras el control de seguridad",
+      "capacitySpec": "710 ml (24 oz)",
+      "thermalSpec": "24 h agua fría",
+      "priceRange": "28 € – 36 €",
+      "keySpecs": [
+        "Capacidad amplia de 710 ml para hidratarte durante vuelos de 8–10 horas",
+        "Boquilla protegida bajo cúpula higiénica con asa de bloqueo",
+        "Desenroscable arriba para rellenar rápido en fuentes bajas de aeropuerto"
+      ],
+      "pros": [
+        "Su boca ancha facilita rellenar bajo grifos o fuentes estrechas de aeropuerto",
+        "La cúpula cerrada protege la boquilla de las bandejas del control y del bolsillo del asiento"
+      ],
+      "cons": [
+        "Por llevar pajita interna, debes desenroscar media vuelta la tapa antes de pulsar el botón en vuelo"
+      ],
+      "analysis": "Si haces vuelos largos y 500 ml se te quedan cortos entre rondas de bebida de la tripulación, los 710 ml de la Owala FreeSip son ideales. Solo recuerda el truco de cabina: desenrosca media vuelta la tapa superior para igualar la presión antes de pulsar el botón de la pajita.",
+      "queryES": "Owala FreeSip 24 oz",
+      "queryUS": "Owala FreeSip 24 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-aena-y-tsa-botellas-vacias",
+      "heading": "Qué dice la normativa oficial en aeropuertos de España, Europa y EE. UU.",
+      "level": 2,
+      "paragraphs": [
+        "La restricción de líquidos en equipaje de mano (envases máximos de 100 ml) afecta al contenido líquido, no al recipiente vacío. Por eso puedes pasar una botella térmica de 500 ml, 750 ml o incluso 1 litro en tu mochila sin ningún problema en cualquier aeropuerto de la red AENA, Unión Europea o TSA.",
+        "Eso sí, el recipiente debe llegar completamente vacío al escáner de rayos X. En muchos aeropuertos europeos las máquinas modernas 3D ya permiten pasar líquidos, pero sigue siendo minoritario; asumir que debes vaciarla antes de la cola te ahorrará que abran tu maleta para revisión manual."
+      ],
+      "callout": {
+        "label": "Consejo rápido en el arco",
+        "text": "Si dejas la botella vacía dentro de la mochila y el termo es de acero grueso, en la pantalla de rayos X se ve como un cilindro opaco que a veces obliga a abrir la bolsa. Llevarla en el bolsillo exterior o sacarla a la bandeja con el tapón quitado agiliza el paso."
+      }
+    },
+    {
+      "id": "truco-del-hielo-solido-y-excepcion-bebe",
+      "heading": "El caso especial del hielo sólido y el agua caliente para bebés",
+      "level": 2,
+      "paragraphs": [
+        "En Estados Unidos (normativa TSA), los cubitos de hielo completamente sólidos sí están permitidos al pasar el control porque no son líquido, siempre que no haya agua derretida en el fondo. En Europa (AENA), los agentes suelen ser mucho más estrictos y pueden pedirte tirar el hielo si ven humedad en la base.",
+        "La única excepción universal para llevar agua o leche líquida en un termo de más de 100 ml es viajar con un bebé o niño pequeño: puedes pasar agua hervida caliente o fría en el termo declarando al agente que es para preparar biberones o papillas, y simplemente pasarán un test rápido de seguridad sin abrir o con muestra de vapor."
+      ]
+    },
+    {
+      "id": "rellenar-en-fuentes-y-cuidado-en-cabina",
+      "heading": "Dónde rellenar tras el control y qué pasa dentro del avión",
+      "level": 2,
+      "paragraphs": [
+        "Prácticamente todos los aeropuertos internacionales disponen ya de fuentes de agua potable gratuitas para rellenar botellas justo después de pasar el control de seguridad y junto a las puertas de embarque. También puedes pedir a los auxiliares de vuelo que rellenen tu botella con agua fría o agua caliente para té durante el servicio.",
+        "Una precaución importante en vuelo: la cabina del avión está presurizada a una altitud equivalente a unos 2.400 metros. Si cierras la botella en tierra y la abres en altura (o al revés), habrá una diferencia de presión. Si tu botella tiene pajita interna y botón, desenrosca media vuelta la rosca principal antes de pulsar el botón para evitar que salpique agua."
+      ],
+      "bullets": [
+        "En vuelos: prefiere botellas de rosca simple o libera presión girando media vuelta antes de usar pajitas.",
+        "Si viajas con aerolíneas low-cost: guarda la botella dentro del bolsillo delantero de la mochila bajo el asiento para que no cuente como bulto adicional."
+      ]
+    },
+    {
+      "id": "botella-facturada-vs-equipaje-mano",
+      "heading": "Equipaje de mano frente a maleta facturada: qué conviene más",
+      "level": 2,
+      "paragraphs": [
+        "Llevar la botella vacía en la mochila de cabina es mucho más práctico que facturarla en bodega, porque te permite hidratarte gratis en las fuentes de la terminal y durante el vuelo sin pagar cuatro euros por medio litro de agua.",
+        "Si decides facturar un termo grande de montaña en la maleta, envuélvelo entre ropa y deja el tapón ligeramente flojo para que los cambios de presión en la bodega no bloqueen la junta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Me pueden quitar mi botella térmica metálica en el control del aeropuerto?",
+      "answer": "No, siempre que esté vacía de líquidos. El acero inoxidable está 100 % permitido en cabina; solo tendrías que vaciar el agua antes de pasar el arco si aún llevaba líquido."
+    },
+    {
+      "question": "¿Puedo llevar un termo lleno de café desde casa antes de pasar el control?",
+      "answer": "Salvo en aeropuertos específicos que ya tengan escáneres 3D sin límite de líquidos, te obligarán a beberlo o tirarlo antes de pasar el control de seguridad. Es mejor pasar el termo vacío y comprar el café después del escáner."
+    },
+    {
+      "question": "¿Cuenta la botella como equipaje adicional en Ryanair, Vueling o EasyJet?",
+      "answer": "Si la llevas colgada por fuera de la mano, en embarques estrictos pueden pedirte guardarla dentro de la mochila bajo el asiento. Si cabe en el bolsillo lateral o interior de tu mochila, no hay ningún problema."
+    },
+    {
+      "question": "¿Puedo pasar agua caliente en un termo si viajo con mi bebé?",
+      "answer": "Sí. La normativa aeronáutica permite llevar alimentos infantiles y agua para preparar biberones en cantidades razonables para el viaje, aunque supera los 100 ml. Avisa al agente de seguridad antes de pasar la bandeja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-diseno-ultraligeras-uv",
+    "mejores-botellas-termicas-titanio-vidrio-ceramica",
+    "chillys-series-2-bottle-analisis-opiniones",
+    "chillys-original-bottle-analisis-opiniones"
+  ]
+}

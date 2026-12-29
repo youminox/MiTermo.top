@@ -1,0 +1,188 @@
+{
+  "id": 297,
+  "slug": "por-que-termo-aguanta-mas-horas-frio-que-calor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-termicas-deportivas",
+  "title": "Por Qué un Termo Mantiene el Frío el Doble de Horas que el Calor",
+  "metaDescription": "Explicación clara del diferencial térmico respecto a la temperatura ambiente (22 °C) y el calor latente de fusión del hielo frente al agua caliente.",
+  "primaryKeyword": "por que termo mantiene mas horas frio que calor",
+  "secondaryKeywords": [
+    "fisica termo calor vs frio",
+    "por que se enfria antes el cafe",
+    "calor latente hielo termo"
+  ],
+  "searchIntentSummary": "Explicación divulgativa de física térmica real.",
+  "amazonBrandsModels": [
+    "Stanley Classic Legendary",
+    "YETI Rambler Chug"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Relación estándar de catálogo: 12 h calor vs 24 h frío",
+    "hotColdHours": "Diferencial ΔT: 70 °C (calor) frente a 18 °C (frío)",
+    "materialGrade": "Doble pared acero 18/8 al vacío + baño de cobre",
+    "lidType": "Tapón aislante hermético (principal puente térmico)",
+    "cupHolderFit": "No aplica (artículo de física térmica)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Casi todas las botellas térmicas anuncian el doble de horas en frío que en calor (por ejemplo, 24 h frío frente a 12 h calor) por dos leyes físicas: primero, el salto térmico (ΔT) entre el café caliente (90 °C) y una habitación (22 °C) es de 68 °C, más del triple que entre el agua helada (2 °C) y la misma habitación (20 °C), por lo que el calor escapa mucho más rápido; segundo, si añades cubitos de hielo, el calor latente de fusión absorbe muchísima energía antes de que el agua suba siquiera un grado.",
+  "comparisonTable": {
+    "caption": "Comparativa física: por qué el agua fría pierde rendimiento mucho más lento que el café caliente",
+    "headers": [
+      "Variable física",
+      "Escenario Calor (Café / Agua a 92 °C)",
+      "Escenario Frío (Agua a 2 °C + Hielo)",
+      "Efecto en horas reales"
+    ],
+    "rows": [
+      [
+        "Temperatura ambiente típica",
+        "22 °C (o 5 °C en invierno exterior)",
+        "22 °C (o 32 °C en verano)",
+        "Invierno castiga mucho al calor"
+      ],
+      [
+        "Diferencial térmico (ΔT)",
+        "70 °C (92 - 22 °C)",
+        "20 °C (22 - 2 °C)",
+        "El flujo térmico es 3,5x mayor en calor"
+      ],
+      [
+        "Cambio de fase (calor latente)",
+        "Ninguno (solo enfriamiento sensible)",
+        "334 kJ/kg para fundir cada gramo de hielo",
+        "El hielo bloquea el agua a 0 °C durante horas"
+      ],
+      [
+        "Radiación térmica (Ley T⁴)",
+        "Mayor emisión infrarroja a 365 K",
+        "Menor radiación neta a 275 K",
+        "El vacío frena convección, no radiación sin cobre"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stanley Classic Legendary Bottle 1 L",
+      "badge": "Referencia equilibrada en calor y frío",
+      "bestFor": "Comprobar la retención extrema de 24 h tanto en calor como en frío",
+      "capacitySpec": "1,0 L",
+      "thermalSpec": "24 h calor / 24 h frío / 120 h con hielo",
+      "priceRange": "38 € – 48 €",
+      "keySpecs": [
+        "Tapón aislante profundo con núcleo de espuma que reduce el puente térmico superior",
+        "Gran masa térmica de 1 litro que frena la caída de temperatura",
+        "Doble pared de acero 18/8 al vacío"
+      ],
+      "pros": [
+        "Su tapón grueso compensa el alto salto térmico del agua hirviendo en invierno",
+        "Con cubitos de hielo alcanza hasta 5 días (120 horas) en ambiente moderado"
+      ],
+      "cons": [
+        "Más pesada que botellas urbanas de 500 ml"
+      ],
+      "analysis": "El Stanley Classic de 1 L ilustra perfectamente las dos cifras: en líquido puro aguanta 24 horas caliente o frío gracias a su tapón profundo aislante, pero en cuanto añades hielo sólido la cifra se multiplica hasta 120 horas por el efecto del calor latente de fusión.",
+      "queryES": "Stanley Classic Legendary 1L",
+      "queryUS": "Stanley Classic Legendary Bottle 1.1 qt"
+    },
+    {
+      "name": "YETI Rambler Bottle con Chug Cap (769 ml)",
+      "badge": "Optimizada para retención con hielo",
+      "bestFor": "Mantener agua helada 24–48 horas en verano bajo calor intenso",
+      "capacitySpec": "769 ml (26 oz)",
+      "thermalSpec": "24–48 h frío con hielo",
+      "priceRange": "40 € – 50 €",
+      "keySpecs": [
+        "Boca ancha de 65 mm para introducir bloques grandes de hielo sólido",
+        "Acero 18/8 de calibre grueso con vacío de alta eficiencia",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "Admite cubitos grandes de menor superficie específica que tardan mucho más en fundirse",
+        "Cero condensación exterior incluso a 38 °C de humedad"
+      ],
+      "cons": [
+        "Para café caliente requiere cambiar al tapón HotShot Cap"
+      ],
+      "analysis": "La YETI Rambler de 26 oz aprovecha al máximo la física del hielo: su boca de 65 mm permite meter cubitos grandes compactos, que tienen mucha menos superficie expuesta que el hielo picado y alargan la fusión durante todo el fin de semana.",
+      "queryES": "YETI Rambler Chug Cap 26 oz",
+      "queryUS": "YETI Rambler 26 oz Chug Cap"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ley-enfriamiento-newton-diferencial-dt",
+      "heading": "La Ley de Enfriamiento de Newton: el salto térmico de 70 °C frente a 20 °C",
+      "level": 2,
+      "paragraphs": [
+        "La velocidad a la que un objeto gana o pierde calor es directamente proporcional a la diferencia de temperatura (ΔT) entre su interior y el aire exterior. En una habitación a 22 °C, un café recién servido a 92 °C tiene un salto térmico de 70 °C respecto al entorno. Además, en invierno el aire exterior puede estar a 5 °C, disparando el salto a 87 °C.",
+        "En cambio, una botella llena de agua de nevera a 2 °C en esa misma habitación a 22 °C solo tiene una diferencia de 20 °C (y en verano a 32 °C, de 30 °C). Al haber menos de un tercio de gradiente térmico, el calor del exterior tarda muchísimo más en penetrar."
+      ]
+    },
+    {
+      "id": "calor-latente-del-hielo-superpoder-termico",
+      "heading": "El 'superpoder' del hielo: el calor latente de fusión",
+      "level": 2,
+      "paragraphs": [
+        "El segundo motivo por el que las botellas brillan en frío es el cambio de fase del hielo. Para calentar 1 kg de agua líquida un grado centígrado hacen falta 4,18 kilojulios de energía; pero para derretir 1 kg de hielo a 0 °C y convertirlo en agua líquida a 0 °C hacen falta 334 kilojulios.",
+        "Eso equivale a la energía necesaria para calentar agua líquida desde 0 °C hasta 80 °C. Mientras quede aunque sea un trocito de hielo flotando dentro del termo, toda la energía térmica que logra colarse por la tapa se gasta en fundir el hielo, manteniendo el agua clavada cerca de 0–2 °C."
+      ],
+      "callout": {
+        "label": "Por qué cubitos grandes duran más que hielo picado",
+        "text": "Un bloque grande de hielo tiene menos superficie en contacto con el agua templada que veinte trozos picados del mismo peso. Si quieres 48 horas de frío real, usa cubitos grandes y sólidos."
+      }
+    },
+    {
+      "id": "donde-escapa-realmente-el-calor-la-tapa",
+      "heading": "Por dónde se escapa la energía: el papel de la tapa y el cobre",
+      "level": 2,
+      "paragraphs": [
+        "En un termo de doble pared al vacío, las paredes laterales de acero casi no transmiten calor por conducción ni convección; la mayor parte de la pérdida ocurre por el tapón plástico superior (puente térmico) y por radiación infrarroja entre paredes.",
+        "En bebidas muy calientes, la radiación térmica crece de forma exponencial con la temperatura absoluta (ley de Stefan-Boltzmann, proporcional a T⁴). Por eso las marcas serias bañan en cobre la cara oculta del acero interior: actúa como espejo reflectante para devolver esa radiación infrarroja hacia el café."
+      ]
+    },
+    {
+      "id": "como-compensar-en-invierno-con-bebidas-calientes",
+      "heading": "Cómo ganar horas extra en caliente aplicando esta física",
+      "level": 2,
+      "paragraphs": [
+        "Ya que no tienes 'hielo invertido' que libere calor constante en bebidas calientes, la única forma de frenar la caída inicial es reducir el robo de calor del propio acero mediante el precalentado de 3 minutos con agua hirviendo y llenando la botella al 90–95 %.",
+        "Cuanto menos aire quede bajo el tapón y más pequeño sea el cuello de vertido, menos pérdidas tendrás por convección al abrir."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que mi botella diga 24 h frío y solo 12 h calor?",
+      "answer": "Sí, es totalmente normal y responde a la física térmica: el diferencial de temperatura entre el agua hirviendo (95 °C) y el ambiente (22 °C) es más del triple que el del agua fría (2 °C) respecto al ambiente."
+    },
+    {
+      "question": "¿Cuánto duran las bebidas frías si NO pongo cubitos de hielo?",
+      "answer": "Sin hielo, solo con agua fría de nevera a 4 °C, una buena botella de 500–750 ml se mantiene fresca (por debajo de 12–14 °C) entre 12 y 18 horas; es el hielo el que estira la marca hasta 24–48 horas."
+    },
+    {
+      "question": "¿Por qué en los termos de comida las horas de calor son aún menores (6–9 h)?",
+      "answer": "Porque los termos de comida tienen una boca mucho más ancha (70–85 mm frente a 33–58 mm de una botella), lo que crea un puente térmico mayor en la tapa, y además la comida entra a 80 °C en lugar de 98 °C."
+    },
+    {
+      "question": "¿Qué aporta el recubrimiento de cobre interior que anuncian algunas marcas?",
+      "answer": "El cobre (aplicado en la cara oculta dentro de la cámara de vacío, nunca en contacto con la bebida) refleja la radiación infrarroja y reduce las pérdidas térmicas entre un 10 % y un 15 %."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-acero-inoxidable",
+    "mejores-botellas-termicas-deportivas-gimnasio-ciclismo",
+    "owala-freesip-analisis-opiniones",
+    "yeti-rambler-chug-bottle-analisis-opiniones"
+  ]
+}

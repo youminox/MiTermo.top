@@ -1,0 +1,225 @@
+{
+  "id": 75,
+  "slug": "emsa-travel-mug-classic-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termos-cafe-viaje",
+  "title": "Emsa Travel Mug Classic (360 / 500 ml): Análisis del Superventas",
+  "metaDescription": "Análisis del Emsa Travel Mug Classic y Grande: apertura 360° Quick Press, funda de silicona antideslizante, 100% lavavajillas y por qué lidera Amazon España.",
+  "primaryKeyword": "emsa travel mug classic analisis opiniones",
+  "secondaryKeywords": [
+    "emsa travel mug opiniones",
+    "vaso termico emsa 360 ml",
+    "termo cafe emsa amazon espana"
+  ],
+  "searchIntentSummary": "Análisis individual del Emsa Travel Mug Classic.",
+  "amazonBrandsModels": [
+    "Emsa Travel Mug Classic",
+    "Emsa Travel Mug Grande",
+    "Contigo West Loop"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "360 ml (Classic) / 500 ml (Grande)",
+    "hotColdHours": "4 h calor / 8 h frío (Classic) · 6 h calor / 12 h frío (Grande)",
+    "materialGrade": "Acero inoxidable 18/10 con funda de silicona blanda",
+    "lidType": "Botón central Quick Press con bebida 360° y tapa desmontable",
+    "cupHolderFit": "Sí en ambas tallas (base de 73–75 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Emsa Travel Mug Classic (360 ml) y su versión Grande (500 ml) lideran las ventas en Amazon España gracias a su tapa Quick Press de 360 grados —que permite beber desde cualquier lado sin buscar la boquilla— y a que se desmonta en dos piezas aptas para lavavajillas. Su retención térmica es de 4 a 6 horas reales, suficiente para la mañana laboral, y su funda de silicona ofrece un agarre muy seguro.",
+  "comparisonTable": {
+    "caption": "Emsa Travel Mug Classic y Grande frente a Contigo West Loop",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Apertura",
+      "Calor declarado / real",
+      "Lavavajillas completo",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Emsa Travel Mug Classic",
+        "360 ml",
+        "Botón Quick Press 360°",
+        "4 h calor / 8 h frío",
+        "Sí (cuerpo y tapa)",
+        "24 € – 30 €"
+      ],
+      [
+        "Emsa Travel Mug Grande",
+        "500 ml",
+        "Botón Quick Press 360°",
+        "6 h calor / 12 h frío",
+        "Sí (cuerpo y tapa)",
+        "28 € – 35 €"
+      ],
+      [
+        "Contigo West Loop Autoseal",
+        "470 ml",
+        "Botón lateral (cierra al soltar)",
+        "5–7 h calor / 12 h frío",
+        "Solo tapa (en colores)",
+        "26 € – 32 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Emsa Travel Mug Classic (360 ml)",
+      "badge": "Superventas en Amazon España",
+      "bestFor": "Trayectos diarios de oficina, café con leche y quienes meten todo en el lavavajillas",
+      "capacitySpec": "360 ml (12 oz)",
+      "thermalSpec": "4 h caliente / 8 h frío",
+      "priceRange": "24 € – 30 €",
+      "keySpecs": [
+        "Acero inoxidable 18/10 de doble pared al vacío con funda de silicona",
+        "Cierre Quick Press 360° 100 % hermético al pulsar el botón",
+        "Tapa desmontable en dos piezas para limpieza profunda en lavavajillas"
+      ],
+      "pros": [
+        "Puedes beber por cualquier punto del borde sin mirar el vaso",
+        "Funda de silicona exterior que protege de golpes y evita resbalones"
+      ],
+      "cons": [
+        "4 horas de calor se quedan cortas para excursiones de día completo",
+        "Si guardas el termo con el botón hundido por descuido, puede gotear"
+      ],
+      "analysis": "El Emsa Travel Mug Classic (también comercializado bajo la marca hermana Tefal en algunos países) lleva años siendo uno de los termos más valorados en Europa por su sencillez práctica. A diferencia de los vasos con una ranura pequeña en un lado, su tapa Quick Press abre todo el perímetro de 360 grados con un clic central: da igual cómo lo cojas de la mesa o del portavasos del coche, siempre puedes beber al instante. Al volver a pulsar el botón hacia arriba, la junta perimetral sella de forma estanca. Su punto fuerte frente a muchos rivales es la higiene: desenroscando la pieza superior, la tapa se divide en dos mitades limpias sin muelles ocultos donde se pudra la leche, y tanto la tapa como el cuerpo con funda de silicona aguantan el lavavajillas diario.",
+      "queryES": "Emsa Travel Mug Classic 360 ml",
+      "queryUS": "Emsa Travel Mug Classic 12 oz"
+    },
+    {
+      "name": "Emsa Travel Mug Grande (500 ml)",
+      "badge": "Más autonomía térmica",
+      "bestFor": "Quienes toman dos tazas grandes de café o té y buscan 6 horas de calor",
+      "capacitySpec": "500 ml (17 oz)",
+      "thermalSpec": "6 h caliente / 12 h frío",
+      "priceRange": "28 € – 35 €",
+      "keySpecs": [
+        "Misma tapa Quick Press 360° desmontable",
+        "Mayor volumen de líquido que eleva el calor real hasta 6 horas",
+        "Base de goma antideslizante integrada"
+      ],
+      "pros": [
+        "Dos horas extra de calor frente al modelo Classic de 360 ml",
+        "Sigue entrando en la mayoría de portavasos estándar"
+      ],
+      "cons": [
+        "Altura superior (22,5 cm) que no cabe bajo cafeteras espresso compactas",
+        "Algo más pesado en bolso pequeño"
+      ],
+      "analysis": "La versión Grande de 500 ml mantiene todas las virtudes de limpieza y agarre del Classic pero resuelve su principal límite: la retención de temperatura. Al alojar mayor masa térmica de líquido, conserva el café por encima de 60 °C durante unas 5–6 horas reales, cubriendo sin problemas toda la mañana laboral.",
+      "queryES": "Emsa Travel Mug Grande 500 ml",
+      "queryUS": "Emsa Travel Mug Grande 17 oz"
+    },
+    {
+      "name": "Contigo West Loop Autoseal 2.0 (470 ml)",
+      "badge": "Más seguro en mochila agitada",
+      "bestFor": "Bolso o mochila llena donde un botón superior podría pulsarse por accidente",
+      "capacitySpec": "470 ml (16 oz)",
+      "thermalSpec": "5–7 h caliente / 12 h frío",
+      "priceRange": "26 € – 32 €",
+      "keySpecs": [
+        "Válvula Autoseal que cierra automáticamente al soltar",
+        "Seguro físico superior deslizante",
+        "Base de 75 mm para coche"
+      ],
+      "pros": [
+        "Imposible olvidarse el termo abierto antes de meterlo en la mochila",
+        "Bloqueo mecánico adicional antiapertura"
+      ],
+      "cons": [
+        "Solo permite beber por un lado concreto de la tapa",
+        "El cuerpo pintado no se recomienda para lavavajillas"
+      ],
+      "analysis": "La gran diferencia entre el Emsa Travel Mug y el Contigo West Loop está en la seguridad frente a despistes: el Emsa depende de que recuerdes pulsar el botón para cerrar antes de guardarlo, mientras que el Contigo se cierra solo al soltarlo. Si llevas el termo junto a un portátil caro, Contigo da más tranquilidad; si lo usas en escritorio y lavavajillas, Emsa es más cómodo de limpiar.",
+      "queryES": "Contigo West Loop Autoseal 470 ml",
+      "queryUS": "Contigo West Loop Autoseal 16 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-tapa-quick-press-360",
+      "heading": "Cómo funciona la tapa Quick Press 360° y su limpieza en dos piezas",
+      "level": 2,
+      "paragraphs": [
+        "En la parte superior de la tapa hay un botón ancho central. Cuando está al ras o hundido con la marca roja visible, la válvula interior desciende y permite beber por cualquier punto del borde circular. Al volver a pulsarlo, el botón sube unos milímetros y comprime la junta de silicona inferior contra el cuello.",
+        "Para limpiarlo, basta girar la base roscada inferior de la propia tapa un cuarto de vuelta: el mecanismo se separa en dos piezas lisas sin rendijas inaccesibles. Esa facilidad de desmontaje explica por qué es el favorito de quienes toman café con leche o chocolate caliente."
+      ]
+    },
+    {
+      "id": "rendimiento-termico-real-classic-vs-grande",
+      "heading": "Rendimiento térmico real: 4 horas en el Classic frente a 6 en el Grande",
+      "level": 2,
+      "paragraphs": [
+        "Emsa es honesta en sus fichas técnicas: declara 4 horas de calor para el Classic de 360 ml y 6 horas para el Grande de 500 ml. En pruebas reales, el café sale bebible (alrededor de 62–65 °C) tras 3,5 horas en el Classic y tras 5,5 horas en el Grande.",
+        "Esta retención moderada tiene una ventaja oculta: no te quemas la lengua durante la primera hora de viaje, algo habitual en termos extremos como Zojirushi."
+      ],
+      "callout": {
+        "label": "Nota sobre el botón en mochila",
+        "text": "Antes de meter el Emsa Travel Mug en una mochila apretada, comprueba con el dedo que el botón central está arriba (cerrado). No tiene pestillo de bloqueo adicional."
+      }
+    },
+    {
+      "id": "funda-de-silicona-y-lavavajillas",
+      "heading": "Funda de silicona, base antideslizante y uso en lavavajillas",
+      "level": 2,
+      "paragraphs": [
+        "El cuerpo de acero inoxidable 18/10 está rodeado por un manguito de silicona texturizada (grabada con motivos de café o lisa según edición) que amortigua golpes leves, evita que resbale con las manos mojadas y protege el vaso en el portavasos del coche.",
+        "Tanto el vaso como la tapa desmontada pueden lavarse en el lavavajillas. Conviene sacar de vez en cuando la junta roja de silicona inferior para secar bien el surco y evitar humedad retenida."
+      ]
+    },
+    {
+      "id": "compatibilidad-coche-y-cafeteras",
+      "heading": "Compatibilidad con portavasos de coche y cafeteras domésticas",
+      "level": 2,
+      "paragraphs": [
+        "El diámetro de la base en ambas tallas ronda los 73–75 mm, por lo que encajan de forma estable en los portavasos de turismos europeos. Además, el aro inferior de goma evita ruidos molestos al conducir por adoquines.",
+        "La versión Classic de 360 ml mide 16,5 cm de altura, cabiendo bajo la mayoría de cafeteras de cápsulas al retirar la bandeja inferior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Emsa Classic (360 ml) vs Grande (500 ml): cuál elegir",
+    "paragraphs": [
+      "Elige el Emsa Travel Mug Classic de 360 ml si sueles preparar un café con leche estándar o un té por la mañana y lo tomas en el coche o durante las primeras tres horas en la oficina. Mide unos 16,5 cm de alto, entra bajo cafeteras de cápsulas retirando la bandeja y resulta muy compacto.",
+      "Da el salto al Emsa Travel Mug Grande de 500 ml si necesitas que el café aguante caliente hasta el descanso de media mañana (5–6 horas) o si sueles tomar infusiones largas.",
+      "Por último, si vas a llevar el termo tumbado dentro de una mochila llena de libros junto a un ordenador, asegúrate de colocarlo en el bolsillo lateral vertical para que nada presione el botón superior por accidente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Emsa Travel Mug gotea si se tumba?",
+      "answer": "No gotea mientras el botón central esté en posición cerrada (arriba). La junta de silicona es estanca, aunque debes evitar que otros objetos dentro de la mochila presionen el botón hacia abajo."
+    },
+    {
+      "question": "¿Es verdad que se puede meter entero en el lavavajillas?",
+      "answer": "Sí, tanto el cuerpo de acero con su funda de silicona como las dos piezas de la tapa desmontable son aptos para lavavajillas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Emsa Travel Mug y Tefal Travel Mug?",
+      "answer": "Son exactamente el mismo producto fabricado por el grupo SEB. Según el país o el distribuidor de Amazon se comercializa bajo la marca alemana Emsa o bajo Tefal."
+    },
+    {
+      "question": "¿Cabe el modelo Classic de 360 ml en el portavasos del coche?",
+      "answer": "Sí, su base mide unos 73 mm con el aro de goma inferior y encaja en prácticamente cualquier portavasos estándar de coche europeo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "por-que-cafe-cambia-sabor-acido-termo-acero",
+    "temperatura-exacta-echar-cafe-en-termo-viaje"
+  ]
+}

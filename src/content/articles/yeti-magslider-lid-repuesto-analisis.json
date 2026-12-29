@@ -1,0 +1,251 @@
+{
+  "id": 208,
+  "slug": "yeti-magslider-lid-repuesto-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "accesorios-repuestos-termos",
+  "title": "YETI MagSlider Lid y Pack de Imanes: Análisis de Repuesto",
+  "metaDescription": "Análisis de las tapas deslizantes magnéticas originales YETI MagSlider (10, 20 y 30 oz): medidas compatibles, desmontaje de imán y nivel real contra salpicaduras.",
+  "primaryKeyword": "yeti magslider lid repuesto analisis",
+  "secondaryKeywords": [
+    "tapa magslider yeti repuesto",
+    "iman repuesto yeti",
+    "tapa vaso yeti amazon"
+  ],
+  "searchIntentSummary": "Reseña individual de la YETI MagSlider Lid.",
+  "amazonBrandsModels": [
+    "YETI MagSlider Lid",
+    "YETI Stronghold Lid",
+    "YETI Straw Lid"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "thermosSpecBadge": {
+    "capacitySpec": "Tallas Small (10 oz), Medium (20 oz) y Large (30 oz)",
+    "hotColdHours": "Antisalpicaduras (no hermética)",
+    "materialGrade": "Tritan libre de BPA + imán encapsulado",
+    "lidType": "Tapa a presión con deslizador magnético",
+    "cupHolderFit": "No aplica (es repuesto)"
+  },
+  "directAnswer": "La tapa YETI MagSlider Lid original es el repuesto estándar para vasos Rambler Tumbler, Lowball y Mug gracias a su deslizador magnético desmontable en un segundo para lavar sin olores. Ofrece una protección excelente contra salpicaduras al caminar o conducir, es 100 % apta para lavavajillas, pero recuerda que no es una tapa hermética si el vaso vuelca por completo.",
+  "comparisonTable": {
+    "caption": "Guía de compatibilidad de tapas de repuesto para vasos YETI Rambler",
+    "headers": [
+      "Tapa YETI",
+      "Sistema de cierre",
+      "¿Hermética tumbada?",
+      "Compatible con Tumbler estándar",
+      "Precio Amazon"
+    ],
+    "rows": [
+      [
+        "YETI MagSlider Lid",
+        "A presión + imán deslizante",
+        "No (antisalpicaduras)",
+        "Sí (tallas Small, Medium, Large)",
+        "12–16 €"
+      ],
+      [
+        "YETI Stronghold Lid",
+        "Rosca interna + doble imán",
+        "Sí (resistente a vuelcos)",
+        "No (solo gama Travel Mug con rosca)",
+        "14–18 €"
+      ],
+      [
+        "YETI Straw Lid",
+        "A presión + pajita ancha",
+        "No (antisalpicaduras)",
+        "Sí (tallas Medium y Large)",
+        "12–16 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "YETI MagSlider Lid Original + Pack de Imanes (10 / 20 / 30 oz)",
+      "badge": "Repuesto oficial más vendido",
+      "bestFor": "Usuarios de vasos YETI Rambler que perdieron el imán en el fregadero, rayaron la tapa o quieren personalizar el color.",
+      "capacitySpec": "3 tallas oficiales: Small (10 oz), Medium (20 oz) y Large (30 oz)",
+      "thermalSpec": "Reduce pérdida térmica superior; resistente a salpicaduras",
+      "priceRange": "12–16 € (tapa) / 8–12 € (pack 3 imanes)",
+      "keySpecs": [
+        "Cuerpo transparente de copoliéster Tritan libre de BPA y resistente a impactos",
+        "Deslizador magnético extraíble sin herramientas para limpieza higiénica",
+        "Junta perimetral gruesa de silicona apta para lavavajillas",
+        "Compatible con bebidas calientes (café) y frías (cócteles, agua)"
+      ],
+      "pros": [
+        "El imán se quita con un dedo para limpiar los restos de café atrapados debajo",
+        "Tacto suave y preciso al abrir y cerrar con una sola mano",
+        "También puedes comprar únicamente el pack de imanes de colores si la tapa está intacta"
+      ],
+      "cons": [
+        "No es hermética: si el vaso se tumba en una mochila, gotea por la junta del imán",
+        "Es fácil confundir las tallas Medium y Large al pedir en Amazon si no miras la tabla"
+      ],
+      "analysis": "La YETI MagSlider Lid resolvió uno de los problemas más molestos de las tapas deslizantes tradicionales de cafetería: los raíles de plástico encajados a presión donde se acumula leche cortada y moho negro imposible de limpiar. En la MagSlider, la pieza deslizante se mantiene sobre la tapa transparente únicamente por atracción magnética con un segundo imán encapsulado debajo. Eso significa que con un simple empujón lateral del pulgar levantas el deslizador, lavas la superficie plana completamente lisa y vuelves a colocarlo con un clic magnético. Además, YETI vende por separado packs de imanes de colores (MagSlider Pack) muy útiles para diferenciar vasos en casa o sustituir el deslizador si se cayó por el desagüe. A nivel de ajuste, su junta de silicona entra firme a presión y contiene perfectamente el oleaje del café en el portavasos del coche, aunque nunca debes meter el vaso tumbado en una bolsa.",
+      "queryES": "YETI MagSlider Lid repuesto",
+      "queryUS": "YETI MagSlider Lid replacement"
+    },
+    {
+      "name": "YETI Rambler Stronghold Lid (Repuesto Roscado)",
+      "badge": "Alternativa hermética roscada",
+      "bestFor": "Propietarios exclusivos del YETI Travel Mug (20 oz o 30 oz) con rosca interior que buscan cierre antifugas.",
+      "capacitySpec": "Compatible solo con vasos con rosca interna (Travel Mug)",
+      "thermalSpec": "Antifugas con doble imán de bloqueo",
+      "priceRange": "14–18 €",
+      "keySpecs": [
+        "Rosca externa con junta selladora de 4 posiciones",
+        "Sistema magnético de doble deslizamiento más firme",
+        "Apta para lavavajillas y líquidos calientes"
+      ],
+      "pros": [
+        "Mucho más segura frente a vuelcos accidentales que la MagSlider a presión",
+        "No salta si el vaso recibe un golpe lateral"
+      ],
+      "cons": [
+        "NO es compatible con los YETI Rambler Tumbler clásicos sin rosca"
+      ],
+      "analysis": "Muchos compradores ven la Stronghold Lid en Amazon creyendo que es una versión mejorada y hermética para su Tumbler clásico de 20 oz, pero es un error frecuente: la Stronghold lleva rosca y solo encaja en los modelos denominados Travel Mug con rosca interna. Si tienes un Tumbler liso por dentro, necesitas obligatoriamente la MagSlider a presión.",
+      "queryES": "YETI Stronghold Lid repuesto",
+      "queryUS": "YETI Rambler Stronghold Lid"
+    },
+    {
+      "name": "YETI Rambler Straw Lid (Tapa con Pajita)",
+      "badge": "Alternativa para bebidas frías",
+      "bestFor": "Quienes usan su Tumbler de 20 oz o 30 oz en verano y prefieren beber agua helada con pajita ancha.",
+      "capacitySpec": "Tallas Medium (20 oz) y Large (30 oz)",
+      "thermalSpec": "Solo bebidas frías",
+      "priceRange": "12–16 €",
+      "keySpecs": [
+        "Misma base a presión que la MagSlider pero con orificio central sellado",
+        "Pajita reutilizable con anillo tope inferior",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "Permite convertir un vaso de café de invierno en un tumbler de verano con pajita",
+        "Comodísima en el coche para no inclinar el vaso"
+      ],
+      "cons": [
+        "No apta para café caliente"
+      ],
+      "analysis": "La Straw Lid comparte exactamente las mismas medidas de encaje a presión que la MagSlider (Medium y Large). Es un repuesto barato que duplica la utilidad de tu vaso YETI Rambler a lo largo del año.",
+      "queryES": "YETI Straw Lid repuesto",
+      "queryUS": "YETI Rambler Tumbler Straw Lid"
+    }
+  ],
+  "sections": [
+    {
+      "id": "guia-tallas-magslider",
+      "heading": "Tabla exacta de tallas: Small, Medium y Large (no te equivoques al pedir)",
+      "level": 2,
+      "paragraphs": [
+        "El motivo número uno de devoluciones en Amazon al comprar una YETI MagSlider Lid es pedir la talla equivocada, porque los nombres de los vasos YETI se parecen mucho entre sí. Por ejemplo, el vaso de 14 oz Mug es ancho y usa la tapa Large, mientras que el de 16 oz Pint usa la Medium.",
+        "Antes de confirmar el pedido, comprueba el modelo exacto grabado en la base metálica de tu vaso y crúzalo con esta tabla de equivalencias oficiales:"
+      ],
+      "table": {
+        "caption": "Compatibilidad exacta de cada talla de YETI MagSlider Lid",
+        "headers": [
+          "Talla MagSlider Lid",
+          "Diámetro aprox. tapa",
+          "Vasos YETI compatibles"
+        ],
+        "rows": [
+          [
+            "Small (10 oz)",
+            "~7.6 cm",
+            "Rambler 10 oz Wine Tumbler, 10 oz Stackable Mug, 16 oz Colster (no usa tapa)"
+          ],
+          [
+            "Medium (20 oz)",
+            "~8.9 cm",
+            "Rambler 20 oz Tumbler, 10 oz Lowball, 16 oz Stackable Pint, 24 oz Mug, 25/35 oz Straw Mug"
+          ],
+          [
+            "Large (30 oz)",
+            "~10.1 cm",
+            "Rambler 30 oz Tumbler, 14 oz Mug, 26 oz Stackable Cup, 42 oz Straw Mug"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nivel-real-antifugas",
+      "heading": "Nivel real contra salpicaduras: por qué NO es una tapa hermética",
+      "level": 2,
+      "paragraphs": [
+        "Conviene ser completamente claros: la MagSlider Lid es una tapa antisalpicaduras (splash-resistant), no una tapa estanca (leakproof). El deslizador magnético apoya sobre la superficie lisa de Tritan y tiene un pequeño orificio de compensación de aire detrás para que el café fluya suave sin hacer vacío.",
+        "En el portavasos del coche, en la mesa de la oficina o caminando por la acera retiene el líquido de maravilla y evita que un frenazo manche la consola. Pero si dejas el vaso tumbado en el asiento o lo metes en una mochila, el líquido saldrá gota a gota por la unión del imán y el respiradero."
+      ],
+      "callout": {
+        "label": "Dato útil para el café",
+        "text": "Cerrar el deslizador magnético después de cada sorbo mantiene el café caliente entre 60 y 90 minutos más en comparación con dejar la abertura descubierta, reduciendo la pérdida por convección."
+      }
+    },
+    {
+      "id": "imanes-repuesto-y-limpieza",
+      "heading": "Cómo desmontar el imán y evitar que se pierda en el lavavajillas",
+      "level": 2,
+      "paragraphs": [
+        "Para limpiar la tapa a fondo basta apoyar el pulgar en un lateral del deslizador negro y deslizarlo hacia fuera del borde: se separa al instante sin forzar pestañas de plástico que puedan romperse.",
+        "Si vas a meter la tapa en el lavavajillas, separa siempre el imán antes y colócalo en la cesta pequeña de los cubiertos (o lávalo a mano en 5 segundos), porque el chorro de agua a presión del lavavajillas puede soltar el imán y mandarlo al filtro del desagüe. Si ya lo perdiste, no hace falta comprar otra tapa entera: busca el 'YETI MagSlider Pack' de 3 imanes de colores."
+      ],
+      "bullets": [
+        "Imán encapsulado: el imán de neodimio va sellado dentro del polímero para no oxidarse.",
+        "Junta perimetral: retírala una vez al mes para limpiar restos de café o leche en el surco.",
+        "Compatible con tapas genéricas: cuidado con clones baratos en Amazon, suelen tener imanes débiles que saltan al beber."
+      ]
+    },
+    {
+      "id": "compatibilidad-otras-marcas",
+      "heading": "¿Sirve la tapa YETI MagSlider para vasos Ozark Trail, RTIC o Stanley?",
+      "level": 2,
+      "paragraphs": [
+        "Muchos vasos genéricos de 20 oz y 30 oz tipo Ozark Trail o antiguos RTIC copiaron las medidas originales de YETI, por lo que la MagSlider Medium o Large suele encajar en ellos por fricción, aunque el ajuste exacto depende de décimas de milímetro en la goma.",
+        "Sin embargo, NO encaja en vasos Stanley Quencher (que llevan tapa roscada), ni en Hydro Flask All Around, ni en Simple Modern Trek (también roscados o con otro diámetro de boca)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar la tapa completa y cuándo solo el pack de imanes",
+    "paragraphs": [
+      "Antes de gastar 15 euros en una tapa nueva, inspecciona la tuya actual. Si el cuerpo transparente de Tritan está sano y la junta de silicona negra sigue ajustando firme en tu vaso YETI, pero perdiste la pieza deslizante o quieres cambiar de color, compra únicamente el pack oficial de 3 imanes MagSlider por unos 10 euros.",
+      "Compra la tapa MagSlider Lid completa si el plástico transparente se ha agrietado tras una caída, si la junta se ha dado de sí y baila al ponerla en el vaso, o si tienes un YETI Straw Mug / Stackable Pint y quieres añadir la opción de beber café caliente con tapa deslizante.",
+      "Y recuerda verificar dos veces en la tabla si tu vaso corresponde a Medium (20 oz Tumbler / 10 oz Lowball) o Large (30 oz Tumbler / 14 oz Mug)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El imán de la YETI MagSlider toca directamente el café o se oxida?",
+      "answer": "No se oxida porque tanto el imán de la pieza deslizante como el imán inferior van completamente encapsulados dentro del plástico libre de BPA, sin contacto metálico directo con la bebida ni con el agua del lavavajillas."
+    },
+    {
+      "question": "¿Qué talla de MagSlider necesito para la taza YETI Rambler 14 oz Mug?",
+      "answer": "Aunque tenga menos capacidad, la taza ancha YETI 14 oz Mug utiliza la talla Large (la misma que el Tumbler de 30 oz), no la Medium. Es uno de los errores más comunes al pedir el repuesto."
+    },
+    {
+      "question": "¿La tapa YETI MagSlider soporta bebidas hirviendo?",
+      "answer": "Sí, el Tritan y la silicona de YETI soportan café y té recién hechos sin deformarse ni liberar sustancias. Solo recuerda dejar un segundo abierto o no llenar hasta el borde absoluto para que la presión al colocarla no haga rebosar líquido por el orificio."
+    },
+    {
+      "question": "¿Existe alguna tapa YETI que no pierda nada si meto el vaso en la mochila?",
+      "answer": "La MagSlider no es hermética para mochilas. Si necesitas meter el vaso tumbado en una bolsa, necesitas un modelo con tapa roscada como la línea YETI Travel Mug con Stronghold Lid o directamente una botella YETI Rambler con HotShot Cap."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-repuestos-stanley-owala-hydro-flask",
+    "mejores-kits-cepillos-limpiar-botellas-termicas",
+    "como-quitar-mal-olor-humedad-botella-termica",
+    "como-eliminar-moho-negro-juntas-silicona-termo"
+  ]
+}

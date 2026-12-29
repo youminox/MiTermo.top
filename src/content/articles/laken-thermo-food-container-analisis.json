@@ -1,0 +1,231 @@
+{
+  "id": 93,
+  "slug": "laken-thermo-food-container-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "Laken Thermo Food Container (1 L / 1,5 L): Análisis con Tuppers",
+  "metaDescription": "Análisis del termo de sólidos Laken con 2 o 3 recipientes herméticos interiores y funda de neopreno: ideal para llevar comida casera sin mezclar platos.",
+  "primaryKeyword": "laken thermo food container analisis",
+  "secondaryKeywords": [
+    "termo comida laken opiniones",
+    "laken porta alimentos 1 litro",
+    "termo con tuppers interiores"
+  ],
+  "searchIntentSummary": "Reseña individual del Laken Thermo Food Container.",
+  "amazonBrandsModels": [
+    "Laken Thermo Food Container",
+    "Valira Inoxterm",
+    "Zojirushi Mr. Bento"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "1,0 L (2 tuppers) / 1,5 L (3 tuppers)",
+    "hotColdHours": "8–10 h calor / 24 h frío (con funda neopreno)",
+    "materialGrade": "Exterior acero 18/8 + recipientes interiores PP5 sin BPA",
+    "lidType": "Tapa roscada + funda neopreno con asa y cierre",
+    "cupHolderFit": "No (formato fiambrera térmica ancha)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Laken Thermo Food Container (1 L y 1,5 L) es la solución más práctica en Amazon España si quieres llevar primero, segundo y postre separados dentro de un único termo metálico al vacío. Incluye 2 o 3 fiambreras herméticas interiores aptas para microondas y lavavajillas, además de una funda de neopreno con asa que mejora el aislamiento y protege contra golpes, aunque retiene algo menos el calor que un food jar directo sin tuppers.",
+  "comparisonTable": {
+    "caption": "Laken Thermo Food Container frente a Valira Inoxterm y Zojirushi Mr. Bento",
+    "headers": [
+      "Modelo",
+      "Capacidad y tuppers",
+      "Funda incluida",
+      "Calor real",
+      "Tuppers en microondas",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Laken Thermo Food Container 1 L",
+        "1,0 L (2 tuppers: 250 + 375 ml)",
+        "Sí (neopreno con asa)",
+        "8–10 h (6–7 h con tuppers)",
+        "Sí (sin tapa)",
+        "34 € – 42 €"
+      ],
+      [
+        "Laken Thermo Food Container 1,5 L",
+        "1,5 L (3 tuppers)",
+        "Sí (neopreno con asa)",
+        "8–10 h calor",
+        "Sí (sin tapa)",
+        "38 € – 48 €"
+      ],
+      [
+        "Valira Inoxterm Porta Alimentos",
+        "1,0 L (2 contenedores)",
+        "No (asa en tapa)",
+        "6–8 h calor",
+        "Sí",
+        "35 € – 45 €"
+      ],
+      [
+        "Zojirushi Mr. Bento",
+        "1,2 L aprox. (4 cuencos)",
+        "Sí (bolsa con correa)",
+        "6 h >65 °C (zona caliente)",
+        "Sí (sin tapa)",
+        "65 € – 80 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Laken Thermo Food Container (1 L / 1,5 L)",
+      "badge": "Análisis principal",
+      "bestFor": "Trabajadores de oficina o obra que llevan menú completo separado (sopa + carne + guarnición)",
+      "capacitySpec": "1,0 L (2 tuppers) / 1,5 L (3 tuppers)",
+      "thermalSpec": "8–10 h calor / 24 h frío",
+      "priceRange": "34 € – 48 €",
+      "keySpecs": [
+        "Cuerpo térmico de acero inoxidable 18/8 al vacío de boca extra ancha",
+        "Incluye 2 (en 1 L) o 3 (en 1,5 L) recipientes interiores herméticos libres de BPA",
+        "Funda exterior de neopreno con cremallera y asa de transporte",
+        "Uso dual: puedes meter los tuppers o usar el termo directamente para un guiso grande"
+      ],
+      "pros": [
+        "Permite llevar dos o tres platos distintos sin mezclar sabores ni olores",
+        "Los recipientes plásticos interiores son ligeros y fáciles de lavar en lavavajillas",
+        "La funda de neopreno amortigua golpes y suma aislamiento extra"
+      ],
+      "cons": [
+        "El volumen útil dentro de los tuppers es menor que la capacidad bruta del termo",
+        "Al haber aire entre los tuppers y el acero, mantiene el calor unas 6–7 h reales (frente a 10 h sin tuppers)"
+      ],
+      "analysis": "El Laken Thermo Food Container resuelve el gran dilema del táper térmico tradicional: qué hacer cuando no quieres comer todo mezclado en un solo bol. Fabricado por la marca española Laken, su cuerpo de acero inoxidable 18/8 al vacío tiene una boca muy ancha que aloja dos recipientes herméticos apilados en la talla de 1 litro (de 250 ml y 375 ml) o tres en la de 1,5 litros. Cada recipiente lleva su propia tapa con junta de silicona, de modo que puedes llevar lentejas abajo y filete con patatas arriba sin que se mezclen líquidos. Además, si un día solo llevas un potaje abundante, sacas los tuppers y usas el cuerpo de acero directamente ganando capacidad y horas de calor. Su funda de neopreno con velcro y asa hace comodísimo llevarlo sin bolsa adicional.",
+      "queryES": "Laken Thermo Food Container 1L",
+      "queryUS": "Laken Thermo Food Container 1L"
+    },
+    {
+      "name": "Valira Inoxterm Porta Alimentos 1L",
+      "badge": "Alternativa española clásica",
+      "bestFor": "Quienes prefieren carcasa exterior con asa integrada sin funda de neopreno",
+      "capacitySpec": "1,0 L (2 recipientes)",
+      "thermalSpec": "6–8 h calor",
+      "priceRange": "35 € – 45 €",
+      "keySpecs": [
+        "Interior de acero inoxidable con doble pared",
+        "2 contenedores interiores herméticos",
+        "Tapa superior con asa plegable rígida",
+        "Marca española con repuestos disponibles"
+      ],
+      "pros": [
+        "Muy estable sobre la mesa gracias a su base ancha",
+        "Asa rígida integrada en la propia tapa"
+      ],
+      "cons": [
+        "No incluye funda protectora de neopreno",
+        "Retención térmica ligeramente inferior al Laken"
+      ],
+      "analysis": "Valira Inoxterm es el rival nacional tradicional del Laken Thermo Food Container. Comparte el concepto de doble recipiente interior hermético dentro de una cámara térmica de 1 litro, aunque prescinde de la funda de neopreno apostando por una tapa con asa integrada. En retención térmica y estanqueidad de los tuppers interiores, Laken ofrece un conjunto algo más pulido.",
+      "queryES": "Valira Inoxterm 1L",
+      "queryUS": "Valira Inoxterm food thermos"
+    },
+    {
+      "name": "Zojirushi Mr. Bento (SL-JAE14)",
+      "badge": "Alternativa gama alta",
+      "bestFor": "Quienes buscan la máxima retención térmica con 4 cuencos y palillos incluidos",
+      "capacitySpec": "1,23 L total (4 cuencos)",
+      "thermalSpec": "6 h >65 °C en zona caliente",
+      "priceRange": "65 € – 80 €",
+      "keySpecs": [
+        "4 cuencos interiores diferenciados (sopa, arroz, principal y guarnición)",
+        "Cámara térmica optimizada para separar zona caliente y zona fría",
+        "Incluye tenedor/cuchara o palillos con estuche y bolsa de transporte",
+        "Interior antiadherente fácil de limpiar"
+      ],
+      "pros": [
+        "Mejor separación térmica entre platos calientes y ensalada/fruta",
+        "Acabado y ajuste milimétrico japonés"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el Laken Thermo Food Container",
+        "Los cuencos individuales son más pequeños (estilo bento)"
+      ],
+      "analysis": "El Zojirushi Mr. Bento lleva el concepto de porta-alimentos con compartimentos al nivel más alto de ingeniería, separando los cuencos calientes en el fondo de los fríos arriba. Sin embargo, su precio ronda el doble del Laken y sus raciones están pensadas al estilo bento japonés, mientras que el Laken ofrece tuppers más sencillos y mayor flexibilidad en España.",
+      "queryES": "Zojirushi Mr. Bento",
+      "queryUS": "Zojirushi Mr. Bento lunch jar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "capacidad-real-con-tuppers-vs-directo",
+      "heading": "Capacidad bruta vs capacidad útil de los tuppers interiores",
+      "level": 2,
+      "paragraphs": [
+        "Es importante no confundir el volumen exterior del cilindro con lo que cabe dentro de los recipientes plásticos. El modelo de 1 litro trae dos tuppers que suman 625 ml útiles (250 ml + 375 ml), mientras que el de 1,5 litros suma alrededor de 950–1.000 ml útiles repartidos en tres recipientes.",
+        "La diferencia de espacio la ocupan las tapas herméticas y las paredes de los propios tuppers. Para un adulto con apetito normal que lleva primero y segundo plato, el formato de 1,5 L resulta mucho más cómodo que el de 1 L."
+      ],
+      "callout": {
+        "label": "Truco para ganar calor con tuppers interiores",
+        "text": "Como los tuppers de polipropileno no tocan directamente el acero al vacío sino que hay una fina cámara de aire alrededor, precalienta el cuerpo de acero con agua caliente 3 minutos antes de meter los tuppers recién calentados al máximo."
+      }
+    },
+    {
+      "id": "funda-neopreno-y-transporte",
+      "heading": "El papel de la funda de neopreno con asa",
+      "level": 2,
+      "paragraphs": [
+        "La funda de neopreno incluida por Laken no es un simple adorno: añade una capa aislante adicional en el exterior —especialmente útil alrededor de la tapa superior, que es donde más calor se escapa— y protege la pintura del acero frente a golpes en la obra o el maletero.",
+        "Su cremallera perimetral y su asa superior permiten llevar la comida en la mano sin necesidad de meterla dentro de otra bolsa térmica."
+      ]
+    },
+    {
+      "id": "uso-en-microondas-y-lavavajillas",
+      "heading": "Microondas, lavavajillas y uso sin recipientes",
+      "level": 2,
+      "paragraphs": [
+        "Los tuppers interiores de polipropileno libre de BPA pueden calentarse en el microondas (siempre retirando sus tapas) si algún día llegas tarde a comer y quieres darles un golpe extra de calor en la oficina, y se lavan perfectamente en el lavavajillas.",
+        "Por su parte, el cuerpo metálico de acero inoxidable nunca debe entrar en microondas ni lavavajillas para preservar el acabado y las juntas de la tapa exterior."
+      ]
+    },
+    {
+      "id": "cuando-usar-sin-tuppers",
+      "heading": "Uso dual: cuándo prescindir de los tuppers interiores",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja clave del Laken frente a fiambreras rígidas es que sus tuppers son opcionales. Si un día preparas una gran ración de cocido, fideuá o crema para dos personas, puedes dejar los recipientes en casa y llenar directamente el cuerpo de acero inoxidable 18/8, ganando casi un 40 % más de capacidad y subiendo la retención térmica a 8–10 horas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuándo elegir el Laken Thermo Food Container",
+    "paragraphs": [
+      "El Laken Thermo Food Container es una compra excelente si buscas llevar comida casera variada (dos o tres platos independientes) sin gastar los 70–80 € de un Zojirushi Mr. Bento y con la versatilidad de poder usar el termo sin tuppers cuando lo necesites.",
+      "Elige la versión de 1 litro si comes raciones moderadas o quieres llevar un plato principal y fruta/yogur; ve a por la de 1,5 litros si sueles comer primero y segundo completos en jornadas largas fuera de casa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los tuppers interiores del Laken son herméticos para llevar sopa o caldo?",
+      "answer": "Sí. Cada recipiente interior cuenta con su propia tapa de rosca o presión con junta de silicona alimentaria, evitando que el caldo se derrame dentro del termo incluso si se inclina durante el transporte."
+    },
+    {
+      "question": "¿Se puede meter comida fría (ensalada, gazpacho) y caliente a la vez?",
+      "answer": "No es lo más recomendable dentro del mismo cilindro cerrado durante muchas horas, porque la cámara interior tiende a equilibrar la temperatura entre los recipientes. Si quieres mantener un plato frío y otro caliente, es mejor usar dos termos independientes."
+    },
+    {
+      "question": "¿Venden repuestos de los tuppers interiores de Laken si se pierden o estropean?",
+      "answer": "Sí, Laken comercializa juegos de recipientes herméticos interiores y juntas de silicona de repuesto en su tienda oficial y distribuidores de Amazon España."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "seguridad-alimentaria-horas-comida-caliente-termo",
+    "que-comidas-aguantan-mejor-termo-solidos"
+  ]
+}

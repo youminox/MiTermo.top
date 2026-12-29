@@ -1,0 +1,187 @@
+{
+  "id": 293,
+  "slug": "transporte-helado-en-termo-comida-playa-picnic",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "Cómo Llevar Helado Artesanal en un Termo de Comida sin Derretirse",
+  "metaDescription": "Truco de enfriado previo del acero con hielo y sal por 5 minutos (sin congelar el termo) para disfrutar helado firme tras 4 horas en la playa o parque.",
+  "primaryKeyword": "como llevar helado en termo sin que se derrita",
+  "secondaryKeywords": [
+    "transportar helado sin nevera",
+    "termo mantiene helado congelado",
+    "picnic verano helado termo"
+  ],
+  "searchIntentSummary": "Guía práctica estacional muy buscada en verano.",
+  "amazonBrandsModels": [
+    "Hydro Flask Food Jar 591 ml",
+    "YETI Rambler Food Jar"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "500 ml – 750 ml (boca ancha ≥ 70 mm)",
+    "hotColdHours": "4–6 h firme a -10 °C/-4 °C con enfriado previo hielo+sal",
+    "materialGrade": "Acero inoxidable 18/8 (AISI 304) al vacío",
+    "lidType": "Tapón roscado aislante de boca ancha",
+    "cupHolderFit": "No aplica (guía de verano)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un termo de comida al vacío mantiene helado artesanal o sorbetes firmes entre 4 y 6 horas en la playa o el parque sin nevera eléctrica, siempre que enfríes previamente la pared interior de acero. Nunca metas el termo cerrado en el congelador (el aire dentro puede dañar el sellado y apenas enfría la pared interna por el vacío); en su lugar, llénalo 5 minutos con hielo picado y dos cucharadas de sal gruesa, vacíalo, sécalo rápido y rellénalo hasta arriba con el helado recién sacado del congelador.",
+  "comparisonTable": {
+    "caption": "Resultado tras 4 horas a 30 °C al exterior según el método de preparación del termo",
+    "headers": [
+      "Método de preparación",
+      "Temperatura pared interior al cargar",
+      "Estado del helado a las 4 h",
+      "Riesgo para el termo"
+    ],
+    "rows": [
+      [
+        "Termo a temperatura ambiente (25 °C)",
+        "+25 °C (derrite el borde al contacto)",
+        "Sopa líquida en bordes, centro blando",
+        "Ninguno"
+      ],
+      [
+        "Termo metido en congelador 2 horas",
+        "Solo ~+5 °C (el vacío frena el frío)",
+        "Muy blando a las 3 h",
+        "Posible fallo de junta o humedad"
+      ],
+      [
+        "Enfriado previo con hielo + sal 5 min",
+        "-10 °C a -15 °C reales",
+        "Firme y cremoso, listo para cuchara",
+        "Nulo si se aclara/seca antes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hydro Flask Insulated Food Jar 20 oz (591 ml)",
+      "badge": "Boca ancha cómoda para bolas de helado",
+      "bestFor": "Llevar 500–550 g de helado artesanal a playa, piscina o picnic",
+      "capacitySpec": "591 ml (20 oz)",
+      "thermalSpec": "TempShield doble pared al vacío de alta retención en frío",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Boca ancha de 85 mm que permite meter bolas de helado y servir con cuchara sin manchar",
+        "Tapa de agarre suave fácil de abrir incluso con manos frías",
+        "Acero 18/8 libre de BPA sin transferencia de sabores"
+      ],
+      "pros": [
+        "Su boca extraancha facilita llenar el bote compacto sin dejar huecos de aire",
+        "Acabado en polvo antideslizante ideal para playa o piscina"
+      ],
+      "cons": [
+        "Precio ligeramente superior a food jars de 470 ml"
+      ],
+      "analysis": "Para transportar helado, la anchura de la boca importa casi tanto como el aislamiento: cuanto más ancho sea el cuello, más fácil es compactar el helado en el fondo sin dejar bolsas de aire caliente y servir bolas limpias en la playa. El Hydro Flask Food Jar de 591 ml ofrece una boca generosa y un aislamiento TempShield sobresaliente.",
+      "queryES": "Hydro Flask Food Jar 20 oz",
+      "queryUS": "Hydro Flask Insulated Food Jar 20 oz"
+    },
+    {
+      "name": "YETI Rambler Food Jar / Bowl (500–750 ml)",
+      "badge": "Máxima inercia térmica bajo el sol",
+      "bestFor": "Días de calor extremo en barco, playa o camping",
+      "capacitySpec": "500 ml / 750 ml",
+      "thermalSpec": "Doble pared gruesa de acero 18/8 al vacío",
+      "priceRange": "45 € – 60 €",
+      "keySpecs": [
+        "Recubrimiento DuraCoat resistente a arena, salitre y agua de mar",
+        "Rosca y junta sobredimensionadas 100 % estancas",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "Resiste arena, sol directo y golpes en neveras o mochilas de playa sin inmutarse",
+        "Mantiene temperaturas bajo cero con enorme estabilidad tras el preenfriado"
+      ],
+      "cons": [
+        "Mayor peso en vacío y precio premium"
+      ],
+      "analysis": "El grosor de acero y la junta robusta de YETI brillan cuando la temperatura ambiente supera los 32 °C en la playa o en una embarcación. Preenfriado con hielo y sal, conserva helados cremosos firmes durante toda la tarde.",
+      "queryES": "YETI Rambler Food Jar",
+      "queryUS": "YETI Rambler Food Jar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-meter-termo-al-congelador",
+      "heading": "Por qué meter el termo al congelador no enfría bien el interior",
+      "level": 2,
+      "paragraphs": [
+        "El instinto lógico es meter el termo vacío en el congelador la noche anterior. Sin embargo, el vacío entre las dos paredes de acero hace exactamente su trabajo en sentido contrario: impide que el aire frío del congelador alcance la pared interior.",
+        "Además, los fabricantes desaconsejan congelar termos al vacío porque la contracción extrema y el hielo en las microjuntas de la tapa pueden deteriorar la silicona o la soldadura de la base. El preenfriado debe hacerse siempre desde dentro hacia fuera."
+      ]
+    },
+    {
+      "id": "truco-hielo-y-sal-paso-a-paso",
+      "heading": "El truco químico del hielo y la sal en 5 minutos (baja a -12 °C)",
+      "level": 2,
+      "paragraphs": [
+        "El agua con hielo normal está a 0 °C, pero cuando mezclas hielo picado con dos cucharadas de sal gruesa y un chorrito mínimo de agua, la sal fuerza la fusión endotérmica del hielo y hace caer la temperatura de la mezcla hasta -12 °C o -15 °C en cuestión de minutos.",
+        "Llena el termo con esa mezcla de hielo y sal, pon la tapa encima 5 minutos mientras agitas suavemente un par de veces. Vacía todo, pasa un papel de cocina rápido por dentro para retirar restos de sal (si no, el helado sabrá salado) y rellena al instante con el helado bien apretado."
+      ],
+      "callout": {
+        "label": "Regla anti-huecos de aire",
+        "text": "Presiona el helado con el dorso de una cuchara para eliminar bolsas de aire y llena el termo al 95 % de su capacidad: el aire atrapado a temperatura ambiente derrite el helado desde dentro."
+      }
+    },
+    {
+      "id": "que-helados-aguantan-mejor",
+      "heading": "Helados cremosos frente a polos y sorbetes de fruta",
+      "level": 2,
+      "paragraphs": [
+        "Los helados artesanales con base de nata o yema y bajo contenido en aire (gelato denso) mantienen mejor la estructura durante 4–5 horas que los helados industriales muy batidos con mucho aire incorporado.",
+        "Si quieres llevar polos individuales con palo para niños, elige un termo ancho de 700–750 ml, corta ligeramente la punta del palito si estorba al cerrar la tapa y envuelve cada polo en papel vegetal para que no se suelden entre sí."
+      ],
+      "bullets": [
+        "Helado de tarrina / gelato: presionar en capas hasta el borde para expulsar el aire.",
+        "Sorbetes de agua/fruta: se funden algo antes que los lácteos, ideales para consumir en las primeras 3–4 horas.",
+        "Transporte en playa: deja el termo dentro de la mochila a la sombra bajo la toalla, nunca al sol directo."
+      ]
+    },
+    {
+      "id": "higiene-y-seguridad-cadena-frio",
+      "heading": "Seguridad alimentaria: no recongelar helado derretido",
+      "level": 2,
+      "paragraphs": [
+        "Si al volver a casa queda helado parcialmente derretido y tibio dentro del termo, no vuelvas a meterlo en el congelador para otro día. Los helados con leche, nata o huevo son sensibles a la ruptura de la cadena de frío.",
+        "Calcula la ración justa que vais a consumir en la salida y lava el termo con agua tibia y jabón al regresar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo aguanta el helado sin derretirse en un termo de comida?",
+      "answer": "Con preenfriado previo de hielo y sal, lleno al 95 % y guardado a la sombra, el helado se mantiene firme y servible entre 4 y 6 horas incluso en días de 30 °C."
+    },
+    {
+      "question": "¿Puedo congelar el termo vacío abierto durante toda la noche?",
+      "answer": "No se recomienda: muchos fabricantes advierten de que el congelador puede dañar el sellado de la base o volver quebradizas las juntas de silicona, y además apenas enfría la pared interna por culpa de la cámara de vacío."
+    },
+    {
+      "question": "¿Si enfrío con hielo y sal no queda sabor salado en el helado?",
+      "answer": "No, siempre que vacíes la mezcla y des un enjuague ultrarrápido con agua muy fría o pases un paño/papel de cocina limpio por la pared interior antes de meter el helado."
+    },
+    {
+      "question": "¿Sirve un termo normal de botellas para llevar helado?",
+      "answer": "No es práctico porque la boca estrecha impide sacar el helado con cuchara. Necesitas un food jar de boca ancha (mínimo 70–85 mm de diámetro)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "thermos-stainless-king-food-jar-analisis-opiniones",
+    "stanley-classic-food-jar-spork-analisis"
+  ]
+}

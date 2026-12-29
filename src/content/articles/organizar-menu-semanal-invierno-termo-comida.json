@@ -1,0 +1,207 @@
+{
+  "id": 245,
+  "slug": "organizar-menu-semanal-invierno-termo-comida",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "Cómo Organizar un Menú Semanal de Invierno en Termo de Comida",
+  "metaDescription": "Planificación de 5 platos equilibrados (legumbres, cremas proteicas, guisos, currys y arroces caldosos) optimizados para llegar humeantes a las 14:00 h.",
+  "primaryKeyword": "ideas menu semanal comida caliente en termo oficina",
+  "secondaryKeywords": [
+    "que comer caliente sin microondas",
+    "menu tupper termo semanal",
+    "platos faciles termo oficina"
+  ],
+  "searchIntentSummary": "Guía práctica de planificación semanal de comidas calientes en termo de sólidos.",
+  "amazonBrandsModels": [
+    "Thermos Stainless King Food Jar",
+    "Laken Thermo Food"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Termos de sólidos de 500 ml a 750 ml",
+    "hotColdHours": "Objetivo: ≥ 60 °C a las 6 horas de salir de casa",
+    "materialGrade": "Acero inoxidable 18/8 o 18/10 boca ancha",
+    "lidType": "Rosca hermética de boca ancha",
+    "cupHolderFit": "No aplica (planificación culinaria)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores platos de invierno para llevar en termo de comida sin microondas son aquellos con alta densidad calórica y humedad (legumbres estofadas, cremas proteicas, currys con pollo, guisos de carne y arroces melosos), porque retienen el calor mucho mejor que los alimentos secos o fritos. Evita pastas muy finas que se pasan en su propio calor y añade siempre un topping crujiente aparte para dar contraste.",
+  "comparisonTable": {
+    "caption": "Menú semanal de 5 días optimizado para termo de sólidos (salida 8:00 h – comida 14:00 h)",
+    "headers": [
+      "Día",
+      "Plato principal en termo",
+      "Retención térmica",
+      "Truco de textura / topping aparte"
+    ],
+    "rows": [
+      [
+        "Lunes",
+        "Lentejas estofadas con verduras y arroz",
+        "Excelente (alta masa térmica)",
+        "Añadir chorrito de AOVE crudo al servir"
+      ],
+      [
+        "Martes",
+        "Crema de calabaza, puerro y pollo desmenuzado",
+        "Muy alta (textura densa)",
+        "Llevar pipas o picatostes en bolsita aparte"
+      ],
+      [
+        "Miércoles",
+        "Curry de garbanzos o pollo con leche de coco",
+        "Excelente (la salsa retiene calor)",
+        "Arroz basmati mezclado o en la base"
+      ],
+      [
+        "Jueves",
+        "Guiso de ternera o pavo con patata y zanahoria",
+        "Muy alta",
+        "Cortar patata en dados medianos (no muy pequeños)"
+      ],
+      [
+        "Viernes",
+        "Arroz caldoso / meloso de setas o pescado",
+        "Alta (dejar algo al dente)",
+        "Dejar el arroz 2 min antes de su punto al envasar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos Stainless King Food Jar 470 ml / 710 ml",
+      "badge": "Estándar para menú semanal",
+      "bestFor": "Mantener guisos, legumbres y cremas por encima de 65 °C hasta las 14:00 h",
+      "capacitySpec": "470 ml (16 oz) y 710 ml (24 oz)",
+      "thermalSpec": "9-14 h calor / 14-24 h frío (Thermax)",
+      "priceRange": "26 € – 38 €",
+      "keySpecs": [
+        "Cuchara metálica plegable integrada (en 470 ml)",
+        "Acero 18/8 fácil de limpiar tras comidas con especias",
+        "Boca ancha de 75 mm cómoda para servir",
+        "Tapa exterior utilizable como bol"
+      ],
+      "pros": [
+        "Retención térmica líder en días fríos de invierno",
+        "La talla de 710 ml admite platos únicos muy completos",
+        "No absorbe olores de curry o ajo tras lavar"
+      ],
+      "cons": [
+        "Sin compartimento seco para picatostes",
+        "El modelo de 710 ml no trae cuchara plegable"
+      ],
+      "analysis": "Para que un menú semanal en termo funcione sin microondas necesitas un recipiente que no baje de los 60 °C de seguridad alimentaria tras seis horas. El Thermos Stainless King (sobre todo en 710 ml si llevas plato único abundante) ofrece una de las cámaras de vacío más fiables del mercado.",
+      "queryES": "Thermos Stainless King Food Jar 710 ml",
+      "queryUS": "Thermos Stainless King 24 oz Food Jar"
+    },
+    {
+      "name": "Laken Thermo Food 500 ml / 750 ml (con Funda Neopreno)",
+      "badge": "Alternativa española con funda",
+      "bestFor": "Inviernos fríos o transporte en obra y campo gracias a su funda extra",
+      "capacitySpec": "500 ml y 750 ml",
+      "thermalSpec": "10 h calor / 24 h frío (acero 18/8 + neopreno)",
+      "priceRange": "26 € – 34 €",
+      "keySpecs": [
+        "Incluye funda de neopreno con asa para transportar y aislar más",
+        "Interior de acero 18/8 libre de BPA",
+        "Boca ancha con tapa hermética",
+        "Repuestos fáciles en España"
+      ],
+      "pros": [
+        "La funda de neopreno añade un extra de protección térmica y frente a golpes",
+        "Muy fácil de transportar en la mano",
+        "Buena relación calidad-precio"
+      ],
+      "cons": [
+        "Hay que limpiar la funda aparte si se mancha",
+        "No incluye cuchara integrada"
+      ],
+      "analysis": "La combinación de acero al vacío más funda exterior de neopreno de Laken es especialmente útil en invierno cuando dejas el termo en el maletero del coche o en una mochila expuesta al frío exterior.",
+      "queryES": "Laken termo comida neopreno",
+      "queryUS": "Laken insulated food thermos neoprene"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-fisica-alimentos-humedos-vs-secos",
+      "heading": "Por qué los platos de cuchara aguantan calientes y los filetes se quedan tibios",
+      "level": 2,
+      "paragraphs": [
+        "El agua y las salsas tienen un calor específico mucho más alto que el aire. Si metes unas pechugas a la plancha o unas croquetas dentro de un termo, queda mucho aire atrapado entre los trozos sólidos y la temperatura cae rápido en tres horas, además de reblandecerse el rebozado por el vapor.",
+        "En cambio, unas lentejas, un curry o una crema espesa llenan todo el volumen con líquido caliente de alta masa térmica, conservando por encima de 65 °C hasta seis o siete horas después."
+      ]
+    },
+    {
+      "id": "batch-cooking-domingo-para-termo",
+      "heading": "Cómo adaptar el batch cooking del domingo al termo diario",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas cocinar cada mañana a las 7:00. Puedes preparar tres bases el domingo (un guiso de legumbres, una olla grande de crema de verduras y un estofado o curry) y guardarlas en nevera o congelador en raciones individuales.",
+        "Por la mañana solo tienes que calentar tu ración en un cazo hasta que hierva suavemente (95 °C) mientras precalientas el termo con agua hirviendo durante 3 minutos. En menos de 8 minutos sales por la puerta con comida caliente para todo el día."
+      ],
+      "callout": {
+        "label": "Seguridad alimentaria obligatoria",
+        "text": "Calienta siempre la comida hasta que burbujee (≥ 85-90 °C) antes de meterla en el termo precalentado. Nunca metas comida simplemente tibia esperando que el termo la mantenga segura."
+      }
+    },
+    {
+      "id": "trucos-para-arroz-y-pasta-sin-pasarse",
+      "heading": "El truco para que la pasta y el arroz no lleguen pasados",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de un termo caliente, la cocción residual continúa lentamente. Si echas pasta cocida al punto o arroz completamente hecho con caldo caliente, a mediodía estarán demasiado blandos.",
+        "Cuécelos unos 2 o 3 minutos menos de lo habitual (muy al dente) y mézclalos con la salsa hirviendo justo antes de cerrar el termo, o lleva el arroz blanco aparte en un tarrito si el guiso es muy caldoso."
+      ]
+    },
+    {
+      "id": "toppings-crujientes-para-no-aburrirse",
+      "heading": "El secreto de los toppings aparte para no aburrirte",
+      "level": 2,
+      "paragraphs": [
+        "Comer cinco días seguidos platos de cuchara puede resultar monótono si todo tiene la misma textura blanda. Llevar una bolsita o tarro pequeño seco con picatostes, semillas de calabaza, queso curado rallado, cebolla crujiente o cilantro fresco transforma por completo el plato al abrir el termo."
+      ]
+    },
+    {
+      "id": "tamano-ideal-del-termo-para-menu-unico",
+      "heading": "Qué capacidad elegir para un plato único de invierno (500 ml vs 700 ml)",
+      "level": 2,
+      "paragraphs": [
+        "Un termo de 470-500 ml es perfecto para una crema o un primer plato ligero acompañado de fruta o bocadillo. Si tu termo es tu comida única completa del mediodía (guiso con proteína, patata y verdura), elige 650 ml a 750 ml para no quedarte con hambre."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo meter comida fría de la nevera en el termo? ¿No, verdad?",
+      "answer": "Si quieres comerla caliente a mediodía, nunca metas comida fría o tibia: debes calentarla bien en cazo o microondas hasta 85-95 °C antes de pasarla al termo precalentado. El termo solo conserva el calor, no calienta."
+    },
+    {
+      "question": "¿Cuánto tiempo aguanta segura la comida caliente dentro del termo?",
+      "answer": "Mientras el alimento se mantenga por encima de 60 °C (habitualmente 6 a 8 horas en un buen termo precalentado y lleno al 90 %), es seguro. No se recomienda dejar comida proteica más de 8-10 horas si baja a la zona tibia (20-50 °C)."
+    },
+    {
+      "question": "¿Qué platos quedan peor en un termo de sólidos?",
+      "answer": "Rebozados, frituras, filetes secos a la plancha, patatas fritas y pastas muy finas (como espaguetis o fideos cabello de ángel), porque el vapor atrapado los reblandece o los pasa."
+    },
+    {
+      "question": "¿Cómo quito el olor a ajo o curry del termo después de comer?",
+      "answer": "Lava el termo con agua caliente y jabón nada más llegar a casa, desmonta la junta de silicona de la tapa y, si persiste el olor a especias, déjalo 30 minutos con agua tibia y 1 cucharada de bicarbonato sódico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "thermos-stainless-king-food-jar-analisis-opiniones",
+    "stanley-classic-food-jar-spork-analisis"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": 209,
+  "slug": "hidratacion-gimnasio-cuanta-agua-beber-entrenamiento",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-termicas-deportivas",
+  "title": "Qué Capacidad de Botella Llevar al Gimnasio Según tu Entreno",
+  "metaDescription": "Cálculo práctico de reposición hídrica por hora de fuerza, HIIT o cardio y por qué la apertura a una mano y el flujo de boquilla importan al entrenar.",
+  "primaryKeyword": "cuanta agua llevar gimnasio botella termica",
+  "secondaryKeywords": [
+    "tamaño botella gimnasio",
+    "botella 750 ml o 1 litro gym",
+    "hidratacion entrenamiento fuerza"
+  ],
+  "searchIntentSummary": "Guía informativa de capacidad óptima de botella deportiva.",
+  "amazonBrandsModels": [
+    "Takeya Actives 32 oz",
+    "CamelBak Chute Mag"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "thermosSpecBadge": {
+    "capacitySpec": "700 ml – 1,000 ml (24–32 oz)",
+    "hotColdHours": "24 h fría con hielo",
+    "materialGrade": "Acero 18/8 con recubrimiento antideslizante",
+    "lidType": "Boquilla rápida o pajita abatible",
+    "cupHolderFit": "Solo hasta 750 ml en máquinas"
+  },
+  "directAnswer": "Para una sesión estándar de gimnasio de 60 a 75 minutos, la capacidad óptima es entre 700 ml y 950 ml (24 a 32 oz). En entrenamiento de fuerza con descansos normales necesitas unos 500–700 ml por hora, mientras que en clases de spinning, HIIT o cross-training con sudoración alta conviene llevar 950 ml–1 L para reponer pérdidas sin tener que abandonar la sala a rellenar.",
+  "products": [
+    {
+      "name": "Takeya Actives 32 oz (950 ml) con Bota de Silicona",
+      "badge": "Estándar completo de gym",
+      "bestFor": "Sesiones exigentes de fuerza, cross-training o cardio de 60–90 minutos donde no quieres rellenar a mitad.",
+      "capacitySpec": "950 ml (32 oz)",
+      "thermalSpec": "24 h fría con hielo",
+      "priceRange": "29–35 €",
+      "keySpecs": [
+        "Tapa Spout Lid de caudal alto operable con una mano entre series",
+        "Bota de silicona incluida que evita abolladuras y ruidos en suelo de goma",
+        "Acabado en polvo rugoso que no resbala con manos sudadas o magnesio"
+      ],
+      "pros": [
+        "Capacidad perfecta para cubrir entreno + trayecto de vuelta",
+        "Boquilla estrecha sin pajita, fácil de lavar tras usar aminoácidos o isotónicos"
+      ],
+      "cons": [
+        "Con 91 mm de ancho no cabe en los portabotellas estrechos de algunas cintas de correr"
+      ],
+      "analysis": "La Takeya Actives de 32 oz (950 ml) resuelve casi todos los problemas de una botella de gimnasio: tiene volumen suficiente para sesiones largas sin resultar tan aparatosa como un bidón de 1.5 litros, su tapa deportiva abre rápido con una mano y la bota de silicona amortigua golpes contra mancuernas o bancos.",
+      "queryES": "Takeya Actives 32 oz",
+      "queryUS": "Takeya Actives 32 oz Insulated Water Bottle"
+    },
+    {
+      "name": "CamelBak Chute Mag Acero Térmica (750 ml / 25 oz)",
+      "badge": "Encaje en máquinas de cardio",
+      "bestFor": "Quienes combinan pesas con cinta de correr, elíptica o bici estática y necesitan que quepa en el soporte de la máquina.",
+      "capacitySpec": "750 ml (25 oz)",
+      "thermalSpec": "24 h fría / 10 h caliente",
+      "priceRange": "28–35 €",
+      "keySpecs": [
+        "Diámetro contenido (~75 mm) compatible con portabotellas de máquinas y coche",
+        "Tapón con imán superior que sujeta la tapa abierta lejos de la cara al beber",
+        "Acero inoxidable 18/8 de doble pared libre de BPA"
+      ],
+      "pros": [
+        "El imán en la tapa evita que el tapón gire y te golpee la nariz mientras caminas en la cinta",
+        "Tamaño ágil para llevar en mochilas de trabajo antes o después de entrenar"
+      ],
+      "cons": [
+        "Sin bota protectora de silicona en la base",
+        "Puede quedarse algo justa si sudas mucho en sesiones de más de 75 minutos"
+      ],
+      "analysis": "La CamelBak Chute Mag de 750 ml es la alternativa ideal si priorizas el encaje en portabotellas de bicicletas estáticas, elípticas y consolas de coche. Su tapón magnético sujeta la tapa hacia atrás mientras bebes, permitiendo hidratarte sin perder el equilibrio durante el cardio.",
+      "queryES": "CamelBak Chute Mag termica 750 ml",
+      "queryUS": "CamelBak Chute Mag Vacuum Insulated 25 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-agua-segun-entreno",
+      "heading": "Cuánta agua necesitas por hora según el tipo de entrenamiento",
+      "level": 2,
+      "paragraphs": [
+        "Llevar una botella de 500 ml al gimnasio suele quedarse corto en cuanto superas los 45 minutos, mientras que cargar un bidón de 2 litros resulta incómodo entre máquinas y ocupa media taquilla. La necesidad real depende de tu tasa de sudoración, la intensidad del ejercicio y la climatización de la sala.",
+        "Como referencia fisiológica práctica, durante el ejercicio físico se recomienda beber pequeños sorbos constantes (unos 150–200 ml cada 15–20 minutos) en lugar de beber medio litro de golpe al terminar, lo que evita pesadez estomacal al hacer sentadillas o abdominales."
+      ],
+      "table": {
+        "caption": "Capacidad de botella térmica recomendada según modalidad y duración",
+        "headers": [
+          "Tipo de entrenamiento",
+          "Duración habitual",
+          "Consumo hídrico estimado",
+          "Capacidad de botella ideal"
+        ],
+        "rows": [
+          [
+            "Fuerza / Hipertrofia (sala climatizada)",
+            "50–75 min",
+            "500–750 ml",
+            "700–750 ml (24–25 oz)"
+          ],
+          [
+            "HIIT, Cross-training o Funcional",
+            "45–60 min",
+            "650–900 ml",
+            "950 ml (32 oz)"
+          ],
+          [
+            "Spinning / Ciclo indoor",
+            "45–60 min",
+            "700–1,000 ml",
+            "750 ml (si va en portabidón) o 950 ml"
+          ],
+          [
+            "Sesión doble (fuerza + cardio largo)",
+            "90–120 min",
+            "1,000–1,400 ml",
+            "1.18 L (40 oz) o rellenar 750 ml"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-importa-boquilla-y-una-mano",
+      "heading": "Boquilla rápida vs pajita vs rosca: cómo beber sin cortar el ritmo",
+      "level": 2,
+      "paragraphs": [
+        "En el gimnasio no solo importa el volumen, sino cuánto tardas en beber. Una botella con tapa de rosca ciega tradicional te obliga a usar ambas manos, dejar el tapón apoyado en un banco o máquina compartida (poco higiénico) y volver a enroscar antes de la siguiente serie.",
+        "Las dos opciones ganadoras para entrenar son la tapa Spout de boquilla estrecha con bisagra bloqueable (como Takeya o CamelBak Chute Mag) y la tapa con pajita abatible (como Owala FreeSip o Hydro Flask Straw Lid). La pajita resulta comodísima en la cinta o bicicleta estática porque no inclinas la cabeza; la boquilla directa ofrece mayor caudal cuando terminas una serie pesada y necesitas un trago rápido."
+      ],
+      "bullets": [
+        "Si usas bebidas con electrolitos, BCAA o creatina: elige boquilla directa sin pajita interna, mucho más fácil de limpiar.",
+        "Si solo bebes agua fría: la pajita integrada permite hidratarte sin perder la vista del espejo o la pantalla.",
+        "Evita tapas de presión tipo tumbler abierto: si alguien tropieza con tu botella en el suelo, se derramará todo."
+      ]
+    },
+    {
+      "id": "temperatura-agua-y-diametro-maquinas",
+      "heading": "Temperatura óptima del agua y compatibilidad con máquinas de cardio",
+      "level": 2,
+      "paragraphs": [
+        "Beber agua fresca entre 10 °C y 15 °C durante el entrenamiento ayuda a bajar la percepción de esfuerzo térmico y se absorbe con mayor rapidez que el agua del grifo tibia. Un termo de acero inoxidable 18/8 de doble pared mantiene esa temperatura constante aunque la sala esté caldeada.",
+        "Ten en cuenta también el diámetro físico: la mayoría de soportes integrados en bicicletas estáticas, elípticas y cintas de correr admiten un máximo de 75 a 78 mm. Las botellas de 700–750 ml suelen entrar sin problemas; las de 950 ml (32 oz) superan los 90 mm y tendrás que dejarlas en el suelo junto a la máquina."
+      ],
+      "callout": {
+        "label": "Higiene en sala de pesas",
+        "text": "El suelo del gimnasio acumula sudor, polvo de magnesio y suciedad de zapatillas. Si apoyas la botella junto al rack, asegúrate de que la tapa cubra por completo la boquilla y limpia la base de la botella al llegar a casa."
+      }
+    },
+    {
+      "id": "peso-llena-en-mochila",
+      "heading": "El equilibrio entre autonomía y peso en la bolsa de deporte",
+      "level": 2,
+      "paragraphs": [
+        "Si vas al gimnasio directamente desde el trabajo o en transporte público, el peso vacío de la botella térmica también cuenta. Una botella de acero de 750 ml pesa unos 360 g vacía (~1.1 kg llena), mientras que una de 1.18 L (40 oz) supera los 500 g vacía y roza los 1.7 kg llena.",
+        "Por eso, para la mayoría de personas que disponen de fuente de agua en el vestuario o sala, el formato de 700–750 ml (o 950 ml como máximo si no hay fuente) ofrece el mejor balance entre hidratación real, comodidad de agarre y espacio en la mochila."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor una botella de 750 ml o de 1 litro para el gimnasio?",
+      "answer": "Si tienes fuente de agua cerca o entrenas fuerza unos 60 minutos, 750 ml es más ligera y cabe en los soportes de máquinas de cardio y coche. Si haces clases intensas de HIIT, cross-training o no quieres levantarte a rellenar, elige 950 ml (32 oz)."
+    },
+    {
+      "question": "¿Puedo meter batidos de proteína o creatina en una botella térmica de acero?",
+      "answer": "Sí, el acero 18/8 no reacciona con suplementos deportivos, pero nunca dejes restos de proteína dentro de la botella cerrada tras entrenar porque fermentan en pocas horas y generan un olor muy fuerte. Lávala nada más llegar a casa y elige una tapa sin pajita para facilitar la limpieza."
+    },
+    {
+      "question": "¿El agua muy fría con hielo sienta mal mientras haces ejercicio?",
+      "answer": "En personas con estómago sensible, beber grandes tragos de agua a 2–4 °C en pleno esfuerzo de cardio puede causar molestias gástricas leves. Lo ideal es llenarla con agua fresca de nevera (10–14 °C) o añadir solo un par de cubitos para que se mantenga agradable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-acero-inoxidable",
+    "mejores-botellas-termicas-deportivas-gimnasio-ciclismo",
+    "owala-freesip-analisis-opiniones",
+    "yeti-rambler-chug-bottle-analisis-opiniones"
+  ]
+}

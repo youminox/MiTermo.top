@@ -1,0 +1,200 @@
+{
+  "id": 108,
+  "slug": "por-que-suena-cascabel-base-termo-acero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Por Qué Suena un «Cascabel» Dentro de la Base de tu Termo",
+  "metaDescription": "Qué es el getter químico absorbente de gases o la soldadura interna entre paredes, cómo comprobar si afectó al vacío y cuándo reclamar garantía.",
+  "primaryKeyword": "suena algo suelto dentro de la base de mi termo",
+  "secondaryKeywords": [
+    "ruido metalico dentro termo",
+    "bolita suelta pared termo",
+    "getter vacio acero inoxidable"
+  ],
+  "searchIntentSummary": "Explicación técnica del sonido metálico tipo cascabel en la base de termos de acero.",
+  "amazonBrandsModels": [
+    "Stanley Classic Legendary",
+    "YETI Rambler Chug"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Ocurre en la cámara de vacío inferior",
+    "hotColdHours": "Puede seguir aislando al 100 % si no entró aire",
+    "materialGrade": "Getter metálico / disco de soldadura interno",
+    "lidType": "No afecta al tapón ni al contacto con el agua",
+    "cupHolderFit": "No aplica (diagnóstico técnico)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si agitas tu termo vacío y oyes un sonido metálico o de «cascabel» dentro de la pared, lo que suena es el getter (una pastilla o disco metálico pegado en fábrica dentro de la cámara de vacío para absorber gases residuales) o un pequeño disco de soldadura que se ha soltado tras un golpe. No toca jamás la bebida ni es tóxico, pero debes hacer una prueba con agua hirviendo para comprobar si el golpe rompió el vacío.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido cuando suena algo suelto dentro de la base de un termo",
+    "headers": [
+      "Síntoma observado",
+      "Qué es probablemente",
+      "Riesgo para la salud",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Suena cascabel + pared exterior fría con agua hirviendo",
+        "Getter o disco de sellado suelto sin fuga de vacío",
+        "Ninguno (cámara sellada)",
+        "Seguro de usar; algunas marcas lo cubren en garantía"
+      ],
+      [
+        "Suena cascabel + pared exterior se calienta en 5 min",
+        "Golpe que soltó el getter y perforó el vacío",
+        "Ninguno, pero ya no aísla",
+        "Reclamar garantía si no hay abolladura grave o jubilar"
+      ],
+      [
+        "Sonido de líquido chapoteando dentro de la pared",
+        "Agua filtrada por microfisura en el fondo interior",
+        "Higiénico (agua estancada)",
+        "Desechar inmediatamente; no volver a beber de él"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stanley Classic Legendary Bottle 1.0 L",
+      "badge": "Garantía de por vida",
+      "bestFor": "Quien busca respaldo real del fabricante ante defectos de vacío",
+      "capacitySpec": "1,0 litro (34 oz)",
+      "thermalSpec": "24 h calor / 24 h frío / 120 h hielo",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 de gran calibre resistente a impactos",
+        "Cámara de vacío sellada al horno",
+        "Garantía Built for Life frente a fallos térmicos de fabricación",
+        "Tapón cebador pasante sin piezas frágiles"
+      ],
+      "pros": [
+        "Soporta caídas que en otros termos sueltan el getter",
+        "Excelente retención térmica de 24 horas",
+        "Servicio postventa muy fiable si pierde el vacío"
+      ],
+      "cons": [
+        "Peso superior a 800 g en vacío",
+        "Estética clásica voluminosa"
+      ],
+      "analysis": "La mayoría de termos que desarrollan sonido de cascabel lo hacen tras caer de pie sobre piedra o cemento. El Stanley Classic Legendary emplea una lámina de acero más gruesa en la base y una cobertura de garantía de por vida si la cámara de vacío falla por defecto de sellado.",
+      "queryES": "Stanley Classic Legendary 1 L",
+      "queryUS": "Stanley Classic Legendary Vacuum Bottle 1.0L"
+    },
+    {
+      "name": "YETI Rambler 26 oz con Chug Cap",
+      "badge": "Base ultrarresistente",
+      "bestFor": "Uso diario intensivo con mínima probabilidad de daños internos",
+      "capacitySpec": "769 ml (26 oz)",
+      "thermalSpec": "Doble pared al vacío, acero 18/8 grueso",
+      "priceRange": "40 € – 48 €",
+      "keySpecs": [
+        "Construcción Over-Engineered de pared gruesa",
+        "Base reforzada con anillo inferior de impacto",
+        "Apta para lavavajillas",
+        "Boquilla Chug Cap desmontable"
+      ],
+      "pros": [
+        "Resistencia mecánica sobresaliente frente a golpes en la base",
+        "Cero transferencia de sabores",
+        "Muy fácil de limpiar por su boca ancha"
+      ],
+      "cons": [
+        "Pesada en vacío",
+        "Precio elevado frente a marcas estándar"
+      ],
+      "analysis": "YETI refuerza específicamente la zona inferior de sus Rambler para proteger el punto de sellado del vacío donde suele alojarse el getter. Si sueles apoyar con fuerza o dejar caer tu botella, ese grosor extra evita sustos.",
+      "queryES": "YETI Rambler 26 oz Chug Cap",
+      "queryUS": "YETI Rambler 26 oz Bottle Chug Cap"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-getter-dentro-del-termo",
+      "heading": "Qué es la pieza que suena: el famoso «getter» de vacío",
+      "level": 2,
+      "paragraphs": [
+        "Fabricar un termo de acero inoxidable al vacío requiere extraer casi todo el aire entre la pared interior y la exterior antes de sellar el orificio de la base en un horno de vacío.",
+        "Para garantizar que ese vacío se mantenga perfecto durante años pese a las microscópicas moléculas de gas que libera el acero con el tiempo, los fabricantes fijan en el fondo oculto una pequeña pastilla o lámina llamada getter (compuesta por aleaciones absorbentes de gases como bario, titanio o circonio).",
+        "Con un golpe seco en la base o por dilatación térmica extrema (como meter el termo en el congelador o lavavajillas muy caliente), ese pequeño disco metálico puede despegarse de su punto de soldadura y quedar suelto bailando entre las dos paredes como un cascabel."
+      ]
+    },
+    {
+      "id": "es-seguro-seguir-bebiendo",
+      "heading": "¿Es peligroso beber de un termo si suena algo dentro de la base?",
+      "level": 2,
+      "paragraphs": [
+        "No hay ningún riesgo químico mientras la pared interior esté intacta. El getter está encerrado en la cámara intermedia sellada entre las dos chapas de acero inoxidable; nunca entra en contacto con el agua ni con tu café.",
+        "El único caso en el que debes dejar de usar el termo de inmediato es si, en lugar de un sonido seco metálico, escuchas chapoteo de líquido atrapado dentro de la pared: eso indicaría que hay un poro o grieta interna por donde ha entrado agua estancada."
+      ]
+    },
+    {
+      "id": "como-comprobar-si-perdio-el-vacio",
+      "heading": "Cómo comprobar en 5 minutos si el sonido afectó al aislamiento",
+      "level": 2,
+      "paragraphs": [
+        "Que el getter se haya soltado no significa automáticamente que el termo haya perdido el vacío. Si el sellado exterior sigue hermético, el termo seguirá aislando igual de bien aunque suene al agitarlo.",
+        "Para salir de dudas, llénalo con agua hirviendo, espera 5 minutos y toca la pared exterior y la base:"
+      ],
+      "bullets": [
+        "Si el cuerpo y el fondo permanecen fríos (a temperatura ambiente), el vacío sigue intacto y el termo funciona al 100 %.",
+        "Si la pared exterior o la base se ponen tibias o calientes en pocos minutos, el golpe rompió el vacío y el termo ya no conservará el calor ni el frío."
+      ],
+      "callout": {
+        "label": "Evita el congelador",
+        "text": "Meter una botella térmica llena en el congelador es una de las causas más frecuentes de desprendimiento del getter y rotura del vacío por expansión del hielo."
+      }
+    },
+    {
+      "id": "cubre-la-garantia-el-sonido-cascabel",
+      "heading": "¿Lo cubre la garantía de Stanley, Hydro Flask o YETI?",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de marcas de gama alta consideran el ruido interno del getter como un defecto estético-acústico si el aislamiento térmico sigue funcionando. Sin embargo, si el termo ha perdido el vacío (se calienta por fuera) y no presenta una abolladura severa por caída, marcas como Stanley, Hydro Flask y Thermos suelen sustituirlo bajo su garantía de por vida o garantía limitada."
+      ]
+    },
+    {
+      "id": "como-prevenir-que-se-suelte",
+      "heading": "Cómo evitar que ocurra en tus próximos termos",
+      "level": 2,
+      "paragraphs": [
+        "Dos hábitos sencillos reducen casi a cero este problema: poner una bota protectora de silicona en la base para amortiguar golpes secos sobre el suelo, y no meter nunca el termo en el congelador ni someterlo a choques térmicos extremos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo abrir la base del termo para sacar la bolita que suena?",
+      "answer": "No. La base está soldada herméticamente al vacío. Si intentas taladrar o despegar la chapa inferior destruirás el vacío de forma irreversible y el termo dejará de aislar."
+    },
+    {
+      "question": "¿Por qué suena más cuando el termo está vacío que cuando está lleno?",
+      "answer": "Porque la cámara hueca interior actúa como caja de resonancia cuando no tiene líquido dentro, amplificando el sonido metálico del getter al rebotar contra el acero."
+    },
+    {
+      "question": "¿Es normal que un termo nuevo recién comprado suene como un cascabel?",
+      "answer": "No es normal en un termo nuevo. Puede haberse soltado el getter por un golpe fuerte durante el transporte de paquetería. Haz la prueba de agua hirviendo y solicita el cambio gratuito en Amazon."
+    },
+    {
+      "question": "¿Qué hago si escucho agua dentro de la pared del termo?",
+      "answer": "Si oyes líquido chapoteando dentro de la cámara de vacío significa que la soldadura interior tiene una fisura. Ese agua atrapada puede generar bacterias y moho, por lo que debes desechar el termo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "stanley-classic-legendary-bottle-analisis-opiniones",
+    "thermos-stainless-king-1-2l-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": 96,
+  "slug": "como-desarmar-colocar-juntas-silicona-tapas-hermeticas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-repuestos-termos",
+  "title": "Cómo Desarmar y Volver a Colocar las Juntas de Silicona sin Fugas",
+  "metaDescription": "Guía ilustrada de extracción con utensilio no cortante, orientación del labio biselado de la junta y prueba de sellado en tapas Owala, Contigo, Hydro Flask y Kambukka.",
+  "primaryKeyword": "como desmontar poner goma silicona tapa termo sin fugas",
+  "secondaryKeywords": [
+    "poner goma tapa termo al reves",
+    "sacar anillo silicona hydro flask",
+    "desmontar tapa contigo autoseal"
+  ],
+  "searchIntentSummary": "Guía práctica de mantenimiento mecánico de tapas.",
+  "amazonBrandsModels": [
+    "Juntas Silicona Repuesto",
+    "OXO Limpiador Ranuras"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Apto para tapas de 45 mm a 100 mm",
+    "hotColdHours": "Evita fugas térmicas y derrames",
+    "materialGrade": "Silicona alimentaria / TPE",
+    "lidType": "Tapas de rosca, flip-top y food jars",
+    "cupHolderFit": "N/A (guía de mantenimiento)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para desmontar la junta de silicona de una tapa sin cortarla, usa siempre un utensilio romo de plástico o madera (como la púa de un limpiador de ranuras o un palillo plano), nunca un cuchillo. Al volver a montarla, fíjate en el perfil asimétrico: la cara plana suele apoyarse contra el fondo del canal y el labio biselado o ranurado mira hacia el borde de la botella; si la pones al revés o retorcida, la tapa goteará al instante.",
+  "comparisonTable": {
+    "caption": "Guía rápida de extracción y orientación de juntas en las marcas más comunes",
+    "headers": [
+      "Marca / Modelo",
+      "Ubicación de la junta",
+      "¿Tiene orientación única?",
+      "Herramienta recomendada",
+      "Frecuencia de limpieza"
+    ],
+    "rows": [
+      [
+        "Hydro Flask / Simple Modern (rosca ancha)",
+        "Ranura interior profunda en la tapa",
+        "Sí (labio fino hacia fuera/arriba)",
+        "Gancho plástico o palillo plano",
+        "Cada 1–2 semanas"
+      ],
+      [
+        "Owala FreeSip",
+        "Junta principal + junta plana en tapa superior",
+        "Sí (pestaña de tiro hacia arriba)",
+        "Con los dedos (pestaña integrada)",
+        "Semanal"
+      ],
+      [
+        "Kambukka Etna (Snapclean)",
+        "Junta en el cuerpo + junta en módulo válvula",
+        "Sí (ranura en U encajada)",
+        "Extracción manual directa",
+        "Tras uso con leche / semanal"
+      ],
+      [
+        "Contigo Autoseal West Loop",
+        "Mecanismo abatible Easy-Clean + junta base",
+        "Sí (asiento plano en canal)",
+        "Con los dedos + cepillo fino",
+        "Semanal"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OXO Good Grips Set Limpieza de Tapas y Ranuras",
+      "badge": "Herramienta segura sin cortes",
+      "bestFor": "Extraer juntas profundas sin dañar la silicona y cepillar roscas estrechas",
+      "capacitySpec": "3 piezas compactas en anilla",
+      "thermalSpec": "N/A (accesorio)",
+      "priceRange": "11 € – 15 €",
+      "keySpecs": [
+        "Púa fina de plástico duro diseñada para levantar juntas de silicona sin pincharlas",
+        "Cepillo angular estrecho para el canal donde asienta la goma",
+        "Cepillo fino para boquillas y válvulas",
+        "Mango ergonómico antideslizante"
+      ],
+      "pros": [
+        "Evita el clásico corte accidental con punta de cuchillo que arruina la junta",
+        "Limpia el moho oculto en el fondo del canal plástico de la tapa"
+      ],
+      "cons": [
+        "Solo incluye herramientas de tapa (no trae cepillo largo de botella)",
+        "Hay que aclarar bien las cerdas tras usar con bicarbonato"
+      ],
+      "analysis": "El 90 % de las fugas tras limpiar un termo se producen por dos errores: pinchar la silicona al intentar sacarla con un cuchillo de cocina o volver a colocar la junta sobre un canal que aún tiene restos de café seco. El set de limpieza de ranuras de OXO Good Grips incluye una espátula fina de plástico redondeado pensada específicamente para levantar anillos de goma profundos (como los de Hydro Flask o food jars) sin morder ni rasgar el material.",
+      "queryES": "OXO Good Grips limpiador ranuras tapas",
+      "queryUS": "OXO Good Grips water bottle lid cleaner"
+    },
+    {
+      "name": "Pack Juntas de Silicona de Repuesto Universales / Específicas",
+      "badge": "Recambio imprescindible",
+      "bestFor": "Sustituir gomas cedidas, cortadas o con olor permanente en Hydro Flask, Stanley, Owala o Thermos",
+      "capacitySpec": "Packs de 4 a 8 juntas según modelo",
+      "thermalSpec": "Silicona alimentaria -40 °C a 220 °C",
+      "priceRange": "7 € – 12 €",
+      "keySpecs": [
+        "Silicona platino libre de BPA de alta elasticidad",
+        "Medidas específicas por marca y diámetro (boca ancha / boca estándar)",
+        "Restaura el sellado hermético original al instante",
+        "Incluye a veces pinzas plásticas de montaje"
+      ],
+      "pros": [
+        "Alarga años la vida útil de un termo caro por menos de 10 €",
+        "Elimina olores imposibles de café o guisos acumulados en la goma vieja"
+      ],
+      "cons": [
+        "Es fundamental verificar el diámetro exacto de tu modelo antes de comprar",
+        "Algunas juntas genéricas son algo más duras al cerrar las primeras veces"
+      ],
+      "analysis": "Cuando una botella térmica empieza a gotear por la rosca o huele mal aunque hayas fregado el acero con bicarbonato, la culpable casi siempre es la junta de silicona envejecida. Tener un pack de juntas de repuesto para tu modelo concreto devuelve la estanqueidad de fábrica en medio minuto.",
+      "queryES": "juntas silicona repuesto botella termica",
+      "queryUS": "replacement silicone gasket ring water bottle lid"
+    }
+  ],
+  "sections": [
+    {
+      "id": "extraccion-segura-sin-cuchillos",
+      "heading": "Cómo sacar la junta sin perforarla ni estirarla de más",
+      "level": 2,
+      "paragraphs": [
+        "El error más costoso al limpiar una tapa hermética es introducir la punta de un cuchillo de cocina o un tenedor para hacer palanca: basta un microcorte de 1 milímetro en el borde de la silicona para que el termo empiece a gotear cuando se tumbe en la mochila.",
+        "Utiliza siempre una espátula fina de plástico, un palillo de madera plano o una púa de limpiador de ranuras. Introduce la punta suavemente por el lateral exterior del canal hasta enganchar la goma por debajo y tira hacia arriba con suavidad sin estirar la silicona como si fuera una goma elástica."
+      ],
+      "callout": {
+        "label": "Ojo con los canales de las tapas negras",
+        "text": "En tapas oscuras de polipropileno, el fondo del canal donde va alojada la junta suele esconder moho negro invisible a simple vista. Limpia siempre el surco vacío con un bastoncillo o cepillo fino antes de volver a poner la goma."
+      }
+    },
+    {
+      "id": "orientacion-correcta-labio-junta",
+      "heading": "Cómo saber cuál es el lado correcto al volver a colocarla",
+      "level": 2,
+      "paragraphs": [
+        "Muchas juntas no son un anillo redondo simétrico (O-ring), sino juntas planas o en perfil 'L' / 'U' con un lado biselado. Antes de sacar una junta por primera vez en una tapa nueva, haz una foto rápida con el móvil para recordar su posición exacta.",
+        "Como regla general en tapas de rosca ancha (Hydro Flask, YETI, Simple Modern), la cara más ancha y plana apoya contra el fondo del canal de la tapa, mientras que el borde biselado o con doble labio fino queda mirando hacia el cuello metálico de la botella para comprimirse al enroscar."
+      ],
+      "bullets": [
+        "Presiona la junta alrededor de todo el perímetro con el pulgar para que quede totalmente plana, sin ondas ni torsiones.",
+        "En tapas como Owala FreeSip, deja la pequeña pestaña de tiro hacia arriba para poder sacarla en el próximo lavado.",
+        "Nunca lubriques la junta con aceites vegetales que se enrancian; basta humedecerla con agua limpia antes de encajarla."
+      ]
+    },
+    {
+      "id": "prueba-estanqueidad-30-segundos",
+      "heading": "La prueba de sellado en 30 segundos antes de meterla en la mochila",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que desmontes y vuelvas a montar las gomas de silicona, haz una comprobación rápida antes de salir de casa con documentos o el portátil en la mochila.",
+        "Llena la botella hasta la mitad con agua tibia, enrosca la tapa con fuerza normal (sin forzar en exceso), sécala bien por fuera con un paño y colócala tumbada en horizontal sobre una servilleta de papel seca durante 30 segundos. Si aparece humedad en la servilleta, abre la tapa y revisa que la junta no haya quedado pellizcada o invertida."
+      ]
+    },
+    {
+      "id": "cuando-toca-cambiar-junta",
+      "heading": "Señales de que la junta necesita reemplazo",
+      "level": 2,
+      "paragraphs": [
+        "La silicona alimentaria dura años, pero se degrada con lavavajillas muy calientes, aceites de café y aprietes excesivos. Si notas que la goma está aplastada y fina, presenta pequeñas grietas al doblarla, tiene tacto pegajoso o conserva un olor rancio tras remojo en bicarbonato, es momento de cambiarla por una nueva."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué gotea mi termo justo después de haber lavado la tapa?",
+      "answer": "En el 95 % de los casos se debe a que la junta de silicona quedó colocada al revés (con el labio biselado hacia el fondo del canal), se retorció en un punto al encajarla o quedó una miga o grano de café debajo impidiendo que asiente plana."
+    },
+    {
+      "question": "¿Puedo usar el termo sin la junta de silicona temporalmente si se me rompió?",
+      "answer": "No para transportar líquido. Sin la junta de silicona el plástico duro y el acero inoxidable no sellan entre sí: perderá agua al inclinarlo y además escapará mucho vapor caliente por la rosca, reduciendo las horas de calor."
+    },
+    {
+      "question": "¿Es malo apretar la tapa del termo con muchísima fuerza para evitar fugas?",
+      "answer": "Sí. Apretar en exceso aplasta y deforma prematuramente la junta de silicona, haciendo que pierda elasticidad y acabe fugando antes. Una tapa con la junta en buen estado sella al 100 % con un giro firme pero suave."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-repuestos-stanley-owala-hydro-flask",
+    "mejores-kits-cepillos-limpiar-botellas-termicas",
+    "oxo-good-grips-set-limpieza-botellas-analisis",
+    "bottle-bright-pastillas-limpiadoras-termos-analisis"
+  ]
+}

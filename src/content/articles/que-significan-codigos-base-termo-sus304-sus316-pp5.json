@@ -1,0 +1,199 @@
+{
+  "id": 255,
+  "slug": "que-significan-codigos-base-termo-sus304-sus316-pp5",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-diseno-materiales-especiales",
+  "title": "Qué Significan los Códigos SUS304, SUS316 y PP5 en tu Termo",
+  "metaDescription": "Guía rápida para descifrar las siglas grabadas en el fondo de botellas térmicas y tapas (normas JIS japonesas, AISI estadounidenses y símbolos copa-tenedor).",
+  "primaryKeyword": "que significa sus304 sus316 en la base de un termo",
+  "secondaryKeywords": [
+    "sus304 es seguro",
+    "diferencia sus304 y sus316",
+    "simbolo copa tenedor botella"
+  ],
+  "searchIntentSummary": "Guía visual y técnica para leer los grabados y símbolos de seguridad en termos y tapas.",
+  "amazonBrandsModels": [
+    "Zojirushi SM-SD48",
+    "Stanley Classic Legendary"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Aplica a grabados en base de acero y reverso de tapas",
+    "hotColdHours": "Certifica seguridad alimentaria, no retención térmica",
+    "materialGrade": "SUS304 / AISI 304, SUS316 / AISI 316, PP #5, Tritan",
+    "lidType": "Códigos de plástico en tapas (PP5, HDPE, Silicona)",
+    "cupHolderFit": "No aplica (guía de etiquetado)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los códigos grabados en el fondo de un termo identifican las normas metalúrgicas y plásticas de seguridad alimentaria: SUS304 (o 18/8, AISI 304) es el acero inoxidable alimentario estándar seguro y libre de óxido; SUS316 añade molibdeno para máxima resistencia a sal y cítricos; PP5 (polipropileno #5) es el plástico libre de BPA más resistente al calor usado en tapas; y el símbolo de la copa y el tenedor certifica legalmente su aptitud para contacto con alimentos en Europa.",
+  "comparisonTable": {
+    "caption": "Diccionario rápido de códigos grabados en termos, botellas y tapas",
+    "headers": [
+      "Código grabado",
+      "Dónde aparece",
+      "Significado exacto",
+      "¿Es seguro para alimentos?"
+    ],
+    "rows": [
+      [
+        "SUS304 / AISI 304 / 18-8",
+        "Fondo interior o base del termo",
+        "Acero inoxidable japonés/EE.UU. (18 % Cr, 8 % Ni)",
+        "Sí (estándar alimentario mundial)"
+      ],
+      [
+        "SUS316 / AISI 316",
+        "Fondo interior (termos premium/marinos)",
+        "Acero inoxidable con 2-3 % molibdeno",
+        "Sí (máxima resistencia a ácidos y sal)"
+      ],
+      [
+        "PP / PP5 (triángulo 5)",
+        "Interior de la tapa o pajita rígida",
+        "Polipropileno alimentario resistente hasta 120 °C",
+        "Sí (libre de BPA por naturaleza)"
+      ],
+      [
+        "201 / SUS201",
+        "Base de botellas muy baratas",
+        "Acero bajo en níquel con manganeso",
+        "Evitar para ácidos/calor (propenso a óxido)"
+      ],
+      [
+        "Símbolo Copa y Tenedor",
+        "Base exterior o etiqueta",
+        "Normativa UE CE 1935/2004 de contacto alimentario",
+        "Sí (garantía legal europea)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zojirushi SM-SD48 (480 ml) Acero SUS304 Certificado",
+      "badge": "Estándar japonés JIS",
+      "bestFor": "Uso diario con trazabilidad clara de materiales y tapas PP5",
+      "capacitySpec": "480 ml (16 oz)",
+      "thermalSpec": "12 h calor / 24 h frío reales",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Cuerpo de acero inoxidable SUS304 de alta pureza",
+        "Tapa desmontable de polipropileno PP5 libre de BPA",
+        "Interior SlickSteel antiadherente",
+        "Peso ultraligero de 205 g"
+      ],
+      "pros": [
+        "Etiquetado transparente y control de calidad japonés",
+        "Plásticos PP5 resistentes al agua hirviendo sin deformarse",
+        "Retención térmica líder en su tamaño"
+      ],
+      "cons": [
+        "Boca estrecha pensada para beber directo",
+        "No apto para lavavajillas en modelos lacados"
+      ],
+      "analysis": "Las marcas japonesas como Zojirushi utilizan de forma sistemática la nomenclatura JIS (SUS304) en sus especificaciones y graban el código PP en las piezas plásticas de la tapa para facilitar el reciclaje y garantizar la resistencia térmica frente al café hirviendo.",
+      "queryES": "Zojirushi SM-SD48",
+      "queryUS": "Zojirushi SM-SD48 Stainless Mug"
+    },
+    {
+      "name": "Stanley Classic Legendary Bottle 1.0 L (Acero 18/8)",
+      "badge": "Estándar AISI 304",
+      "bestFor": "Termo robusto con marcado claro 18/8 libre de BPA",
+      "capacitySpec": "1,0 litro (34 oz)",
+      "thermalSpec": "24 h calor / 24 h frío",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 (equivalente a SUS304)",
+        "Tapón de polipropileno PP5 sin BPA",
+        "Símbolo copa y tenedor en versiones europeas",
+        "Garantía de por vida"
+      ],
+      "pros": [
+        "Materiales certificados y espesor muy superior al estándar",
+        "Cero transferencia de sabores",
+        "Repuestos oficiales disponibles"
+      ],
+      "cons": [
+        "Peso elevado en vacío",
+        "Voluminoso para bolsos pequeños"
+      ],
+      "analysis": "Stanley utiliza la denominación estadounidense 18/8 (equivalente al SUS304) y plástico PP5 en su tapón pasante, asegurando que el contacto con agua a 95 °C sea seguro durante décadas.",
+      "queryES": "Stanley Classic Legendary 1 L",
+      "queryUS": "Stanley Classic Legendary Bottle 1.0L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-sus304-y-sus316",
+      "heading": "SUS304 frente a SUS316: por qué cambian las letras según el país",
+      "level": 2,
+      "paragraphs": [
+        "Las siglas SUS proceden de las Normas Industriales Japonesas (Steel Use Stainless) y son las más habituales en termos fabricados en Asia. SUS304 equivale exactamente al AISI 304 estadounidense y al acero comercial 18/8.",
+        "Cuando en el fondo interior ves grabado SUS316 (o simplemente 316), indica una aleación superior con un 2-3 % de molibdeno que resiste mejor la corrosión por sal, zumos cítricos y bebidas isotónicas."
+      ]
+    },
+    {
+      "id": "por-que-aparece-pp5-en-las-tapas",
+      "heading": "Qué significa PP5 en la tapa y por qué es el plástico más seguro para calor",
+      "level": 2,
+      "paragraphs": [
+        "Si desenroscas la tapa de casi cualquier termo de calidad y miras por dentro con buena luz, verás un triángulo de reciclaje con el número 5 y las letras PP debajo. Eso significa polipropileno.",
+        "El PP5 es el plástico técnico preferido en termos y biberones porque no contiene Bisfenol A (BPA), no libera ftalatos y soporta temperaturas de hasta 110-120 °C sin ablandarse ni deformarse al entrar en contacto con café hirviendo o el lavavajillas."
+      ],
+      "callout": {
+        "label": "Plásticos a evitar con calor",
+        "text": "Si ves un triángulo con el número 7 (PC / policarbonato antiguo) o el número 3 (PVC) en una botella sin certificar, no pongas líquidos calientes dentro. Hoy en día, las botellas transparentes buenas con código 7 suelen especificar explícitamente «Tritan BPA-Free»."
+      }
+    },
+    {
+      "id": "simbolo-copa-tenedor-y-otros-iconos",
+      "heading": "El símbolo de la copa y el tenedor y otros iconos de la base",
+      "level": 2,
+      "paragraphs": [
+        "El icono de una copa junto a un tenedor es el distintivo oficial de la Unión Europea (Reglamento CE 1935/2004) que garantiza que todos los materiales del recipiente son aptos para contacto alimentario y no migran sustancias tóxicas.",
+        "Otros iconos habituales en la base son el lavavajillas (platos bajo chorros de agua), el icono tachado de microondas (obligatorio en todo termo metálico) y el símbolo de congelador."
+      ]
+    },
+    {
+      "id": "precaucion-si-no-hay-ningun-codigo",
+      "heading": "Qué hacer si una botella barata no lleva ningún código grabado",
+      "level": 2,
+      "paragraphs": [
+        "Si compras una botella sin marca en un bazar y no trae ni SUS304/18-8, ni símbolo copa-tenedor ni número de plástico en la tapa, desconfía: suele ser acero AISI 201 de baja calidad o plástico reciclado no certificado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El acero SUS304 es mejor o peor que el 18/8?",
+      "answer": "Son exactamente el mismo material. SUS304 es el código de la norma industrial japonesa y 18/8 es la denominación comercial occidental (18 % cromo, 8 % níquel)."
+    },
+    {
+      "question": "¿El plástico PP5 de la tapa de mi termo tiene BPA?",
+      "answer": "No. El polipropileno (código 5) no utiliza Bisfenol A en su fabricación, por lo que es libre de BPA de forma natural y seguro para bebidas calientes."
+    },
+    {
+      "question": "¿Por qué algunas botellas llevan código 304 fuera y 316 dentro?",
+      "answer": "Porque la pared exterior no toca la bebida y con acero 304 resiste perfectamente la intemperie, mientras que el fabricante reserva el acero 316 (más caro) para el vaso interior en contacto con líquidos ácidos o salados."
+    },
+    {
+      "question": "¿Es normal que el código SUS304 esté grabado por dentro en el fondo y no por fuera?",
+      "answer": "Sí, muchas marcas chinas y japonesas estampan el sello SUS304 o SUS316 directamente en el fondo interior del vaso metálico porque la base exterior va cubierta por pintura en polvo o por una etiqueta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-diseno-ultraligeras-uv",
+    "mejores-botellas-termicas-titanio-vidrio-ceramica",
+    "chillys-series-2-bottle-analisis-opiniones",
+    "chillys-original-bottle-analisis-opiniones"
+  ]
+}

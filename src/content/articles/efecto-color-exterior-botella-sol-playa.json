@@ -1,0 +1,192 @@
+{
+  "id": 249,
+  "slug": "efecto-color-exterior-botella-sol-playa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-termicas-deportivas",
+  "title": "¿Calienta Más el Sol una Botella Negra que una Blanca en Playa?",
+  "metaDescription": "Análisis termodinámico de absorción solar en pintura powder-coat negra frente a blanca y cómo el vacío interior frena la transferencia de calor.",
+  "primaryKeyword": "influye color botella termica sol playa",
+  "secondaryKeywords": [
+    "termo negro al sol se calienta",
+    "color botella termica verano",
+    "botella termica playa arena"
+  ],
+  "searchIntentSummary": "Explicación física de absorción solar por color en botellas térmicas al vacío.",
+  "amazonBrandsModels": [
+    "YETI Rambler Chug",
+    "Chilly's Series 2"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Efecto en botellas térmicas y monocapa al sol",
+    "hotColdHours": "En doble pared al vacío la diferencia interna es mínima (< 1-2 °C)",
+    "materialGrade": "Pintura Powder Coat mate vs acero pulido",
+    "lidType": "El tapón oscuro sí absorbe calor por conducción",
+    "cupHolderFit": "No aplica (análisis termodinámico)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, la carcasa exterior de una botella térmica negra mate al sol de la playa alcanza entre 15 °C y 25 °C más que una botella blanca o plateada, llegando a quemar al tacto. Sin embargo, gracias a la cámara de vacío entre ambas paredes, esa diferencia apenas calienta el agua fría del interior (menos de 1-2 °C en varias horas), ya que la radiación solar queda frenada en la pared externa y el punto débil real sigue siendo la tapa superior.",
+  "comparisonTable": {
+    "caption": "Comportamiento térmico tras 3 horas al sol directo de verano (35 °C ambiente)",
+    "headers": [
+      "Acabado exterior de la botella",
+      "Temperatura pared externa al tacto",
+      "Impacto en el agua (doble pared vacío)",
+      "Impacto en el agua (pared simple)"
+    ],
+    "rows": [
+      [
+        "Negro mate (Powder Coat)",
+        "58 °C – 68 °C (quema la mano)",
+        "Mínimo (~1,5 °C extra por el cuello)",
+        "Muy alto (agua tibia rápida)"
+      ],
+      [
+        "Colores vivos / pastel medios",
+        "45 °C – 55 °C (caliente)",
+        "Muy bajo (~1 °C extra)",
+        "Alto"
+      ],
+      [
+        "Blanco mate",
+        "38 °C – 44 °C (templada)",
+        "Prácticamente nulo",
+        "Moderado"
+      ],
+      [
+        "Acero inoxidable pulido / espejo",
+        "36 °C – 42 °C (refleja radiación)",
+        "Prácticamente nulo",
+        "Moderado-bajo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "YETI Rambler 26 oz con Chug Cap (Acero / Blanco)",
+      "badge": "Acero grueso y colores claros",
+      "bestFor": "Playa, barco y sol directo en verano manteniendo hielo 24+ horas",
+      "capacitySpec": "769 ml (26 oz)",
+      "thermalSpec": "Acero 18/8 doble pared al vacío",
+      "priceRange": "40 € – 48 €",
+      "keySpecs": [
+        "Disponible en acabado acero inoxidable sin pintar y blanco White",
+        "Tapón Chug Cap de plástico grueso resistente a radiación",
+        "Cámara de vacío de alta eficiencia",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "En color blanco o acero cepillado no quema al cogerla al sol",
+        "Mantiene el hielo intacto toda la jornada de playa",
+        "Muy resistente a golpes contra rocas o tumbonas"
+      ],
+      "cons": [
+        "Peso elevado en vacío",
+        "La versión negra mate sí se calienta mucho por fuera al sol"
+      ],
+      "analysis": "Si vas a dejar la botella sobre la toalla al sol directo durante horas, elegir una YETI Rambler en acabado acero cepillado (Stainless) o blanco evita quemarte la palma de la mano al cogerla para beber, manteniendo además un aspecto impecable frente a arañazos con la arena.",
+      "queryES": "YETI Rambler 26 oz Chug Cap",
+      "queryUS": "YETI Rambler 26 oz Bottle Chug Cap"
+    },
+    {
+      "name": "Chilly's Series 2 Bottle 500 ml / 1 L",
+      "badge": "Gama amplia de tonos claros",
+      "bestFor": "Playa y piscina con base silenciosa de goma y colores pastel",
+      "capacitySpec": "500 ml y 1 L",
+      "thermalSpec": "Doble pared al vacío (24 h frío)",
+      "priceRange": "38 € – 45 €",
+      "keySpecs": [
+        "Colores claros mate (Abyss White, Coral, Lichen)",
+        "Base suave antideslizante",
+        "Asa integrada en el cuello",
+        "Acero inoxidable 304"
+      ],
+      "pros": [
+        "Los tonos claros reflejan gran parte de la radiación solar",
+        "Cómoda para transportar en la mano hasta la playa",
+        "Boquilla agradable y tapa estanca"
+      ],
+      "cons": [
+        "La pintura mate clara puede mancharse con cremas solares si no se limpia",
+        "La arena fina puede meterse bajo el asa si se apoya en suelo suelto"
+      ],
+      "analysis": "Las versiones en tonos claros de Chilly's Series 2 mantienen una temperatura exterior mucho más agradable al tacto bajo el sol de agosto que los modelos negros mate, sin renunciar a 24 horas de agua fría.",
+      "queryES": "Chilly's Series 2 500 ml",
+      "queryUS": "Chilly's Series 2 Bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-absorcion-solar-vs-vacio",
+      "heading": "Por qué quema por fuera una botella negra pero el agua sigue fría",
+      "level": 2,
+      "paragraphs": [
+        "La pintura negra mate absorbe cerca del 90-95 % de la radiación solar visible e infrarroja que incide sobre ella, convirtiéndola en calor en la chapa exterior de acero. Por eso, tras una hora al sol en la playa, una botella negra puede superar fácilmente los 60 °C en su superficie.",
+        "Sin embargo, entre esa chapa exterior ardiente y el agua fría del interior hay una cámara de vacío sin aire. Al no haber moléculas de gas que conduzcan el calor, la energía térmica de la pared externa apenas logra cruzar hacia dentro, salvo por radiación mínima (frenada por el baño interior de cobre) y por conducción a lo largo del cuello metálico superior."
+      ]
+    },
+    {
+      "id": "donde-si-entra-calor-la-tapa-y-cuello",
+      "heading": "El verdadero punto débil al sol: la tapa de plástico negro",
+      "level": 2,
+      "paragraphs": [
+        "Más importante que el color del cuerpo metálico es dónde da el sol en la parte superior. Casi todas las tapas de termos son de polipropileno negro sin cámara de vacío (salvo tapones aislados con espuma o Honeycomb).",
+        "Cuando el sol golpea directamente una tapa negra durante tres horas, el calor atraviesa el plástico por conducción y calienta el cuello roscado del termo, acelerando mucho más el derretimiento del hielo que el color de la pintura lateral."
+      ],
+      "callout": {
+        "label": "Truco de playa en 2 segundos",
+        "text": "Si dejas tu botella en la arena, ponla bajo la sombra de la silla, dentro de la bolsa de playa o envuelta en una esquina de la toalla. Mantenerla a la sombra duplica la duración del hielo sin importar el color."
+      }
+    },
+    {
+      "id": "cuando-si-importa-mucho-el-color",
+      "heading": "Cuándo el color sí arruina el frío: botellas monocapa y aluminio",
+      "level": 2,
+      "paragraphs": [
+        "Todo lo anterior aplica únicamente a termos de doble pared al vacío. En una cantimplora de aluminio, de acero de pared simple o de plástico Tritan transparente, el color y la exposición solar sí calientan el agua en minutos porque no existe barrera de vacío."
+      ]
+    },
+    {
+      "id": "comodidad-al-tacto-y-pintura-mate",
+      "heading": "El factor práctico: no quemarte la mano al cogerla",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el agua interior siga helada, coger una botella negra a 65 °C en la mano resulta incómodo y obliga a sujetarla solo por el asa o la tapa. Si compras una botella principalmente para playa, barco, tenis o salidas de verano al sol, elegir blanco, acero inoxidable desnudo o tonos pastel claros es mucho más agradable al tacto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se estropea el vacío o la pintura de una botella térmica por dejarla al sol de la playa?",
+      "answer": "El vacío de acero no se estropea por el sol ambiental de verano (60 °C es poco para el metal). Sin embargo, con los años la radiación UV intensa puede decolorar ligeramente algunos tonos vibrantes de pintura o resecar juntas de silicona expuestas."
+    },
+    {
+      "question": "¿Dura más el hielo en una botella blanca que en una negra al sol?",
+      "answer": "Ligeramente más, pero la diferencia suele ser de apenas un 5 % a un 10 % (una o dos horas en un día completo) gracias al aislamiento al vacío. Mucho más determinante es mantenerla a la sombra y preenfriar el termo con hielo antes de salir."
+    },
+    {
+      "question": "¿Es mejor una botella de acero inoxidable sin pintar (plateada) para la playa?",
+      "answer": "Sí. El acero cepillado o pulido refleja parte de la radiación solar, no quema tanto como el negro mate y además no sufre desconchados estéticos por el roce con la arena o piedras."
+    },
+    {
+      "question": "¿Pasa lo mismo si llevo café caliente en una botella blanca frente a una negra?",
+      "answer": "Si dejas el termo a la sombra o en oficina, el color exterior no influye en absoluto en cuánto dura el café caliente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-acero-inoxidable",
+    "mejores-botellas-termicas-deportivas-gimnasio-ciclismo",
+    "owala-freesip-analisis-opiniones",
+    "yeti-rambler-chug-bottle-analisis-opiniones"
+  ]
+}

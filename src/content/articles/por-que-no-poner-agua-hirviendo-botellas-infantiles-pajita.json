@@ -1,0 +1,192 @@
+{
+  "id": 142,
+  "slug": "por-que-no-poner-agua-hirviendo-botellas-infantiles-pajita",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-infantiles-bebes",
+  "title": "Por Qué Nunca Echar Líquidos Calientes en Botellas Infantiles con Pajita",
+  "metaDescription": "Riesgo de salpicadura por presión interna al pulsar el botón y quemadura inmediata al succionar; límite máximo seguro de 40 °C en botellas de pajita.",
+  "primaryKeyword": "no echar agua caliente botella infantil con pajita",
+  "secondaryKeywords": [
+    "agua caliente en termos funtainer",
+    "peligro pajita liquido caliente niños",
+    "temperatura maxima botella pajita"
+  ],
+  "searchIntentSummary": "Guía esencial de seguridad infantil.",
+  "amazonBrandsModels": [
+    "Thermos FUNtainer 355 ml",
+    "Owala Kids FreeSip"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Botellas escolares de 350–475 ml con pajita",
+    "hotColdHours": "Límite máximo seguro: ≤ 40 °C (frío o del tiempo)",
+    "materialGrade": "Acero 18/8 + boquilla silicona / PP",
+    "lidType": "Botón pulsador con pajita sumergida hasta el fondo",
+    "cupHolderFit": "Compatible con mochilas infantiles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca debes echar agua hirviendo, leche caliente ni infusiones a más de 40 °C en una botella infantil con pajita interna (como Thermos FUNtainer u Owala Kids). Al cerrar la tapa, el vapor caliente aumenta la presión dentro del cilindro y empuja el líquido hacia arriba por la pajita, provocando un chorro caliente hacia la cara del niño al pulsar el botón; además, succionar líquido caliente por un sorbete quema directamente el paladar antes de que los labios detecten la temperatura.",
+  "comparisonTable": {
+    "caption": "Riesgo según temperatura del líquido en botellas infantiles con pajita interna",
+    "headers": [
+      "Temperatura del líquido",
+      "Efecto de presión al abrir",
+      "Riesgo al succionar",
+      "¿Es apta para botella con pajita?"
+    ],
+    "rows": [
+      [
+        "4 °C – 25 °C (fría o del tiempo)",
+        "Nulo",
+        "Nulo",
+        "Sí (uso óptimo y seguro)"
+      ],
+      [
+        "30 °C – 40 °C (agua tibia / leche corporal)",
+        "Mínimo",
+        "Nulo (máximo 2 h por higiene láctea)",
+        "Solo uso inmediato bajo supervisión"
+      ],
+      [
+        "45 °C – 65 °C (caliente)",
+        "Moderado (goteo o pequeño chorro)",
+        "Alto (quemadura en lengua/paladar)",
+        "No recomendada"
+      ],
+      [
+        "> 70 °C (agua de biberón o té recién hecho)",
+        "Alto (efecto géiser al pulsar botón)",
+        "Muy alto (lesión grave en boca y cara)",
+        "Prohibida por todos los fabricantes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos FUNtainer 355 ml (Solo líquidos fríos)",
+      "badge": "Segura para agua fría escolar",
+      "bestFor": "Agua fresca o del tiempo en Infantil y Primaria (hasta 12 h fría)",
+      "capacitySpec": "355 ml (12 oz)",
+      "thermalSpec": "12 h frío (prohibido líquidos calientes)",
+      "priceRange": "17 € – 24 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 al vacío con tapa abatible por botón",
+        "Pajita de silicona oculta bajo cúpula protectora",
+        "Advertencia expresa del fabricante contra líquidos calientes y gas"
+      ],
+      "pros": [
+        "Excelente estanqueidad e higiene para agua fría en el colegio",
+        "Fácil de abrir sin esfuerzo para niños desde 3 años"
+      ],
+      "cons": [
+        "Si necesitas llevar leche o caldo caliente, debes usar un tapón de rosca sin pajita o un food jar"
+      ],
+      "analysis": "La Thermos FUNtainer es la botella escolar por excelencia para agua fría, pero su propio manual prohíbe explícitamente introducir líquidos calientes o carbonatados. Si la usas exclusivamente con agua fría o a temperatura ambiente, es 100 % segura y libre de fugas.",
+      "queryES": "Thermos FUNtainer 355 ml",
+      "queryUS": "Thermos FUNtainer 12 oz"
+    },
+    {
+      "name": "Owala Kids FreeSip (475 ml)",
+      "badge": "Alternativa segura para agua fría en Primaria",
+      "bestFor": "Niños de 6 a 12 años con agua fría en colegio y deporte",
+      "capacitySpec": "475 ml (16 oz)",
+      "thermalSpec": "24 h frío (no usar con bebidas calientes)",
+      "priceRange": "25 € – 32 €",
+      "keySpecs": [
+        "Sistema FreeSip con pajita interna fija bajo tapa con botón",
+        "Asa de bloqueo contra aperturas accidentales",
+        "Aislamiento triple capa para mantener hielo hasta 24 h"
+      ],
+      "pros": [
+        "Mantiene el agua fresca todo el día incluso en excursiones de verano",
+        "Boquilla rígida duradera"
+      ],
+      "cons": [
+        "Mismo principio físico: prohibida para agua caliente o bebidas con gas"
+      ],
+      "analysis": "Al igual que la FUNtainer, la Owala Kids FreeSip utiliza un tubo sumergido conectado a una tapa hermética con botón. Respetando su uso exclusivo para agua fría o bebidas sin gas a ≤40 °C, ofrece máxima comodidad sin riesgos.",
+      "queryES": "Owala Kids FreeSip",
+      "queryUS": "Owala Kids FreeSip 16 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-efecto-geiser-pajita",
+      "heading": "El efecto géiser: por qué el líquido caliente sale disparado al pulsar el botón",
+      "level": 2,
+      "paragraphs": [
+        "Cuando viertes agua a 70–85 °C en una botella térmica de acero y cierras la tapa hermética, el calor calienta rápidamente el aire atrapado en la parte superior y genera vapor de agua. Eso eleva la presión dentro del cilindro cerrado por encima de la presión atmosférica exterior.",
+        "Como la pajita llega hasta el fondo sumergida en el líquido, actúa como el tubo de un sifón presurizado. En el instante en que el niño pulsa el botón frontal —mirando la boquilla de cerca—, la válvula se libera de golpe y la sobrepresión expulsa un chorro de agua caliente directamente por la pajita hacia su rostro o sus manos."
+      ],
+      "callout": {
+        "label": "Mismo peligro con bebidas con gas",
+        "text": "Nunca metas refrescos con gas, agua con gas ni bebidas fermentadas en botellas con pajita y botón: el dióxido de carbono liberado genera exactamente la misma sobrepresión y provoca fugas o chorros al abrir."
+      }
+    },
+    {
+      "id": "quemadura-al-succionar-sin-aviso",
+      "heading": "Quemadura directa en el paladar al saltar el filtro de los labios",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si no saltara líquido al abrir, beber cualquier bebida por encima de 50–55 °C con pajita es especialmente peligroso para un niño pequeño. Al beber de un vaso abierto, los labios tocan primero el líquido y activan el reflejo inmediato de apartar la boca si quema.",
+        "Al succionar por una pajita, el líquido caliente entra directamente hacia la parte media de la lengua y el paladar blando sin aviso previo. A los 3 o 4 años los niños no saben reaccionar escupiendo a tiempo y sufren quemaduras dolorosas en la mucosa oral."
+      ]
+    },
+    {
+      "id": "que-termo-usar-para-liquidos-calientes-ninos",
+      "heading": "Qué alternativa usar si quieres llevar leche tibia, caldo o agua caliente",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas llevar leche caliente, chocolate o caldo para una excursión invernal con niños, la regla es simple: elimina la pajita. Usa un termo clásico con tapón vertedor y vasito exterior (como un termo infantil de 350–500 ml de rosca tradicional) donde sirves la bebida en la taza, compruebas la temperatura y el niño bebe despacio a sorbos.",
+        "Para agua de biberón de bebé, utiliza igualmente termos de líquidos de boca estrecha con tapón dosificador (como Miniland Thermos Deluxe), jamás botellas de pajita."
+      ],
+      "bullets": [
+        "Agua fría o del tiempo (≤ 40 °C): botella con pajita (FUNtainer, Owala Kids, Laken Jannu).",
+        "Leche caliente, caldo o agua de fórmula (> 45 °C): termo clásico de tapón vertedor + vasito."
+      ]
+    },
+    {
+      "id": "como-desinfectar-boquilla-sin-presurizar",
+      "heading": "Cómo desinfectar la boquilla de silicona sin poner en riesgo la botella",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres higienizar a fondo la boquilla después de un resfriado o tras llevar batidos fríos, desmonta la pieza de silicona y el tubo plástico fuera de la tapa y sumérgelos cinco minutos en un cazo abierto con agua hirviendo.",
+        "El cuerpo de acero puede lavarse con agua caliente y jabón neutro estando completamente abierto, dejándolo enfriar antes de volver a montar la tapa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo esterilizar la botella infantil con pajita echando agua hirviendo dentro?",
+      "answer": "Puedes lavar el cuerpo de acero abierto con agua muy caliente o hervir la boquilla suelta en un cazo, pero NUNCA cierres la tapa con agua hirviendo dentro ni la dejes presurizada."
+    },
+    {
+      "question": "¿Qué temperatura máxima soporta una botella tipo Thermos FUNtainer?",
+      "answer": "El límite práctico y seguro para cualquier botella con pajita interna es de unos 37–40 °C (agua tibia como mucho). Por encima de esa temperatura empieza el riesgo de presión de vapor y quemadura."
+    },
+    {
+      "question": "¿Y si la botella tiene pajita rígida sin botón, como la YETI Rambler Jr.?",
+      "answer": "El riesgo de succión directa y quemadura en el paladar es exactamente el mismo, y al levantar la boquilla abatible también puede salpicar líquido caliente si se ha acumulado vapor en el interior."
+    },
+    {
+      "question": "¿Por qué a veces sale un poco de agua por la pajita incluso con agua fría en verano?",
+      "answer": "Si llenas la botella con agua muy fría de nevera y pasa horas al sol o sube la temperatura ambiente (o subes en avión/montaña), el aire interior se expande ligeramente y empuja unas gotas por la pajita al abrir."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-infantiles-colegio",
+    "mejores-termos-papillas-biberon-bebe",
+    "thermos-funtainer-botella-infantil-analisis",
+    "thermos-funtainer-food-jar-infantil-analisis"
+  ]
+}

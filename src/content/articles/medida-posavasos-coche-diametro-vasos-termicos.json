@@ -1,0 +1,196 @@
+{
+  "id": 66,
+  "slug": "medida-posavasos-coche-diametro-vasos-termicos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vasos-termicos-tumblers",
+  "title": "Diámetro de Posavasos de Coche: Cómo Saber si tu Termo Encaja",
+  "metaDescription": "Medidas reales de portavasos en coches europeos y americanos (7,0 a 8,2 cm), cómo medir tu consola en 10 segundos y cuándo usar un expansor.",
+  "primaryKeyword": "medida estandar posavasos coche diametro vaso termico",
+  "secondaryKeywords": [
+    "diametro base stanley 40 oz",
+    "posavasos coche centimetros",
+    "botella 1 litro en coche"
+  ],
+  "searchIntentSummary": "Guía técnica de dimensiones físicas para conductores.",
+  "amazonBrandsModels": [
+    "Stanley Quencher H2.0",
+    "Adaptador Expansor Posavasos Coche"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Estándar europeo: 70–76 mm · Americano: 78–83 mm",
+    "hotColdHours": "No aplica",
+    "materialGrade": "Bases cónicas de acero o adaptadores ABS/silicona",
+    "lidType": "Cualquier vaso o botella térmica",
+    "cupHolderFit": "Clave: base <= 76 mm entra en casi todo coche"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un portavasos estándar de coche en Europa mide entre 7,0 cm y 7,8 cm (70–78 mm) de diámetro interior, mientras que en vehículos norteamericanos suele alcanzar entre 7,8 cm y 8,4 cm. Por eso las botellas cilíndricas de 1 litro (90 mm) no encajan y requieren vasos de base cónica como el Simple Modern Trek (76 mm) o un adaptador expansor de consola si tu termo mide más de 80 mm.",
+  "comparisonTable": {
+    "caption": "Diámetro de base de los termos más populares vs compatibilidad en coche",
+    "headers": [
+      "Termo o vaso térmico",
+      "Diámetro de base",
+      "Coche compacto europeo (72–76 mm)",
+      "SUV / coche amplio (78–83 mm)"
+    ],
+    "rows": [
+      [
+        "Zojirushi SM-SD48 (480 ml)",
+        "65 mm",
+        "Entra holgado (puede bailar)",
+        "Entra muy holgado"
+      ],
+      [
+        "Contigo West Loop (470 ml)",
+        "75 mm",
+        "Ajuste perfecto",
+        "Ajuste perfecto"
+      ],
+      [
+        "Simple Modern Trek (40 oz)",
+        "76 mm",
+        "Entra justo o perfecto",
+        "Ajuste perfecto"
+      ],
+      [
+        "Stanley Quencher H2.0 (40 oz)",
+        "79 mm",
+        "Puede quedar arriba en huecos < 77 mm",
+        "Ajuste perfecto"
+      ],
+      [
+        "Hydro Flask Wide Mouth (32 oz)",
+        "91 mm",
+        "No entra (requiere expansor)",
+        "No entra (requiere expansor)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Adaptador Expansor de Posavasos para Coche (hasta 10 cm)",
+      "badge": "Solución para botellas de 1 litro",
+      "bestFor": "Encajar botellas anchas de 90–100 mm (Hydro Flask 32 oz, Nalgene, YETI 36 oz) en el coche",
+      "capacitySpec": "Base ajustable de 65 a 95 mm · Copa superior de 72 a 102 mm",
+      "thermalSpec": "Soporte mecánico con pestañas de goma",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "Base giratoria extensible que se bloquea en el hueco original sin vibrar",
+        "Ranura lateral en U para vasos con asa grande como Stanley o YETI",
+        "Almohadillas de silicona antideslizantes que evitan ruidos al conducir"
+      ],
+      "pros": [
+        "Permite llevar botellas anchas de 950 ml o 1,2 L seguras al frenar",
+        "Se instala en 10 segundos girando el dial sin herramientas"
+      ],
+      "cons": [
+        "Eleva el centro de gravedad de la botella unos 7 cm",
+        "Puede estorbar si el posavasos está pegado a la palanca de cambios"
+      ],
+      "analysis": "Si ya tienes una botella de boca ancha de 950 ml (91 mm de diámetro) que no entra en la consola central de tu coche, un expansor de posavasos resuelve el problema sin comprar otro termo. Su base inferior cuenta con tres zapatas de goma que se expanden al girar el cuerpo hasta quedar firmemente ancladas en el hueco original de 70–78 mm. Arriba ofrece una copa ancha con ranura lateral para alojar asas y pestañas elásticas.",
+      "queryES": "adaptador expansor posavasos coche botella grande",
+      "queryUS": "car cup holder expander large bottles"
+    },
+    {
+      "name": "Stanley Quencher H2.0 FlowState 40 oz",
+      "badge": "Referencia de base cónica",
+      "bestFor": "Coches con portavasos de al menos 78–80 mm de diámetro",
+      "capacitySpec": "1.180 ml (40 oz)",
+      "thermalSpec": "48 h con hielo / 11 h frío",
+      "priceRange": "45 € – 52 €",
+      "keySpecs": [
+        "Base estrecha escalonada de 79 mm",
+        "Asa lateral elevada que libra el borde de la consola",
+        "Acero 18/8 reciclado al vacío"
+      ],
+      "pros": [
+        "Gran capacidad sin necesidad de adaptador en la mayoría de SUV y berlinas",
+        "El escalón inferior mantiene el centro de gravedad bajo"
+      ],
+      "cons": [
+        "En utilitarios europeos antiguos (< 76 mm) puede no bajar hasta el fondo",
+        "El peso lleno (1,8 kg) exige un hueco profundo"
+      ],
+      "analysis": "El secreto de la popularidad del Stanley Quencher entre conductores es su geometría escalonada: aunque arriba mide 10 cm para alojar 1,18 litros, los primeros 7 cm de la base se estrechan a 79 mm. Antes de comprarlo para un coche compacto europeo, conviene medir el hueco con una regla.",
+      "queryES": "Stanley Quencher H2.0 40 oz",
+      "queryUS": "Stanley Quencher H2.0 40 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-varia-tamano-posavasos-europa-eeuu",
+      "heading": "Por qué los coches europeos tienen posavasos más estrechos",
+      "level": 2,
+      "paragraphs": [
+        "En Estados Unidos el estándar de bebidas para llevar parte de vasos de 20 a 32 onzas (600–950 ml), por lo que los fabricantes diseñan consolas con huecos de 78 a 84 mm y pestañas flexibles. En Europa, en cambio, muchos utilitarios y compactos (como Seat Ibiza, Renault Clio, Volkswagen Golf antiguos o Peugeot 208) diseñan sus portavasos para latas de 330 ml (66 mm) o botellas de agua de 500 ml (65–72 mm).",
+        "Esa diferencia de apenas 5 a 8 milímetros es la razón por la que un tumbler con base de 79 mm encaja perfecto en un coche americano y queda atascado a mitad de recorrido en un compacto europeo."
+      ]
+    },
+    {
+      "id": "como-medir-tu-posavasos-en-10-segundos",
+      "heading": "Cómo medir tu posavasos y comprobar la altura del asa",
+      "level": 2,
+      "paragraphs": [
+        "No te fíes solo de la anchura en la boca superior del portavasos, porque muchos huecos tienen paredes cónicas que se estrechan en el fondo. Mide estos tres parámetros antes de elegir vaso térmico:"
+      ],
+      "bullets": [
+        "Diámetro en el fondo del hueco: usa una regla o cinta métrica flexible tocando la base real donde apoyará el termo.",
+        "Profundidad del hueco: si mide menos de 6 cm, un vaso alto de 1,2 L puede volcar en rotondas.",
+        "Espacio libre lateral para el asa: comprueba si el reposabrazos o el freno de mano chocan a 10–15 cm de altura."
+      ],
+      "callout": {
+        "label": "Regla de oro de los 76 mm",
+        "text": "Si tu termo tiene una base igual o inferior a 76 mm (como Contigo West Loop o Simple Modern Trek), encajará en más del 90 % de los vehículos actuales sin adaptadores."
+      }
+    },
+    {
+      "id": "errores-comunes-al-comprar-expansor",
+      "heading": "Errores habituales al usar adaptadores expansores de posavasos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el posavasos original mide 72 mm y tu botella mide 91 mm, un adaptador expansor es la única vía segura, ya que llevar una botella de acero de 1,3 kg suelta en el asiento supone un riesgo grave en un frenazo.",
+        "Sin embargo, asegúrate de elegir un expansor con base desplazada (offset) si tu portavasos está pegado a la palanca de cambios o a los mandos del climatizador; así podrás girar la copa superior hacia el lado del copiloto y evitar golpes al cambiar de marcha."
+      ]
+    },
+    {
+      "id": "altura-libre-y-estabilidad-en-curvas",
+      "heading": "Altura libre bajo la consola y estabilidad en rotondas",
+      "level": 2,
+      "paragraphs": [
+        "Además del diámetro, mide la altura disponible encima del posavasos si este se encuentra dentro de un compartimento con tapa corredera o bajo los mandos del aire acondicionado. Un tumbler de 40 oz con pajita supera los 30 cm de altura total y puede tropezar con el salpicadero al sacarlo.",
+        "Para garantizar estabilidad en rotondas, el hueco debe abrazar al menos los primeros 6 a 7 cm del vaso; si el termo queda apoyado a media altura porque es demasiado ancho, volcará en el primer giro cerrado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la medida estándar de un posavasos de coche en centímetros?",
+      "answer": "La mayoría oscila entre 7,2 cm y 8,0 cm (72 a 80 mm) de diámetro interior. Los coches compactos europeos suelen situarse en 7,2–7,5 cm, mientras que SUV y berlinas recientes alcanzan 7,8–8,3 cm."
+    },
+    {
+      "question": "¿Cabe un Stanley Quencher de 40 oz en cualquier coche?",
+      "answer": "No en todos. Su base mide 79 mm; entra sin problema en huecos de 78–80 mm con pestañas flexibles, pero en portavasos rígidos de 72–75 mm queda apoyado en el borde superior sin bajar hasta el fondo."
+    },
+    {
+      "question": "¿Sirve poner una bota de silicona si el termo baila en el posavasos?",
+      "answer": "Sí. Si tu termo es muy estrecho (como un Zojirushi de 65 mm) y golpea los lados en las curvas, una bota protectora de silicona añade unos 3 mm de diámetro y amortigua por completo el ruido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vasos-termicos-asa-sorbete-tumblers",
+    "mejores-vasos-termicos-antifugas-para-coche",
+    "stanley-quencher-h20-flowstate-analisis-opiniones",
+    "stanley-quencher-protour-flip-straw-analisis"
+  ]
+}

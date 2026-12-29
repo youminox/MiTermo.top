@@ -1,0 +1,183 @@
+{
+  "id": 192,
+  "slug": "checklist-mantenimiento-mensual-termos-botellas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-repuestos-termos",
+  "title": "Checklist de Mantenimiento Mensual para que tu Termo Dure 10 Años",
+  "metaDescription": "Rutina en 5 pasos (inspección de juntas, desincrustación, limpieza de roscas, test de vacío y revisión de base) para conservar rendimiento térmico como el primer día.",
+  "primaryKeyword": "mantenimiento mensual termo botella termica checklist",
+  "secondaryKeywords": [
+    "cuidar botella acero inoxidable",
+    "alargar vida util termo",
+    "revision juntas termo"
+  ],
+  "searchIntentSummary": "Guía integral de cuidado y longevidad.",
+  "amazonBrandsModels": [
+    "OXO Good Grips Set Limpieza",
+    "Bottle Bright Pastillas"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "thermosSpecBadge": {
+    "capacitySpec": "Válido para termos, tumblers y botellas de 350 ml a 2 L",
+    "hotColdHours": "Preserva 100 % retención térmica original",
+    "materialGrade": "Acero 18/8, 18/10, 316, titanio y silicona",
+    "lidType": "Todas las tapas (rosca, pajita, Autoseal, cebador)",
+    "cupHolderFit": "No aplica (rutina de mantenimiento)"
+  },
+  "directAnswer": "Para que un termo de acero inoxidable dure 10 años manteniendo su capacidad térmica intacta, dedica 10 minutos al mes a cinco comprobaciones: 1) extraer y desinfectar las juntas de silicona, 2) desincrustar manchas de café o cal con pastilla efervescente o bicarbonato, 3) cepillar las roscas y válvulas de la tapa, 4) revisar la base por abolladuras y 5) verificar el sellado de vacío con agua caliente.",
+  "comparisonTable": {
+    "caption": "Calendario de mantenimiento preventivo para termos y botellas térmicas",
+    "headers": [
+      "Frecuencia",
+      "Tarea de mantenimiento",
+      "Producto recomendado"
+    ],
+    "rows": [
+      [
+        "Diaria (tras uso)",
+        "Enjuague completo y secado boca abajo sin tapón",
+        "Agua tibia + jabón neutro + rejilla de secado"
+      ],
+      [
+        "Semanal",
+        "Cepillado de pajita, boquilla y ranura de tapa",
+        "Cepillo fino de 6 mm + agua jabonosa"
+      ],
+      [
+        "Mensual",
+        "Desincrustación profunda + extracción de juntas",
+        "Pastilla efervescente o bicarbonato + vinagre"
+      ],
+      [
+        "Semestral",
+        "Test de vacío exterior y revisión de muelles",
+        "Agua a 90 °C (comprobar tacto exterior 5 min)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OXO Good Grips Set de Limpieza para Botellas y Pajitas (3 Piezas)",
+      "badge": "Kit Imprescindible de Cepillos",
+      "bestFor": "Limpiar fondo de botellas estrechas, pajitas y ranuras de rosca",
+      "capacitySpec": "Incluye cepillo largo + cepillo pajitas + cepillo de detalles",
+      "thermalSpec": "Cerdas de nylon suaves que no rayan antiadherentes ni acero",
+      "priceRange": "12 € – 16 €",
+      "keySpecs": [
+        "Cepillo principal largo con punta firme para llegar al fondo sin doblarse",
+        "Cepillo fino flexible específico para pajitas Owala, Stanley o Hydro Flask",
+        "Minicepillo curvo para limpiar canales de juntas de silicona y roscas"
+      ],
+      "pros": [
+        "Cubre el 100 % de zonas inaccesibles de cualquier termo o tumbler",
+        "Anilla organizadora para guardar los tres cepillos colgados juntos"
+      ],
+      "cons": [
+        "El cepillo principal es algo justo en cuellos muy estrechos (< 2,5 cm)"
+      ],
+      "analysis": "El 90 % de los malos olores en botellas térmicas no proviene del cuerpo de acero, sino de los canales ocultos de la tapa y el interior de las pajitas donde un estropajo normal no llega. El set de 3 piezas de OXO Good Grips resuelve la rutina semanal y mensual con cerdas de nylon que no arañan el interior electropulido ni los recubrimientos cerámicos.",
+      "queryES": "OXO Good Grips set limpieza botellas",
+      "queryUS": "OXO Good Grips water bottle cleaning set"
+    },
+    {
+      "name": "Bottle Bright Pastillas Limpiadoras Efervescentes (Pack 12–36 uds)",
+      "badge": "Desincrustante Sin Frotar",
+      "bestFor": "Eliminar manchas oscuras de café, té y olor a leche en 15 minutos",
+      "capacitySpec": "1 pastilla por cada 500–1.000 ml de agua tibia",
+      "thermalSpec": "Fórmula biodegradable libre de cloro y olores químicos",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Actúa por oxígeno activo disolviendo taninos de café, té y matcha",
+        "Segura para acero inoxidable, silicona, aluminio y plásticos libres de BPA",
+        "No deja regusto a lejía ni detergente tras un simple aclarado"
+      ],
+      "pros": [
+        "Deja el interior brillante como nuevo sin esfuerzo físico",
+        "Ideal también para sumergir tapas desmontadas con válvulas complejas"
+      ],
+      "cons": [
+        "Coste por lavado superior al bicarbonato casero (aunque mucho más cómodo)"
+      ],
+      "analysis": "Cuando el café diario oscurece el fondo de un Zojirushi o Contigo donde no cabe la mano, las pastillas Bottle Bright devuelven el brillo original en 15 a 30 minutos solo con agua tibia. Son el complemento perfecto para la limpieza profunda mensual sin riesgo de dañar el acero.",
+      "queryES": "Bottle Bright pastillas limpiadoras botellas",
+      "queryUS": "Bottle Bright cleaning tablets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-1-extraccion-y-lavado-juntas",
+      "heading": "1. Extrae y limpia las juntas de silicona (adiós moho negro)",
+      "level": 2,
+      "paragraphs": [
+        "Las juntas tóricas de silicona son la pieza que más sufre y la que antes delata el descuido. Incluso si solo bebes agua, la humedad atrapada entre la goma y el plástico de la tapa crea biofilm oscuro en cuestión de semanas.",
+        "Una vez al mes, retira todas las juntas con un palillo de madera o la punta roma de una cuchara (nunca uses cuchillos). Lávalas con jabón neutro, frota la ranura vacía con un cepillo de detalles y déjalas secar completamente al aire antes de volver a colocarlas planas y sin torsiones."
+      ],
+      "bullets": [
+        "Comprueba la elasticidad: si la silicona está agrietada, pegajosa o rígida, pide un recambio.",
+        "Si cogió olor a café o leche: déjala 20 minutos en agua tibia con bicarbonato."
+      ]
+    },
+    {
+      "id": "paso-2-desincrustacion-interior",
+      "heading": "2. Desincrustación profunda de taninos, cal y biopelícula",
+      "level": 2,
+      "paragraphs": [
+        "El lavado diario con agua y jabón elimina la grasa superficial, pero no disuelve los taninos oscuros del té/café ni las incrustaciones minerales de cal en zonas de agua dura. Una vez al mes, llena el termo con agua tibia (unos 50 °C) y añade una pastilla limpiadora efervescente o dos cucharaditas de percarbonato/bicarbonato sódico.",
+        "Deja actuar 30 minutos con el termo destapado (nunca cierres un termo con pastillas efervescentes o vinagre + bicarbonato dentro, porque el gas genera sobrepresión). Enjuaga tres veces con agua limpia y seca boca abajo."
+      ]
+    },
+    {
+      "id": "paso-3-roscas-valvulas-y-muelles",
+      "heading": "3. Limpieza de roscas, pulsadores y boquillas",
+      "level": 2,
+      "paragraphs": [
+        "En tapas mecánicas (Contigo Autoseal, Owala FreeSip, Zojirushi o tapones cebadores de mate), los restos de azúcar o leche se cristalizan en las roscas y alrededor de los muelles. Sumerge la tapa abierta durante 15 minutos en agua tibia con un chorro de vinagre blanco y acciona el botón diez veces bajo el agua.",
+        "Pasa un cepillo fino por la pajita interna y por los hilos de la rosca; así evitarás que el botón se endurezca o acabe partiéndose por exceso de fuerza."
+      ],
+      "callout": {
+        "label": "Regla de almacenamiento",
+        "text": "Nunca guardes un termo cerrado en el armario si no está completamente seco por dentro. Almacénalo siempre destapado o con la tapa apenas posada sin apretar para que circule el aire y no coja olor a humedad."
+      }
+    },
+    {
+      "id": "paso-4-y-5-base-y-test-vacio",
+      "heading": "4 y 5. Revisión de la base y test semestral de vacío",
+      "level": 2,
+      "paragraphs": [
+        "Inspecciona el borde inferior del termo por si ha sufrido golpes recientes. Si usas botellas de acero ligero (como Hydro Flask o Chilly's Original) y notas pequeños roces en la base, colocar una bota protectora de silicona previene abolladuras que podrían romper la soldadura interna.",
+        "Cada seis meses, realiza el test rápido de vacío: llena el termo con agua muy caliente, ciérralo y toca la pared exterior a los 5 minutos. Si el exterior sigue frío al tacto, el aislamiento está al 100 %; si se calienta rápido, el sello de vacío se ha perdido y toca reciclar el cuerpo en el punto limpio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar lejía para quitar el olor a leche o moho de un termo?",
+      "answer": "No es recomendable. El hipoclorito sódico (lejía) puede picar por corrosión el acero inoxidable (incluso el 18/8 si se deja en remojo prolongado), degradar las juntas de silicona y dañar los recubrimientos antiadherentes. Usa oxígeno activo, bicarbonato o pastillas específicas."
+    },
+    {
+      "question": "¿Es malo guardar el termo en el congelador para enfriarlo?",
+      "answer": "Sí, nunca metas un termo de doble pared al vacío en el congelador. No solo no sirve de nada porque el vacío impide que el frío atraviese la pared, sino que si tiene líquido dentro al congelarse y expandirse puede deformar el acero y destruir el sellado."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar las juntas de silicona?",
+      "answer": "Con uso diario en bebidas calientes o lavavajillas frecuente, una junta de silicona suele durar entre 12 y 24 meses en condiciones óptimas antes de aplanarse o perder elasticidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-repuestos-stanley-owala-hydro-flask",
+    "mejores-kits-cepillos-limpiar-botellas-termicas",
+    "oxo-good-grips-set-limpieza-botellas-analisis",
+    "bottle-bright-pastillas-limpiadoras-termos-analisis"
+  ]
+}

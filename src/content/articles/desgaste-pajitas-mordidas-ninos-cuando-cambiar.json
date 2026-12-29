@@ -1,0 +1,207 @@
+{
+  "id": 102,
+  "slug": "desgaste-pajitas-mordidas-ninos-cuando-cambiar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-infantiles-bebes",
+  "title": "Pajitas Mordidas por Niños: Riesgos de Desprendimiento y Recambio",
+  "metaDescription": "Cómo revisar microgrietas en válvulas de silicona cada semana, evitar riesgo de atragantamiento y dónde comprar packs de boquillas de repuesto compatibles.",
+  "primaryKeyword": "niño muerde pajita silicona botella cuando cambiarla",
+  "secondaryKeywords": [
+    "boquilla rota botella infantil",
+    "cambiar pajita silicona niños",
+    "seguridad valvulas mordida"
+  ],
+  "searchIntentSummary": "Guía de seguridad infantil sobre desgaste de boquillas y pajitas de silicona mordidas.",
+  "amazonBrandsModels": [
+    "Repuesto Boquillas Thermos FUNtainer",
+    "Repuesto Pajitas b.box"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Botellas infantiles de 350 ml a 470 ml",
+    "hotColdHours": "No afecta al aislamiento, sí a la estanqueidad",
+    "materialGrade": "Silicona alimentaria y elastómeros TPE",
+    "lidType": "Boquillas de mordida y pajitas abatibles",
+    "cupHolderFit": "No aplica (seguridad infantil)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu hijo muerde la boquilla o pajita de silicona de su botella térmica, debes revisarla cada semana doblándola suavemente entre los dedos: en cuanto aparezcan cortes profundos, grietas en la válvula en cruz o pérdida de elasticidad, hay que cambiarla de inmediato. Un trozo de silicona desprendido supone un riesgo real de atragantamiento en menores de 4 años, además de provocar fugas de agua y acumulación de bacterias en las fisuras.",
+  "comparisonTable": {
+    "caption": "Señales de desgaste en boquillas infantiles de silicona y acción recomendada",
+    "headers": [
+      "Estado de la boquilla",
+      "Nivel de riesgo",
+      "Síntomas visibles",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Marcas superficiales leves",
+        "Bajo (vigilar)",
+        "Pequeñas muescas sin corte pasante",
+        "Lavar a diario y revisar cada 7 días"
+      ],
+      [
+        "Fisura o grieta pasante",
+        "Alto (desprendimiento)",
+        "Gotea al agitar, la goma se abre al doblarla",
+        "Retirar y sustituir por repuesto nuevo hoy"
+      ],
+      [
+        "Pérdida de trozo o borde deshilachado",
+        "Crítico (atragantamiento)",
+        "Falta un fragmento o cuelga una tira de silicona",
+        "Prohibir su uso inmediatamente"
+      ],
+      [
+        "Silicona pegajosa o con moho negro",
+        "Higiénico",
+        "Color turbio, puntos negros en cortes",
+        "Desechar boquilla y poner recambio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pack de Pajitas y Boquillas de Repuesto para Thermos FUNtainer (355 ml)",
+      "badge": "Recambio más buscado",
+      "bestFor": "Sustituir boquillas mordidas en botellas Thermos FUNtainer de 12 oz",
+      "capacitySpec": "Compatible con Thermos FUNtainer 355 ml (modelo F401/F410)",
+      "thermalSpec": "Silicona alimentaria libre de BPA y ftalatos",
+      "priceRange": "8 € – 13 €",
+      "keySpecs": [
+        "Incluye 2 a 4 boquillas de silicona + pajitas inferiores",
+        "Encaje exacto en el orificio de la tapa abatible FUNtainer",
+        "Suele incluir cepillo fino de limpieza para el tubo",
+        "Aptas para esterilización y lavavajillas"
+      ],
+      "pros": [
+        "Alarga la vida de un termo infantil de acero durante años",
+        "Coste muy bajo frente a comprar una botella nueva",
+        "Mantiene la estanqueidad original de la tapa"
+      ],
+      "cons": [
+        "Hay que verificar el código exacto del modelo FUNtainer (F401 vs F410)",
+        "No sirve para botellas CamelBak Eddy+"
+      ],
+      "analysis": "La Thermos FUNtainer es una de las botellas escolares más populares por su durabilidad en acero inoxidable, pero su punto de desgaste natural es la boquilla superior de silicona blanda. Tener en casa un pack de 3 o 4 boquillas de repuesto te permite cambiar la pieza mordida en treinta segundos en cuanto detectas la primera grieta profunda.",
+      "queryES": "repuesto boquilla pajita Thermos Funtainer",
+      "queryUS": "Thermos Funtainer replacement straws"
+    },
+    {
+      "name": "b.box Kit de Pajitas y Cepillo de Repuesto (Botella Térmica 350 ml)",
+      "badge": "Repuesto oficial b.box",
+      "bestFor": "Botellas térmicas infantiles b.box de acero inoxidable 350 ml / 500 ml",
+      "capacitySpec": "Pack con 2 pajitas + boquillas de silicona + cepillo",
+      "thermalSpec": "Silicona médica suave libre de BPA",
+      "priceRange": "9 € – 13 €",
+      "keySpecs": [
+        "Diseño oficial con válvula antiderrame integrada",
+        "Silicona flexible respetuosa con encías y dientes de leche",
+        "Incluye cepillo limpiador específico para el ángulo de la boquilla",
+        "Fácil extracción desde el interior de la tapa"
+      ],
+      "pros": [
+        "Ajuste perfecto sin goteos en la mochila del colegio",
+        "Fácil de sustituir sin herramientas",
+        "El cepillo incluido ayuda a limpiar las ranuras de la válvula"
+      ],
+      "cons": [
+        "Incompatible con otros modelos fuera de la gama b.box",
+        "La válvula de mordida puede romperse si el niño mastica con molares"
+      ],
+      "analysis": "Las botellas térmicas b.box gustan mucho a los niños pequeños por su botón fácil y su boquilla blanda, pero esa misma suavidad hace que los niños que tienden a morder las perforen antes. El kit oficial de recambio incluye dos conjuntos completos para mantener la botella segura e higiénica.",
+      "queryES": "b.box repuesto pajitas botella termica",
+      "queryUS": "b.box insulated drink bottle replacement straws"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-peligrosa-una-boquilla-mordida",
+      "heading": "El doble riesgo de una boquilla mordida: atragantamiento y bacterias",
+      "level": 2,
+      "paragraphs": [
+        "A muchos niños pequeños les relaja masticar la punta de silicona de su botella mientras ven dibujos, van en el coche o están en clase. Al principio solo quedan pequeñas marcas de dientes, pero la tracción repetida acaba creando microfisuras invisibles en reposo.",
+        "El peligro principal es mecánico: un día, al morder y tirar hacia fuera, un fragmento de silicona puede desprenderse dentro de la boca. En niños menores de 4 años, una pieza elástica pequeña supone un riesgo serio de asfixia.",
+        "El segundo problema es higiénico. Dentro de esos cortes entra saliva con restos de comida, leche o zumo que ningún cepillo ni lavavajillas logra limpiar del todo, convirtiendo la boquilla en un foco rápido de moho y bacterias."
+      ]
+    },
+    {
+      "id": "test-semanal-de-pellizco-en-10-segundos",
+      "heading": "La prueba semanal del pellizco para detectar grietas ocultas",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista, una boquilla de silicona mordida puede parecer entera porque la elasticidad del material cierra la grieta cuando no hay presión. Para revisarla bien cada domingo al lavarla:"
+      ],
+      "bullets": [
+        "1. Dobla la punta de la boquilla 90 grados hacia un lado y hacia el otro bajo buena luz.",
+        "2. Aprieta suavemente los bordes de la válvula superior (en modelos tipo CamelBak Eddy+ o b.box) para comprobar si la ranura original se ha alargado hacia los laterales.",
+        "3. Tira con firmeza moderada de la punta entre el pulgar y el índice: si notas que cede más de lo normal o se abre una raja blanca en el fondo de una marca dental, cámbiala ese mismo día."
+      ],
+      "callout": {
+        "label": "Señal de cambio inmediato",
+        "text": "Si la botella empieza a gotear por la boquilla cuando está cerrada o tumbada en la mochila del colegio, casi siempre significa que la mordida ya ha perforado la válvula antirretorno."
+      }
+    },
+    {
+      "id": "modelos-infantiles-con-repuestos-faciles",
+      "heading": "Por qué conviene comprar botellas con repuestos oficiales en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar una botella térmica infantil de 20 € o 30 €, comprueba si existen packs de pajitas y boquillas de recambio disponibles en Amazon. Marcas como Thermos FUNtainer, b.box, CamelBak Eddy+ Kids, Simple Modern o Owala Kids venden recambios económicos.",
+        "En botellas sin marca de bazar o supermercado rara vez encontrarás boquillas sueltas, lo que te obliga a tirar una botella de acero inoxidable intacta solo porque la goma se ha roto a los tres meses."
+      ]
+    },
+    {
+      "id": "cuando-pasar-a-boquilla-dura-o-chug",
+      "heading": "Cuándo migrar de silicona blanda a boquilla rígida para niños mordedores",
+      "level": 2,
+      "paragraphs": [
+        "Si un niño destroza una boquilla de silicona cada dos o tres semanas a partir de los 4 o 5 años, seguir comprando silicona blanda resulta caro y poco práctico.",
+        "En esa etapa conviene pasar a botellas térmicas con boquilla rígida de polipropileno o Tritan (como las tapas Chug Cap estrechas o tapas deportivas tipo Takeya / Hydro Flask Kids con boquilla dura): son mucho más difíciles de morder y no desprenden trozos."
+      ]
+    },
+    {
+      "id": "mantenimiento-diario-de-pajitas-infantiles",
+      "heading": "Limpieza diaria correcta de boquillas infantiles",
+      "level": 2,
+      "paragraphs": [
+        "Desmonta la boquilla y el tubo inferior todas las noches, pasa un cepillo fino de pajitas con jabón neutro y déjalos secar por separado hasta la mañana siguiente. Evita usar lejía sobre la silicona porque reseca el elastómero y acelera que se raje al morderlo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar la boquilla de silicona de un niño?",
+      "answer": "Por higiene general, cada 3 a 6 meses aunque no esté rota. Sin embargo, si el niño la muerde a diario, debes cambiarla en cuanto aparezca cualquier corte pasante, grieta en la válvula o deshilachado, aunque solo lleve unas semanas."
+    },
+    {
+      "question": "¿Las boquillas de silicona de Thermos FUNtainer sirven para todas las tallas?",
+      "answer": "La parte superior de la boquilla suele ser igual en las FUNtainer de 355 ml (12 oz), pero el tubo inferior rígido cambia de longitud en versiones más altas y el anclaje varía entre modelos antiguos (F400/F401) y recientes (F410). Revisa el código grabado en la base de tu botella antes de pedir."
+    },
+    {
+      "question": "¿Puedo recortar la punta mordida de una pajita para aprovecharla?",
+      "answer": "No. Al recortar la punta eliminas el reborde de sellado o la válvula antirretorno, haciendo que la botella gotee y dejando un borde cortado que puede rasgarse con mucha mayor facilidad al volver a morderlo."
+    },
+    {
+      "question": "¿Es tóxica la silicona si mi hijo se traga un trocito pequeño sin querer?",
+      "answer": "La silicona platino alimentaria es químicamente inerte y no es tóxica al pasar por el tracto digestivo, pero el riesgo real e inmediato es el atragantamiento o bloqueo de la vía aérea mientras la mastica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-infantiles-colegio",
+    "mejores-termos-papillas-biberon-bebe",
+    "thermos-funtainer-botella-infantil-analisis",
+    "thermos-funtainer-food-jar-infantil-analisis"
+  ]
+}

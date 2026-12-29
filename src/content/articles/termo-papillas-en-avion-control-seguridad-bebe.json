@@ -1,0 +1,183 @@
+{
+  "id": 182,
+  "slug": "termo-papillas-en-avion-control-seguridad-bebe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-infantiles-bebes",
+  "title": "Llevar Termos de Bebé y Agua Caliente en Avión: Excepción Legal",
+  "metaDescription": "Qué permite la normativa AENA y TSA sobre alimentación infantil (exención de 100 ml para agua de biberón y purés) y cómo facilitar el control sin retrasos.",
+  "primaryKeyword": "llevar termo agua bebe comida avion control aeropuerto",
+  "secondaryKeywords": [
+    "pasar agua bebe aeropuerto",
+    "termo papillas equipaje mano avion",
+    "normativa aena comida bebe"
+  ],
+  "searchIntentSummary": "Guía imprescindible para familias que viajan en avión.",
+  "amazonBrandsModels": [
+    "Miniland Thermos Deluxe",
+    "Miniland Thermetic"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "thermosSpecBadge": {
+    "capacitySpec": "350 ml – 600 ml recomendados para cabina",
+    "hotColdHours": "12–24 h líquidos / 6–8 h purés y papillas",
+    "materialGrade": "Acero inoxidable 18/8 o 18/10 libre de BPA",
+    "lidType": "Rosca con válvula de presión + tapa hermética",
+    "cupHolderFit": "No aplica (equipaje de mano)"
+  },
+  "directAnswer": "Sí, puedes pasar un termo lleno de agua caliente, leche o papilla de más de 100 ml por el control de seguridad del aeropuerto. Tanto la normativa europea (AENA) como la estadounidense (TSA) eximen a la alimentación infantil del límite de 100 ml, siempre que viajes con el bebé y lleves una cantidad razonable para el trayecto. Eso sí, los agentes inspeccionarán el termo aparte mediante escáner específico de líquidos (LEDS) o te pedirán abrirlo brevemente para verificación.",
+  "comparisonTable": {
+    "caption": "Resumen de normativa aeroportuaria para termos y alimentos de bebé en cabina",
+    "headers": [
+      "Artículo en equipaje de mano",
+      "¿Exento del límite de 100 ml?",
+      "Requisito en control de seguridad"
+    ],
+    "rows": [
+      [
+        "Termo con agua caliente (para biberón)",
+        "Sí (si viajas con el bebé)",
+        "Sacar de la mochila y presentar en bandeja aparte"
+      ],
+      [
+        "Termo de sólidos con papilla o puré",
+        "Sí (se considera alimento líquido/gel)",
+        "Posible inspección con escáner LEDS o prueba externa"
+      ],
+      [
+        "Leche de fórmula preparada o materna",
+        "Sí (incluso sin el bebé en algunos países)",
+        "Declarar al agente antes de pasar el arco"
+      ],
+      [
+        "Termo vacío de acero inoxidable",
+        "Sin restricciones",
+        "Pasa vacío y se rellena tras el control o en avión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Miniland Thermos Deluxe 500 ml (Acero 18/8 con Válvula)",
+      "badge": "Favorito en Vuelos con Bebés",
+      "bestFor": "Llevar agua caliente a 70 °C para preparar biberones en ruta",
+      "capacitySpec": "500 ml | Peso ligero con funda",
+      "thermalSpec": "Doble pared acero 304 + capa cobre: hasta 24 h",
+      "priceRange": "22 € – 28 €",
+      "keySpecs": [
+        "Válvula de cierre por pulsación antigoteo ideal para servir en asiento estrecho",
+        "Tapa exterior convertible en vasito y funda protectora con asa",
+        "Acero inoxidable 18/8 de grado alimentario libre de BPA"
+      ],
+      "pros": [
+        "Tamaño de 500 ml proporcionado para un vuelo de media distancia sin levantar sospechas",
+        "Se abre rápido y sin derrames si el agente de seguridad pide inspeccionar el interior"
+      ],
+      "cons": [
+        "La válvula de pulsación debe limpiarse bien si se usa con leche ya mezclada"
+      ],
+      "analysis": "Para viajar en avión con lactantes, el Miniland Thermos Deluxe de 500 ml ofrece el equilibrio ideal entre capacidad suficiente para tres o cuatro tomas y dimensiones compactas que caben en cualquier mochila cambiador bajo el asiento delantero. Su acabado interior de acero 304 con cámara de cobre mantiene el agua caliente durante todo el embarque y el trayecto, y su tapón con válvula de botón permite verter agua en el biberón incluso con turbulencias ligeras sin quitar la rosca completa.",
+      "queryES": "Miniland Thermos Deluxe 500 ml",
+      "queryUS": "Miniland stainless steel baby thermos 17 oz"
+    },
+    {
+      "name": "Miniland Thermetic 600 ml (Termo para Papillas y Sólidos)",
+      "badge": "Ideal para Purés en Vuelos Largos",
+      "bestFor": "Llevar purés caseros calientes sin depender de microondas a bordo",
+      "capacitySpec": "600 ml (incluye 2 tuppers herméticos de 200 ml)",
+      "thermalSpec": "Doble pared acero 18/8: hasta 12 h caliente/frío",
+      "priceRange": "24 € – 32 €",
+      "keySpecs": [
+        "Incluye dos recipientes herméticos interiores aptos para microondas y congelador",
+        "Bolsa térmica de neopreno con asa de velcro para colgar en el carrito",
+        "Boca ancha de limpieza sencilla"
+      ],
+      "pros": [
+        "Permite llevar dos comidas distintas (puré salado y fruta) en un solo termo",
+        "Los tuppers internos facilitan mostrar el contenido en el control sin enfriar todo el termo"
+      ],
+      "cons": [
+        "Si usas los tuppers de plástico internos, la retención máxima baja respecto al contacto directo"
+      ],
+      "analysis": "Cuando el bebé ya toma purés o comida semisólida, el Miniland Thermetic evita tener que pedir a la tripulación que caliente tarritos al baño María. Sus dos contenedores internos herméticos permiten separar la papilla de verduras de la merienda dentro de una única cámara térmica protegida por funda de neopreno, cumpliendo con creces los controles aeroportuarios.",
+      "queryES": "Miniland Thermetic 600 ml",
+      "queryUS": "Miniland Thermetic food jar 20 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-aena-tsa-exencion",
+      "heading": "Qué dice exactamente la normativa AENA (UE) y TSA (EE. UU.)",
+      "level": 2,
+      "paragraphs": [
+        "La regla general de los aeropuertos limita los líquidos, aerosoles y geles (LAG) en cabina a envases de máximo 100 ml dentro de una bolsa transparente de 1 litro. Sin embargo, tanto el Reglamento (UE) 2015/1998 aplicado por AENA en España como las directrices de la TSA en Estados Unidos establecen una excepción explícita para alimentos infantiles y agua destinada a preparar biberones.",
+        "Esto incluye agua caliente o fría en termo, leche materna, leche de fórmula líquida, potitos y papillas caseras. La única condición legal es que el menor viaje contigo en ese vuelo (salvo excepciones concretas para leche materna extraída en algunos aeropuertos norteamericanos) y que la cantidad sea coherente con la duración del viaje más posibles retrasos."
+      ],
+      "bullets": [
+        "Capacidad aconsejada: un termo de 350 ml a 500 ml de agua por bebé raramente genera objeciones; llevar 1,5 litros para un vuelo de 90 minutos sí puede ser cuestionado.",
+        "Escalas internacionales: algunos aeropuertos de tránsito fuera de la UE aplican controles adicionales al cambiar de terminal, tenlo en cuenta si llevas agua desde origen."
+      ]
+    },
+    {
+      "id": "como-pasar-el-control-sin-retrasos",
+      "heading": "Protocolo paso a paso en el arco de seguridad",
+      "level": 2,
+      "paragraphs": [
+        "El acero inoxidable de doble pared es opaco a los rayos X convencionales: en la pantalla del operador aparece como un bloque negro denso, motivo por el cual casi siempre apartan la mochila para inspección manual si lo dejas dentro.",
+        "Para agilizar la cola y evitar que abran todas tus cosas, saca el termo de la bolsa cambiador antes de llegar al escáner, colócalo en una bandeja aparte junto con el portátil y avisa al primer agente diciendo «llevo agua y papilla de bebé». En la mayoría de aeropuertos europeos pasarán el termo por un analizador espectroscópico de líquidos (LEDS) que tarda 10 segundos sin abrirlo, o te pedirán desenroscar la tapa para pasar una tira reactiva por el vapor superior (nunca introducen nada en el líquido)."
+      ],
+      "callout": {
+        "label": "Alternativa infalible si quieres evitar controles",
+        "text": "Si prefieres cero esperas en el arco, lleva el termo completamente vacío y los polvos de fórmula dosificados en seco. Una vez superado el control de seguridad, pide agua hirviendo en cualquier cafetería de la zona de embarque o a los auxiliares de vuelo ya en el avión."
+      }
+    },
+    {
+      "id": "presion-cabina-y-fugas",
+      "heading": "Cambios de presión en cabina: evita que el termo gotee o salpique",
+      "level": 2,
+      "paragraphs": [
+        "Durante el ascenso del avión, la presión atmosférica de la cabina desciende hasta equivaler a unos 2.000–2.400 metros de altitud. Si cerraste el termo a nivel del mar con agua muy caliente y poco espacio de aire, la diferencia de presión empuja el líquido hacia las juntas.",
+        "Al abrir el termo en pleno vuelo para preparar un biberón, desenrosca la tapa muy despacio apuntando la boca lejos del bebé y de tu cara, o pulsa primero el botón de alivio si tu modelo cuenta con válvula. Así evitarás que un chorro de vapor o agua caliente salte por la sobrepresión acumulada."
+      ]
+    },
+    {
+      "id": "limpieza-y-conservacion-en-destino",
+      "heading": "Higiene del termo durante escalas y en el hotel",
+      "level": 2,
+      "paragraphs": [
+        "Si el vuelo incluye escala o dura más de ocho horas, evita dejar purés caseros templados dentro del termo más de 4–5 horas para no entrar en la zona de riesgo bacteriano. Para trayectos largos, es más seguro llevar potitos comerciales esterilizados cerrados y pedir a la tripulación que los entibien al baño María.",
+        "Al llegar al hotel, desmonta las juntas de silicona del termo de agua o papillas, lávalas con agua caliente y jabón neutro y déjalas secar al aire durante la noche para evitar olores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Me pueden pedir que pruebe el agua o la papilla del termo en el aeropuerto?",
+      "answer": "En controles antiguos o aeropuertos sin escáner espectroscópico de líquidos (LEDS), algunos agentes pueden pedir al progenitor que pruebe una gota en el dorso de la mano o la boca para verificar que es inocuo. Hoy en día la mayoría usa analizadores sin contacto o tiras de vapor."
+    },
+    {
+      "question": "¿Es mejor llevar el agua ya mezclada con la fórmula o separada en el termo?",
+      "answer": "Siempre separada. Por seguridad microbiológica, la leche reconstituida no debe mantenerse templada más de dos horas en un termo porque favorece bacterias como Cronobacter. Lleva el agua caliente en el termo y añade el polvo de fórmula justo antes de la toma."
+    },
+    {
+      "question": "¿Puedo llevar un termo de 1 litro de agua para un vuelo transatlántico?",
+      "answer": "En vuelos largos de 8 a 12 horas suele justificarse llevar 750 ml o 1 litro de agua para varias tomas, aunque sigue quedando a criterio del agente de seguridad. Como respaldo, recuerda que dentro del avión la tripulación dispone de agua embotellada y hervidor para rellenar tu termo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-infantiles-colegio",
+    "mejores-termos-papillas-biberon-bebe",
+    "thermos-funtainer-botella-infantil-analisis",
+    "thermos-funtainer-food-jar-infantil-analisis"
+  ]
+}

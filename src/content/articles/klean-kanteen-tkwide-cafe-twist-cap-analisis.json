@@ -1,0 +1,224 @@
+{
+  "id": 240,
+  "slug": "klean-kanteen-tkwide-cafe-twist-cap-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "accesorios-repuestos-termos",
+  "title": "Klean Kanteen TKWide Café Cap y Twist Cap: Análisis de Tapas",
+  "metaDescription": "Prueba de las tapas intercambiables oficiales de Klean Kanteen TKWide: hermeticidad de la Café Cap para bebidas calientes frente a la Twist Cap con pajita de acero.",
+  "primaryKeyword": "klean kanteen tkwide cafe twist cap analisis",
+  "secondaryKeywords": [
+    "tapa cafe klean kanteen",
+    "recambio tapon tkwide",
+    "tapa pajita acero klean kanteen"
+  ],
+  "searchIntentSummary": "Reseña individual de las tapas oficiales Klean Kanteen TKWide.",
+  "amazonBrandsModels": [
+    "Klean Kanteen TKWide Cafe Cap",
+    "Klean Kanteen Twist Cap",
+    "Klean Kanteen Loop Cap"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Compatible con toda la gama TKWide (355 ml a 1.900 ml)",
+    "hotColdHours": "Conservación intacta según tapa (máxima con Loop Cap)",
+    "materialGrade": "Polipropileno PP5 libre de BPA + silicona + acero 18/8",
+    "lidType": "Rosca interna TK Closure de 66 mm",
+    "cupHolderFit": "No aplica (son tapas de repuesto)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las tapas intercambiables de Klean Kanteen TKWide permiten convertir una misma botella térmica en termo de café, cantimplora con pajita o termo de montaña hermético en segundos. La Café Cap es 100 % estanca cerrada y cómoda para bebidas calientes en el coche, la Twist Cap añade una pajita de acero con punta de silicona para agua fría (no es estanca al tumbar), y la Loop Cap ofrece el máximo aislamiento y estanqueidad.",
+  "comparisonTable": {
+    "caption": "Comparativa de las 3 tapas oficiales para Klean Kanteen TKWide",
+    "headers": [
+      "Tapa oficial TKWide",
+      "Uso principal",
+      "¿100 % antifugas tumbada?",
+      "Apta para líquidos calientes",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Café Cap (TKWide)",
+        "Café y té caliente en movimiento",
+        "Sí (con giro cerrado)",
+        "Sí (diseñada para calor)",
+        "14 € – 18 €"
+      ],
+      [
+        "Twist Cap con Pajita Acero",
+        "Agua fría en gimnasio / coche",
+        "No (resistente a salpicaduras)",
+        "No (solo bebidas frías)",
+        "15 € – 19 €"
+      ],
+      [
+        "Loop Cap (Acero interno)",
+        "Senderismo y máxima retención",
+        "Sí (100 % hermética)",
+        "Sí (máximo calor/frío)",
+        "13 € – 17 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Klean Kanteen TKWide Café Cap (Tapa de Café Antifugas)",
+      "badge": "Mejor para café y mochila",
+      "bestFor": "Transformar cualquier botella TKWide de 355 o 473 ml en termo de café estanco",
+      "capacitySpec": "Compatible con TKWide 12 oz, 16 oz, 20 oz, 32 oz y 64 oz",
+      "thermalSpec": "Aislamiento térmico integrado en el tapón",
+      "priceRange": "14 € – 18 €",
+      "keySpecs": [
+        "Sistema de giro superior que abre y cierra la boquilla sin quitar la tapa",
+        "100 % estanca cuando está cerrada, apta para viajar tumbada en mochila",
+        "Totalmente desmontable en 4 piezas para lavado en lavavajillas"
+      ],
+      "pros": [
+        "Permite beber café caliente con una mano en coche o caminando",
+        "Asa metálica giratoria integrada muy cómoda para colgar"
+      ],
+      "cons": [
+        "Hay que limpiarla desmontando el mecanismo si tomas café con leche",
+        "Tiene un pequeño orificio de aire que requiere cerrar del todo antes de guardar"
+      ],
+      "analysis": "La Café Cap de la serie TKWide corrige el antiguo diseño de Klean Kanteen y añade compatibilidad con la rosca interna TK Closure, lo que mejora tanto la retención térmica como la suavidad al enroscar. Su funcionamiento es intuitivo: giras el aro superior un cuarto de vuelta para alinear la abertura de bebida y bebes sin quitarte el tapón; vuelves a girar y queda sellada de forma estanca para meterla en el bolso. Lo mejor de esta tapa frente a otras del mercado es que se desmonta por completo en segundos sin herramientas: separas el núcleo giratorio y sus juntas de silicona para meterlas en el lavavajillas y evitar que los aceites del café se enrancien dentro.",
+      "queryES": "Klean Kanteen TKWide Cafe Cap",
+      "queryUS": "Klean Kanteen TKWide Cafe Cap"
+    },
+    {
+      "name": "Klean Kanteen TKWide Twist Cap con Pajita de Acero",
+      "badge": "Para agua fría sin plásticos en el líquido",
+      "bestFor": "Hidratación fría continua en escritorio o coche evitando pajitas plásticas",
+      "capacitySpec": "Incluye pajita adaptable de acero + punta de silicona",
+      "thermalSpec": "Uso exclusivo para bebidas frías o del tiempo",
+      "priceRange": "15 € – 19 €",
+      "keySpecs": [
+        "Pajita interior de acero inoxidable 18/8 con boquilla suave de silicona",
+        "Mecanismo giratorio que oculta y saca la boquilla",
+        "Asa superior integrada"
+      ],
+      "pros": [
+        "El agua fría no toca tubos de plástico largo, solo acero y silicona",
+        "Fácil de beber mirando al frente mientras conduces"
+      ],
+      "cons": [
+        "No es 100 % hermética si se queda tumbada en una mochila",
+        "No apta para café caliente ni bebidas con gas"
+      ],
+      "analysis": "La Twist Cap sustituye la clásica pajita de plástico por un tubo telescópico de acero inoxidable 18/8 rematado con una boquilla de silicona blanda. Girando el collarín superior, la boquilla asoma para beber en vertical. Es comodísima en escritorio y portavasos de coche, pero la propia marca advierte que es resistente a salpicaduras, no estanca para llevar tumbada en mochila.",
+      "queryES": "Klean Kanteen TKWide Twist Cap",
+      "queryUS": "Klean Kanteen TKWide Twist Cap"
+    },
+    {
+      "name": "Klean Kanteen TKWide Vacuum Insulated Loop Cap",
+      "badge": "Máxima retención térmica y estanqueidad",
+      "bestFor": "Excursiones de montaña y días largos buscando el mayor aislamiento posible",
+      "capacitySpec": "Rosca TK Closure 66 mm",
+      "thermalSpec": "Aislamiento Climate Lock completo",
+      "priceRange": "13 € – 17 €",
+      "keySpecs": [
+        "Base inferior de acero inoxidable (el líquido no toca plástico al cerrarse)",
+        "Junta gruesa de silicona 100 % hermética",
+        "Asa metálica abatible de alta resistencia"
+      ],
+      "pros": [
+        "Consigue el máximo número de horas de calor y frío de la botella",
+        "Imposible que gotee ni tenga piezas pequeñas que limpiar"
+      ],
+      "cons": [
+        "Exige desenroscar la tapa entera con dos manos cada vez que bebes",
+        "No permite beber a sorbos rápidos conduciendo"
+      ],
+      "analysis": "La Loop Cap es la tapa más sencilla y térmicamente eficiente de toda la familia TKWide. Al tener una base interior de acero inoxidable, la bebida caliente solo toca acero y silicona, y ofrece las máximas horas de retención en montaña.",
+      "queryES": "Klean Kanteen TKWide Loop Cap",
+      "queryUS": "Klean Kanteen TKWide Loop Cap"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-tkwide-vs-classic-klean-kanteen",
+      "heading": "Cuidado al comprar: rosca TKWide vs rosca Classic / Wide antigua",
+      "level": 2,
+      "paragraphs": [
+        "Klean Kanteen utiliza varios tipos de cuello en su catálogo. Las tapas Café Cap y Twist Cap de este análisis utilizan el sistema TK Closure de rosca interna (66 mm de diámetro) y encajan exclusivamente en botellas de la serie TKWide (355, 473, 592, 946 y 1.900 ml).",
+        "No son compatibles con las botellas estrechas Klean Kanteen Classic ni con las antiguas Wide Mouth anteriores al sistema TKWide."
+      ],
+      "callout": {
+        "label": "Cómo identificar tu botella",
+        "text": "Si las estrías de la rosca están en el INTERIOR del cuello de acero de tu botella Klean Kanteen, es una TKWide y estas tapas encajan perfectamente."
+      }
+    },
+    {
+      "id": "desmontaje-y-limpieza-de-la-cafe-cap",
+      "heading": "Cómo desmontar la Café Cap en 4 piezas para evitar olores",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja clave de la Café Cap frente a otras tapas de café es que no esconde muelles inaccesibles. Girando la pieza inferior en sentido antihorario se suelta el tapón interno, y presionando lateralmente salen las dos juntas de silicona y la válvula.",
+        "Todas las piezas pueden ir en la cesta superior del lavavajillas o lavarse a mano con un cepillo fino en menos de un minuto."
+      ]
+    },
+    {
+      "id": "que-tapa-elegir-segun-tu-botella",
+      "heading": "Qué tapa te conviene según la capacidad de tu TKWide",
+      "level": 2,
+      "paragraphs": [
+        "En las tallas urbanas de 355 ml (12 oz) y 473 ml (16 oz), la Café Cap es la reina indiscutible para llevar café al trabajo o en coche. En cambio, en botellas grandes de 946 ml (32 oz) para gimnasio o escritorio, la Twist Cap permite hidratarse sin levantar casi kilo y medio cada vez que bebes."
+      ],
+      "bullets": [
+        "Café y té en mochila: Café Cap (estanca y desmontable).",
+        "Agua fría en coche/escritorio: Twist Cap con pajita de acero.",
+        "Montaña y máximo aislamiento: Loop Cap de acero."
+      ]
+    },
+    {
+      "id": "juntas-de-repuesto-y-vida-util",
+      "heading": "Disponibilidad de juntas de repuesto oficiales",
+      "level": 2,
+      "paragraphs": [
+        "Klean Kanteen comercializa kits de juntas de silicona de recambio para sus tapas TKWide, lo que permite renovar el sellado tras años de uso intensivo sin tener que comprar una tapa completa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos antes de comprar tapas de repuesto Klean Kanteen TKWide",
+    "paragraphs": [
+      "Verifica primero que tu botella sea de la línea TKWide (rosca interna) y no Classic (rosca externa estrecha). Si tienes dudas, mide el diámetro de la boca: debe rondar los 66 mm.",
+      "Ten muy presente la diferencia de estanqueidad: si necesitas meter la botella tumbada en una mochila junto al portátil, compra la Café Cap o la Loop Cap; reserva la Twist Cap exclusivamente para llevarla vertical en portavasos o bolsillos laterales.",
+      "Por último, si compras la Twist Cap para una botella de 355 ml, 473 ml o 946 ml, confirma que incluye la extensión telescópica de silicona adecuada a la altura de tu talla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Café Cap de Klean Kanteen TKWide gotea si va tumbada en el bolso?",
+      "answer": "No, cuando giras el dial superior hasta la posición cerrada, la junta de silicona sella de forma 100 % estanca."
+    },
+    {
+      "question": "¿La Twist Cap es apta para café caliente?",
+      "answer": "No. Al llevar pajita interna, la Twist Cap está diseñada únicamente para bebidas frías o a temperatura ambiente."
+    },
+    {
+      "question": "¿Sirven las tapas TKWide en botellas Hydro Flask o Stanley?",
+      "answer": "No. Klean Kanteen TKWide utiliza rosca interna propia de 66 mm que no coincide con la rosca externa de Hydro Flask ni de Stanley."
+    },
+    {
+      "question": "¿Se puede meter la Café Cap en el lavavajillas?",
+      "answer": "Sí, tanto la Café Cap desmontada como la Twist Cap son aptas para la bandeja superior del lavavajillas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-repuestos-stanley-owala-hydro-flask",
+    "mejores-kits-cepillos-limpiar-botellas-termicas",
+    "como-quitar-mal-olor-humedad-botella-termica",
+    "como-eliminar-moho-negro-juntas-silicona-termo"
+  ]
+}

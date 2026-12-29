@@ -1,0 +1,196 @@
+{
+  "id": 48,
+  "slug": "conservar-pures-papillas-bebe-termo-sin-bacterias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-infantiles-bebes",
+  "title": "Cómo Conservar Purés y Papillas de Bebé en Termo con Seguridad",
+  "metaDescription": "Temperaturas críticas de envasado, horas máximas seguras para purés con carne/pescado o fruta fresca y trucos para no quemar la boca del bebé al servir.",
+  "primaryKeyword": "cuantas horas dura pure bebe en termo de comida",
+  "secondaryKeywords": [
+    "cuanto aguanta papilla en termo",
+    "pure bebe en termo viaje",
+    "termo comida bebe verano"
+  ],
+  "searchIntentSummary": "Guía de conservación segura de alimentación complementaria.",
+  "amazonBrandsModels": [
+    "Miniland Thermetic 600 ml",
+    "Suavinex Termo Papillas"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "400–600 ml (boca ancha)",
+    "hotColdHours": "Envasado ≥ 85 °C; consumo ≥ 60 °C (máx. 4–6 h)",
+    "materialGrade": "Acero inoxidable 18/8 (AISI 304) sin BPA",
+    "lidType": "Rosca ancha con junta de silicona extraíble",
+    "cupHolderFit": "No (formato ancho para cuchara)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un puré de verduras con carne o pescado aguanta en un termo de comida entre 4 y 6 horas de forma segura solo si se envasa hirviendo (≥ 85 °C) en un termo precalentado y se mantiene por encima de 60 °C hasta la toma. Si el puré entra tibio (a 45 °C), no debe superar las 2 horas fuera de nevera. Las papillas de fruta cruda deben transportarse frías (< 5 °C) durante un máximo de 4 horas.",
+  "comparisonTable": {
+    "caption": "Tiempos máximos de conservación segura de purés y papillas en termo",
+    "headers": [
+      "Tipo de alimento",
+      "Temperatura de envasado",
+      "Temperatura mínima al servir",
+      "Tiempo máximo seguro",
+      "Precaución principal"
+    ],
+    "rows": [
+      [
+        "Puré de verduras + carne / pollo / pescado",
+        "85–95 °C (hirviendo)",
+        "≥ 60 °C (luego enfriar en plato)",
+        "4–6 horas",
+        "Precalentar el termo 5 min antes"
+      ],
+      [
+        "Puré ya templado listo para comer",
+        "40–45 °C",
+        "37–40 °C",
+        "Máximo 2 horas",
+        "Zona de peligro bacteriano (5–60 °C)"
+      ],
+      [
+        "Papilla de fruta fresca triturada",
+        "4–6 °C (de nevera)",
+        "< 8–10 °C",
+        "3–4 horas",
+        "Preenfriar termo; se oxida rápido"
+      ],
+      [
+        "Crema de cereales con leche",
+        "Preparar al momento",
+        "37 °C",
+        "No almacenar mezclada",
+        "Usar termo de agua + cereal seco"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Miniland Thermetic 600 ml",
+      "badge": "Ideal para dos tomas o herméticos",
+      "bestFor": "Conservar purés calientes de carne o pescado por encima de 60 °C en viajes",
+      "capacitySpec": "600 ml (incluye 2 recipientes interiores herméticos de 250 ml y 200 ml)",
+      "thermalSpec": "12 h calor / 24 h frío (doble pared acero 18/8)",
+      "priceRange": "28 € – 36 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 con doble cámara de vacío",
+        "Incluye dos túpers herméticos interiores aptos para microondas",
+        "Funda de neopreno con asa para colgar del carrito",
+        "Boca ancha de limpieza sencilla"
+      ],
+      "pros": [
+        "Permite llevar puré caliente en un túper y fruta fría en otro, o usar el acero directo",
+        "Si se vierte el puré directo en el acero precalentado, retiene ≥ 60 °C más de 6 horas"
+      ],
+      "cons": [
+        "Usar los túpers plásticos interiores reduce la retención térmica respecto al contacto directo con el acero"
+      ],
+      "analysis": "El Miniland Thermetic es uno de los sistemas más versátiles para la etapa de alimentación complementaria. Cuando necesitas la máxima retención térmica por encima de 60 °C para un puré con ternera o merluza, conviene precalentar el vaso de acero y volcar el puré directamente dentro sin los recipientes plásticos intermedios.",
+      "queryES": "Miniland Thermetic 600 ml termo papillas",
+      "queryUS": "Miniland Thermetic food jar 600 ml"
+    },
+    {
+      "name": "Suavinex Termo Papillas 400 ml",
+      "badge": "Formato compacto diario",
+      "bestFor": "Ración individual de puré en salidas de media mañana",
+      "capacitySpec": "400 ml",
+      "thermalSpec": "6 h calor / 6 h frío",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 libre de BPA",
+        "Boca ancha de 72 mm para dar la comida directamente",
+        "Base de goma antideslizante",
+        "Peso ligero para el bolso del carro"
+      ],
+      "pros": [
+        "Tamaño exacto para una toma de 250–350 g sin dejar mucho aire vacío",
+        "Fácil de limpiar sin válvulas ni recovecos"
+      ],
+      "cons": [
+        "No incluye funda de transporte ni cuchara"
+      ],
+      "analysis": "Con 400 ml de capacidad, el termo de papillas de Suavinex evita el error frecuente de meter 250 g de puré en un tarro de 750 ml donde el aire sobrante enfría la comida. Su boca ancha facilita la limpieza tras cada toma.",
+      "queryES": "Suavinex termo papillas 400 ml",
+      "queryUS": "Suavinex baby food jar 400 ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-oro-zona-peligro-5-60-grados",
+      "heading": "La zona de peligro térmico: por qué 45 °C es un error en un termo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos padres entibian el puré en casa a 40 °C antes de salir para que el bebé pueda comerlo directamente en el parque sin esperar. Desde el punto de vista de la seguridad alimentaria, esa práctica reduce drásticamente el margen seguro: entre 5 °C y 60 °C las bacterias mesófilas se duplican cada 20–30 minutos.",
+        "Un puré de pollo, ternera o pescado blanco contiene proteínas, humedad y almidones sin conservantes. Si se introduce a 40 °C, en menos de dos horas pasa a 32 °C y entra en riesgo de fermentación o proliferación bacteriana, especialmente en verano. La estrategia segura consiste en envasarlo muy caliente (≥ 85 °C) para que se mantenga por encima de 60 °C hasta la hora de comer, y enfriar en un cuenco solo la ración que va a tomar el niño."
+      ],
+      "callout": {
+        "label": "No guardes sobras",
+        "text": "Si alimentas al bebé directamente con la cuchara dentro del termo y sobra puré, deséchalo al llegar a casa. La saliva introduce amilasa (que licua el puré) y bacterias bucales que degradan el alimento en pocas horas."
+      }
+    },
+    {
+      "id": "paso-a-paso-envasado-higienico",
+      "heading": "Paso a paso para envasar purés y no quemar al bebé al servir",
+      "level": 2,
+      "paragraphs": [
+        "Seguir un protocolo de tres minutos antes de salir de casa marca la diferencia entre una comida tibia a las cuatro horas y un puré seguro por encima de 60 °C:",
+        "Primero, llena el termo con agua hirviendo y déjalo cerrado 5 minutos para saturar térmicamente la pared interior de acero inoxidable. Segundo, lleva el puré a ebullición suave en el cazo removiendo sin parar para que alcance 85–90 °C de forma uniforme (en microondas quedan bolsas frías si no se remueve). Tercero, vacía el agua del termo, vierte el puré dejando 1,5 cm bajo la rosca y cierra de inmediato."
+      ],
+      "bullets": [
+        "A la hora de comer: lleva un bol ligero de silicona o plástico PP5 y una cucharita. Sirve pequeñas porciones en el bol y remueve 30 segundos para bajar de 60 °C a 37 °C sin enfriar todo el termo.",
+        "Prueba siempre la temperatura en el dorso de tu muñeca o con una cuchara limpia antes de dárselo al bebé.",
+        "Si el puré lleva aceite de oliva virgen extra en crudo, añádelo justo antes de servir para preservar sus polifenoles."
+      ]
+    },
+    {
+      "id": "papillas-fruta-y-cereales-en-verano",
+      "heading": "Purés de fruta fresca y papillas de cereales: qué hacer en verano",
+      "level": 2,
+      "paragraphs": [
+        "La fruta triturada (plátano, manzana, pera, naranja) nunca debe meterse caliente en un termo ni mantenerse a temperatura ambiente prolongada: se oxida en contacto con el aire y pierde vitamina C. Si quieres llevar papilla casera de fruta en verano, enfría primero el termo en el frigorífico 20 minutos (o llénalo con agua y hielo 5 minutos), sécalo y mete la fruta recién batida con unas gotas de zumo de naranja o limón para frenar el pardeamiento. Consúmela en un máximo de 3 a 4 horas.",
+        "En cuanto a las papillas de cereales instantáneos con leche de fórmula o materna, nunca las transportes ya mezcladas en el termo: la mezcla espesa muy rápido y fermenta. Lleva el agua caliente en un termo de líquidos y los cereales junto al polvo de fórmula en un dosificador seco."
+      ]
+    },
+    {
+      "id": "higiene-juntas-silicona-termo-comida",
+      "heading": "Limpieza profunda de las juntas de silicona para evitar moho",
+      "level": 2,
+      "paragraphs": [
+        "En los termos de comida infantil, la mayor fuente de contaminación cruzada no es el vaso de acero inoxidable sino la junta de silicona escondida bajo la rosca del tapón. Los restos de aceite de oliva, yema de huevo o caldo se filtran por capilaridad si no se desmonta.",
+        "Retira la goma tras cada uso con ayuda de un palillo romo, lávala con agua caliente y jabón neutro y déjala secar por separado durante la noche antes de volver a encajarla."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas horas aguanta un puré de verduras y carne en el termo?",
+      "answer": "Si precalientas el termo con agua hirviendo y metes el puré recién hervido (≥ 85 °C), se mantendrá por encima de 60 °C entre 4 y 6 horas en la mayoría de termos infantiles de 400–600 ml. Pasado ese tiempo, si baja de 55 °C, conviene desecharlo."
+    },
+    {
+      "question": "¿Es mejor llevar el puré en termo o en tarrito de cristal cerrado?",
+      "answer": "Los potitos comerciales esterilizados al vacío pueden viajar a temperatura ambiente sin límite horario mientras estén cerrados, pero requieren calentarlos al baño maría antes de servir. El termo permite llevar comida casera lista para comer en cualquier banco o viaje en coche sin buscar microondas."
+    },
+    {
+      "question": "¿Cómo quitar el olor a cebolla, ajo o pescado del termo de comida?",
+      "answer": "Lava el vaso de acero y la junta de silicona desmontada con agua muy caliente, una cucharadita de bicarbonato sódico y unas gotas de jabón neutro. Deja reposar la mezcla 30 minutos con la tapa abierta y aclara bien; el bicarbonato neutraliza los compuestos sulfurosos sin rayar el acero 18/8."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-infantiles-colegio",
+    "mejores-termos-papillas-biberon-bebe",
+    "thermos-funtainer-botella-infantil-analisis",
+    "thermos-funtainer-food-jar-infantil-analisis"
+  ]
+}

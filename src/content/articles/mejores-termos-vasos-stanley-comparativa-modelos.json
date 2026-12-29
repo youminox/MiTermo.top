@@ -1,0 +1,292 @@
+{
+  "id": 282,
+  "slug": "mejores-termos-vasos-stanley-comparativa-modelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "vasos-termicos-tumblers",
+  "title": "Mejores Termos y Vasos Stanley: Comparativa de Toda la Gama",
+  "metaDescription": "Guía completa de la marca Stanley 1913 en Amazon: diferencias entre Quencher H2.0, ProTour, IceFlow, Classic Legendary, AeroLight y Food Jar.",
+  "primaryKeyword": "mejores termos vasos stanley comparativa modelos",
+  "secondaryKeywords": [
+    "que stanley comprar",
+    "modelos stanley amazon",
+    "catalogo stanley 1913"
+  ],
+  "searchIntentSummary": "Guía comercial de marca cubriendo todo el ecosistema Stanley.",
+  "amazonBrandsModels": [
+    "Stanley Quencher H2.0",
+    "Stanley Quencher ProTour",
+    "Stanley IceFlow",
+    "Stanley Classic 1L",
+    "Stanley AeroLight"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "355 ml – 1.180 ml (12–40 oz)",
+    "hotColdHours": "6–24 h calor / 11–48 h hielo",
+    "materialGrade": "Acero inoxidable 18/8 reciclado al 90 %",
+    "lidType": "FlowState, Flip Straw, cebador Classic o rosca AeroLight",
+    "cupHolderFit": "Sí en Quencher, IceFlow 22 oz y AeroLight Transit"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "11 min de lectura",
+  "wordCount": 1520,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El catálogo de Stanley 1913 en Amazon se divide en cinco líneas muy distintas según tu uso: para escritorio y coche en vertical, el Quencher H2.0 FlowState; si necesitas ese mismo vaso pero 100 % antifugas en bolso, el nuevo Quencher ProTour Flip Straw; para gimnasio y deporte, la botella Stanley IceFlow Flip Straw; para café ligero en mochila de oficina, la línea ultraligera AeroLight; y para montaña o mate, el mítico termo Stanley Classic Legendary de 1 litro.",
+  "comparisonTable": {
+    "caption": "Comparativa de los 5 modelos principales de Stanley 1913 en Amazon",
+    "headers": [
+      "Modelo Stanley",
+      "Uso principal",
+      "Capacidad estrella",
+      "¿100 % antifugas?",
+      "Calor / Frío",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Stanley Quencher H2.0 FlowState",
+        "Escritorio y coche",
+        "890 ml / 1.180 ml",
+        "No (antisalpicaduras)",
+        "7 h calor / 48 h hielo",
+        "42 € – 52 €"
+      ],
+      [
+        "Stanley Quencher ProTour",
+        "Coche, bolso y gimnasio",
+        "890 ml / 1.180 ml",
+        "Sí (tapa cerrada)",
+        "11 h frío / 48 h hielo",
+        "45 € – 55 €"
+      ],
+      [
+        "Stanley IceFlow Flip Straw",
+        "Gimnasio y deporte",
+        "650 ml / 890 ml",
+        "Sí (tapa plegada)",
+        "12 h frío / 48 h hielo",
+        "35 € – 45 €"
+      ],
+      [
+        "Stanley Classic Legendary",
+        "Montaña, mate y obra",
+        "1.000 ml (1 L)",
+        "Sí (rosca cebador)",
+        "24 h calor / 24 h frío",
+        "42 € – 52 €"
+      ],
+      [
+        "Stanley AeroLight Transit",
+        "Café / agua en mochila",
+        "470 ml / 590 ml",
+        "Sí (tapa abatible)",
+        "6 h calor / 8 h frío",
+        "30 € – 38 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stanley Quencher H2.0 FlowState",
+      "badge": "El tumbler más vendido",
+      "bestFor": "Hidratación diaria en escritorio, teletrabajo y portavasos de coche",
+      "capacitySpec": "890 ml (30 oz) / 1.180 ml (40 oz)",
+      "thermalSpec": "11 h frío / 48 h con hielo / 7 h calor",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Tapa roscada FlowState de 3 posiciones con pajita Tritan reutilizable",
+        "Asa lateral ergonómica con inserciones de silicona",
+        "Base cónica de 79 mm compatible con portavasos"
+      ],
+      "pros": [
+        "Comodísimo para beber en la mesa sin desenroscar nada",
+        "Apto para bebidas frías y calientes (retirando la pajita)"
+      ],
+      "cons": [
+        "Gotea si se cae de lado o se mete en una mochila",
+        "Pesa ~1,8 kg lleno en 40 oz"
+      ],
+      "analysis": "El Quencher H2.0 es el modelo que ha convertido a Stanley en un fenómeno diario de escritorio. Su asa amplia y su tapa roscada permiten manejar más de un litro de agua con hielo sin que la tapa salte por el peso, pero está pensado exclusivamente para ir en vertical.",
+      "queryES": "Stanley Quencher H2.0",
+      "queryUS": "Stanley Quencher H2.0"
+    },
+    {
+      "name": "Stanley Quencher ProTour",
+      "badge": "Mejor tumbler antifugas",
+      "bestFor": "Quien quiere el diseño Quencher de 30 o 40 oz pero sin derrames al moverlo",
+      "capacitySpec": "890 ml (30 oz) / 1.180 ml (40 oz)",
+      "thermalSpec": "11 h frío / 48 h con hielo",
+      "priceRange": "45 € – 55 €",
+      "keySpecs": [
+        "Tapa Flip Straw abatible 100 % hermética",
+        "Mismo cuerpo cónico y asa de silicona que el H2.0",
+        "Boquilla protegida al plegarse"
+      ],
+      "pros": [
+        "Cero fugas tumbado en el asiento del coche o dentro de una bolsa",
+        "Mantiene intacto el aislamiento de 48 h con hielo"
+      ],
+      "cons": [
+        "No apto para café o bebidas calientes",
+        "Algo más caro que el H2.0"
+      ],
+      "analysis": "El Quencher ProTour corrige la única limitación del H2.0: cambia la pajita exterior por una boquilla abatible sellada, convirtiendo el tumbler más famoso en un recipiente realmente transportable.",
+      "queryES": "Stanley Quencher ProTour",
+      "queryUS": "Stanley Quencher ProTour"
+    },
+    {
+      "name": "Stanley IceFlow Flip Straw",
+      "badge": "Mejor para gimnasio",
+      "bestFor": "Entrenamiento deportivo, clases dirigidas y mochila diaria",
+      "capacitySpec": "650 ml (22 oz) / 890 ml (30 oz)",
+      "thermalSpec": "12 h frío / 48 h con hielo",
+      "priceRange": "35 € – 45 €",
+      "keySpecs": [
+        "Asa superior plegable de gran tamaño para llevar con dos dedos",
+        "Boquilla Flip Straw estanca operable con el pulgar",
+        "Acero 18/8 reciclado muy resistente"
+      ],
+      "pros": [
+        "Más compacto y fácil de meter en taquillas o mochilas de gimnasio que un Quencher",
+        "Cierre 100 % hermético al plegar la boquilla"
+      ],
+      "cons": [
+        "Solo para líquidos fríos",
+        "No cabe en portabidones estrechos de bicicleta de carretera"
+      ],
+      "analysis": "Para ir al gimnasio o salir de ruta urbana, la Stanley IceFlow sustituye el asa lateral por un asa superior plegable y una silueta más manejable que no choca con las máquinas ni se derrama en la taquilla.",
+      "queryES": "Stanley IceFlow Flip Straw",
+      "queryUS": "Stanley IceFlow Flip Straw"
+    },
+    {
+      "name": "Stanley Classic Legendary 1 L",
+      "badge": "Mejor para montaña y mate",
+      "bestFor": "Excursiones invernales, trabajo en obra, camping y cebar mate",
+      "capacitySpec": "1.000 ml (1 L) / 1.400 ml",
+      "thermalSpec": "24 h calor / 24 h frío / 120 h hielo",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Tapón cebador de media vuelta para servir sin desenroscar del todo",
+        "Tapa exterior aislada usable como taza",
+        "Acero 18/8 de gran espesor con asa lateral abatible"
+      ],
+      "pros": [
+        "Retención de calor de 24 h reales incluso en alta montaña",
+        "Prácticamente indestructible"
+      ],
+      "cons": [
+        "Pesado (810 g en vacío) y voluminoso para uso urbano ligero",
+        "Sin pico fino específico si buscas precisión de mate profesional (aunque cumple bien)"
+      ],
+      "analysis": "El Stanley Classic verde martillado es el icono histórico de la marca desde 1913. Si necesitas agua hirviendo todo un día en la nieve o en el campo, ningún vaso con pajita puede competir con su aislamiento y robustez.",
+      "queryES": "Stanley Classic Legendary 1L",
+      "queryUS": "Stanley Classic Legendary 1L"
+    },
+    {
+      "name": "Stanley AeroLight Transit Mug",
+      "badge": "El más ligero para café",
+      "bestFor": "Desplazamientos diarios en metro o oficina llevando café caliente con mínimo peso",
+      "capacitySpec": "350 ml / 470 ml / 590 ml",
+      "thermalSpec": "6–8 h calor / 8–12 h frío",
+      "priceRange": "30 € – 38 €",
+      "keySpecs": [
+        "Tecnología AeroLight: acero hilado un 33 % más ligero que termos estándar",
+        "Tapa abatible con bloqueo 100 % estanco para bolso",
+        "Diámetro fino de 69 mm compatible con cualquier portavasos y cafetera"
+      ],
+      "pros": [
+        "Apenas pesa 240 g en vacío en 470 ml",
+        "Cabe bajo cafeteras y en bolsillos estrechos de mochila"
+      ],
+      "cons": [
+        "Pared más fina que la gama Classic (menos resistente a caídas duras)",
+        "6–8 h de calor frente a 24 h del Classic"
+      ],
+      "analysis": "La serie AeroLight es la respuesta de Stanley a marcas ligeras como Zojirushi o Fellow. Reduce un tercio el peso del acero para que llevar medio litro de café en la mochila del portátil no se sienta como cargar un ladrillo.",
+      "queryES": "Stanley AeroLight Transit 470ml",
+      "queryUS": "Stanley AeroLight Transit 16 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-entender-catalogo-stanley",
+      "heading": "Cómo no confundirse entre las 5 gamas de Stanley 1913",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al comprar un Stanley en Amazon es elegir por estética sin fijarse en la gama. Un Quencher H2.0 y un Classic Legendary llevan el mismo logotipo del oso alado, pero cumplen funciones opuestas: el primero es un vaso abierto con pajita para beber agua fría en la mesa; el segundo es un termo blindado de 24 horas de calor para montaña.",
+        "Fíjate siempre en el apellido del modelo: Quencher (vaso cónico con asa), IceFlow (botella deportiva con pajita plegable), Classic (termo tradicional de tapón y taza) y AeroLight (botella/taza ultraligera urbana)."
+      ],
+      "callout": {
+        "label": "Garantía y sello libre de plomo",
+        "text": "Stanley ofrece garantía de por vida ('Built for Life') en sus termos frente a defectos de aislamiento al vacío y ha iniciado la transición de su sello inferior hacia materiales alternativos sin plomo, manteniendo el acero 18/8 interno totalmente aislado."
+      }
+    },
+    {
+      "id": "guia-capacidades-y-portavasos",
+      "heading": "Qué modelos caben en el portavasos del coche",
+      "level": 2,
+      "paragraphs": [
+        "Si el encaje en el coche es prioritario, el Stanley AeroLight (69 mm) y la IceFlow de 650 ml (78 mm) entran en casi todos los vehículos. Los Quencher H2.0 y ProTour miden 79 mm en la base: encajan en la mayoría de coches modernos, pero quedan apoyados algo altos en utilitarios muy estrechos. El Classic Legendary de 1 litro (94 mm) está pensado para ir en mochila o asiento, no en posavasos."
+      ]
+    },
+    {
+      "id": "calor-vs-frio-en-stanley",
+      "heading": "Cuáles sirven para café caliente y cuáles son solo para frío",
+      "level": 2,
+      "paragraphs": [
+        "Nunca metas café hirviendo ni bebidas con gas en los modelos con pajita abatible integrada (Quencher ProTour e IceFlow Flip Straw), ya que la presión del vapor proyecta el líquido al abrir. Para bebidas calientes debes usar el Classic Legendary, el AeroLight Transit, un Food Jar o el Quencher H2.0 retirando la pajita."
+      ],
+      "bullets": [
+        "Solo frío: Quencher ProTour e IceFlow Flip Straw.",
+        "Frío y calor ocasional: Quencher H2.0 FlowState (sin pajita para calor).",
+        "Calor prolongado y mochila: Classic Legendary y AeroLight Transit."
+      ]
+    },
+    {
+      "id": "como-evitar-falsificaciones-amazon",
+      "heading": "Cómo asegurarte de comprar un Stanley original en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Debido a su enorme popularidad, han proliferado imitaciones de los Quencher H2.0. Compra siempre verificando que el vendedor sea Amazon o la tienda oficial de Stanley, desconfía de precios por debajo de 25 € en modelos de 40 oz y comprueba que la caja o el interior incluyan el folleto oficial en papel reciclado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido: qué Stanley comprar según tu perfil",
+    "paragraphs": [
+      "Si trabajas en oficina o desde casa y quieres beber más agua sin levantarte de la silla, el Quencher H2.0 FlowState de 30 o 40 oz es el rey indiscutible. Si lo vas a llevar en el bolso, transporte público o gimnasio, salta directamente al Quencher ProTour o a la botella IceFlow Flip Straw para evitar derrames.",
+      "Para llevar café caliente al trabajo sin cargar peso, la Stanley AeroLight Transit de 470 ml es comodísima; y si buscas un termo clásico de por vida para montaña, carretera o mate, el Classic Legendary de 1 L sigue siendo insustituible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el único vaso Stanley tipo Quencher que no gotea nada?",
+      "answer": "El Stanley Quencher ProTour Flip Straw. Tiene el mismo cuerpo cónico, asa y aislamiento que el H2.0, pero sustituye la tapa abierta por una boquilla abatible 100 % estanca."
+    },
+    {
+      "question": "¿Se pueden lavar los termos y vasos Stanley en el lavavajillas?",
+      "answer": "Sí, la mayoría de modelos actuales (Quencher H2.0, ProTour, IceFlow, AeroLight y Classic) son aptos para lavavajillas, aunque lavar a mano conserva mejor el color mate a largo plazo."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre Stanley Classic y Stanley AeroLight?",
+      "answer": "El Classic usa acero grueso de máxima robustez y conserva el calor 24 horas (pesa 810 g en 1 L). El AeroLight usa acero hilado un 33 % más ligero para desplazamientos urbanos diarios con menor peso."
+    },
+    {
+      "question": "¿Los vasos Stanley llevan plomo en contacto con el agua?",
+      "answer": "No. El interior que toca tu bebida es 100 % acero inoxidable 18/8 de grado alimentario. La pequeña gota de soldadura empleada tradicionalmente en la base sellada queda completamente encapsulada bajo un disco de acero inoxidable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vasos-termicos-asa-sorbete-tumblers",
+    "mejores-vasos-termicos-antifugas-para-coche",
+    "tienen-plomo-vasos-stanley-sello-vacio-explicacion",
+    "que-hacer-si-se-cae-disco-base-termo"
+  ]
+}

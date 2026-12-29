@@ -1,0 +1,187 @@
+{
+  "id": 271,
+  "slug": "como-quitar-sabor-metalico-termo-nuevo-primer-uso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-diseno-materiales-especiales",
+  "title": "Cómo Quitar el Sabor Metálico de un Termo Nuevo Antes de Estrenarlo",
+  "metaDescription": "Lavado inicial paso a paso para retirar residuos microscópicos de aceites de pulido industrial y comprobar la estanqueidad antes de usarlo por primera vez.",
+  "primaryKeyword": "como curar quitar sabor metalico termo nuevo primer uso",
+  "secondaryKeywords": [
+    "estrenar botella termica consejos",
+    "lavar termo nuevo bicarbonato",
+    "termo nuevo sabe a metal"
+  ],
+  "searchIntentSummary": "Guía práctica de primer uso muy buscada.",
+  "amazonBrandsModels": [
+    "Bottle Bright Pastillas",
+    "Hydro Flask Wide Mouth"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Para cualquier termo o botella nueva",
+    "hotColdHours": "Prueba de vacío + limpieza inicial",
+    "materialGrade": "Acero 18/8, 18/10, 316 y siliconas",
+    "lidType": "Desmontaje inicial de juntas",
+    "cupHolderFit": "No aplica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un termo o botella térmica nueva no debe estrenarse solo con un aclarado rápido bajo el grifo: durante el embutido y pulido industrial del acero quedan trazas microscópicas de aceites de mecanizado y polvo metálico responsables del sabor a metal. Para eliminarlos en 15 minutos, lávalo con agua caliente y jabón neutro, haz un remojo rápido con bicarbonato sódico (o una pastilla limpiadora) y comprueba la integridad de la cámara de vacío antes de tirar la caja.",
+  "comparisonTable": {
+    "caption": "Protocolo de primer uso en 4 pasos para termos y botellas nuevas",
+    "headers": [
+      "Paso",
+      "Objetivo técnico",
+      "Qué usar",
+      "Tiempo",
+      "Error a evitar"
+    ],
+    "rows": [
+      [
+        "1. Lavado desengrasante",
+        "Retirar aceites de pulido de fábrica",
+        "Agua caliente + jabón neutro + cepillo suave",
+        "2 minutos",
+        "Usar estropajo verde que raye el interior"
+      ],
+      [
+        "2. Baño neutralizador",
+        "Eliminar olor a goma nueva y sabor metálico",
+        "1 cucharada bicarbonato + agua tibia (o Bottle Bright)",
+        "20 minutos",
+        "Cerrar el tapón si usas pastilla efervescente"
+      ],
+      [
+        "3. Prueba de vacío en caliente",
+        "Verificar que no vino defectuoso de fábrica",
+        "Agua hirviendo 5 minutos cerrado",
+        "5 minutos",
+        "Hacerlo después de tirar el embalaje"
+      ],
+      [
+        "4. Revisión de juntas",
+        "Comprobar estanqueidad antes de meter en mochila",
+        "Agitar boca abajo sobre el fregadero",
+        "15 segundos",
+        "Asumir que la junta vino bien asentada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bottle Bright Pastillas Limpiadoras (12 uds)",
+      "badge": "Estreno y mantenimiento sin esfuerzo",
+      "bestFor": "Desengrasar y neutralizar olores de fábrica en botellas nuevas de cuello estrecho",
+      "capacitySpec": "1 pastilla por cada 500–1000 ml",
+      "thermalSpec": "Oxígeno activo biodegradable sin cloro",
+      "priceRange": "9 € – 13 €",
+      "keySpecs": [
+        "Disuelve residuos de fabricación sin frotar",
+        "No deja perfume ni sabor a jabón",
+        "Seguro para acero 18/8, titanio y siliconas"
+      ],
+      "pros": [
+        "Llega al fondo de botellas estrechas donde no entra una esponja",
+        "Deja el acero completamente neutro desde el primer día"
+      ],
+      "cons": [
+        "Es opcional si ya tienes bicarbonato sódico en la despensa"
+      ],
+      "analysis": "Si estrenas una botella de boca estrecha como una Chilly's Original o un termo clásico de montaña, una pastilla de oxígeno activo limpia en 20 minutos todas las esquinas del fondo sin necesidad de cepillos largos.",
+      "queryES": "Bottle Bright pastillas limpiadoras botellas",
+      "queryUS": "Bottle Bright natural cleaning tablets"
+    },
+    {
+      "name": "Hydro Flask Wide Mouth (591 ml / 946 ml)",
+      "badge": "Ejemplo de acero 18/8 de fácil limpieza",
+      "bestFor": "Quienes buscan boca ancha para estrenar y limpiar sin complicaciones",
+      "capacitySpec": "591 ml (20 oz) / 946 ml (32 oz)",
+      "thermalSpec": "24 h frío / 12 h calor (TempShield)",
+      "priceRange": "34 € – 44 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 pro-grade libre de BPA",
+        "Boca ancha de 58 mm fácil de inspeccionar y lavar",
+        "Pintura en polvo antideslizante"
+      ],
+      "pros": [
+        "Pulido interior uniforme sin apenas sabor inicial tras el primer lavado",
+        "Compatible con múltiples tapas"
+      ],
+      "cons": [
+        "Las tapas de pajita requieren limpieza extra de la goma al estrenarlas"
+      ],
+      "analysis": "Las marcas de primer nivel como Hydro Flask realizan un lavado electrolítico final en fábrica, pero aun así conviene realizar el protocolo de bicarbonato y la prueba térmica de 5 minutos antes de salir de casa.",
+      "queryES": "Hydro Flask Wide Mouth 591 ml",
+      "queryUS": "Hydro Flask Wide Mouth 20 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-un-termo-nuevo-sabe-a-metal-o-goma",
+      "heading": "Por qué un termo nuevo puede saber a metal o a goma el primer día",
+      "level": 2,
+      "paragraphs": [
+        "Para dar forma a un cilindro de acero inoxidable 18/8 mediante embutición profunda y pulirlo por dentro, las fábricas utilizan lubricantes industriales y pastas de pulido. Aunque los envases se lavan antes de salir de planta, pueden quedar restos microscópicos en la rosca o polvo del cartón de embalaje.",
+        "Al mismo tiempo, las juntas de silicona recién moldeadas desprenden durante los primeros días un ligero olor a goma nueva que se transfiere al agua si no se neutraliza antes de estrenarlo."
+      ],
+      "callout": {
+        "label": "No hace falta «curar» el acero con sal o leche",
+        "text": "Algunos mitos de internet recomiendan llenar el termo nuevo con leche o sal gruesa para curarlo. No sirve de nada en acero inoxidable 18/8 y puede rayar o dejar mal olor; basta agua caliente, jabón y bicarbonato."
+      }
+    },
+    {
+      "id": "prueba-vacio-antes-de-tirar-la-caja",
+      "heading": "La prueba de los 5 minutos que debes hacer antes de tirar la caja",
+      "level": 2,
+      "paragraphs": [
+        "Uno de cada varios cientos de termos puede sufrir un microgolpe durante el transporte que fisure el sellado de vacío. Antes de estrenarlo en una excursión o tirar el embalaje de Amazon, haz esta comprobación en la cocina:",
+        "Llena el termo con agua hirviendo hasta 2 cm del borde, ciérralo y espera exactamente 5 minutos. Toca toda la pared cilíndrica exterior con la palma de la mano: debe sentirse completamente fría a temperatura ambiente. Si notas una zona caliente en el cuerpo central (más allá del anillo del cuello), el vacío está roto y debes tramitar devolución."
+      ]
+    },
+    {
+      "id": "desmontar-juntas-y-pajitas-al-estrenar",
+      "heading": "Revisa el asiento de la junta de silicona y la pajita",
+      "level": 2,
+      "paragraphs": [
+        "En ocasiones, las juntas tóricas de fábrica llegan ligeramente retorcidas en su canal, provocando goteos el primer día que parecen un defecto del termo. Desmonta la junta del tapón, lávala con agua tibia y jabón para quitar el polvo de moldeado y vuelve a colocarla plana y centrada."
+      ]
+    },
+    {
+      "id": "si-el-sabor-metalico-persiste-tras-lavar",
+      "heading": "Qué hacer si sigues notando sabor metálico tras el lavado inicial",
+      "level": 2,
+      "paragraphs": [
+        "Si tras lavar con bicarbonato y jabón sigues percibiendo un claro sabor metálico con agua filtrada, es posible que tengas alta sensibilidad organoléptica al níquel del acero 18/8 o que el envase sea de acero 201 de baja calidad. En ese caso, valora botellas con interior cerámico (Fellow Carter, Kyocera) o de titanio puro."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hay que hervir el termo de acero inoxidable nuevo en una olla antes de usarlo?",
+      "answer": "No es necesario ni recomendable hervir el cuerpo de doble pared en una cazuela, porque el calor extremo directo sobre el metal del fondo puede dañar la pintura exterior o el sellado de la base. Basta con llenarlo por dentro con agua recién hervida."
+    },
+    {
+      "question": "¿Puedo usar lejía para desinfectar una botella nueva?",
+      "answer": "No. La lejía puede corroer el acero inoxidable 18/8 (picaduras microscópicas) y deja un sabor químico muy persistente en las juntas de silicona. Usa agua caliente, jabón neutro y bicarbonato sódico."
+    },
+    {
+      "question": "¿Es normal que el cuello superior se caliente en la prueba del agua hirviendo?",
+      "answer": "Sí, es normal que los últimos 1–2 cm junto a la rosca se noten tibios porque ahí es donde se sueldan las dos paredes de acero. Lo que debe permanecer frío es el cuerpo cilíndrico medio e inferior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-diseno-ultraligeras-uv",
+    "mejores-botellas-termicas-titanio-vidrio-ceramica",
+    "chillys-series-2-bottle-analisis-opiniones",
+    "chillys-original-bottle-analisis-opiniones"
+  ]
+}

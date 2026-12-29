@@ -1,0 +1,173 @@
+{
+  "id": 309,
+  "slug": "diametro-boca-termo-comida-facilidad-limpieza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "Diámetro de Boca en Termos de Comida: De 6,5 cm a 9,5 cm",
+  "metaDescription": "Cómo afecta la anchura de la abertura a la pérdida térmica, la comodidad para comer directo con cuchara y la posibilidad de introducir la mano para fregar.",
+  "primaryKeyword": "diametro boca termo comida facil limpiar comer",
+  "secondaryKeywords": [
+    "boca ancha termo solidos centimetros",
+    "limpiar fondo termo comida"
+  ],
+  "searchIntentSummary": "Guía técnica sobre ergonomía de boca en food jars.",
+  "amazonBrandsModels": [
+    "Thermos Stainless King Food Jar",
+    "Hydro Flask Food Jar"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Food jars de 350 ml a 710 ml",
+    "hotColdHours": "6–12 h según diámetro de boca",
+    "materialGrade": "Acero inoxidable 18/8 doble pared",
+    "lidType": "Aberturas de 6,5 cm a 9,5 cm",
+    "cupHolderFit": "Ergonomía de cuchara y fregado manual"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El diámetro de boca en un termo de comida oscila entre 6,5 cm y 9,5 cm y define un equilibrio directo entre retención de calor y comodidad: bocas de 6,8–7,2 cm (como el Thermos Stainless King) conservan el calor entre 2 y 3 horas más, pero exigen usar cepillo para fregar el fondo; bocas de 8,5–9,5 cm (como el Hydro Flask Food Jar) permiten comer cómodamente sin mancharse los nudillos e introducir la mano con esponja, perdiendo calor algo antes.",
+  "products": [
+    {
+      "name": "Thermos Stainless King Food Jar",
+      "badge": "Boca térmica equilibrada (7 cm)",
+      "bestFor": "Máxima retención de calor durante 7–9 horas en guisos y sopas",
+      "category": "Termo comida boca estándar 7 cm",
+      "capacitySpec": "470 ml (16 oz)",
+      "thermalSpec": "9 horas caliente / 14 horas frío",
+      "priceRange": "26 € – 34 €",
+      "keySpecs": [
+        "Diámetro de boca de ~7,0 cm optimizado para minimizar pérdidas",
+        "Incluye cuchara plegable y tapa exterior utilizable como bol",
+        "Profundidad contenida para alcanzar el fondo con cuchara estándar"
+      ],
+      "pros": [
+        "Conserva la comida por encima de 60 °C durante toda la jornada laboral",
+        "Fácil de verter en el bol-tapa si prefieres no comer dentro del cilindro"
+      ],
+      "cons": [
+        "Una mano adulta grande no entra entera hasta el fondo al fregar (requiere cepillo o esponja con mango)"
+      ],
+      "analysis": "El Thermos Stainless King ejemplifica por qué los termos de mayor rendimiento térmico no abren la boca al máximo: sus ~7 cm de diámetro reducen la superficie del tapón de polipropileno por donde escapa el calor, logrando 9 horas de conservación. Para comer directo con cuchara es cómodo en la mitad superior, aunque en los últimos bocados del fondo conviene usar una cuchara de mango largo.",
+      "queryES": "Thermos Stainless King Food Jar 470 ml",
+      "queryUS": "Thermos Stainless King 16 oz Food Jar"
+    },
+    {
+      "name": "Hydro Flask Food Jar",
+      "badge": "Boca extra ancha (~9,2 cm)",
+      "bestFor": "Comer directo como en un bol y lavar con la mano sin cepillos",
+      "category": "Termo comida boca ancha",
+      "capacitySpec": "591 ml (20 oz) / 828 ml (28 oz)",
+      "thermalSpec": "5–6 horas caliente / 12+ horas frío",
+      "priceRange": "36 € – 46 €",
+      "keySpecs": [
+        "Abertura amplísima de ~9,2 cm de diámetro",
+        "Tapa de agarre suave fácil de abrir incluso tras enfriarse",
+        "Acero 18/8 con acabado Color Last apto lavavajillas"
+      ],
+      "pros": [
+        "Comes pasta, ensalada o albóndigas cómodamente sin rozar la rosca con la cuchara",
+        "Cabe la mano entera con esponja para fregar el fondo sin esfuerzo"
+      ],
+      "cons": [
+        "Pierde calor más rápido que termos estrechos (ideal para almuerzos de 4–5 h)",
+        "Cuerpo más ancho que ocupa más espacio en bolsas estrechas"
+      ],
+      "analysis": "El Hydro Flask Insulated Food Jar apuesta por la ergonomía total de plato: con más de 9 cm de boca y menor altura que un termo cilíndrico clásico, permite comer directamente dentro del envase con una cuchara normal y lavarlo a mano sin herramientas especiales. A cambio, la mayor superficie de tapa hace que conserve el calor unas 5–6 horas reales frente a las 8–9 de Thermos.",
+      "queryES": "Hydro Flask Food Jar 20 oz",
+      "queryUS": "Hydro Flask Insulated Food Jar 20 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-anchura-boca-vs-calor",
+      "heading": "Por qué una boca de 9,5 cm pierde más calor que una de 7 cm",
+      "level": 2,
+      "paragraphs": [
+        "En un termo sólido, las paredes laterales están selladas al vacío, pero la boca superior está cerrada por un tapón de plástico con espuma aislante. Aunque el tapón esté bien diseñado, conduce mucho más calor que el vacío metálico.",
+        "La pérdida térmica es proporcional al área del círculo de la tapa (π × r²). Pasar de una boca de 7 cm (38,5 cm² de área) a una boca de 9,5 cm (70,9 cm² de área) casi duplica la superficie de escape térmico. Por eso los termos de boca extra ancha rondan las 5–6 horas de calor mientras los de boca media alcanzan 8–10 horas."
+      ],
+      "callout": {
+        "label": "Dato práctico",
+        "text": "Si vas a comer más de 6 horas después de cocinar (por ejemplo, cocinas a las 7:00 y comes a las 14:30), prioriza una boca de 6,8–7,5 cm. Si comes a las 4 horas o llevas ensaladas frías, una boca de 9 cm es mucho más cómoda."
+      }
+    },
+    {
+      "id": "tabla-diametros-boca-food-jars",
+      "heading": "Comparativa de diámetros habituales en termos de comida",
+      "level": 2,
+      "paragraphs": [
+        "Antes de elegir un food jar en Amazon, revisa el ancho de boca en centímetros según el tipo de plato que suelas preparar."
+      ],
+      "table": {
+        "caption": "Relación entre diámetro de boca, ergonomía y retención térmica",
+        "headers": [
+          "Diámetro de boca",
+          "¿Cabe la mano para fregar?",
+          "Comodidad al comer directo",
+          "Calor típico (> 60 °C)"
+        ],
+        "rows": [
+          ["6,5 – 7,2 cm", "No (requiere cepillo)", "Media (mejor volcar en tapa o cuchara larga)", "7 – 10 horas"],
+          ["7,5 – 8,2 cm", "Justo (manos pequeñas)", "Buena para cuchara normal", "6 – 7 horas"],
+          ["8,5 – 9,5 cm", "Sí, sin problema", "Excelente (como un bol pequeño)", "4 – 6 horas"]
+        ]
+      }
+    },
+    {
+      "id": "ergonomia-cuchara-y-profundidad",
+      "heading": "La relación oculta: diámetro de boca frente a profundidad del termo",
+      "level": 2,
+      "paragraphs": [
+        "No solo importa la anchura de la abertura, sino la relación entre anchura y altura. Un termo alto y estrecho (7 cm × 16 cm) te obliga a meter los nudillos dentro del cuello para alcanzar el último tercio de arroz con una cuchara normal.",
+        "Por el contrario, los termos tipo bol bajo y ancho (9 cm × 11 cm) permiten apurar hasta el último grano sin mancharte la mano ni usar cucharas plegables diminutas."
+      ],
+      "bullets": [
+        "Para cremas líquidas y sopas: boca de 7 cm (se sirven fácil en la tapa-bol).",
+        "Para pasta, ensalada de legumbres o arroz: boca de 8,5–9,5 cm.",
+        "Para bebés (papillas): boca de 7–8 cm con profundidad baja de 10–12 cm."
+      ]
+    },
+    {
+      "id": "limpieza-fondo-sin-olores",
+      "heading": "Cómo limpiar sin esfuerzo un termo de boca de 7 cm",
+      "level": 2,
+      "paragraphs": [
+        "Si eliges un termo de boca de 7 cm por su mayor capacidad térmica, evita frustrarte al fregarlo usando un cepillo de cocina con mango corto o una esponja con asa.",
+        "Enjuaga el interior con agua tibia nada más terminar de comer para que la grasa del guiso no se seque en el fondo, y deja la junta de silicona de la tapa secar aparte para prevenir olores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el diámetro ideal de boca para un termo de comida infantil?",
+      "answer": "Entre 7,5 cm y 8,5 cm con poca altura (como el Thermos FUNtainer Food Jar de 290 ml). Permite que un niño coma directo con cuchara pequeña sin mancharse la cara ni volcar el bote."
+    },
+    {
+      "question": "¿Por qué los termos de 9 cm de boca se enfrían antes?",
+      "answer": "Porque casi duplican el área del tapón superior de plástico respecto a un termo de 7 cm, aumentando la pérdida de calor por conducción y convección a través de la tapa."
+    },
+    {
+      "question": "¿Cabe una esponja normal en un termo de 7 cm?",
+      "answer": "La esponja sí cabe, pero una mano adulta estándar no puede girar con comodidad en 7 cm de diámetro. Un cepillo lavavajillas con mango resuelve la limpieza en 15 segundos."
+    },
+    {
+      "question": "¿Se puede meter en el lavavajillas un termo de comida de boca ancha?",
+      "answer": "Depende de la marca: Hydro Flask Food Jar y Stanley Classic Food Jar sí son aptos para lavavajillas; Thermos Stainless King y Zojirushi recomiendan lavado manual del cuerpo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "thermos-stainless-king-food-jar-analisis-opiniones",
+    "stanley-classic-food-jar-spork-analisis"
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": 247,
+  "slug": "silicona-grado-platino-vs-estandar-juntas-termos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-diseno-materiales-especiales",
+  "title": "Silicona de Grado Platino vs Estándar en Juntas y Boquillas",
+  "metaDescription": "Por qué la silicona curada con platino absorbe menos olores, resiste mejor el agua hirviendo sin amarillear y supera pruebas LFGB frente a juntas baratas.",
+  "primaryKeyword": "silicona platino vs silicona normal boquillas termos",
+  "secondaryKeywords": [
+    "que es silicona platino alimentaria",
+    "goma termo huele mal solucion",
+    "certificacion lfgb silicona"
+  ],
+  "searchIntentSummary": "Análisis técnico de materiales sobre silicona platino vs peróxido en juntas de termos.",
+  "amazonBrandsModels": [
+    "Juntas Silicona Grado Alimentario",
+    "Pura Kiki Silicona Platino"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Juntas tóricas, boquillas y pajitas",
+    "hotColdHours": "Resiste de -40 °C a +220 °C sin degradarse",
+    "materialGrade": "Silicona curada con platino (LFGB) vs peróxido (FDA básico)",
+    "lidType": "Sellado hermético de tapas y válvulas",
+    "cupHolderFit": "No aplica (ciencia de materiales)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La silicona de grado platino utiliza un catalizador de platino durante su vulcanización que crea una red molecular mucho más pura y densa que la silicona estándar curada con peróxidos. En un termo, esto significa que las juntas y boquillas de silicona platino no desprenden olor químico inicial, absorben menos aromas de café o jabón, resisten hervidos repetidos sin amarillear y cumplen la exigente normativa europea LFGB.",
+  "comparisonTable": {
+    "caption": "Silicona curada con platino (LFGB) frente a silicona estándar curada con peróxido",
+    "headers": [
+      "Propiedad técnica",
+      "Silicona de Grado Platino",
+      "Silicona Estándar (Peróxido)",
+      "Impacto en tu termo"
+    ],
+    "rows": [
+      [
+        "Catalizador de curado",
+        "Platino (sin subproductos volátiles)",
+        "Peróxidos orgánicos (dejan residuos)",
+        "Cero olor plástico al estrenar"
+      ],
+      [
+        "Porosidad y absorción de olor",
+        "Muy baja",
+        "Media-alta (retiene jabón y café)",
+        "La tapa no huele a lavavajillas"
+      ],
+      [
+        "Estabilidad térmica",
+        "-40 °C a +220 °C sin deformar",
+        "-20 °C a +180 °C (amarillea antes)",
+        "Aguanta hervido y esterilizado"
+      ],
+      [
+        "Normativa habitual",
+        "LFGB (Alemania/UE) + FDA",
+        "FDA básica o sin certificar en copias",
+        "Mayor seguridad en bebés y niños"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pura Kiki Botella Térmica 325 ml (100 % Acero y Silicona Platino)",
+      "badge": "Estándar máximo en bebés",
+      "bestFor": "Familias que buscan cero plástico en contacto con la bebida",
+      "capacitySpec": "325 ml (11 oz)",
+      "thermalSpec": "Doble pared al vacío (hasta 24 h frío / 6-8 h templado)",
+      "priceRange": "28 € – 35 €",
+      "keySpecs": [
+        "Cuerpo de acero 18/8 y boquilla/collarín de silicona grado médico platino",
+        "Certificación Non-Toxic MADE SAFE",
+        "Compatible con tetinas, boquillas y pajitas intercambiables Pura",
+        "Apta para lavavajillas y esterilizador"
+      ],
+      "pros": [
+        "Cero componentes plásticos en toda la botella",
+        "La silicona platino no coge sabor a leche tras esterilizar",
+        "Crece con el niño cambiando solo la boquilla superior"
+      ],
+      "cons": [
+        "Precio superior a botellas infantiles de tapa plástica",
+        "La capucha protectora de silicona puede acumular pelusa en el bolso"
+      ],
+      "analysis": "Pura Kiki es la marca que mejor demuestra la ventaja de la silicona platino: al fabricar sus boquillas, pajitas y fundas con silicona médica curada con platino, soportan decenas de esterilizaciones en agua hirviendo sin volverse pegajosas ni absorber el sabor del detergente.",
+      "queryES": "Pura Kiki botella termica 325 ml",
+      "queryUS": "Pura Kiki Insulated Straw Bottle 11 oz"
+    },
+    {
+      "name": "Pack de Juntas de Silicona Alimentaria de Repuesto (LFGB)",
+      "badge": "Recambio higiénico esencial",
+      "bestFor": "Renovar anillos viejos, amarillentos o con olor en termos Stanley, Hydro Flask u Owala",
+      "capacitySpec": "Packs de 6 a 12 juntas según modelo",
+      "thermalSpec": "Silicona alimentaria libre de BPA (-40 °C a 220 °C)",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Elasticidad recuperada para sellado hermético sin fugas",
+        "Aptas para hervido y lavavajillas",
+        "Disponibles en medidas exactas por marca",
+        "Fácil sustitución sin herramientas"
+      ],
+      "pros": [
+        "Elimina olores persistentes de café o jabón en tapas antiguas",
+        "Devuelve la estanqueidad original al termo por poco dinero",
+        "Permite tener repuestos limpios listos para cambiar"
+      ],
+      "cons": [
+        "Muchos vendedores genéricos no especifican si es curada con platino o peróxido",
+        "Hay que medir exactamente el diámetro antes de pedir"
+      ],
+      "analysis": "Si lavas tu termo en el lavavajillas y notas que el agua sabe a pastilla de detergente, el culpable casi nunca es el acero sino una junta de silicona estándar que ha absorbido los tensioactivos perfumados. Cambiarla por una junta nueva de buena calidad elimina el problema al instante.",
+      "queryES": "juntas silicona repuesto botella termica",
+      "queryUS": "food grade silicone replacement gaskets bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-quimica-platino-vs-peroxido",
+      "heading": "Qué cambia en la fabricación: platino frente a peróxido",
+      "level": 2,
+      "paragraphs": [
+        "La silicona no es un plástico derivado del petróleo, sino un elastómero sintético basado en silicio y oxígeno. Para darle forma sólida y elástica en un molde se necesita un proceso de vulcanización o curado.",
+        "La silicona económica de uso general se cura usando peróxidos orgánicos. Ese proceso deja subproductos volátiles atrapados en el material (lo que produce ese olor acre al abrir un producto barato) y una red molecular más abierta. La silicona de grado platino utiliza platino puro como catalizador: no genera subproductos, resulta mucho más transparente y densa, y no requiere aditivos plastificantes."
+      ]
+    },
+    {
+      "id": "por-que-absorbe-menos-olores-y-jabon",
+      "heading": "Por qué las juntas baratas huelen a jabón o café viejo",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has bebido agua de una botella recién salida del lavavajillas y has sentido un sabor desagradable a detergente, la responsable es la goma de la tapa. Los compuestos aromáticos de las pastillas de lavavajillas y los aceites del café se incrustan con facilidad en la silicona porosa de peróxido.",
+        "La silicona platino tiene una superficie mucho menos permeable: repele mejor los aceites y vuelve a quedar neutra con un simple aclarado."
+      ],
+      "callout": {
+        "label": "Prueba rápida de pellizco",
+        "text": "Si estiras o retuerces una junta o boquilla de silicona transparente y la zona doblada se vuelve blanca opaca, contiene cargas baratas de relleno (no es silicona platino pura). La silicona platino pura mantiene su color uniforme al estirarse."
+      }
+    },
+    {
+      "id": "normativa-lfgb-vs-fda",
+      "heading": "Certificación LFGB frente a FDA: qué buscar en la ficha técnica",
+      "level": 2,
+      "paragraphs": [
+        "En las fichas de Amazon verás a menudo «silicona alimentaria FDA». La norma estadounidense FDA comprueba que no haya migración tóxica básica, pero es más permisiva con cambios de olor o sabor.",
+        "La certificación alemana LFGB (Lebensmittel- und Futtermittelgesetzbuch) es mucho más estricta: incluye pruebas sensoriales y de migración a altas temperaturas que casi solo supera la silicona curada con platino."
+      ]
+    },
+    {
+      "id": "como-desodorizar-juntas-que-ya-cogieron-olor",
+      "heading": "Cómo quitar el sabor a jabón de una junta de silicona",
+      "level": 2,
+      "paragraphs": [
+        "Si tu junta ya absorbió olor a lavavajillas o café, puedes recuperarla hirviéndola 5 minutos en agua con 1 cucharada de bicarbonato sódico o horneándola sola (solo la silicona pura, sin plásticos) durante 20 minutos a 120 °C sobre papel vegetal para evaporar los compuestos volátiles."
+      ]
+    },
+    {
+      "id": "cuando-importa-mas-elegir-platino",
+      "heading": "En qué productos sí compensa exigir silicona platino",
+      "level": 2,
+      "paragraphs": [
+        "En una bota protectora exterior de silicona da exactamente igual qué grado utilice porque no toca la bebida. En cambio, en tetinas de bebés, boquillas infantiles que los niños muerden, pajitas de silicona y juntas internas de termos de café, elegir silicona platino certificada LFGB marca una diferencia enorme en sabor y durabilidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué las juntas transparentes de mi termo se han puesto amarillas?",
+      "answer": "La silicona curada con peróxido tiende a amarillear con el calor del lavavajillas, la luz solar y el contacto con grasas o tomate. La silicona platino resiste mucho más tiempo transparente, aunque también puede teñirse ligeramente con cúrcuma o café muy oscuro."
+    },
+    {
+      "question": "¿Puedo hervir cualquier junta de silicona de un termo para esterilizarla?",
+      "answer": "Sí, siempre que sea silicona pura y la hayas extraído primero de las piezas de plástico duro de la tapa. La silicona soporta 100 °C sin problemas, mientras que algunas tapas plásticas pueden deformarse."
+    },
+    {
+      "question": "¿Es segura la silicona estándar si pone «Libre de BPA»?",
+      "answer": "Toda la silicona es libre de BPA por naturaleza (el BPA es propio de plásticos como el policarbonato). Que ponga libre de BPA no garantiza que sea silicona platino pura sin rellenos."
+    },
+    {
+      "question": "¿Cómo evito que la junta de mi botella coja sabor a pastilla de lavavajillas?",
+      "answer": "Lava la tapa a mano con una gota de jabón neutro sin perfumes intensos, o utiliza detergente ecológico inodoro si metes las piezas de silicona en el lavavajillas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-diseno-ultraligeras-uv",
+    "mejores-botellas-termicas-titanio-vidrio-ceramica",
+    "chillys-series-2-bottle-analisis-opiniones",
+    "chillys-original-bottle-analisis-opiniones"
+  ]
+}

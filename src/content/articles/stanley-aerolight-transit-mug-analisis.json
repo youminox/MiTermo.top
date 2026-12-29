@@ -1,0 +1,223 @@
+{
+  "id": 91,
+  "slug": "stanley-aerolight-transit-mug-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termos-cafe-viaje",
+  "title": "Stanley AeroLight Transit Mug: Análisis del Termo Ultraligero",
+  "metaDescription": "Evaluación del Stanley AeroLight Transit Mug (350 y 470 ml): acero centrifugado 33% más liviano, 100% antifugas en mochila y retención térmica en trayectos diarios.",
+  "primaryKeyword": "stanley aerolight transit mug analisis",
+  "secondaryKeywords": [
+    "stanley aerolight opiniones",
+    "termo stanley ligero cafe",
+    "stanley transit mug 470 ml"
+  ],
+  "searchIntentSummary": "Reseña individual del Stanley AeroLight Transit Mug.",
+  "amazonBrandsModels": [
+    "Stanley AeroLight Transit Mug",
+    "Zojirushi SM-SD",
+    "Contigo West Loop"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "350 ml (12 oz) / 470 ml (16 oz)",
+    "hotColdHours": "4–6 h calor / 6–8 h frío (hasta 8 h en 470 ml)",
+    "materialGrade": "Acero inoxidable 18/8 centrifugado (AeroLight)",
+    "lidType": "Tapa abatible Drink-Through con seguro antifugas",
+    "cupHolderFit": "Sí (69 mm de diámetro muy estilizado)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1370,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Stanley AeroLight Transit Mug soluciona la mayor crítica histórica de Stanley —el peso excesivo— utilizando acero inoxidable centrifugado un 33 % más ligero que sus vasos convencionales (apenas 240 g en 470 ml). Es 100 % antifugas para llevarlo tumbado en la mochila, cabe en cualquier portavasos gracias a sus 69 mm de diámetro y ofrece 6 horas sólidas de café caliente, aunque la Zojirushi SM-SD lo supera en retención térmica extrema.",
+  "comparisonTable": {
+    "caption": "Stanley AeroLight Transit Mug (470 ml) frente a Zojirushi SM-SD y Contigo West Loop",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Peso vacío",
+      "Calor declarado / real",
+      "Tipo de apertura",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Stanley AeroLight Transit Mug",
+        "350 ml / 470 ml",
+        "180 g / 240 g",
+        "4–6 h calor (6–8 h frío)",
+        "Tapa abatible con clic",
+        "32 € – 40 €"
+      ],
+      [
+        "Zojirushi SM-SD48",
+        "480 ml",
+        "205 g",
+        "6 h >71 °C (hasta 12 h útil)",
+        "One-Touch + bloqueo",
+        "30 € – 38 €"
+      ],
+      [
+        "Contigo West Loop",
+        "470 ml",
+        "340 g",
+        "5 h calor / 12 h frío",
+        "Botón lateral Autoseal",
+        "25 € – 33 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stanley AeroLight Transit Mug (350 ml / 470 ml)",
+      "badge": "Análisis principal",
+      "bestFor": "Transporte diario en mochila, tren o bicicleta donde cada gramo cuenta y necesitas cierre estanco",
+      "capacitySpec": "350 ml (12 oz) / 470 ml (16 oz)",
+      "thermalSpec": "4 h calor (350 ml) / 6 h calor (470 ml)",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 centrifugado (spun-steel) un 33 % más ligero",
+        "Peso pluma: 180 g en 350 ml y 240 g en 470 ml",
+        "Tapa abatible de bloqueo estanco (locking drink-through lid)",
+        "Diámetro estrecho de 69 mm compatible con portavasos y jaulas de bici"
+      ],
+      "pros": [
+        "Ligereza sorprendente frente a cualquier otro termo de Stanley",
+        "Estanqueidad real dentro de mochilas con portátil",
+        "Apto para lavavajillas y fácil de limpiar sin resortes complejos"
+      ],
+      "cons": [
+        "Retención térmica moderada (6 h en 470 ml), pensada para trayectos diarios y no para 24 h",
+        "La tapa abatible requiere usar dos manos o el pulgar con firmeza para abrir"
+      ],
+      "analysis": "Quien asocia la marca Stanley con termos pesados de casi un kilo se sorprende al coger el AeroLight Transit Mug por primera vez: en 470 ml pesa apenas 240 gramos (100 g menos que un Contigo West Loop) gracias a la técnica de acero centrifugado que adelgaza la pared manteniendo la cámara al vacío. Su silueta de solo 69 mm de ancho entra hasta en los portavasos más estrechos de coches pequeños o en los portabidones de bicicletas urbanas. La tapa abatible tiene una junta gruesa y una pestaña de clic firme que sella de forma hermética para ir tumbada en la mochila. Su único compromiso frente a modelos más pesados es térmico: aguanta el café caliente toda la mañana laboral (6 horas reales en 470 ml tras templado), pero no está diseñado para jornadas de 16 horas en alta montaña.",
+      "queryES": "Stanley AeroLight Transit Mug 470ml",
+      "queryUS": "Stanley AeroLight Transit Mug 16 oz"
+    },
+    {
+      "name": "Zojirushi SM-SD48 (480 ml)",
+      "badge": "Alternativa mayor retención",
+      "bestFor": "Quienes buscan ligereza similar (205 g) pero con 10–12 horas reales de calor",
+      "capacitySpec": "480 ml (16 oz)",
+      "thermalSpec": "6 h >71 °C / 6 h <8 °C",
+      "priceRange": "30 € – 38 €",
+      "keySpecs": [
+        "Peso ultraligero de 205 g en vacío",
+        "Interior SlickSteel electropulido fácil de limpiar",
+        "Apertura One-Touch con una sola mano y seguro lateral",
+        "Aislamiento al vacío de máxima eficiencia japonesa"
+      ],
+      "pros": [
+        "Mantiene el café mucho más caliente que el Stanley AeroLight",
+        "Se abre con un solo dedo mientras conduces"
+      ],
+      "cons": [
+        "No es apto para lavavajillas",
+        "Boquilla de plástico más estrecha para limpiar"
+      ],
+      "analysis": "Si comparamos peso y volumen, la Zojirushi SM-SD48 logra ser incluso 35 gramos más ligera que la Stanley AeroLight (205 g frente a 240 g) y retiene el calor prácticamente el doble de horas. Donde la Stanley recupera terreno es en la limpieza fácil de su tapa sin muelles complejos, su compatibilidad con lavavajillas y su estética más robusta.",
+      "queryES": "Zojirushi SM-SD48",
+      "queryUS": "Zojirushi SM-SD48"
+    },
+    {
+      "name": "Contigo West Loop Autoseal (470 ml)",
+      "badge": "Alternativa conducción rápida",
+      "bestFor": "Conductores que priorizan beber con una mano y cierre automático al soltar",
+      "capacitySpec": "470 ml (16 oz)",
+      "thermalSpec": "5 h calor / 12 h frío",
+      "priceRange": "25 € – 33 €",
+      "keySpecs": [
+        "Botón lateral Autoseal que cierra automáticamente al soltar",
+        "Seguro superior para mochila",
+        "Acero inoxidable 18/8",
+        "Tapa abatible Easy-Clean"
+      ],
+      "pros": [
+        "Cero riesgo de olvidar la tapa abierta si se vuelca en el coche",
+        "Precio habitualmente 5–8 € más bajo"
+      ],
+      "cons": [
+        "Pesa 100 g más que el Stanley AeroLight",
+        "Mecanismo interior de tapa más difícil de limpiar a fondo"
+      ],
+      "analysis": "El Contigo West Loop ofrece un rendimiento térmico muy similar al Stanley AeroLight (alrededor de 5–6 horas de calor), pero cambia la ligereza y sencillez mecánica por la comodidad del gatillo automático Autoseal para beber en el coche sin soltar el volante.",
+      "queryES": "Contigo West Loop 470ml",
+      "queryUS": "Contigo West Loop Autoseal"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-acero-centrifugado",
+      "heading": "Qué es el acero centrifugado AeroLight y qué implica en resistencia",
+      "level": 2,
+      "paragraphs": [
+        "La tecnología AeroLight consiste en adelgazar las láminas de acero inoxidable 18/8 mediante un proceso de conformado rotativo (spun-steel) antes de sellar el vacío. Así se elimina alrededor de un tercio del peso metálico sin reducir el volumen interior.",
+        "La contrapartida física es lógica: al ser paredes más finas que las del Stanley Classic Legendary, soporta perfectamente el uso urbano en mochila o bolso, pero se abollará con más facilidad si cae desde altura sobre asfalto o piedra."
+      ],
+      "callout": {
+        "label": "Diámetro de 69 mm: entra en todas partes",
+        "text": "Con apenas 69 mm de ancho, el Stanley AeroLight es más estrecho que casi cualquier otra taza térmica de 470 ml (que suelen medir 74–78 mm), encajando sin rozar en portavasos pequeños y bolsillos de mochila ajustados."
+      }
+    },
+    {
+      "id": "tapa-abatible-y-estanqueidad",
+      "heading": "Cómo funciona la tapa abatible antifugas",
+      "level": 2,
+      "paragraphs": [
+        "La tapa del Transit Mug no tiene botones ni resortes metálicos ocultos: es una pieza de polipropileno grueso con una pestaña superior abatible que encaja a presión sobre la boquilla de bebida, sellada con una junta de silicona.",
+        "Al bajar la pestaña hace un clic claro y queda completamente hermética para meterla tumbada en la mochila. Al abrirla, la pestaña se abate 180 grados hacia atrás y queda fijada para no tocar tu nariz al beber."
+      ]
+    },
+    {
+      "id": "350ml-vs-470ml-retencion-real",
+      "heading": "¿350 ml o 470 ml? Diferencia en horas de café caliente",
+      "level": 2,
+      "paragraphs": [
+        "La versión de 350 ml (12 oz) está orientada a un café largo matutino o té de media mañana: declara 4 horas de calor y 6 de frío. En la práctica, si la precalientas 2 minutos con agua caliente, el café sigue a buena temperatura bebible unas 4 a 5 horas.",
+        "La versión de 470 ml (16 oz) declara 6 horas de calor y 8 de frío, pero con precalentado previo aguanta fácilmente entre 6 y 7 horas por encima de 58 °C, siendo la opción más recomendable si sales a las 8:00 y quieres seguir tomando café caliente a mediodía."
+      ]
+    },
+    {
+      "id": "limpieza-lavavajillas-pintura",
+      "heading": "Limpieza diaria, lavavajillas y durabilidad de colores",
+      "level": 2,
+      "paragraphs": [
+        "Al no tener válvulas internas complejas ni resortes, la tapa se lava en segundos bajo el grifo con una esponja o en la bandeja superior del lavavajillas. El cuerpo también es apto para lavavajillas según Stanley, aunque en colores claros o mates es preferible lavarlo a mano para evitar roces con otros utensilios."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuándo elegir el Stanley AeroLight Transit Mug",
+    "paragraphs": [
+      "El Stanley AeroLight Transit Mug es la compra perfecta si te desplazas a pie, en metro o en bici con mochila y buscas una taza térmica verdaderamente ligera (240 g), estrecha, 100 % estanca y muy fácil de limpiar sin piezas pequeñas donde se quede olor a leche.",
+      "Si en cambio necesitas que el café aguante hirviendo 12 horas seguidas o prefieres abrir con un solo clic mientras conduces, la Zojirushi SM-SD48 o la Kambukka Etna 500 ml te darán más autonomía térmica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Stanley AeroLight Transit Mug cabe debajo de una cafetera Nespresso o espresso?",
+      "answer": "La versión de 350 ml mide unos 16,3 cm de alto (alrededor de 14 cm sin tapa), por lo que cabe en la mayoría de cafeteras retirando la bandeja inferior. La de 470 ml supera los 20 cm y requiere preparar el café en una jarra o taza primero."
+    },
+    {
+      "question": "¿Gotea si lo llevo tumbado en la mochila junto al portátil?",
+      "answer": "No. Siempre que la pestaña abatible esté bajada hasta hacer clic y la tapa principal bien roscada, el cierre es 100 % hermético."
+    },
+    {
+      "question": "¿Mantiene menos el calor que el Stanley Classic porque pesa menos?",
+      "answer": "Sí, pero sobre todo por su menor volumen (350–470 ml frente a 1.000 ml) y por tener una tapa abatible fina en lugar de un tapón macizo de media vuelta con taza exterior. Para trayectos de 4 a 6 horas cumple sobradamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "por-que-cafe-cambia-sabor-acido-termo-acero",
+    "temperatura-exacta-echar-cafe-en-termo-viaje"
+  ]
+}

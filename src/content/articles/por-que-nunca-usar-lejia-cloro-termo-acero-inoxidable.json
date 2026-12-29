@@ -1,0 +1,190 @@
+{
+  "id": 80,
+  "slug": "por-que-nunca-usar-lejia-cloro-termo-acero-inoxidable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-repuestos-termos",
+  "title": "Por Qué Nunca Debes Usar Lejía (Cloro) en un Termo de Acero",
+  "metaDescription": "Explicación química de la corrosión por picadura (pitting) que destruye la capa pasiva de óxido de cromo del acero 18/8 y arruina las soldaduras y gomas.",
+  "primaryKeyword": "se puede usar lejia cloro limpiar termo acero inoxidable",
+  "secondaryKeywords": [
+    "cloro oxida acero inoxidable",
+    "desinfectar termo sin lejia",
+    "pitting corrosion acero 304"
+  ],
+  "searchIntentSummary": "Guía preventiva de química doméstica imprescindible.",
+  "amazonBrandsModels": [
+    "Bottle Bright Sin Cloro",
+    "Acido Citrico Alimentario"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Aplica a todo termo de acero 18/8 (AISI 304) y 18/10",
+    "hotColdHours": "El daño por cloro es acumulativo e irreversible",
+    "materialGrade": "Capa pasiva de óxido de cromo (Cr2O3)",
+    "lidType": "Afecta también a juntas de silicona y soldaduras",
+    "cupHolderFit": "No aplica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca uses lejía (hipoclorito de sodio) para limpiar o blanquear un termo de acero inoxidable 18/8 (AISI 304). Los iones cloruro atacan la película microscópica de óxido de cromo que protege el acero frente al óxido, provocando 'corrosión por picadura' (pitting): pequeños poros oscuros irreversibles que pueden perforar las soldaduras del fondo y liberar gusto metálico. Usa oxígeno activo (percarbonato) o ácido cítrico en su lugar.",
+  "comparisonTable": {
+    "caption": "Seguridad química de limpiadores domésticos sobre acero inoxidable 18/8 (AISI 304)",
+    "headers": [
+      "Producto limpiador",
+      "Efecto en acero 18/8",
+      "Efecto en juntas de silicona",
+      "Veredicto"
+    ],
+    "rows": [
+      [
+        "Lejía (hipoclorito de sodio)",
+        "Corrosión por picadura (pitting) y óxido",
+        "Reseca, agrieta y deja olor a cloro",
+        "PROHIBIDO en termos"
+      ],
+      [
+        "Percarbonato sódico / Bottle Bright",
+        "Inofensivo (oxígeno activo neutro)",
+        "Limpia sin degradar la elasticidad",
+        "RECOMENDADO (manchas café/té)"
+      ],
+      [
+        "Ácido cítrico alimentario",
+        "Inofensivo (disuelve cal sin picar)",
+        "Seguro en dosis diluidas",
+        "RECOMENDADO (cal y minerales)"
+      ],
+      [
+        "Bicarbonato + agua tibia",
+        "Inofensivo y desodorizante",
+        "Seguro y quita olores",
+        "RECOMENDADO (uso frecuente)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bottle Bright Pastillas Limpiadoras Sin Cloro (12/24 uds)",
+      "badge": "Desinfección segura sin lejía",
+      "bestFor": "Quitar manchas negras de té/café y desodorizar termos sin atacar el acero",
+      "capacitySpec": "1 pastilla por cada 0,5–1 L",
+      "thermalSpec": "Uso en agua tibia (sin cloro ni fragancias)",
+      "priceRange": "9 € – 15 €",
+      "keySpecs": [
+        "Fórmula libre de cloro, lejía, fosfatos y perfumes",
+        "Actúa mediante oxígeno activo biodegradable",
+        "Segura para acero 18/8, 316, revestimiento cerámico y silicona"
+      ],
+      "pros": [
+        "Limpia tan bien como la lejía las manchas de taninos sin picar el metal",
+        "Cero olor residual tras aclarar"
+      ],
+      "cons": [
+        "Coste por lavado superior al bicarbonato a granel",
+        "Hay que dejar el termo destapado mientras efervesce"
+      ],
+      "analysis": "Quienes recurren a la lejía suelen hacerlo por desesperación ante un fondo negro de café o té que no sale con jabón normal. Las pastillas Bottle Bright resuelven ese mismo problema en 15 minutos mediante percarbonato y ácido cítrico, dejando el acero brillante sin comprometer la capa protectora de óxido de cromo.",
+      "queryES": "Bottle Bright pastillas limpiadoras",
+      "queryUS": "Bottle Bright cleaning tablets"
+    },
+    {
+      "name": "Ácido Cítrico Alimentario en Polvo (1 kg)",
+      "badge": "Mejor antical y desincrustante barato",
+      "bestFor": "Eliminar costras blancas de cal del agua dura y abrillantar el interior",
+      "capacitySpec": "1 cucharada sopera por litro de agua caliente",
+      "thermalSpec": "Remojo de 20 minutos",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Grado alimentario 100 % puro sin aditivos",
+        "Disuelve depósitos minerales de calcio y magnesio sin rayar",
+        "Cunde para decenas de limpiezas en termos y hervidores"
+      ],
+      "pros": [
+        "Económico y sin olor fuerte (a diferencia del vinagre)",
+        "Seguro para acero 18/8 y boquillas de silicona"
+      ],
+      "cons": [
+        "Menos eficaz contra aceites de café que el percarbonato sódico",
+        "No mezclar nunca con lejía"
+      ],
+      "analysis": "Si vives en una zona de agua dura y ves manchas blancas o irisadas en el fondo del termo, una cucharada de ácido cítrico alimentario en agua caliente las disuelve en 20 minutos sin dejar el olor penetrante del vinagre en la junta de silicona.",
+      "queryES": "acido citrico alimentario 1 kg",
+      "queryUS": "food grade citric acid powder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-la-corrosion-por-picadura-en-acero-304",
+      "heading": "Qué es la corrosión por picadura (pitting) y cómo destruye tu termo",
+      "level": 2,
+      "paragraphs": [
+        "El acero inoxidable 18/8 (AISI 304) no es 'inoxidable' por magia: contiene un 18 % de cromo que, al contacto con el oxígeno del aire, forma una película invisible y autorreparable de óxido de cromo en la superficie. Esa capa impide que el hierro del interior entre en contacto con el agua.",
+        "Cuando llenas el termo con lejía diluida o agua muy clorada y la dejas en remojo, los iones cloruro penetran y rompen localmente esa capa pasiva. En esos puntos microscópicos se inicia una reacción electroquímica acelerada llamada corrosión por picadura (pitting corrosion): el metal se oxida hacia dentro formando pequeños cráteres negros o puntos de óxido marrón."
+      ]
+    },
+    {
+      "id": "riesgos-en-soldaduras-y-juntas-de-silicona",
+      "heading": "Por qué las soldaduras del fondo y las gomas sufren todavía más",
+      "level": 2,
+      "paragraphs": [
+        "Las zonas más vulnerables al cloro no son las paredes lisas del cilindro, sino las líneas de soldadura del fondo o del cuello donde se unieron las piezas de acero. Como la chapa de un termo moderno mide apenas 0,4 a 0,6 milímetros de espesor, una picadura profunda puede llegar a crear un microporo que rompa el vacío térmico.",
+        "Además, la lejía degrada la silicona alimentaria de la tapa: vuelve la junta pegajosa o quebradiza e impregna un olor a cloro muy difícil de quitar."
+      ],
+      "callout": {
+        "label": "Advertencia de mezcla peligrosa",
+        "text": "Nunca mezcles lejía con vinagre ni con ácido cítrico dentro de un termo o fregadero: la reacción libera gas cloro tóxico muy irritante para las vías respiratorias."
+      }
+    },
+    {
+      "id": "alternativas-seguras-segun-el-problema",
+      "heading": "Qué usar en lugar de lejía según lo que quieras limpiar",
+      "level": 2,
+      "paragraphs": [
+        "Para cada tipo de suciedad o mal olor en termos de acero existe un sustituto seguro y más eficaz que el cloro:"
+      ],
+      "bullets": [
+        "Manchas oscuras de café/té y olores rancios: 1 cucharadita de percarbonato sódico o 1 pastilla Bottle Bright en agua tibia (dejar destapado 20 min).",
+        "Costra blanca de cal: 1 cucharada de ácido cítrico alimentario en agua caliente durante 20 min.",
+        "Desinfección tras moho en la tapa: desmontar siliconas, cepillar con jabón neutro y sumergir en agua a 70 °C con percarbonato."
+      ]
+    },
+    {
+      "id": "como-recuperar-capa-pasiva-del-acero",
+      "heading": "Cómo proteger la capa pasiva de tu termo tras cada lavado",
+      "level": 2,
+      "paragraphs": [
+        "Para que la película protectora de óxido de cromo se mantenga intacta durante años, aclara siempre con agua limpia tras usar cualquier producto ácido o alcalino y deja secar el termo completamente boca arriba antes de volver a enroscar la tapa.",
+        "Evita también dejar bebidas isotónicas con sal o zumos cítricos estancados más de 24 horas dentro del recipiente, ya que los cloruros y ácidos prolongados en reposo debilitan la pasivación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pasa algo si usé lejía una sola vez muy diluida en mi termo?",
+      "answer": "Si fue un aclarado rápido con poca concentración y enjuagaste bien enseguida, probablemente no haya daño visible. Revisa el fondo con una linterna buscando puntitos marrones de óxido y no repitas el uso."
+    },
+    {
+      "question": "¿Qué hago si ya han salido puntos de óxido dentro del termo tras usar lejía?",
+      "answer": "Prueba a limpiar suavemente la zona con una pasta de bicarbonato y agua o ácido cítrico para retirar el óxido superficial y deja el termo abierto y seco 24 horas para que se regenere la capa de óxido de cromo. Si las picaduras son profundas o huele a metal, conviene reemplazarlo."
+    },
+    {
+      "question": "¿El acero inoxidable 316 resiste mejor la lejía que el 304 (18/8)?",
+      "answer": "El acero 316 contiene molibdeno y resiste mejor los cloruros de agua salada, pero incluso los fabricantes de termos en acero 316 prohíben el uso de lejía doméstica concentrada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-repuestos-stanley-owala-hydro-flask",
+    "mejores-kits-cepillos-limpiar-botellas-termicas",
+    "oxo-good-grips-set-limpieza-botellas-analisis",
+    "bottle-bright-pastillas-limpiadoras-termos-analisis"
+  ]
+}

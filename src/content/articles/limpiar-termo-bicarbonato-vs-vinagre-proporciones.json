@@ -1,0 +1,211 @@
+{
+  "id": 64,
+  "slug": "limpiar-termo-bicarbonato-vs-vinagre-proporciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-repuestos-termos",
+  "title": "Limpiar un Termo con Bicarbonato vs Vinagre: Proporciones y Errores",
+  "metaDescription": "Por qué mezclar bicarbonato y vinagre a la vez se neutraliza (solo hace espuma) y cómo usarlos en fases separadas para eliminar grasa, olor y cal de forma científica.",
+  "primaryKeyword": "limpiar termo con bicarbonato y vinagre proporciones",
+  "secondaryKeywords": [
+    "bicarbonato o vinagre para termo",
+    "nunca cerrar termo con vinagre bicarbonato",
+    "limpieza casera botellas acero"
+  ],
+  "searchIntentSummary": "Guía química práctica corrigiendo un mito viral de limpieza.",
+  "amazonBrandsModels": [
+    "OXO Good Grips Cepillo",
+    "Bottle Bright Pastillas"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Proporciones calibradas para 500 ml – 1 L",
+    "hotColdHours": "Conserva intacto el vacío térmico",
+    "materialGrade": "Seguro para acero 18/8, 18/10, 316 y cerámica",
+    "lidType": "Limpiar siempre con la tapa abierta",
+    "cupHolderFit": "No aplica (guía química de limpieza)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Mezclar bicarbonato de sodio y vinagre blanco al mismo tiempo dentro de un termo es un error químico: la base y el ácido se neutralizan entre sí produciendo agua salada y dióxido de carbono, perdiendo casi todo su poder limpiador tras la espuma inicial. Para limpiar un termo de verdad debes usarlos por separado: primero bicarbonato (1 cucharada por 500 ml de agua tibia) para grasa y olores, y después vinagre (1 parte por 3 de agua) si queda cal.",
+  "comparisonTable": {
+    "caption": "Qué limpia cada agente químico y proporción exacta por cada 500 ml de capacidad",
+    "headers": [
+      "Agente limpiador",
+      "pH aproximado",
+      "Proporción por 500 ml",
+      "Qué elimina mejor",
+      "Tiempo recomendado"
+    ],
+    "rows": [
+      [
+        "Bicarbonato sódico (solo)",
+        "pH 8,3 (alcalino suave)",
+        "1 cucharada sopera (15 g) en agua a 50 °C",
+        "Grasa de leche, taninos de café, olores ácidos",
+        "30 – 60 min"
+      ],
+      [
+        "Vinagre blanco (solo)",
+        "pH 2,5 – 3,0 (ácido)",
+        "125 ml de vinagre + 375 ml de agua tibia",
+        "Incrustaciones de cal, manchas minerales, sarro",
+        "20 – 30 min"
+      ],
+      [
+        "Bicarbonato + vinagre juntos",
+        "pH ~7,0 (neutro)",
+        "Se neutralizan formando acetato sódico",
+        "Solo arrastre leve por burbujeo inicial",
+        "No recomendado"
+      ],
+      [
+        "Pastillas oxígeno activo",
+        "pH 9,5 – 10,5 (alcalino)",
+        "1 tableta en 500-750 ml de agua tibia",
+        "Biofilm orgánico, manchas oscuras de té y café",
+        "15 – 30 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OXO Good Grips Cepillo Largo para Botellas Térmicas",
+      "badge": "Complemento mecánico",
+      "bestFor": "Frotar pasta de bicarbonato en el fondo del termo sin rayar",
+      "capacitySpec": "32 cm de longitud total",
+      "thermalSpec": "Cerdas dobles de nailon firme en punta y suaves en lateral",
+      "priceRange": "11 € – 15 €",
+      "keySpecs": [
+        "Cabezal con cerdas más rígidas en la punta para el fondo",
+        "Cuello flexible que entra en bocas de 35 mm o más",
+        "Mango antideslizante ergonómico",
+        "Libre de BPA y apto para lavavajillas"
+      ],
+      "pros": [
+        "Potencia el efecto abrasivo suave del bicarbonato en manchas de café",
+        "No raya el acero inoxidable ni los recubrimientos cerámicos",
+        "Dura años sin deformar las cerdas"
+      ],
+      "cons": [
+        "No incluye limpiador específico para pajitas en la versión individual",
+        "Demasiado ancho para botellas de cuello muy estrecho (< 30 mm)"
+      ],
+      "analysis": "El bicarbonato y el vinagre ablandan los depósitos orgánicos y minerales, pero la acción mecánica de un buen cepillo reduce el tiempo de remojo a la mitad. El cepillo largo OXO tiene cerdas más firmes justo en la punta para despegar el cerco oscuro del fondo.",
+      "queryES": "OXO Good Grips cepillo botellas",
+      "queryUS": "OXO Good Grips Bottle Brush"
+    },
+    {
+      "name": "Bottle Bright Pastillas Limpiadoras Naturales (12 uds)",
+      "badge": "Alternativa sin olor a vinagre",
+      "bestFor": "Desincrustar manchas de té y café sin mezclar polvos ni líquidos",
+      "capacitySpec": "1 pastilla por litro máximo",
+      "thermalSpec": "Fórmula sin cloro compatible con acero 18/8 y 316",
+      "priceRange": "10 € – 14 €",
+      "keySpecs": [
+        "Bicarbonato y percarbonato sódico en dosis exacta",
+        "Sin fragancias ni residuos de ácido acético",
+        "Limpia el interior sin necesidad de frotar en manchas recientes",
+        "Apto para vejigas de hidratación y tapones"
+      ],
+      "pros": [
+        "Dosificación exacta sin ensuciar la encimera",
+        "Mucho más eficaz que el bicarbonato solo frente a taninos de té negro",
+        "Cero olor residual tras aclarar"
+      ],
+      "cons": [
+        "Más caro por uso que el bicarbonato de cocina",
+        "No disuelve costras gruesas de cal como el vinagre o ácido cítrico"
+      ],
+      "analysis": "Si quieres el poder desengrasante del bicarbonato combinado con oxígeno activo estable sin calcular proporciones ni oler a ensalada, Bottle Bright hace en 20 minutos lo que requiere un doble ciclo casero.",
+      "queryES": "Bottle Bright pastillas",
+      "queryUS": "Bottle Bright Tablets"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-mezclarlos-es-un-mito",
+      "heading": "Por qué mezclar bicarbonato y vinagre a la vez anula su efecto",
+      "level": 2,
+      "paragraphs": [
+        "En redes sociales abundan trucos que recomiendan echar dos cucharadas de bicarbonato dentro del termo y añadir un chorro de vinagre blanco para ver una erupción de espuma. Aunque el burbujeo parece muy espectacular, desde el punto de vista químico estás desperdiciando ambos productos.",
+        "El bicarbonato de sodio es una base suave (pH 8,3) y el vinagre es un ácido acético diluido (pH ~2,8). Al juntarlos reaccionan de inmediato formando acetato de sodio, agua y gas dióxido de carbono (CO2). Una vez cesan las burbujas en 10 segundos, dentro de tu termo queda simplemente agua ligeramente salada con pH neutro, incapaz de disolver grasa ni de desincrustar cal."
+      ],
+      "callout": {
+        "label": "Regla de oro de seguridad",
+        "text": "NUNCA enrosques la tapa del termo si hay bicarbonato y vinagre (o pastillas efervescentes) burbujeando dentro. La rápida liberación de gas CO2 genera presión interna y puede hacer saltar el tapón con fuerza."
+      }
+    },
+    {
+      "id": "cuando-usar-bicarbonato-y-proporciones",
+      "heading": "Cuándo usar solo bicarbonato y proporciones exactas",
+      "level": 2,
+      "paragraphs": [
+        "El bicarbonato sódico es la herramienta adecuada cuando el termo tiene residuos orgánicos, grasa de leche o crema, olores ácidos o restos de café y batidos.",
+        "La proporción calibrada es de 1 cucharada sopera rasa (unos 15 gramos) por cada 500 ml de capacidad de la botella, disuelta en agua tibia a unos 50 °C (no hace falta que hierva). Deja reposar 30 a 60 minutos con la tapa abierta, pasa el cepillo y aclara con abundante agua."
+      ]
+    },
+    {
+      "id": "cuando-usar-vinagre-y-proporciones",
+      "heading": "Cuándo usar solo vinagre blanco y proporciones exactas",
+      "level": 2,
+      "paragraphs": [
+        "El vinagre blanco destilado (o el ácido cítrico en polvo, que no huele) funciona donde el bicarbonato falla: sobre depósitos minerales blancos en el fondo, manchas de cal del agua dura y restos alcalinos.",
+        "Mezcla 1 parte de vinagre blanco por 3 partes de agua tibia (por ejemplo, 125 ml de vinagre y 375 ml de agua para un termo de medio litro). Déjalo actuar entre 20 y 30 minutos máximo. No conviene dejar vinagre puro durante toda la noche porque, aunque el acero 18/8 es muy resistente, la exposición ácida prolongada durante horas puede resecar juntas de goma económicas."
+      ]
+    },
+    {
+      "id": "metodo-secuencial-en-dos-fases",
+      "heading": "Cómo combinar ambos en dos fases si el termo está muy sucio",
+      "level": 2,
+      "paragraphs": [
+        "Si recuperas una botella olvidada con manchas de café y además tiene cerco blanco de cal, aplica ambos agentes en secuencia, nunca juntos:"
+      ],
+      "bullets": [
+        "Fase 1 (alcalina): llena con agua tibia y 1 cucharada de bicarbonato durante 30 minutos para despegar la película grasa y los pigmentos de café. Cepilla y vacía por completo.",
+        "Fase 2 (ácida): aclara con agua limpia y aplica la mezcla de agua tibia con vinagre (3:1) durante 20 minutos para disolver la cal restante y neutralizar olores. Vuelve a aclarar con agua y jabón neutro para quitar el aroma a vinagre."
+      ]
+    },
+    {
+      "id": "productos-prohibidos-en-acero-inoxidable",
+      "heading": "Productos que nunca debes mezclar ni usar en acero inoxidable",
+      "level": 2,
+      "paragraphs": [
+        "Además de evitar la mezcla simultánea bicarbonato-vinagre, mantén fuera de tu termo la lejía (hipoclorito sódico), el amoníaco y los estropajos metálicos de acero al carbono.",
+        "La lejía corroe la capa protectora de cromo del acero 18/8 y puede generar picaduras irreversibles; los estropajos metálicos dejan partículas de hierro que provocan óxido superficial."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo el vinagre para el acero inoxidable 18/8 del termo?",
+      "answer": "En dilución 1:3 o 1:4 y en baños de 20 a 30 minutos, el vinagre blanco doméstico (5-8 % de ácido acético) es totalmente seguro para el acero 18/8 y 316. Solo debes evitar dejar vinagre puro sin diluir durante días seguidos."
+    },
+    {
+      "question": "¿Qué es mejor para quitar el olor a vinagre después de limpiar el termo?",
+      "answer": "Tras vaciar la mezcla de vinagre, lava la botella con agua templada y dos gotas de jabón lavavajillas neutro, aclara bien y déjala secar boca abajo destapada. Si persiste un rastro, un enjuague rápido con media cucharadita de bicarbonato neutraliza el ácido restante al instante."
+    },
+    {
+      "question": "¿Puedo sustituir el vinagre por ácido cítrico en polvo?",
+      "answer": "Sí, es incluso mejor opción para botellas térmicas porque tiene un poder descalcificante similar al vinagre pero es completamente inodoro. Usa 1 cucharadita rasa (5 g) de ácido cítrico alimentario por cada 500 ml de agua caliente durante 20 minutos."
+    },
+    {
+      "question": "¿Sirve el bicarbonato en termos con recubrimiento interior cerámico como Fellow Carter?",
+      "answer": "Sí, disuelto en agua tibia el bicarbonato no daña el recubrimiento cerámico. Sin embargo, evita frotar en seco con pasta espesa de bicarbonato y estropajos duros para no opacar el esmalte cerámico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-repuestos-stanley-owala-hydro-flask",
+    "mejores-kits-cepillos-limpiar-botellas-termicas",
+    "oxo-good-grips-set-limpieza-botellas-analisis",
+    "bottle-bright-pastillas-limpiadoras-termos-analisis"
+  ]
+}

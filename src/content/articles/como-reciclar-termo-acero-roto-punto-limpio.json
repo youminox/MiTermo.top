@@ -1,0 +1,183 @@
+{
+  "id": 188,
+  "slug": "como-reciclar-termo-acero-roto-punto-limpio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Dónde Tirar y Cómo Reciclar un Termo de Acero que Perdió el Vacío",
+  "metaDescription": "Por qué un termo de acero inoxidable NO va al contenedor amarillo de envases, cómo separar la tapa plástica y cómo llevarlo al punto limpio municipal.",
+  "primaryKeyword": "donde tirar un termo de acero inoxidable viejo reciclar",
+  "secondaryKeywords": [
+    "reciclar botella acero inoxidable",
+    "contenedor tirar termo viejo",
+    "punto limpio termos acero"
+  ],
+  "searchIntentSummary": "Guía informativa sobre reciclaje responsable al fin de la vida útil.",
+  "amazonBrandsModels": [
+    "Klean Kanteen TKPro",
+    "24Bottles Clima"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "thermosSpecBadge": {
+    "capacitySpec": "Aplica a termos y botellas de 350 ml a 2 L",
+    "hotColdHours": "Reciclaje infinito del acero 18/8 (AISI 304)",
+    "materialGrade": "Acero inoxidable 304/316 + Polipropileno PP5 + Silicona",
+    "lidType": "Separación de tapón plástico y cuerpo metálico",
+    "cupHolderFit": "No aplica (gestión de residuos)"
+  },
+  "directAnswer": "Un termo o botella térmica de acero inoxidable NUNCA debe tirarse al contenedor amarillo: este contenedor es exclusivo para envases domésticos ligeros (latas, briks, botellas de plástico), no para menaje o recipientes reutilizables de acero grueso. Al final de su vida útil, separa la tapa de plástico y las gomas de silicona, y deposita el cuerpo metálico en el contenedor de chatarra/metales de un punto limpio municipal (o ecoparque) para que el acero 18/8 se funda y recicle al 100 %.",
+  "comparisonTable": {
+    "caption": "Guía rápida de reciclaje por componente de un termo estropeado",
+    "headers": [
+      "Parte del termo",
+      "Material habitual",
+      "Dónde depositarlo correctamente"
+    ],
+    "rows": [
+      [
+        "Cuerpo metálico (sin vacío)",
+        "Acero inoxidable 18/8 (304)",
+        "Punto limpio / Ecoparque (contenedor de metales)"
+      ],
+      [
+        "Tapa roscada de plástico",
+        "Polipropileno (PP5) o Tritan",
+        "Punto limpio (plásticos no envase) o resto según municipio"
+      ],
+      [
+        "Juntas y base de silicona",
+        "Silicona alimentaria",
+        "Contenedor de fracción resto (gris) o punto limpio"
+      ],
+      [
+        "Termo antiguo con ampolla de vidrio",
+        "Vidrio reflectante + plástico",
+        "Punto limpio (no va al iglú verde de envases)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Klean Kanteen TKPro 1 L (Termo 100 % Acero Sin Plástico)",
+      "badge": "Diseño Circular Más Fácil de Reciclar",
+      "bestFor": "Quienes buscan durabilidad extrema y cero plásticos en el tapón",
+      "capacitySpec": "1.000 ml (también 500 ml y 750 ml)",
+      "thermalSpec": "Doble pared Climate Lock: 38 h caliente / 100 h frío",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Construcción íntegra en acero inoxidable 18/8 certificado 90 % reciclado",
+        "Tapón vertedor 360° de acero sin contacto plástico con la bebida",
+        "Garantía Strong as Steel de larga duración"
+      ],
+      "pros": [
+        "Reciclaje final sencillísimo al estar fabricado casi por completo en acero",
+        "Cero piezas plásticas frágiles que obliguen a jubilar el termo antes de tiempo"
+      ],
+      "cons": [
+        "Peso algo superior a termos con tapa plástica convencional"
+      ],
+      "analysis": "Si estás buscando sustituto para un termo que ha perdido el vacío, el Klean Kanteen TKPro destaca por su enfoque de economía circular. Su cuerpo utiliza acero inoxidable certificado con un 90 % de contenido reciclado posconsumo y elimina los tapones de plástico complejos, apostando por un cierre mecánico de acero 18/8 con una única junta de silicona reemplazable.",
+      "queryES": "Klean Kanteen TKPro 1 litro",
+      "queryUS": "Klean Kanteen TKPro insulated thermos 32 oz"
+    },
+    {
+      "name": "24Bottles Clima Bottle 500 ml (Acero Neutro en Carbono)",
+      "badge": "Alternativa Urbana Sostenible",
+      "bestFor": "Botella diaria ligera de reemplazo con bajo impacto ambiental",
+      "capacitySpec": "500 ml | Peso 274 g",
+      "thermalSpec": "Doble pared acero 18/8: 24 h frío / 12 h caliente",
+      "priceRange": "30 € – 36 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 reciclable al 100 % al final de su ciclo",
+        "Tapón minimalista de una sola junta fácil de separar",
+        "Programa de compensación de huella de carbono de la marca"
+      ],
+      "pros": [
+        "Larga vida útil con recambios de juntas y tapones disponibles",
+        "Peso pluma para uso diario en ciudad"
+      ],
+      "cons": [
+        "Si recibe un golpe muy fuerte en la base puede perder el vacío"
+      ],
+      "analysis": "Para reemplazar una botella térmica urbana dañada, la 24Bottles Clima combina acero 18/8 duradero con un diseño minimalista de apenas dos piezas principales, facilitando tanto el mantenimiento diario como la separación de materiales si algún día llega al final de su vida útil.",
+      "queryES": "24Bottles Clima Bottle 500 ml",
+      "queryUS": "24Bottles Clima insulated bottle 500 ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-va-al-contenedor-amarillo",
+      "heading": "Por qué un termo de acero NO debe ir al contenedor amarillo",
+      "level": 2,
+      "paragraphs": [
+        "Es uno de los errores domésticos más frecuentes en España: asociar «metal = contenedor amarillo». El contenedor amarillo está diseñado exclusivamente para envases ligeros de usar y tirar (latas de refresco de aluminio o acero fino, botes de conserva, briks y botellas de plástico) financiados mediante punto verde.",
+        "Cuando un termo grueso de doble pared entra en una planta de clasificación automática, su peso y rigidez pueden dañar los rodillos trituradores o ser rechazados por los separadores ópticos y acabar igualmente en el vertedero como «impropio». Lo mismo ocurre con sartenes, ollas o cubiertos metálicos."
+      ],
+      "bullets": [
+        "Contenedor amarillo: solo envases de un solo uso.",
+        "Punto limpio / chatarrería: cualquier utensilio grueso de acero inoxidable (18/8 o 18/10)."
+      ]
+    },
+    {
+      "id": "como-comprobar-si-perdio-el-vacio",
+      "heading": "Antes de tirarlo: confirma si realmente perdió el vacío o tiene arreglo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos termos acaban en la basura cuando solo tenían la junta de goma reseca o la tapa agrietada. Antes de darlo por perdido, haz el test de temperatura exterior: llénalo con agua hirviendo, ciérralo y toca el cuerpo metálico exterior pasados 5 minutos.",
+        "Si la pared exterior se mantiene fría al tacto (salvo un leve temple justo en el cuello), el vacío interno sigue intacto y el problema está en la tapa. En cambio, si el cuerpo exterior se calienta rápido o «suda» condensación al llenarlo con agua helada, se ha producido una microfisura en la soldadura y el termo ya no aísla."
+      ],
+      "callout": {
+        "label": "Garantía de por vida en marcas premium",
+        "text": "Marcas como Stanley, Hydro Flask, YETI o Klean Kanteen cubren la pérdida espontánea de vacío (si no hay abolladuras graves por caída) dentro de sus garantías. Antes de reciclarlo, revisa si puedes tramitar reemplazo."
+      }
+    },
+    {
+      "id": "reutilizacion-y-separacion-punto-limpio",
+      "heading": "Preparación para el punto limpio o segunda vida en casa",
+      "level": 2,
+      "paragraphs": [
+        "Si el termo ha perdido el vacío pero sigue siendo estanco, recuerda que sigue sirviendo perfectamente como botella simple de acero para agua a temperatura ambiente en casa, en el coche o como macetero/portalápices de taller.",
+        "Si decides reciclarlo, desenrosca la tapa plástica y retira con un palillo las juntas de silicona. Lleva el cilindro de acero limpio al contenedor de metales/chatarra de tu punto limpio fijo o punto limpio móvil de barrio. El acero inoxidable 18/8 contiene níquel y cromo de alto valor industrial y puede fundirse infinitas veces sin perder sus propiedades mecánicas."
+      ]
+    },
+    {
+      "id": "impacto-ambiental-acero-reciclado",
+      "heading": "Qué ocurre con el acero 18/8 cuando llega a la fundición",
+      "level": 2,
+      "paragraphs": [
+        "El acero inoxidable austenítico (304 o 316) es uno de los materiales más rentables y eficientes de reciclar en la industria siderúrgica. Una vez separado en el punto limpio, se tritura, se funde en horno de arco eléctrico y vuelve a convertirse en láminas de acero con idéntica resistencia a la corrosión.",
+        "Elegir al comprar un termo nuevo de marcas con piezas reemplazables (juntas y tapones sueltos) reduce aún más la generación de residuos antes de llegar a este punto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Y qué hago con un termo antiguo que tiene el interior de cristal?",
+      "answer": "Los termos clásicos con ampolla interior de vidrio plateado tampoco van al iglú verde de envases de vidrio, porque llevan recubrimiento metálico reflectante y distinta temperatura de fusión. Llévalos enteros al punto limpio municipal para su gestión segura sin romper el cristal."
+    },
+    {
+      "question": "¿Se puede llevar un termo al punto limpio móvil del ayuntamiento?",
+      "answer": "Sí. Casi todos los puntos limpios móviles urbanos aceptan pequeños utensilios metálicos de cocina, acero inoxidable y plásticos rígidos en cantidades domésticas."
+    },
+    {
+      "question": "¿Cuánto tarda en degradarse un termo de acero si acaba en un vertedero?",
+      "answer": "El acero inoxidable 18/8 está aleado con cromo y níquel precisamente para resistir la corrosión durante siglos, por lo que puede permanecer cientos de años intacto en un vertedero. Reciclarlo en el contenedor de metales evita extraer mineral nuevo y ahorra más del 60 % de energía."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "stanley-classic-legendary-bottle-analisis-opiniones",
+    "thermos-stainless-king-1-2l-analisis-opiniones"
+  ]
+}

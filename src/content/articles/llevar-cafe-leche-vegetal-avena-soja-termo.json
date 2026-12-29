@@ -1,0 +1,185 @@
+{
+  "id": 219,
+  "slug": "llevar-cafe-leche-vegetal-avena-soja-termo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-cafe-viaje",
+  "title": "Cómo Llevar Café con Leche de Avena o Soja en Termo sin Cortarse",
+  "metaDescription": "Por qué la acidez del café y los > 70 °C coagulan bebidas vegetales no barista, cómo atemperar la mezcla y qué versiones aguantan mejor 4–6 horas.",
+  "primaryKeyword": "llevar cafe con leche avena soja termo sin que se corte",
+  "secondaryKeywords": [
+    "leche avena cortada en termo",
+    "bebida vegetal caliente termo",
+    "cafe con soja en vaso termico"
+  ],
+  "searchIntentSummary": "Guía práctica para consumidores de bebidas vegetales.",
+  "amazonBrandsModels": [
+    "Fellow Carter Move Mug",
+    "Kambukka Etna"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Tazas térmicas de 300–500 ml",
+    "hotColdHours": "4–6 h sin flocular usando versión Barista",
+    "materialGrade": "Cerámico o acero electropulido / Snapclean",
+    "lidType": "Tapa estanca fácil de lavar",
+    "cupHolderFit": "71–77 mm estándar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las bebidas vegetales de soja, avena o almendra se cortan dentro del termo cuando sus proteínas sin estabilizar sufren un choque doble: temperatura superior a 70 °C y acidez directa del café (pH 4,8–5,2). Para evitar grumos flotantes durante 4 a 6 horas, utiliza bebidas vegetales etiquetadas como 'Barista' (con fosfatos tamponadores de pH), caliéntalas solo hasta 65 °C y viértelas primero en el termo templado antes de añadir el café.",
+  "comparisonTable": {
+    "caption": "Estabilidad térmica dentro de un termo con café caliente (4–6 h) según bebida vegetal",
+    "headers": [
+      "Tipo de bebida vegetal",
+      "Estabilidad a 65–75 °C con café",
+      "Motivo químico",
+      "Consejo práctico"
+    ],
+    "rows": [
+      [
+        "Avena Barista (con regulador de acidez)",
+        "Muy alta (aguanta 5–6 h homogénea)",
+        "Lleva fosfatos/carbonatos que neutralizan la acidez del café",
+        "No superar 70 °C al calentar"
+      ],
+      [
+        "Soja clásica sin azúcar (no Barista)",
+        "Baja (se corta en 15–30 min)",
+        "Las proteínas de soja coagulan rápido con pH ácido y calor",
+        "Usar versión Soja Barista o atemperar"
+      ],
+      [
+        "Almendra / Arroz sin aditivos",
+        "Media-baja (se separa en capas)",
+        "Poca proteína y emulsión débil al reposar horas",
+        "Agitar suave el termo antes de servir"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fellow Carter Move Mug (355 / 473 ml)",
+      "badge": "Mejor sabor en avena y café",
+      "bestFor": "Conservar limpio el dulzor natural de la avena y los matices del café sin regusto metálico",
+      "capacitySpec": "355 ml / 473 ml",
+      "thermalSpec": "12 h calor / 24 h frío",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Revestimiento interior cerámico True Taste que no altera el pH ni el aroma",
+        "Protector antisalpicaduras Snap-In extraíble",
+        "Rosca 100 % hermética para mochila",
+        "Base de 77 mm para portavasos"
+      ],
+      "pros": [
+        "Los aceites de la avena barista no se adhieren al interior cerámico",
+        "Fácil de enjuagar sin olor residual"
+      ],
+      "cons": [
+        "No apta para lavavajillas",
+        "Remover solo con cuchara de madera o silicona"
+      ],
+      "analysis": "El Fellow Carter Move Mug es especialmente agradecido con cafés con bebida de avena porque su interior cerámico no reacciona con los ácidos del grano ni retiene la película aceitosa típica de las versiones barista. Al beber tres o cuatro horas después, la textura cremosa se mantiene limpia y sin notas metálicas.",
+      "queryES": "Fellow Carter Move Mug",
+      "queryUS": "Fellow Carter Move Mug"
+    },
+    {
+      "name": "Kambukka Etna 3-en-1 Snapclean (300 / 500 ml)",
+      "badge": "Más fácil de higienizar",
+      "bestFor": "Limpiar a fondo restos de bebida vegetal en la tapa cada noche",
+      "capacitySpec": "300 ml / 500 ml",
+      "thermalSpec": "5–9 h calor",
+      "priceRange": "22 € – 34 €",
+      "keySpecs": [
+        "Válvula Snapclean extraíble en una sola pieza",
+        "Tapa 3-en-1 hermética apta para lavavajillas",
+        "Acero inoxidable 18/8",
+        "Base de silicona antideslizante"
+      ],
+      "pros": [
+        "Impide que queden restos espesos de avena o soja en muelles ocultos",
+        "El tamaño de 300 ml cabe bajo cafeteras espresso"
+      ],
+      "cons": [
+        "Acero interior sin cerámica",
+        "Conviene lavar tras cada jornada"
+      ],
+      "analysis": "Las bebidas vegetales barista suelen contener pequeños porcentajes de aceite de girasol o colza y gomas vegetales para lograr espuma. Si esos restos se secan dentro de una tapa de botón cerrada, generan mal olor rápido. La Kambukka Etna permite desmontar el mecanismo entero bajo el grifo en dos segundos.",
+      "queryES": "Kambukka Etna 300ml",
+      "queryUS": "Kambukka Etna travel mug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-floculacion-avena-soja",
+      "heading": "Por qué se corta la leche de soja o avena dentro del termo",
+      "level": 2,
+      "paragraphs": [
+        "Ver pequeños copos blancos flotando en tu café con leche vegetal no significa necesariamente que la bebida esté mala o caducada: se trata de floculación proteica. Las proteínas de la soja o la avena son sensibles al choque ácido-térmico.",
+        "Cuando viertes café recién hecho (con pH ácido entre 4,8 y 5,2) sobre leche vegetal demasiado caliente (>75 °C) o de nevera sin tamponar, las proteínas se desnaturalizan y se agrupan formando grumos visibles. Dentro de un termo cerrado que mantiene el calor durante horas, esa reacción tiene tiempo de sobra para completarse si no eliges la bebida adecuada."
+      ],
+      "callout": {
+        "label": "Seguridad alimentaria frente a la leche de vaca",
+        "text": "Aunque las bebidas vegetales estériles (UHT) no tienen lactosa ni caseína animal, siguen siendo ricas en azúcares y proteínas vegetales. Aplícales la misma regla prudente: consúmelas en 4–6 horas en caliente (>60 °C) y no dejes restos tibios de un día para otro."
+      }
+    },
+    {
+      "id": "protocolo-4-pasos-sin-grumos",
+      "heading": "Truco en 4 pasos para que no se corte durante 5 horas",
+      "level": 2,
+      "paragraphs": [
+        "Cambia el orden y la temperatura de preparación para estabilizar la mezcla antes de cerrar la tapa del termo:",
+        "Primero, elige una bebida vegetal versión 'Barista' (suelen incluir fosfato dipotásico o carbonato cálcico que amortiguan la acidez del café). Segundo, templa el termo 2 minutos con agua caliente y vacíalo. Tercero, calienta la bebida vegetal solo hasta 60–65 °C (nunca la lleves a ebullición) y échala primero en el termo. Por último, añade el café ya atemperado a unos 75–80 °C."
+      ],
+      "bullets": [
+        "Los tuestes medios u oscuros tienen menos acidez agresiva que los cafés muy claros africanos, cortando menos la soja.",
+        "La bebida de avena suele ser más estable ante la acidez que la de soja natural sin aditivos.",
+        "Si notas ligera separación de capas al cabo de 4 horas, agita suavemente el termo cerrado con cuidado antes de abrir."
+      ]
+    },
+    {
+      "id": "diferencia-tuestes-y-tipos-cafe",
+      "heading": "Cómo influye el tipo de café (espresso vs filtrado) en la mezcla",
+      "level": 2,
+      "paragraphs": [
+        "Un café filtrado de tueste ligero de Etiopía o Kenia tiene una acidez cítrica marcada (pH ~4,7) que corta la bebida de soja casi al instante incluso en taza normal. En cambio, un espresso o café de cafetera italiana de tueste medio-oscuro (Brasil o Colombia) resulta mucho más amable con las bebidas vegetales durante varias horas en termo."
+      ]
+    },
+    {
+      "id": "limpieza-aceites-barista",
+      "heading": "Cómo limpiar la película aceitosa de las versiones Barista",
+      "level": 2,
+      "paragraphs": [
+        "Las bebidas vegetales Barista incorporan una pequeña proporción de aceite vegetal para emulsionar mejor. Tras terminar tu café, enjuaga el termo con agua tibia y unas gotas de jabón desengrasante neutro para evitar que quede una película opaca en el acero o la silicona."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo beber el café con leche de avena o soja si se ha cortado ligeramente en el termo?",
+      "answer": "Si preparaste el café esa misma mañana con bebida fresca del frigorífico y se ha mantenido caliente, los grumos son solo proteína coagulada por la acidez del café; no es tóxico, aunque su textura granulosa resulta desagradable."
+    },
+    {
+      "question": "¿Qué bebida vegetal aguanta mejor sin cortarse en un termo?",
+      "answer": "La bebida de avena Barista es la más estable por su menor contenido en proteínas reactivas y sus reguladores de acidez. En segundo lugar queda la soja Barista."
+    },
+    {
+      "question": "¿Se puede llevar café frío con leche vegetal en un termo con hielo?",
+      "answer": "Sí, y de hecho en frío las proteínas no coagulan ni se cortan con la acidez del café. Con hielo abundante se conserva perfecto entre 8 y 12 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "contigo-west-loop-autoseal-analisis-opiniones",
+    "zojirushi-sm-sd-one-touch-analisis-opiniones"
+  ]
+}

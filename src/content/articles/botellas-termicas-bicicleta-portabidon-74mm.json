@@ -1,0 +1,257 @@
+{
+  "id": 129,
+  "slug": "botellas-termicas-bicicleta-portabidon-74mm",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "botellas-termicas-deportivas",
+  "title": "Botellas Térmicas para Portabidón de Bicicleta (74 mm)",
+  "metaDescription": "Guía de compra de bidones y botellas térmicas de acero o polímero que encajan exactas en portabidones estándar de 74 mm sin vibrar ni rayar el cuadro.",
+  "primaryKeyword": "botellas termicas bicicleta portabidon 74mm",
+  "secondaryKeywords": [
+    "bidon termico bici verano",
+    "botella acero portabidon",
+    "diametro portabidon bicicleta"
+  ],
+  "searchIntentSummary": "Subcategoría específica para botellas térmicas compatibles con bicicletas.",
+  "amazonBrandsModels": [
+    "CamelBak Podium Steel",
+    "CamelBak Podium Chill",
+    "Elite Nanofly",
+    "Hydro Flask Standard Mouth"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un portabidón estándar de bicicleta mide entre 73 y 74 mm de diámetro interior, por lo que las botellas anchas de 77–90 mm no entran o dañan las patillas de carbono y aluminio. Para ciclismo de carretera, gravel o MTB necesitas bidones térmicos diseñados específicamente para 74 mm: el CamelBak Podium Steel (acero al vacío con boquilla de alto flujo sin apretar) lidera en retención de frío (14 h), mientras que el CamelBak Podium Chill y el Elite Nanofly ofrecen compresión rápida en marcha para salidas de 2 a 4 horas.",
+  "comparisonTable": {
+    "caption": "Comparativa de botellas y bidones térmicos compatibles con portabidón de 74 mm",
+    "headers": [
+      "Modelo",
+      "Material térmico",
+      "Diámetro",
+      "Capacidad",
+      "Frío real en ruta",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "CamelBak Podium Steel",
+        "Acero inox 18/8 doble pared al vacío",
+        "74 mm (encaje específico)",
+        "530 ml / 650 ml",
+        "14 h (530 ml) / 18 h (650 ml)",
+        "35 € – 45 €"
+      ],
+      [
+        "CamelBak Podium Chill",
+        "Polipropileno TruTaste + espuma aislante",
+        "73–74 mm",
+        "620 ml / 710 ml",
+        "2–3 h frío (2x frente a bidón normal)",
+        "16 € – 22 €"
+      ],
+      [
+        "Elite Nanofly 0-100",
+        "Polímero comprimible + aerogel Nanogel",
+        "74 mm",
+        "500 ml",
+        "Hasta 4 h frío (ultra-ligero 145 g)",
+        "24 € – 32 €"
+      ],
+      [
+        "Hydro Flask Standard Mouth 21 oz",
+        "Acero inox 18/8 doble pared TempShield",
+        "73 mm",
+        "621 ml",
+        "24 h frío (requiere portabidón flexible)",
+        "32 € – 39 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "CamelBak Podium Steel (530 ml / 650 ml)",
+      "badge": "Mejor acero al vacío para bici",
+      "bestFor": "Gravel, bikepacking y rutas largas de verano donde el agua debe seguir helada 6+ horas",
+      "capacitySpec": "530 ml (18 oz) / 650 ml (22 oz)",
+      "thermalSpec": "14 h frío (530 ml) / 18 h frío (650 ml)",
+      "priceRange": "35 € – 45 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 al vacío con perfil moldeado para portabidón de 74 mm",
+        "Boquilla Jet Valve de alto caudal con tubo de ventilación interno (no hace falta apretar)",
+        "Bloqueo giratorio de seguridad antifugas para transporte o tramos de tierra"
+      ],
+      "pros": [
+        "Mantiene el agua helada todo el día bajo el sol sin sabor a plástico",
+        "No requiere apretar el cuerpo metálico para beber en marcha gracias a la válvula de ventilación",
+        "Base ligeramente biselada para entrar suave en portabidones de carga lateral"
+      ],
+      "cons": [
+        "Pesa 300–354 g vacía frente a los 110–145 g de un bidón plástico comprimible",
+        "En portabidones de carbono muy rígidos conviene usar un aro protector de goma para evitar marcas"
+      ],
+      "analysis": "El CamelBak Podium Steel resuelve la eterna paradoja del ciclista en verano: hasta hace poco, si querías acero al vacío de verdad tenías que aceptar un bidón de 77 mm que no cabía en el portabidón, y si querías un bidón de 74 mm tenías que conformarte con plástico y espuma que se calentaba a las dos horas. CamelBak ha diseñado un cilindro de 74 mm exactos con un rebaje en el cuello para que encaje en la pestaña superior del portabidón y no salga disparado en baches. Además, su tapón con tubo de aire permite beber por gravedad a buen caudal sin tener que estrujar el acero.",
+      "queryES": "CamelBak Podium Steel 530 ml",
+      "queryUS": "CamelBak Podium Steel 18 oz"
+    },
+    {
+      "name": "CamelBak Podium Chill (620 ml / 710 ml)",
+      "badge": "Mejor bidón blando comprimible",
+      "bestFor": "Ciclismo de carretera y entrenamientos intensos de 2–3 horas buscando ligereza",
+      "capacitySpec": "620 ml (21 oz) / 710 ml (24 oz)",
+      "thermalSpec": "Mantiene el frío el doble de tiempo que un bidón simple (2–3 h)",
+      "priceRange": "16 € – 22 €",
+      "keySpecs": [
+        "Polipropileno TruTaste libre de BPA con doble pared y lámina aislante interna",
+        "Cuerpo comprimible para lanzar un chorro rápido de agua sin apenas succionar",
+        "Válvula autosellante Jet Valve desmontable"
+      ],
+      "pros": [
+        "Ligero (unos 99–115 g vacío) y silencioso incluso en cuadros de carbono",
+        "El mejor caudal instantáneo al apretar con una mano en pleno esfuerzo",
+        "Precio económico y recambios disponibles en cualquier tienda ciclista"
+      ],
+      "cons": [
+        "No tiene cámara de vacío: a partir de la tercera hora a 35 °C el agua acaba templándose",
+        "La boquilla expuesta recoge polvo en rutas de gravel o MTB si no añades tapón guardapolvo"
+      ],
+      "analysis": "Para salidas rápidas de carretera o rodillo donde cada gramo cuenta y necesitas hidratarte en tres segundos sin dejar de mirar la rueda delantera, el CamelBak Podium Chill sigue siendo el estándar. Su aislamiento de espuma entre paredes frena el calentamiento inicial si sales con hielo y agua fría de la nevera, duplicando la autonomía frente a un bidón plástico convencional sin renunciar a la compresión blanda.",
+      "queryES": "CamelBak Podium Chill 620 ml",
+      "queryUS": "CamelBak Podium Chill 21 oz"
+    },
+    {
+      "name": "Elite Nanofly 0-100 (500 ml)",
+      "badge": "Bidón térmico más ligero del mercado",
+      "bestFor": "Ciclistas de carretera obsesionados con el peso que buscan hasta 4 horas de frío",
+      "capacitySpec": "500 ml",
+      "thermalSpec": "Hasta 4 h de aislamiento frío o caliente (0–100 °C)",
+      "priceRange": "24 € – 32 €",
+      "keySpecs": [
+        "Aislamiento de Nanogel (el material sólido más ligero y aislante conocido, 5 % matriz sólida y 95 % aire)",
+        "Peso pluma de solo 145 gramos en vacío",
+        "Incluye tapa protectora higiénica contra polvo y barro"
+      ],
+      "pros": [
+        "Casi la mitad de peso que un bidón de acero al vacío manteniendo 4 horas reales de fresco",
+        "Muy blando al tacto para apretar sin esfuerzo",
+        "Tapa guardapolvo incluida de serie, ideal para gravel y MTB"
+      ],
+      "cons": [
+        "Capacidad limitada a 500 ml frente a los 620–650 ml de CamelBak",
+        "No es apto para lavavajillas a alta temperatura por su estructura de polímero fino"
+      ],
+      "analysis": "El Elite Nanofly 0-100 logra un equilibrio técnico impresionante gracias a su panel interno de aerogel Nanogel. Con apenas 145 gramos en la báscula, aguanta el frío casi cuatro horas en ruta y resulta tan blando como un bidón de competición del pelotón profesional. Además, la tapa protectora mantiene limpia la boquilla en caminos polvorientos.",
+      "queryES": "Elite Nanofly 0-100",
+      "queryUS": "Elite Nanofly 0-100 insulated bike bottle"
+    },
+    {
+      "name": "Hydro Flask Standard Mouth 21 oz (621 ml)",
+      "badge": "Alternativa versátil fuera y dentro de la bici",
+      "bestFor": "Cicloturismo urbano y gravel tranquilo usando portabidones de aluminio ajustables",
+      "capacitySpec": "621 ml (21 oz)",
+      "thermalSpec": "24 h frío / 12 h calor (TempShield)",
+      "priceRange": "32 € – 39 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 con diámetro exterior de 73 mm",
+        "Compatible con tapón deportivo Sport Cap o tapón Flex Cap",
+        "Apta para uso diario en oficina, gimnasio y bicicleta"
+      ],
+      "pros": [
+        "Sirve igual para ir al trabajo en bici que para excursiones o gimnasio",
+        "24 horas de retención de frío real con hielo"
+      ],
+      "cons": [
+        "No tiene rebaje de retención específico para portabidón: puede vibrar en adoquines",
+        "El esmalte en polvo se raya fácilmente contra portabidones metálicos sin goma"
+      ],
+      "analysis": "Aunque no nació como bidón ciclista, la Hydro Flask Standard Mouth de 21 oz mide 73 mm de diámetro y entra en la mayoría de portabidones estándar de aluminio o plástico flexible. Para cicloturismo urbano o desplazamientos al trabajo es fantástica por su versatilidad de 24 horas de frío, aunque en MTB o grava dura conviene asegurarla con un portabidón con banda de goma antideslizante.",
+      "queryES": "Hydro Flask Standard Mouth 21 oz",
+      "queryUS": "Hydro Flask Standard Mouth 21 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-medida-74mm",
+      "heading": "La regla de los 74 mm: por qué una botella térmica normal no cabe en la bici",
+      "level": 2,
+      "paragraphs": [
+        "El estándar universal de los portabidones de bicicleta está calibrado alrededor de 73 a 74 milímetros de diámetro. Los bidones plásticos convencionales tienen exactamente esa medida y además ceden ligeramente bajo la presión del portabidón, quedando sujetos por fricción.",
+        "Una botella térmica de acero inoxidable rígido de 75 o 77 mm —como la mayoría de botellas urbanas de 500 ml— o bien no entra, o bien fuerza tanto las alas de un portabidón de plástico o carbono que acaba partiéndolo en el primer bache. Además, sin una ranura o cintura en el tercio superior, una botella lisa de metal puede deslizarse hacia arriba en bajadas rotas."
+      ],
+      "callout": {
+        "label": "Truco anti-vibración",
+        "text": "Si usas una botella de acero rígida en portabidón estándar, elige un portabidón con inserciones de goma o envuelve dos tiras finas de cámara vieja o cinta aislante en las zonas de contacto para eliminar el tintineo metálico y proteger la pintura."
+      }
+    },
+    {
+      "id": "acero-al-vacio-vs-polimero-aislante",
+      "heading": "Acero al vacío frente a polímero con espuma: cuándo compensa cada uno",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre acero al vacío (Podium Steel) y polímero aislado (Podium Chill o Elite Nanofly) depende de la duración de tu ruta y de la intensidad del terreno. El acero al vacío ofrece entre 14 y 18 horas de frío real, pero pesa el doble en vacío y no se puede apretar para beber a chorro.",
+        "Los bidones comprimibles con espuma o aerogel mantienen el agua fresca entre 2 y 4 horas. Son imbatibles para salidas de entrenamiento de mañana donde paras o rellenas en fuentes, y no rayan cuadros ni portabidones delicados."
+      ],
+      "bullets": [
+        "Rutas de 1,5 a 3 horas a ritmo alto: bidón comprimible (Elite Nanofly o Podium Chill).",
+        "Rutas de 4+ horas en verano sin fuentes o bikepacking: acero al vacío de 74 mm (CamelBak Podium Steel)."
+      ]
+    },
+    {
+      "id": "boquilla-con-tapa-para-gravel-y-mtb",
+      "heading": "La importancia del guardapolvo en MTB y gravel",
+      "level": 2,
+      "paragraphs": [
+        "En carretera la boquilla solo acumula algo de polvo fino, pero en bicicleta de montaña o gravel la rueda delantera proyecta arena, barro y restos orgánicos directamente sobre el tubo diagonal donde va el portabidón.",
+        "Si ruedas fuera del asfalto, prioriza modelos que incluyan tapa protectora abatible sobre la boquilla (como el Elite Nanofly) o compra el accesorio Mud Cap compatible con la serie CamelBak Podium para evitar tragar tierra en cada sorbo."
+      ]
+    },
+    {
+      "id": "limpieza-valvulas-isotonic-bike",
+      "heading": "Limpieza de válvulas tras usar bebidas isotónicas o sales",
+      "level": 2,
+      "paragraphs": [
+        "Las sales minerales y los geles diluidos en el bidón dejan residuos azucarados dentro de la membrana de silicona de válvulas como Jet Valve. Si no se aclaran tras la ruta, pueden aparecer puntos oscuros de moho en pocos días.",
+        "Desmonta la boquilla superior girándola o tirando según el modelo, déjala en remojo diez minutos en agua tibia con bicarbonato y aclara presionando la membrana para que salga cualquier resto del canal interno."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar según tu bicicleta y tipo de ruta",
+    "paragraphs": [
+      "Mide primero el espacio libre dentro del triángulo de tu cuadro: en tallas pequeñas o bicicletas de doble suspensión, una botella alta de 650–710 ml puede chocar contra el tubo superior o el amortiguador, obligándote a usar un portabidón de entrada lateral y una botella de 500–530 ml.",
+      "Si buscas máxima retención térmica bajo el sol de julio sin renunciar al encaje exacto de 74 mm, el CamelBak Podium Steel es la compra más redonda. Si prefieres ligereza extrema y beber apretando con una sola mano en pelotón, quédate con el Elite Nanofly 0-100 o el CamelBak Podium Chill."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe una botella de 77 mm en un portabidón normal de bicicleta?",
+      "answer": "En portabidones de acero o aluminio maleables puede entrar forzando ligeramente las alas, pero en portabidones de resina o carbono de 74 mm no cabe o acabará rompiendo el soporte. Para ir seguro, busca siempre un diámetro ≤ 74 mm."
+    },
+    {
+      "question": "¿Cómo se bebe de un bidón metálico de bici si no se puede apretar?",
+      "answer": "Los modelos específicos como el CamelBak Podium Steel incorporan un tubo interno de ventilación en la válvula: al inclinar la botella entra aire por el conducto secundario y el agua fluye por gravedad a buen ritmo sin necesidad de apretar."
+    },
+    {
+      "question": "¿Se puede meter bebida isotónica en un bidón térmico de acero?",
+      "answer": "Sí, el acero inoxidable 18/8 resiste perfectamente sales minerales e isotónicos sin absorber sabores, siempre que desmontes la boquilla de silicona al llegar a casa y la laves con agua tibia para que el azúcar no atasque la válvula."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre el CamelBak Podium Chill y el Podium Ice?",
+      "answer": "El Podium Chill lleva espuma aislante estándar (2x retención frente a un bidón simple), mientras que el Podium Ice añade aislamiento de aerogel (4x retención). Para más de 4 horas de frío real, el Podium Steel al vacío supera ampliamente a ambos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-acero-inoxidable",
+    "mejores-botellas-termicas-deportivas-gimnasio-ciclismo",
+    "tabla-equivalencias-onzas-mililitros-botellas",
+    "como-preenfriar-botella-termica-hielo-48-horas"
+  ]
+}

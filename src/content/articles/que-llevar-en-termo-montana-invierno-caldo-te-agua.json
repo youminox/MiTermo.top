@@ -1,0 +1,188 @@
+{
+  "id": 156,
+  "slug": "que-llevar-en-termo-montana-invierno-caldo-te-agua",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Qué Llevar en el Termo para Montaña en Invierno: Caldo vs Té",
+  "metaDescription": "Ventajas fisiológicas del caldo salado caliente (sodio + hidratación) frente a infusiones azucaradas en rutas frías y cómo limpiar grasa del caldo después.",
+  "primaryKeyword": "que llevar en termo senderismo invierno caldo te",
+  "secondaryKeywords": [
+    "caldo caliente en termo montaña",
+    "bebidas calientes trekking nieve",
+    "hidratacion invierno senderismo"
+  ],
+  "searchIntentSummary": "Guía práctica de nutrición térmica en montaña.",
+  "amazonBrandsModels": [
+    "Thermos Ultimate Series MK2",
+    "Esbit VF1000ML"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "750 ml – 1 L (formato alpinismo/trekking)",
+    "hotColdHours": "24 h calor bajo cero",
+    "materialGrade": "Acero inoxidable 18/8 libre de BPA",
+    "lidType": "Tapón de rosca con canales de vertido + vaso",
+    "cupHolderFit": "No (diseñado para mochila)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En rutas de montaña en invierno con frío intenso, llevar caldo salado caliente (de pollo, verduras o miso) en el termo aporta una ventaja fisiológica clara frente al té o café solo: repone sodio y electrolitos perdidos por la sudoración bajo capas térmicas, estimula la sed cuando el frío anula el reflejo de beber y reconforta el estómago sin picos glucémicos ni efecto diurético. El té dulce funciona mejor como complemento energético puntual en paradas.",
+  "comparisonTable": {
+    "caption": "Caldo salado vs té/infusión vs agua templada en rutas de montaña invernal",
+    "headers": [
+      "Bebida en el termo",
+      "Aporte de sodio / electrolitos",
+      "Efecto en la hidratación",
+      "Impacto en limpieza del termo",
+      "Momento ideal de la ruta"
+    ],
+    "rows": [
+      [
+        "Caldo casero o miso desgrasado",
+        "Alto (repone sales)",
+        "Excelente (retiene líquido)",
+        "Medio (requiere desengrasar junta)",
+        "Parada principal o cima fría"
+      ],
+      [
+        "Té rojo/negro con miel o azúcar",
+        "Nulo",
+        "Moderado (cafeína ligera)",
+        "Bajo (taninos fáciles con bicarbonato)",
+        "Media mañana o descenso"
+      ],
+      [
+        "Infusión herbal sin teína (rooibos/jengibre)",
+        "Nulo",
+        "Bueno (sin efecto diurético)",
+        "Muy bajo",
+        "Hidratación continua en marcha"
+      ],
+      [
+        "Agua templada (no hirviendo)",
+        "Nulo",
+        "Base obligatoria",
+        "Nulo",
+        "Sorbo frecuente sin quemar garganta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos Ultimate Series MK2 (900 ml)",
+      "badge": "Estándar en alpinismo invernal",
+      "bestFor": "Rutas con temperaturas bajo cero donde el peso en la mochila importa",
+      "capacitySpec": "900 ml",
+      "thermalSpec": "24 h calor / 24 h frío en alta montaña",
+      "priceRange": "38 € – 48 €",
+      "keySpecs": [
+        "Peso ultraligero de solo 390 gramos para 900 ml",
+        "Anillos de silicona antideslizantes para abrir con guantes gruesos",
+        "Tapón de doble acción sin piezas pequeñas que se congelen",
+        "Tapa exterior convertible en vaso aislante"
+      ],
+      "pros": [
+        "Uno de los termos de casi 1 litro más ligeros y resistentes al frío extremo",
+        "Las bandas de goma permiten desenroscarlo sin quitarse las manoplas"
+      ],
+      "cons": [
+        "No tiene asa rígida lateral como el Stanley Classic"
+      ],
+      "analysis": "En montaña invernal no sirve cualquier botella térmica urbana: necesitas un tapón que se pueda abrir con guantes y una retención capaz de mantener el caldo por encima de 65 °C tras seis horas a -10 °C. El Thermos Ultimate MK2 pesa apenas 390 g vacío y rinde al máximo en altitud.",
+      "queryES": "Thermos Ultimate Series 900 ml",
+      "queryUS": "Thermos Ultimate Flask 900ml"
+    },
+    {
+      "name": "Esbit VF1000ML Termo Clásico (1 L)",
+      "badge": "Incluye dos tapones y dos vasos",
+      "bestFor": "Compartir caldo caliente en pareja en paradas de senderismo",
+      "capacitySpec": "1.000 ml",
+      "thermalSpec": "24 h calor (acero 18/8 con recubrimiento interior de plata)",
+      "priceRange": "28 € – 36 €",
+      "keySpecs": [
+        "Incluye dos vasos integrados (tapa exterior + vaso interior adicional)",
+        "Dos tapones intercambiables: uno de rosca pura y otro de pulsador",
+        "Recubrimiento exterior texturizado antideslizante"
+      ],
+      "pros": [
+        "Los dos vasos permiten tomar caldo caliente a dos personas a la vez sin esperar",
+        "El tapón de rosca macizo evita bloqueos por grasa del caldo o hielo"
+      ],
+      "cons": [
+        "El tapón de pulsador no conviene usarlo con caldos que lleven fideos o tropezones"
+      ],
+      "analysis": "El Esbit de 1 litro es un clásico europeo de montaña muy práctico por su doble vaso anidado en la tapa superior. Para llevar caldo caliente, utiliza siempre el tapón de rosca simple (descartando el de pulsador) para que el mantenimiento y la limpieza de la grasa sean inmediatos.",
+      "queryES": "Esbit VF1000ML termo 1 litro",
+      "queryUS": "Esbit Stainless Steel Vacuum Flask 1L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisiologia-caldo-vs-te-frio-extremo",
+      "heading": "Por qué el cuerpo pide caldo salado en alta montaña",
+      "level": 2,
+      "paragraphs": [
+        "En invierno tendemos a pensar que no sudamos porque hace frío, pero caminar con mochila bajo tres capas de ropa técnica provoca una pérdida constante de agua y sodio, a la que se suma la evaporación respiratoria en aire seco de altitud. Al mismo tiempo, el frío inhibe la sensación de sed.",
+        "Beber un vaso de caldo caliente bien sazonado (o caldo de miso) en la parada de la cima cumple tres funciones: repone sodio para fijar el agua en el organismo, aporta calor central inmediato sin provocar picos de insulina y evita el efecto ligeramente diurético del café cargado."
+      ],
+      "callout": {
+        "label": "Regla para caldos en termo",
+        "text": "Cuela el caldo antes de meterlo al termo (sin fideos, trozos de zanahoria ni exceso de grasa superficial) y usa un tapón de rosca acanalado, nunca un tapón de pulsador con muelle."
+      }
+    },
+    {
+      "id": "cuando-elegir-te-con-miel-o-jengibre",
+      "heading": "Cuándo encaja mejor el té con miel, jengibre o rooibos",
+      "level": 2,
+      "paragraphs": [
+        "Si ya llevas embutido, frutos secos salados o queso en el bocadillo, no necesitas más sodio en el termo: en ese caso una infusión de jengibre con limón y miel o té rojo aporta glucosa rápida para el esfuerzo muscular del descenso sin pesadez digestiva.",
+        "Evita preparar té verde o negro con las hojas dentro todo el día porque se volverá amargo en dos horas; infusiónalo en casa 3 minutos, cuélalo y vierte solo el líquido en el termo precalentado."
+      ]
+    },
+    {
+      "id": "peligro-agua-congelada-en-tubos-hidratacion",
+      "heading": "Agua templada en termo vs bolsas de hidratación con tubo",
+      "level": 2,
+      "paragraphs": [
+        "Por debajo de -3 °C, las mochilas de hidratación con tubo flexible se congelan en la boquilla en menos de veinte minutos. Llevar un segundo termo ligero con agua simplemente templada (a unos 25–30 °C) te garantiza hidratación líquida durante toda la jornada sin quemarte la garganta al beber rápido en pendiente."
+      ]
+    },
+    {
+      "id": "como-desengrasar-termo-despues-del-caldo",
+      "heading": "Cómo quitar el olor a caldo de pollo o cocido al volver a casa",
+      "level": 2,
+      "paragraphs": [
+        "La única pega del caldo frente al té es la grasa animal, que se adhiere a la junta de silicona del tapón. Nada más llegar de la ruta, vacía el termo, llénalo con agua muy caliente y una gota de lavavajillas antigrasa, agita tapado 15 segundos y desmonta la goma del tapón para dejarla secar al aire."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo llevar caldo con fideos o sopa de verduras en un termo normal de montaña?",
+      "answer": "Es mejor colar los fideos o llevarlos en un termo de comida de boca ancha. En un termo clásico de cuello estrecho (45–50 mm), los fideos se deshacen tras 5 horas en calor y pueden atascar los canales del tapón de vertido."
+    },
+    {
+      "question": "¿Es malo llevar café solo en el termo en invierno a mucha altitud?",
+      "answer": "No es peligroso en cantidades moderadas, pero el café muy cargado en ayunas con frío y altitud puede irritar el estómago y aumentar la frecuencia cardíaca y la diuresis. Conviene alternarlo con agua o caldo."
+    },
+    {
+      "question": "¿Cómo evito que el tapón del termo se congele por fuera si cae nieve?",
+      "answer": "Sécale el borde antes de volver a enroscar el tapón y el vaso superior tras cada parada. Los termos específicos de montaña (como Thermos Ultimate o Esbit) usan roscas anchas y bandas de silicona para poder desenroscarlos incluso con escarcha."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "stanley-classic-legendary-bottle-analisis-opiniones",
+    "thermos-stainless-king-1-2l-analisis-opiniones"
+  ]
+}

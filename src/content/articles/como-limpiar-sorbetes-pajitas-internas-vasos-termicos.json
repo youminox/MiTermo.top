@@ -1,0 +1,190 @@
+{
+  "id": 88,
+  "slug": "como-limpiar-sorbetes-pajitas-internas-vasos-termicos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-repuestos-termos",
+  "title": "Cómo Limpiar Sorbetes y Pajitas Internas sin Dañar la Silicona",
+  "metaDescription": "Técnica correcta con cepillos cilíndricos de nailon, remojo en agua jabonosa caliente y secado vertical para evitar biofilm invisible dentro del tubo.",
+  "primaryKeyword": "como limpiar pajitas sorbetes botellas termicas por dentro",
+  "secondaryKeywords": [
+    "limpiar pajita botella agua",
+    "suciedad dentro sorbete termo",
+    "desinfectar pajitas reutilizables"
+  ],
+  "searchIntentSummary": "Tutorial práctico de higiene de pajitas y boquillas.",
+  "amazonBrandsModels": [
+    "Cepillos Limpieza Pajitas",
+    "Pack Pajitas Repuesto Tritan"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Compatible con tubos de 6 mm a 12 mm",
+    "hotColdHours": "N/A (mantenimiento higiénico)",
+    "materialGrade": "Polipropileno, Tritan, acero y silicona",
+    "lidType": "Pajitas internas y boquillas abatibles",
+    "cupHolderFit": "N/A (guía de limpieza)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar correctamente las pajitas y boquillas internas de botellas o tumblers sin perforar la silicona, debes desmontar el tubo de la tapa, sumergirlo 15 minutos en agua jabonosa caliente (60 °C) y pasar un cepillo cilíndrico largo de cerdas de nailon (6–10 mm) girándolo suavemente. Si la boquilla es de silicona blanda (como en CamelBak Eddy+ o botellas infantiles), aprieta las paredes con los dedos bajo el grifo en lugar de forzar cerdas metálicas.",
+  "comparisonTable": {
+    "caption": "Guía de limpieza segura según el material de la pajita o boquilla",
+    "headers": [
+      "Material del sorbete / boquilla",
+      "Ejemplos habituales",
+      "Cepillo recomendado",
+      "Remojo seguro",
+      "Error a evitar"
+    ],
+    "rows": [
+      [
+        "Polipropileno o Tritan rígido",
+        "Stanley Quencher, Owala, Simple Modern",
+        "Cepillo largo nailon 8–10 mm",
+        "Agua caliente 60 °C + jabón o bicarbonato",
+        "Doblar el tubo al limpiar"
+      ],
+      [
+        "Silicona blanda o válvula mordida",
+        "CamelBak Eddy+, Thermos FUNtainer",
+        "Cerdas suaves finas o lavado manual",
+        "Agua tibia + vinagre blanco o ácido cítrico",
+        "Pinchar con la punta metálica del alambre"
+      ],
+      [
+        "Acero inoxidable",
+        "Pajitas reutilizables de tumbler",
+        "Cepillo nailon 8–12 mm",
+        "Agua hirviendo o lavavajillas",
+        "Dejar humedad dentro sin secar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OXO Good Grips Set Limpieza de Botellas y Pajitas",
+      "badge": "Kit más duradero",
+      "bestFor": "Limpiar a fondo tubos largos de tumblers 40 oz, boquillas abatibles y juntas de tapa",
+      "capacitySpec": "Cepillo fino de 25 cm + cepillo de ranuras",
+      "thermalSpec": "N/A (accesorio)",
+      "priceRange": "12 € – 17 €",
+      "keySpecs": [
+        "Cepillo largo especial para pajitas con punta protegida",
+        "Cerdas de nailon firmes que no rayan Tritan ni silicona",
+        "Incluye limpiador fino para ranuras de rosca y válvulas",
+        "Anilla agrupadora para guardar colgado"
+      ],
+      "pros": [
+        "La punta recubierta evita rasgar válvulas de silicona blanda",
+        "Llega al fondo de pajitas largas de 28–30 cm sin quedarse corto"
+      ],
+      "cons": [
+        "Cuesta algo más que los packs genéricos de 10 cepillos finos",
+        "Conviene secar el alambre tras cada uso"
+      ],
+      "analysis": "Muchos cepillos baratos incluidos de regalo con botellas tienen un extremo de alambre cortado sin protección que acaba arañando el plástico transparente o perforando la silicona de la válvula. El set de OXO Good Grips destaca por incluir un cepillo largo con punta rematada y cerdas de nailon densas que arrastran el biofilm transparente desde el primer pase.",
+      "queryES": "OXO Good Grips cepillo limpieza botellas pajitas",
+      "queryUS": "OXO Good Grips water bottle straw cleaning set"
+    },
+    {
+      "name": "Pack Pajitas de Repuesto Tritan (compatibles Stanley / Owala)",
+      "badge": "Recambio higiénico",
+      "bestFor": "Renovar sorbetes opacos, mordidos o con manchas imposibles tras meses de uso",
+      "capacitySpec": "Pack 4–6 unidades (recortables a medida)",
+      "thermalSpec": "Aptas para bebidas frías y templadas",
+      "priceRange": "8 € – 13 €",
+      "keySpecs": [
+        "Material Tritan libre de BPA más transparente y resistente a olores que el PP",
+        "Incluye cepillo largo de limpieza en la mayoría de packs",
+        "Longitud de 28–30 cm compatible con vasos de 30 oz y 40 oz",
+        "Aptas para bandeja superior del lavavajillas"
+      ],
+      "pros": [
+        "Permite tener siempre una pajita limpia de rotación mientras la otra se seca",
+        "Más baratas que comprar un tapón completo"
+      ],
+      "cons": [
+        "Comprueba el diámetro exacto (8 mm vs 10 mm) antes de pedir",
+        "No sirven para bebidas muy calientes"
+      ],
+      "analysis": "Incluso con buena limpieza, las pajitas plásticas acaban acumulando micro-arañazos internos tras seis meses o un año de uso diario. Tener un pack de recambio en Tritan permite rotar pajitas limpias cada semana y sustituir al instante cualquier tubo que haya perdido transparencia.",
+      "queryES": "pajitas repuesto stanley quencher 40 oz",
+      "queryUS": "replacement straws for stanley quencher 40 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-forma-biofilm",
+      "heading": "El biofilm invisible: por qué el agua sola también ensucia la pajita",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente cree que si solo bebe agua en su botella térmica no hace falta lavar la pajita interna. Sin embargo, cada sorbo devuelve trazas microscópicas de saliva, bacterias bucales y restos de comida hacia el interior húmedo y oscuro del tubo.",
+        "Al cabo de pocos días sin cepillado mecánico, esas bacterias crean un biofilm resbaladizo (a veces rosado o negruzco en las zonas de unión) que un simple enjuague bajo el grifo no logra despegar."
+      ],
+      "callout": {
+        "label": "Frecuencia ideal de limpieza",
+        "text": "Si solo bebes agua, pasa el cepillo con jabón cada 2 o 3 días y deja secar la pajita desmontada toda la noche. Si llevas batidos, isotónicos, té o café con leche, lávala inmediatamente después de cada uso."
+      }
+    },
+    {
+      "id": "metodo-paso-a-paso-cepillado",
+      "heading": "Técnica correcta en 4 pasos para no dañar la silicona",
+      "level": 2,
+      "paragraphs": [
+        "Desmonta siempre la pajita de su alojamiento en la tapa: nunca intentes limpiarla puesta porque la suciedad queda atrapada en el codo de unión. Sumerge tanto la pajita como la boquilla en un bol con agua caliente (unos 60 °C) y dos gotas de jabón lavavajillas durante 15 minutos para ablandar los residuos.",
+        "Introduce el cepillo de nailon humedecido girándolo suavemente en sentido circular mientras avanzas de un extremo a otro. Si el diámetro del tubo es estrecho, no fuerces un cepillo demasiado grueso porque el alma metálica podría rasgar la silicona blanda."
+      ],
+      "bullets": [
+        "En boquillas de mordida de silicona, abre la rendija suavemente con los dedos bajo el chorro de agua.",
+        "Evita meter pajitas blandas de silicona en contacto directo con resistencias del lavavajillas.",
+        "Para quitar manchas oscuras puntuales, usa un remojo de 20 minutos con bicarbonato y agua tibia."
+      ]
+    },
+    {
+      "id": "error-lavavajillas-pajitas",
+      "heading": "Por qué el lavavajillas por sí solo no limpia el interior de un tubo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque muchos fabricantes indican que sus pajitas son aptas para la bandeja superior del lavavajillas, los aspersores de agua lanzan chorros desde abajo que apenas logran recorrer el interior de un tubo estrecho de 8 mm y 28 cm de largo.",
+        "El lavavajillas desinfecta bien por fuera gracias al calor, pero si había biofilm adherido dentro, seguirá ahí tras el ciclo. El paso previo del cepillo cilíndrico es insustituible."
+      ]
+    },
+    {
+      "id": "secado-vertical-almacenamiento",
+      "heading": "La importancia del secado vertical al aire",
+      "level": 2,
+      "paragraphs": [
+        "Volver a encajar la pajita mojada dentro de una tapa cerrada es la vía más rápida para generar olor a humedad. Tras aclarar con abundante agua fría, sacude el tubo y colócalo en posición vertical dentro de un vaso escurridor o sobre un palillo de secado hasta que no quede ni una gota en las paredes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo quito el moho negro de la boquilla de silicona de mi botella?",
+      "answer": "Prepara una pasta suave de bicarbonato sódico con unas gotas de agua y frótala con un cepillo de cerdas blandas por las ranuras, o remoja la pieza 20 minutos en agua tibia con una cucharada de vinagre blanco o percarbonato. Si las manchas negras han penetrado en el poro de la silicona y no salen, lo más higiénico es reemplazar la boquilla."
+    },
+    {
+      "question": "¿Se puede usar lejía diluida para desinfectar las pajitas?",
+      "answer": "En pajitas de plástico rígido o acero inoxidable puede usarse una solución muy diluida de forma puntual aclarando muchísimo después, pero en silicona blanda la lejía reseca el material y deja un sabor químico difícil de eliminar. Es preferible usar bicarbonato, vinagre o pastillas esterilizantes de biberón."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene cambiar la pajita o boquilla de silicona?",
+      "answer": "En uso diario intensivo, conviene sustituir las boquillas de silicona mordida o pajitas plásticas cada 6 a 12 meses, o antes si notas grietas, mordeduras profundas o un olor residual que no desaparece tras lavar con bicarbonato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-repuestos-stanley-owala-hydro-flask",
+    "mejores-kits-cepillos-limpiar-botellas-termicas",
+    "oxo-good-grips-set-limpieza-botellas-analisis",
+    "bottle-bright-pastillas-limpiadoras-termos-analisis"
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": 148,
+  "slug": "como-quitar-manchas-taninos-te-yerba-mate-termo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Cómo Quitar Manchas Marrones de Té y Yerba Mate del Termo",
+  "metaDescription": "Método químico suave con bicarbonato, ácido cítrico o percarbonato para disolver la película oscura de taninos del acero sin rayar el pulido interior.",
+  "primaryKeyword": "como quitar manchas marrones te mate interior termo",
+  "secondaryKeywords": [
+    "interior termo marron manchado",
+    "limpiar taninos acero inoxidable",
+    "acido citrico limpiar termo"
+  ],
+  "searchIntentSummary": "Tutorial de mantenimiento específico para té y mate.",
+  "amazonBrandsModels": [
+    "Bottle Bright Pastillas",
+    "OXO Good Grips Cepillo"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Válido para termos de 350 ml a 1,5 L",
+    "hotColdHours": "Restaura el pulido espejo interior",
+    "materialGrade": "Seguro para acero 18/8, 18/10 y 316",
+    "lidType": "Apto para tapones cebadores y juntas",
+    "cupHolderFit": "No aplica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las manchas marrones en el interior del termo no son óxido ni suciedad peligrosa, sino taninos y polifenoles del té, café o yerba mate oxidados sobre el acero. Para eliminarlas sin rayar el pulido metálico, llena el termo con agua muy caliente y añade una cucharada de percarbonato sódico (o una pastilla efervescente tipo Bottle Bright) dejando actuar 30 minutos con la tapa quitada; la película oscura se desprende sola al aclarar.",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos para disolver manchas de taninos en acero 18/8",
+    "headers": [
+      "Agente limpiador",
+      "Eficacia en taninos",
+      "Tiempo de remojo",
+      "Riesgo para el acero",
+      "Coste por lavado"
+    ],
+    "rows": [
+      [
+        "Percarbonato sódico (oxígeno activo)",
+        "Muy alta (100 % en una pasada)",
+        "20–30 minutos con agua 60 °C",
+        "Nulo en acero 18/8",
+        "Muy bajo (~0,05 €)"
+      ],
+      [
+        "Pastillas efervescentes (Bottle Bright)",
+        "Muy alta y sin dosificar",
+        "15–30 minutos",
+        "Nulo (biodegradable)",
+        "Medio (~0,80 €)"
+      ],
+      [
+        "Bicarbonato sódico + agua caliente",
+        "Media (requiere cepillo)",
+        "30–60 minutos",
+        "Nulo (abrasivo muy suave)",
+        "Muy bajo"
+      ],
+      [
+        "Ácido cítrico / vinagre blanco",
+        "Baja en taninos; alta en cal",
+        "20 minutos",
+        "Nulo si se aclara bien",
+        "Bajo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bottle Bright Pastillas Limpiadoras (12 uds)",
+      "badge": "Solución más cómoda sin frotar",
+      "bestFor": "Eliminar manchas incrustadas de té, café y olores en termos de cuello estrecho",
+      "capacitySpec": "1 pastilla por cada 500–1000 ml",
+      "thermalSpec": "Fórmula biodegradable sin cloro ni perfumes",
+      "priceRange": "9 € – 13 €",
+      "keySpecs": [
+        "Libera oxígeno activo efervescente al contacto con agua tibia",
+        "Alcanza el fondo de termos de 1 litro donde no llega la mano",
+        "Seguro para acero inoxidable, silicona y plásticos sin BPA"
+      ],
+      "pros": [
+        "Despega la capa marrón sin necesidad de frotar con estropajo",
+        "No deja sabor a jabón ni perfume químico"
+      ],
+      "cons": [
+        "Más caro por uso que comprar percarbonato sódico a granel"
+      ],
+      "analysis": "Cuando un termo de cuello estrecho lleva meses acumulando manchas de té negro o yerba mate, ningún cepillo logra frotar con presión suficiente las esquinas del fondo. Las pastillas Bottle Bright generan una reacción de oxígeno activo que rompe los enlaces orgánicos de los taninos y deja el acero brillante con un simple aclarado.",
+      "queryES": "Bottle Bright pastillas limpiadoras termos",
+      "queryUS": "Bottle Bright cleaning tablets stainless steel"
+    },
+    {
+      "name": "OXO Good Grips Cepillo Largo de Botellas",
+      "badge": "Cepillo suave sin arañazos",
+      "bestFor": "Acompañar el lavado con bicarbonato sin rayar el pulido interior",
+      "capacitySpec": "31 cm de longitud",
+      "thermalSpec": "Cerdas dobles suaves y punta de silicona",
+      "priceRange": "11 € – 15 €",
+      "keySpecs": [
+        "Mango largo para termos de 1 litro",
+        "Cerdas suaves que no micro-rayan el acero 18/8",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "Evita usar estropajos abrasivos que estropean la superficie antiadherente del acero",
+        "Llega al fondo de termos altos Stanley o Thermos"
+      ],
+      "cons": [
+        "No entra en bocas muy estrechas por debajo de 32 mm"
+      ],
+      "analysis": "Si prefieres limpieza mecánica rápida con bicarbonato o jabón tras el remojo, el cepillo largo OXO Good Grips protege el pulido espejo interior. Sus cerdas de punta suave arrastran la película ablandada sin crear microsurcos donde luego se aferran nuevas manchas.",
+      "queryES": "OXO Good Grips cepillo botellas largo",
+      "queryUS": "OXO Good Grips bottle brush"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-son-manchas-marrones-taninos",
+      "heading": "Qué es esa película marrón y por qué no debes rascarla con estropajo",
+      "level": 2,
+      "paragraphs": [
+        "El té negro, el té verde, el café y la yerba mate contienen taninos y polifenoles que se oxidan con el calor y se adhieren a la pared microscópica del acero inoxidable. Aunque esa pátina oscura no es tóxica, sí aporta amargor residual y acaba reteniendo olores.",
+        "El peor error es intentar quitarla con un estropajo verde abrasivo, fibra metálica o arena gruesa. Al rayar el pulido interior del acero 18/8, creas miles de surcos microscópicos donde las futuras manchas y bacterias se incrustarán diez veces más rápido."
+      ],
+      "callout": {
+        "label": "Nunca cierres la tapa durante la limpieza efervescente",
+        "text": "Tanto el percarbonato sódico como las pastillas Bottle Bright o la mezcla de bicarbonato con vinagre liberan gas. Deja siempre el termo destapado en el fregadero mientras actúa para evitar sobrepresión."
+      }
+    },
+    {
+      "id": "protocolo-percarbonato-en-3-pasos",
+      "heading": "El método más rápido: oxígeno activo en 30 minutos",
+      "level": 2,
+      "paragraphs": [
+        "El percarbonato sódico puro (o las pastillas limpiadoras formuladas con oxígeno activo) disuelve químicamente los pigmentos orgánicos sin tocar el metal:",
+        "Llena el termo hasta el borde con agua caliente del grifo o a unos 60 °C. Añade una cucharada sopera rasa de percarbonato sódico (unos 15 g para un termo de 1 litro) o una pastilla limpiadora. Verás una efervescencia blanca inmediata; deja reposar 30 minutos sin tapar, vacía en el fregadero y aclara dos veces con agua tibia."
+      ],
+      "bullets": [
+        "Si además quieres limpiar el pico cebador del termo de mate, sumérgelo en un vaso aparte con la misma solución tibia.",
+        "Para manchas de cal blanca (frecuentes en aguas duras al hervir agua para mate), alterna con 20 minutos de ácido cítrico o vinagre blanco.",
+        "No mezcles nunca lejía con vinagre ni con otros productos químicos."
+      ]
+    },
+    {
+      "id": "bicarbonato-y-sal-cuando-no-tienes-percarbonato",
+      "heading": "Alternativa casera con bicarbonato si solo tienes básicos de cocina",
+      "level": 2,
+      "paragraphs": [
+        "Si no tienes percarbonato ni pastillas a mano, prepara una pasta líquida con dos cucharadas de bicarbonato sódico y agua muy caliente. Déjala actuar una hora y frota suavemente con un cepillo de cerdas blandas de nylon.",
+        "En termos muy estrechos donde no entra ningún cepillo, echa un puñado de arroz crudo o cáscara de huevo limpia triturada con agua tibia y jabón, tapa el termo y agítalo enérgicamente 30 segundos para generar un arrastre suave sin rayar el acero."
+      ]
+    },
+    {
+      "id": "como-prevenir-que-vuelvan-las-manchas",
+      "heading": "Hábitos sencillos para retrasar la aparición de manchas",
+      "level": 2,
+      "paragraphs": [
+        "Enjuagar el termo con agua caliente inmediatamente después de vaciar el último mate o té reduce a la mitad la fijación de taninos. Si dejas restos de infusión enfriarse durante toda la noche dentro del termo cerrado, el pigmento se adhiere con mucha más fuerza."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El percarbonato sódico daña el acero inoxidable 18/8 del termo?",
+      "answer": "No. El percarbonato sódico en solución acuosa se descompone en carbonato de sodio y agua oxigenada suave, completamente seguros para el acero inoxidable 18/8, 18/10 y 316. Solo debes evitarlo en cantimploras viejas de aluminio sin recubrimiento."
+    },
+    {
+      "question": "¿Por qué mi termo de mate tiene manchas si solo le echo agua caliente?",
+      "answer": "Si en el termo solo entra agua limpia, las manchas suelen ser depósitos calcáreos amarillentos o marrones por hierro y minerales del agua hervida. En ese caso, una cucharada de ácido cítrico o vinagre blanco durante 20 minutos las elimina al instante."
+    },
+    {
+      "question": "¿Puedo usar lejía para blanquear el interior del termo?",
+      "answer": "No es aconsejable. El cloro concentrado de la lejía puede provocar picaduras de corrosión (pitting) en el acero inoxidable si permanece mucho tiempo y deja un olor químico muy difícil de quitar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "stanley-classic-legendary-bottle-analisis-opiniones",
+    "thermos-stainless-king-1-2l-analisis-opiniones"
+  ]
+}

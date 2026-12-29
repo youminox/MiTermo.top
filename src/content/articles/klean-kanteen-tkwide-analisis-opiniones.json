@@ -1,0 +1,231 @@
+{
+  "id": 121,
+  "slug": "klean-kanteen-tkwide-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "botellas-termicas-deportivas",
+  "title": "Klean Kanteen TKWide: Análisis del Aislamiento Climate Lock",
+  "metaDescription": "Revisión completa de la Klean Kanteen TKWide: rosca interna térmica, tapas Twist/Café/Loop intercambiables, certificación B Corp y acero 90% reciclado.",
+  "primaryKeyword": "klean kanteen tkwide analisis opiniones",
+  "secondaryKeywords": [
+    "klean kanteen tkwide opiniones",
+    "climate lock klean kanteen",
+    "botella ecologica acero"
+  ],
+  "searchIntentSummary": "Análisis individual del modelo Klean Kanteen TKWide.",
+  "amazonBrandsModels": [
+    "Klean Kanteen TKWide",
+    "Hydro Flask Wide Mouth",
+    "Chilly's Series 2"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "355 ml (12 oz) / 473 ml (16 oz) / 592 ml (20 oz) / 946 ml (32 oz)",
+    "hotColdHours": "Hasta 17 h calor / 63 h hielo (según talla)",
+    "materialGrade": "Acero inoxidable 18/8 reciclado al 90 % (certificación B Corp)",
+    "lidType": "Rosca interna TK Closure + tapas Loop, Café o Twist Straw",
+    "cupHolderFit": "Sí hasta 20 oz (76 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "9 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Klean Kanteen TKWide sobresale frente a otras botellas térmicas de boca ancha por su diseño de rosca interna TK Closure: al enroscar la tapa dentro del cuello (y no por fuera) reduce el puente térmico, mejora el sellado y ofrece un borde metálico redondeado mucho más agradable si bebes directamente del vaso. Fabricada con un 90 % de acero 18/8 reciclado posconsumo y acabado Klean Coat resistente a desconchados, es una de las opciones más duraderas y sostenibles en Amazon.",
+  "comparisonTable": {
+    "caption": "Klean Kanteen TKWide frente a Hydro Flask Wide Mouth y Chilly's Series 2",
+    "headers": [
+      "Modelo",
+      "Tipo de rosca",
+      "Capacidad analizada",
+      "Aislamiento frío/calor",
+      "Diámetro base",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Klean Kanteen TKWide 20 oz",
+        "Interna térmica (TK Closure)",
+        "592 ml (20 oz)",
+        "59 h frío / 17 h calor",
+        "76 mm",
+        "32 € – 40 €"
+      ],
+      [
+        "Hydro Flask Wide Mouth 24 oz",
+        "Externa clásica",
+        "710 ml (24 oz)",
+        "24 h frío / 12 h calor",
+        "74 mm",
+        "40 € – 50 €"
+      ],
+      [
+        "Chilly's Series 2 (500 ml)",
+        "Interna con collar silicona",
+        "500 ml",
+        "24 h frío / 12 h calor",
+        "75 mm",
+        "35 € – 42 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Klean Kanteen TKWide",
+      "badge": "Mejor diseño sostenible y térmico",
+      "bestFor": "Uso diario mixto (agua fría o café), senderismo y usuarios que valoran acero reciclado B Corp",
+      "capacitySpec": "473 ml (16 oz) / 592 ml (20 oz) / 946 ml (32 oz)",
+      "thermalSpec": "17 h calor / 59–66 h hielo (Climate Lock)",
+      "priceRange": "32 € – 44 €",
+      "keySpecs": [
+        "Rosca interna TK Closure redondeada que mejora la retención térmica",
+        "Acero inoxidable 18/8 reciclado al 90 % certificado sin plomo en el sello",
+        "Pintura Klean Coat 4 veces más resistente a desconchados que acabados estándar",
+        "Sistema modular con tapas Café Cap, Loop Cap con asa acero y Twist Cap con pajita"
+      ],
+      "pros": [
+        "Excelente retención térmica tanto en café (14–17 h) como en agua helada",
+        "El borde liso sin rosca exterior es comodísimo para beber directo",
+        "Compatible con portavasos de coche hasta la talla de 20 oz (76 mm)"
+      ],
+      "cons": [
+        "La tapa Twist Cap con pajita integrada no es apta para líquidos calientes",
+        "La versión de 32 oz (93 mm) es demasiado ancha para el coche"
+      ],
+      "analysis": "Klean Kanteen fue pionera en botellas de acero sin BPA y con la gama TKWide dio un salto técnico importante respecto a su serie Classic. Al trasladar las estrías de la rosca al interior del cuello (sistema TK Closure), el tapón queda embutido dentro de la zona aislada al vacío, evitando que el calor escape con facilidad por el aro superior. Esto se traduce en 14–17 horas de calor real en las tallas de 16 y 20 oz con tapa Café Cap o Loop Cap, superando a muchas botellas de su tamaño. Además, el interior electropulido no retiene olores si alternas té y agua, y su acabado Klean Coat resiste golpes cotidianos y lavavajillas sin pelarse. Como detalle a tener en cuenta, sus tapas TKWide solo son compatibles con la propia gama TKWide (no con roscas estándar de Hydro Flask).",
+      "queryES": "Klean Kanteen TKWide",
+      "queryUS": "Klean Kanteen TKWide"
+    },
+    {
+      "name": "Hydro Flask Wide Mouth",
+      "badge": "Más ligera y mayor ecosistema",
+      "bestFor": "Quien busca la máxima ligereza en 24 oz y amplia disponibilidad de repuestos genéricos",
+      "capacitySpec": "710 ml (24 oz) / 946 ml (32 oz)",
+      "thermalSpec": "24 h frío / 12 h calor",
+      "priceRange": "40 € – 50 €",
+      "keySpecs": [
+        "Rosca externa Wide Mouth estándar",
+        "Tapón Flex Cap con correa flexible",
+        "74 mm en 24 oz"
+      ],
+      "pros": [
+        "Más capacidad (710 ml) manteniendo 74 mm de anchura",
+        "Muy fácil encontrar accesorios y fundas compatibles en Amazon"
+      ],
+      "cons": [
+        "Menor retención de calor en tapón estándar frente a TK Closure",
+        "Rosca exterior menos agradable si bebes sin tapón boquilla"
+      ],
+      "analysis": "La Hydro Flask Wide Mouth ofrece más capacidad en diámetro estrecho (710 ml en 74 mm frente a 592 ml en 76 mm de la TKWide 20 oz), pero la Klean Kanteen aguanta más horas el café caliente y utiliza un porcentaje certificado de acero reciclado posconsumo.",
+      "queryES": "Hydro Flask Wide Mouth",
+      "queryUS": "Hydro Flask Wide Mouth"
+    },
+    {
+      "name": "Chilly's Series 2",
+      "badge": "Alternativa de diseño urbano",
+      "bestFor": "Oficina y ciudad con estética minimalista y boquilla antimicrobiana",
+      "capacitySpec": "500 ml / 1.000 ml",
+      "thermalSpec": "24 h frío / 12 h calor",
+      "priceRange": "35 € – 42 €",
+      "keySpecs": [
+        "Collar de bebida antimicrobiano con asa integrada",
+        "Base de goma silenciosa integrada",
+        "Boca estrecha de 38 mm"
+      ],
+      "pros": [
+        "Base silenciosa integrada",
+        "Diseño muy estilizado para bolso urbano"
+      ],
+      "cons": [
+        "Cuello estrecho difícil de limpiar sin cepillo largo",
+        "No permite meter cubos de hielo grandes"
+      ],
+      "analysis": "La Chilly's Series 2 destaca por su estética urbana y base silenciosa, pero su cuello estrecho es menos práctico que la boca ancha de 54 mm de la Klean Kanteen TKWide cuando toca meter hielo o lavar con esponja.",
+      "queryES": "Chillys Series 2 500ml",
+      "queryUS": "Chillys Series 2 500ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rosca-interna-tk-closure",
+      "heading": "Por qué la rosca interna TK Closure mejora el aislamiento",
+      "level": 2,
+      "paragraphs": [
+        "En una botella térmica convencional de rosca externa, el tapón apoya sobre el borde superior metálico y deja una franja de acero expuesta justo debajo. En la Klean Kanteen TKWide, el tapón penetra más profundo y sella contra la pared interna aislada al vacío.",
+        "Al reducir la conducción térmica en el cuello, las pruebas con agua hirviendo muestran una caída de temperatura más lenta: la talla de 20 oz (592 ml) alcanza hasta 17 horas en caliente con el tapón ciego Loop Cap."
+      ],
+      "callout": {
+        "label": "Elige bien tu tapa al comprar en Amazon",
+        "text": "Klean Kanteen vende el mismo cuerpo TKWide con tres tapas distintas de serie: Loop Cap (ciega con asa de acero, máxima retención), Café Cap (giratoria antisalpicaduras/estanca para café) y Twist Cap (pajita retráctil para agua fría)."
+      }
+    },
+    {
+      "id": "comparativa-tapas-tkwide",
+      "heading": "Loop Cap vs Café Cap vs Twist Cap: cuál necesitas",
+      "level": 2,
+      "paragraphs": [
+        "La tapa Loop Cap tiene interior de acero inoxidable en contacto con la bebida (cero plástico tocando el agua caliente) y un asa abatible metálica: es la mejor si priorizas calor extremo y durabilidad.",
+        "La Café Cap añade un mecanismo giratorio desmontable en piezas muy fácil de lavar y 100 % hermético para llevar café en la mochila. Por último, la Twist Cap integra una boquilla retráctil con pajita de acero interna para beber en el coche o el gimnasio."
+      ]
+    },
+    {
+      "id": "tallas-12-16-20-32-oz",
+      "heading": "Tallas de la gama TKWide y compatibilidad con coche",
+      "level": 2,
+      "paragraphs": [
+        "Las versiones de 12 oz (355 ml), 16 oz (473 ml) y 20 oz (592 ml) comparten exactamente el mismo diámetro de 76 mm, variando únicamente en altura. Todas ellas encajan en portavasos estándar de coche.",
+        "La talla de 32 oz (946 ml) ensancha la base hasta los 93 mm para contener casi un litro, quedando destinada a mochilas, escritorio o acampada."
+      ],
+      "bullets": [
+        "12 oz (355 ml): formato taza de café diaria.",
+        "16 oz (473 ml) y 20 oz (592 ml): equilibrio perfecto para coche y oficina.",
+        "32 oz (946 ml): hidratación de jornada completa fuera de casa."
+      ]
+    },
+    {
+      "id": "limpieza-tapa-cafe-cap-y-juntas",
+      "heading": "Desmontaje de la tapa Café Cap y mantenimiento del interior electropulido",
+      "level": 2,
+      "paragraphs": [
+        "Si eliges la TKWide con tapa Café Cap para llevar café o té a diario, puedes desmontar por completo el dial giratorio superior tirando de la pestaña inferior de silicona y girando el mecanismo interno. Así accedes directamente a todas las caras donde se depositan los aceites del café.",
+        "El interior de acero 18/8 de Klean Kanteen recibe un tratamiento de electropulido que alisa los poros microscópicos del metal, evitando que se fijen sabores fuertes entre lavados con agua tibia y jabón neutro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo apostar por la Klean Kanteen TKWide",
+    "paragraphs": [
+      "La Klean Kanteen TKWide es una elección sobresaliente si buscas una botella de boca ancha que rinda igual de bien con café caliente por la mañana que con agua helada en verano, y valoras un compromiso ambiental real (empresa certificada B Corp, acero 90 % reciclado y sello al vacío libre de plomo).",
+      "Si la vas a usar en el coche y la oficina, el formato de 20 oz (592 ml) con tapa Café Cap ofrece la máxima versatilidad. Si prefieres no tocar plástico con el agua caliente, elige la versión con Loop Cap metálico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La tapa Café Cap de Klean Kanteen TKWide es 100 % antifugas?",
+      "answer": "Sí, cuando giras el dial superior hasta la posición cerrada, la junta interna sella completamente y puedes llevarla tumbada en la mochila sin derrames."
+    },
+    {
+      "question": "¿Se puede meter la Klean Kanteen TKWide en el lavavajillas?",
+      "answer": "Sí. El recubrimiento Klean Coat está formulado para resistir lavados frecuentes en lavavajillas sin descascarillarse, aunque las tapas de plástico duran más en la bandeja superior."
+    },
+    {
+      "question": "¿Encajan los tapones de Hydro Flask en la Klean Kanteen TKWide?",
+      "answer": "No. Al usar rosca interna TK Closure, el paso de rosca es específico de Klean Kanteen y no es compatible con tapones de rosca externa como Hydro Flask o Iron Flask."
+    },
+    {
+      "question": "¿Tienen plomo las botellas Klean Kanteen?",
+      "answer": "No. Klean Kanteen utiliza un proceso de sellado al vacío libre de plomo en toda su gama de acero inoxidable reciclado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-acero-inoxidable",
+    "mejores-botellas-termicas-deportivas-gimnasio-ciclismo",
+    "tabla-equivalencias-onzas-mililitros-botellas",
+    "como-preenfriar-botella-termica-hielo-48-horas"
+  ]
+}

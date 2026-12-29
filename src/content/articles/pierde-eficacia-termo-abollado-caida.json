@@ -1,0 +1,184 @@
+{
+  "id": 68,
+  "slug": "pierde-eficacia-termo-abollado-caida",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "¿Pierde Eficacia un Termo si Sufre una Abolladura en una Caída?",
+  "metaDescription": "Cuándo una abolladura es solo cosmética y cuándo deforma la pared interior creando un puente térmico que destruye el aislamiento para siempre.",
+  "primaryKeyword": "pierde vacio un termo abollado por caida",
+  "secondaryKeywords": [
+    "golpe en termo pierde temperatura",
+    "puente termico abolladura acero",
+    "proteger termo de caidas"
+  ],
+  "searchIntentSummary": "Guía técnica sobre resistencia mecánica y puentes térmicos.",
+  "amazonBrandsModels": [
+    "YETI Rambler Chug",
+    "Bota Protectora Silicona"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Aplica a termos de 350 ml a 1.900 ml",
+    "hotColdHours": "Un puente térmico reduce el calor de 24 h a ~2 h",
+    "materialGrade": "Acero 18/8 de doble pared al vacío",
+    "lidType": "Cualquier formato al vacío",
+    "cupHolderFit": "No aplica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una abolladura leve en un termo solo es estética si afecta únicamente a la pared exterior y mantiene intacta la separación de la cámara de vacío. Sin embargo, si el golpe hunde el acero lo suficiente para que la pared exterior toque la interior (creando un puente térmico) o si agrieta el sello del fondo dejando entrar aire, el termo pierde su capacidad aislante de forma irreversible.",
+  "comparisonTable": {
+    "caption": "Diagnóstico de daños tras una caída en termos de acero al vacío",
+    "headers": [
+      "Tipo de daño tras caída",
+      "Qué ocurre en la cámara de vacío",
+      "¿Se calienta por fuera con agua hirviendo?",
+      "Solución"
+    ],
+    "rows": [
+      [
+        "Abolladura superficial (< 2 mm) en lateral",
+        "Vacío intacto, paredes sin contacto",
+        "No (sigue frío al tacto)",
+        "Seguir usando con normalidad"
+      ],
+      [
+        "Golpe profundo con contacto interno",
+        "Puente térmico puntual por conducción",
+        "Sí, en la zona exacta del bollo",
+        "Pérdida parcial o total; valorar reemplazo"
+      ],
+      [
+        "Rotura de soldadura / pérdida de vacío",
+        "Entra aire en toda la cámara",
+        "Sí, en todo el cuerpo del termo",
+        "Tramitar garantía o reciclar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "YETI Rambler 769 ml (26 oz) con Tapón Chug",
+      "badge": "Acero más grueso antiabolladuras",
+      "bestFor": "Obra, montaña y uso rudo donde otros termos finos se abollan al primer golpe",
+      "capacitySpec": "769 ml (26 oz) · también en 532 ml y 1.060 ml",
+      "thermalSpec": "24 h frío / 12 h calor",
+      "priceRange": "38 € – 45 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 de calibre grueso ultra resistente",
+        "Tapón Chug Cap de dos piezas muy cómodo para beber",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "Soporta caídas sobre roca o cemento mucho mejor que termos ultraligeros",
+        "No se abolla con facilidad en mochilas cargadas"
+      ],
+      "cons": [
+        "Más pesado en vacío (618 g) que botellas de pared fina",
+        "Base de 86 mm que no entra en portavasos estrechos"
+      ],
+      "analysis": "La diferencia principal entre un termo ultraligero de 200 g y un YETI Rambler está en el espesor de la chapa de acero 18/8 y la amplitud de su cámara de vacío. Esa pared gruesa absorbe impactos contra piedras o asfalto sin hundirse hasta tocar el cilindro interior, evitando puentes térmicos durante años de maltrato.",
+      "queryES": "YETI Rambler 26 oz Chug",
+      "queryUS": "YETI Rambler 26 oz Chug"
+    },
+    {
+      "name": "Bota Protectora de Silicona para Base de Termo",
+      "badge": "Escudo barato para el fondo",
+      "bestFor": "Proteger la costura inferior donde una caída rompe el vacío",
+      "capacitySpec": "Disponible en 70 mm, 75 mm y 90 mm",
+      "thermalSpec": "Amortiguación mecánica de impactos",
+      "priceRange": "7 € – 11 €",
+      "keySpecs": [
+        "Silicona alimentaria de 2 mm de grosor",
+        "Protege el borde inferior y el disco de sellado",
+        "Evita abolladuras que impidan apoyar el termo recto"
+      ],
+      "pros": [
+        "Evita el 80 % de los daños graves por caída vertical",
+        "Silencia el apoyo sobre mesas de oficina"
+      ],
+      "cons": [
+        "Hay que medir el diámetro exacto de la base antes de comprar",
+        "Aumenta ligeramente el ancho para portavasos"
+      ],
+      "analysis": "La mayoría de termos no pierden el vacío por un rasguño en el costado, sino por caer de pie o de canto sobre la esquina inferior, donde la soldadura une ambos cilindros. Una bota de silicona de 8 € absorbe ese impacto directo y mantiene el termo estable sobre la mesa.",
+      "queryES": "bota protectora silicona termo",
+      "queryUS": "silicone boot water bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-puente-termico-por-bollo",
+      "heading": "Qué es un puente térmico y cuándo destruye el aislamiento",
+      "level": 2,
+      "paragraphs": [
+        "Un termo mantiene la temperatura porque entre la pared interna y la externa existe vacío casi absoluto, eliminando la transferencia de calor por conducción y convección. La separación habitual entre ambas paredes mide entre 1 y 4 milímetros según la marca.",
+        "Si un golpe hunde la pared exterior lo suficiente para que toque físicamente a la pared interior, el acero entra en contacto directo con el acero. En ese punto nace un 'puente térmico': el calor del café o el frío del hielo escapa rápidamente por conducción metálica a través del contacto."
+      ]
+    },
+    {
+      "id": "prueba-del-agua-hirviendo-en-3-minutos",
+      "heading": "Cómo comprobar en 3 minutos si tu termo abollado sigue sirviendo",
+      "level": 2,
+      "paragraphs": [
+        "No tires un termo por una abolladura estética sin hacer antes la prueba térmica casera. Sigue estos pasos en la cocina:"
+      ],
+      "bullets": [
+        "Llena el termo hasta tres cuartos de su capacidad con agua recién hervida (90–95 °C).",
+        "Enrosca la tapa y espera entre 3 y 4 minutos sin tocar el cuerpo.",
+        "Pasa la palma de la mano por todo el cilindro exterior, prestando atención especial a la zona del golpe y a la base."
+      ],
+      "callout": {
+        "label": "Interpretación del resultado",
+        "text": "Si todo el exterior sigue a temperatura ambiente, el vacío está intacto y la abolladura es solo estética. Si notas un punto caliente justo en el bollo, hay puente térmico; si se calienta todo el cuerpo, el vacío se ha perdido por completo."
+      }
+    },
+    {
+      "id": "por-que-termos-ultraligeros-se-abollan-antes",
+      "heading": "Por qué los termos ultraligeros son más vulnerables a los golpes",
+      "level": 2,
+      "paragraphs": [
+        "Para bajar el peso de 350 gramos a 200 gramos, marcas como Zojirushi o líneas ultraligeras reducen el grosor de la lámina de acero exterior y estrechan la cámara de vacío a apenas 1 mm. Eso los hace fantásticos en la mochila, pero significa que una abolladura de solo 1,5 mm ya puede tocar la pared interior.",
+        "Por eso en montaña, obra o acampada siguen triunfando modelos de pared gruesa como YETI Rambler o Stanley Classic, que sacrifican ligereza a cambio de soportar caídas sin perder el vacío."
+      ]
+    },
+    {
+      "id": "se-puede-sacar-un-bollo-de-un-termo",
+      "heading": "¿Se puede reparar o sacar una abolladura de un termo?",
+      "level": 2,
+      "paragraphs": [
+        "En termos de doble pared cerrada no es posible empujar el metal desde dentro porque no hay acceso a la cámara intermedia, y calentar o congelar el termo para intentar expandir el metal empeora el problema y puede reventar las soldaduras.",
+        "Si la pérdida de vacío se produjo sin golpe visible (fallo de soldadura de fábrica), las marcas de primera línea como Stanley, YETI, Hydro Flask o Thermos sustituyen el termo dentro de su garantía de por vida; pero los daños por caídas severas suelen quedar excluidos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es seguro beber de un termo abollado si mantiene la temperatura?",
+      "answer": "Sí, mientras la pared interior de acero 18/8 no esté agrietada ni el disco circular de la base se haya desprendido dejando al descubierto el punto de sellado."
+    },
+    {
+      "question": "¿Por qué suda el exterior del termo con agua fría después de una caída?",
+      "answer": "La condensación externa es la señal inequívoca de que se ha perdido el vacío. Al entrar aire en la cámara intermedia, el frío de la bebida enfría la pared exterior y condensa la humedad del ambiente."
+    },
+    {
+      "question": "¿Puedo meter el termo abollado en el congelador para sacar el bollo?",
+      "answer": "No. Congelar agua dentro de un termo al vacío expande el acero y rompe las soldaduras del cuello o de la base, destruyendo definitivamente el aislamiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "stanley-classic-legendary-bottle-analisis-opiniones",
+    "thermos-stainless-king-1-2l-analisis-opiniones"
+  ]
+}

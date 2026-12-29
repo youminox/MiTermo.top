@@ -1,0 +1,214 @@
+{
+  "id": 62,
+  "slug": "como-quitar-mal-olor-humedad-botella-termica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-repuestos-termos",
+  "title": "Cómo Quitar el Mal Olor a Humedad de una Botella Térmica de Acero",
+  "metaDescription": "Por qué aparece olor a agua estancada en botellas cerradas húmedas y 4 métodos probados (bicarbonato, vinagre, ácido cítrico y desmontaje de goma) para eliminarlo.",
+  "primaryKeyword": "como quitar mal olor humedad botella termica acero",
+  "secondaryKeywords": [
+    "mi botella termica huele mal",
+    "quitar olor humedad termo acero",
+    "desodorizar botella reutilizable"
+  ],
+  "searchIntentSummary": "Artículo informativo pilar de altísima tendencia en Google Trends.",
+  "amazonBrandsModels": [
+    "Bottle Bright Pastillas",
+    "OXO Good Grips Set Limpieza"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Válido para termos de 350 ml a 1,5 L",
+    "hotColdHours": "No altera el aislamiento al vacío",
+    "materialGrade": "Seguro para acero 18/8, 18/10, 316 y silicona",
+    "lidType": "Requiere desmontar junta y pajita",
+    "cupHolderFit": "No aplica (guía de mantenimiento)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1050,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El olor a humedad o agua estancada en una botella de acero no viene del metal, sino de biopelículas bacterianas atrapadas en la junta de silicona del tapón y de guardar el termo cerrado mientras aún está mojado por dentro. Para eliminarlo, desmonta el anillo de goma, remoja cuerpo y tapa 30 minutos con 1 cucharada de bicarbonato en agua tibia o con una pastilla efervescente de oxígeno activo, aclara bien y deja secar boca abajo al aire.",
+  "comparisonTable": {
+    "caption": "Eficacia de los 4 métodos principales para eliminar el olor a humedad en termos",
+    "headers": [
+      "Método",
+      "Ingrediente activo",
+      "Tiempo de actuación",
+      "Elimina biofilm en juntas",
+      "Deja olor residual"
+    ],
+    "rows": [
+      [
+        "Bicarbonato sódico + agua tibia",
+        "Bicarbonato alcalino",
+        "30 – 60 min",
+        "Moderado (necesita cepillo)",
+        "Ninguno"
+      ],
+      [
+        "Pastillas Bottle Bright",
+        "Percarbonato / oxígeno activo",
+        "15 – 30 min",
+        "Alto (burbujeo penetra ranuras)",
+        "Ninguno"
+      ],
+      [
+        "Ácido cítrico alimentario",
+        "Ácido cítrico en polvo",
+        "20 – 30 min",
+        "Medio-alto (disuelve cal)",
+        "Ninguno"
+      ],
+      [
+        "Vinagre blanco diluido",
+        "Ácido acético al 5-8 %",
+        "20 – 30 min",
+        "Medio (desincrusta minerales)",
+        "Leve si no se aclara bien"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bottle Bright Pastillas Limpiadoras Efervescentes (12 uds)",
+      "badge": "Solución rápida sin frotar",
+      "bestFor": "Eliminar olor a humedad, café y té en botellas de cuello estrecho",
+      "capacitySpec": "1 pastilla por cada 500 ml – 1 L",
+      "thermalSpec": "Compatible con acero inoxidable, Tritan y silicona",
+      "priceRange": "10 € – 14 €",
+      "keySpecs": [
+        "Fórmula biodegradable sin cloro ni lejía",
+        "Acción efervescente por oxígeno activo",
+        "No daña juntas de silicona ni recubrimientos cerámicos",
+        "Formato en blíster ligero para viajes o montaña"
+      ],
+      "pros": [
+        "Neutraliza olores persistentes en 15-30 minutos",
+        "Llega al fondo de botellas donde no entra un estropajo",
+        "Sin sabor residual tras un buen aclarado"
+      ],
+      "cons": [
+        "Coste por lavado más alto que el bicarbonato doméstico",
+        "No sustituye al cepillado si hay moho físico incrustado"
+      ],
+      "analysis": "Cuando el olor a humedad lleva semanas acumulado, las pastillas Bottle Bright son el atajo más cómodo. El oxígeno activo rompe la película orgánica tanto en la pared de acero como dentro de la tapa sumergida en un cuenco, sin dejar aroma a vinagre ni corroer el metal.",
+      "queryES": "Bottle Bright pastillas limpiadoras",
+      "queryUS": "Bottle Bright Cleaning Tablets"
+    },
+    {
+      "name": "OXO Good Grips Set de Limpieza para Botellas y Pajitas",
+      "badge": "Herramienta mecánica esencial",
+      "bestFor": "Frotar el fondo y limpiar ranuras de tapas donde nace el olor",
+      "capacitySpec": "3 cepillos específicos con anilla",
+      "thermalSpec": "Cerdas suaves de nailon que no rayan el acero",
+      "priceRange": "14 € – 19 €",
+      "keySpecs": [
+        "Cepillo largo de 32 cm para botellas profundas",
+        "Cepillo fino para pajitas de silicona o acero",
+        "Limpiador de detalles para roscas y juntas",
+        "Aptos para lavavajillas"
+      ],
+      "pros": [
+        "Arrastra mecánicamente el biofilm viscoso que el agua sola no quita",
+        "Alcanza esquinas inferiores de termos de 1 litro",
+        "Mango antideslizante cómodo incluso mojado"
+      ],
+      "cons": [
+        "El cepillo principal puede quedar justo en bocas muy estrechas (< 32 mm)",
+        "Requiere espacio para colgarlo y secarlo"
+      ],
+      "analysis": "Ningún producto químico funciona al 100 % si no rompes antes la película pegajosa del fondo y de la rosca. El set OXO Good Grips cubre exactamente los tres puntos donde se origina el mal olor: el fondo del cilindro, el canal de la junta y el interior de la pajita.",
+      "queryES": "OXO Good Grips set limpieza botellas",
+      "queryUS": "OXO Good Grips Water Bottle Cleaning Set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-huele-a-humedad-un-termo",
+      "heading": "Por qué aparece el olor a humedad si solo has bebido agua",
+      "level": 2,
+      "paragraphs": [
+        "El acero inoxidable 18/8 no es poroso y no absorbe olores. Cuando abres una botella térmica limpia y notas un tufo a sótano o agua estancada, el culpable casi siempre es una combinación de bacterias de la saliva, minerales del agua y falta de ventilación.",
+        "Al beber directamente de la boquilla, pequeñas trazas biológicas pasan al agua y se depositan en las zonas con microrelieve: la rosca del cuello, la válvula de aireación y la junta tórica de silicona.",
+        "Si después de enjuagar la botella con agua la cierras inmediatamente, la humedad queda atrapada a temperatura ambiente en un entorno oscuro y sin oxígeno. En menos de 12 horas se forma un biofilm invisible que desprende compuestos azufrados responsables del mal olor."
+      ]
+    },
+    {
+      "id": "paso-previo-desmontar-tapa-y-junta",
+      "heading": "El paso que todo el mundo olvida: desmontar la junta de silicona",
+      "level": 2,
+      "paragraphs": [
+        "Lavar solo el cuerpo metálico sirve de poco si el olor vive en el tapón. La silicona alimentaria sí es ligeramente permeable a compuestos volátiles y, además, deja un hueco oculto entre el anillo y la carcasa de plástico donde se acumula agua sucia.",
+        "Usa un palillo de madera romo o la punta plana del limpiador de detalles para levantar con suavidad la junta tórica sin pincharla. Si tu botella tiene pajita interna o boquilla abatible (como Owala FreeSip o Hydro Flask Flex Straw), sepáralas por completo."
+      ],
+      "callout": {
+        "label": "Advertencia importante",
+        "text": "Nunca uses cuchillos afilados ni agujas metálicas para sacar la goma de silicona: si cortas o perforas la junta, el termo perderá su hermeticidad y empezará a gotear."
+      }
+    },
+    {
+      "id": "cuatro-metodos-para-desodorizar",
+      "heading": "4 métodos probados para eliminar el mal olor por completo",
+      "level": 2,
+      "paragraphs": [
+        "Aplica uno de estos cuatro protocolos según lo que tengas en la cocina y la intensidad del olor:"
+      ],
+      "bullets": [
+        "Bicarbonato sódico (uso habitual): disuelve 1 cucharada sopera en 500 ml de agua tibia (50 °C) dentro del termo, sumerge la tapa y la junta en un vaso aparte con la misma mezcla y deja actuar 45 minutos. Cepilla y aclara.",
+        "Pastillas de oxígeno activo (olores rebeldes): llena la botella con agua templada, echa una tableta Bottle Bright o similar, coloca la tapa encima sin enroscarla del todo y espera 30 minutos a que la efervescencia desprenda los residuos.",
+        "Ácido cítrico (agua con mucha cal): disuelve 1 cucharadita de ácido cítrico alimentario en agua caliente. Disuelve los depósitos calcáreos donde se agarran las bacterias sin dejar olor a vinagre.",
+        "Vinagre blanco de limpieza o manzana: mezcla 1 parte de vinagre por 4 partes de agua tibia durante 20 minutos, ideal para neutralizar olores alcalinos y desinfectar suavemente las gomas."
+      ]
+    },
+    {
+      "id": "nunca-cerrar-botella-con-efervescencia",
+      "heading": "Errores que estropean la botella al intentar limpiarla",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es enroscar la tapa mientras actúa una pastilla efervescente o una mezcla con gas: la presión acumulada puede deformar la junta o disparar el tapón al abrirlo.",
+        "El segundo error es utilizar lejía (hipoclorito sódico). El cloro ataca la capa pasiva de cromo del acero inoxidable 18/8, provocando picaduras microscópicas que acaban oxidando el interior y arruinando el sabor para siempre."
+      ]
+    },
+    {
+      "id": "rutina-secado-para-que-no-vuelva",
+      "heading": "Cómo secar y guardar el termo para que no vuelva a oler",
+      "level": 2,
+      "paragraphs": [
+        "La regla de oro para erradicar el olor a humedad es no guardar nunca la botella cerrada hasta la siguiente vez que la uses. Tras lavarla con unas gotas de lavavajillas neutro y cepillo, escúrrela boca abajo sobre un soporte con flujo de aire (no pegada a la encimera, donde queda vapor encerrado).",
+        "Deja el tapón desenroscado a un lado hasta el día siguiente. Si guardas la botella en un armario durante semanas, introduce en su interior una servilleta de papel limpia y deja la tapa ligeramente apoyada sin cerrar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi termo nuevo de acero huele raro nada más sacarlo de la caja?",
+      "answer": "En fábrica quedan restos mínimos de aceites de mecanizado y polvo del pulido. Antes del primer uso debes lavarlo con agua caliente, jabón lavavajillas y cepillo, o hacer un ciclo previo con agua tibia y bicarbonato."
+    },
+    {
+      "question": "¿Se puede quitar el olor a humedad hirviendo la junta de silicona?",
+      "answer": "Sí, la silicona platino alimentaria resiste temperaturas superiores a 200 °C. Hervir la goma desmontada durante 3 a 5 minutos en un cazo con agua ayuda a desodorizarla y eliminar bacterias, aunque conviene no hervir las piezas de plástico rígido del tapón."
+    },
+    {
+      "question": "¿Cuánto dura el bicarbonato dentro del termo para quitar el olor?",
+      "answer": "Con 30 a 60 minutos en agua tibia es suficiente para la mayoría de olores de humedad. Si el termo estuvo olvidado varios días con leche o batido de proteínas, puedes dejar la solución de bicarbonato toda la noche con la tapa abierta."
+    },
+    {
+      "question": "¿Cuándo hay que tirar la junta de silicona porque el olor no se va?",
+      "answer": "Si tras limpiarla con bicarbonato, hervirla 5 minutos y ventilarla al sol sigue oliendo a rancio o presenta manchas negras incrustadas, la silicona ya ha absorbido grasa o esporas en profundidad y debes comprar un juego de juntas de repuesto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-repuestos-stanley-owala-hydro-flask",
+    "mejores-kits-cepillos-limpiar-botellas-termicas",
+    "oxo-good-grips-set-limpieza-botellas-analisis",
+    "bottle-bright-pastillas-limpiadoras-termos-analisis"
+  ]
+}

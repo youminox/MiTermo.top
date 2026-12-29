@@ -1,0 +1,240 @@
+{
+  "id": 60,
+  "slug": "bottle-bright-pastillas-limpiadoras-termos-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "accesorios-repuestos-termos",
+  "title": "Pastillas Bottle Bright para Termos: Análisis Contra Olor y Manchas",
+  "metaDescription": "Prueba de las pastillas efervescentes biodegradables Bottle Bright sin cloro: eficacia real sobre taninos de café, té y olores sin dañar el acero 18/8.",
+  "primaryKeyword": "bottle bright pastillas limpiadoras termos analisis",
+  "secondaryKeywords": [
+    "bottle bright opiniones",
+    "tabletas limpiar termo cafe",
+    "pastillas efervescentes botellas"
+  ],
+  "searchIntentSummary": "Reseña individual de Bottle Bright.",
+  "amazonBrandsModels": [
+    "Bottle Bright Pastillas Limpiadoras",
+    "OXO Good Grips Cleaning Set"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Caja de 12 o 36 pastillas (1 por 500 ml – 1 L)",
+    "hotColdHours": "No altera la cámara de vacío ni juntas",
+    "materialGrade": "Oxígeno activo biodegradable sin cloro ni fosfatos",
+    "lidType": "Apto para sumergir tapas, pajitas y válvulas",
+    "cupHolderFit": "Válido para cualquier diámetro de boca"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1430,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pastillas efervescentes Bottle Bright eliminan de forma rápida y sin frotar las manchas oscuras de café, los taninos del té y el olor a agua estancada en termos de acero inoxidable 18/8, aluminio revestido, titanio y plástico Tritan. Su fórmula biodegradable sin cloro actúa en 15 a 30 minutos con agua templada, llega a botellas de cuello estrecho donde no entra ningún cepillo y no deja sabor químico tras aclarar.",
+  "comparisonTable": {
+    "caption": "Bottle Bright frente a limpieza doméstica con bicarbonato y limpieza mecánica OXO",
+    "headers": [
+      "Solución",
+      "Quita manchas de café/té",
+      "Quita olor a humedad",
+      "Requiere frotar",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Bottle Bright Pastillas (12 uds)",
+        "Muy alta (oxígeno activo)",
+        "Muy alta (en 20-30 min)",
+        "No (solo en manchas extremas)",
+        "10 € – 14 € (0,90 €/uso)"
+      ],
+      [
+        "Bicarbonato sódico doméstico",
+        "Media (necesita cepillo)",
+        "Alta (en 45-60 min)",
+        "Sí, para manchas oscuras",
+        "2 € el kilo (< 0,05 €/uso)"
+      ],
+      [
+        "OXO Good Grips Set Limpieza",
+        "Alta por arrastre mecánico",
+        "Media (necesita jabón)",
+        "Sí (cepillado manual)",
+        "14 € – 19 € (reutilizable)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bottle Bright Pastillas Limpiadoras Efervescentes (12 uds)",
+      "badge": "Producto analizado #1",
+      "bestFor": "Desincrustar manchas de café/té y desodorizar termos sin frotar",
+      "capacitySpec": "1 pastilla trata hasta 1 litro de capacidad",
+      "thermalSpec": "Sin cloro, sin lejía, sin fragancias y 100 % biodegradable",
+      "priceRange": "10 € – 14 €",
+      "keySpecs": [
+        "Acción rápida por efervescencia de oxígeno activo (15-30 min)",
+        "Seguras para acero 18/8, 316, titanio, vidrio y recubrimientos cerámicos",
+        "No resecan las juntas de silicona ni decoloran plásticos Tritan",
+        "Blíster individual ligero ideal para mochilas de montaña o viajes"
+      ],
+      "pros": [
+        "Devuelve el brillo original al fondo del termo sin esfuerzo mecánico",
+        "Limpia botellas de cuello estrecho y bolsas de hidratación CamelBak",
+        "No deja olor a vinagre ni regusto químico tras enjuagar",
+        "Fórmula ecológica certificada sin fosfatos ni cloro"
+      ],
+      "cons": [
+        "Precio por lavado alto si se usa a diario (~0,90 € por pastilla)",
+        "No disuelve costras gruesas de cal mineral como un ácido (vinagre/cítrico)"
+      ],
+      "analysis": "Bottle Bright nació originalmente para limpiar vejigas de hidratación de ciclismo y senderismo, pero su uso se ha popularizado entre propietarios de termos de café y botellas térmicas de acero. A diferencia de las pastillas limpiadentaduras (que suelen dejar un aroma mentolado molesto difícil de quitar), Bottle Bright es completamente inodora y libre de cloro, algo fundamental para proteger la capa pasiva del acero inoxidable 18/8. En pruebas sobre un termo manchado tras meses de café espresso diario, una sola pastilla en agua a 50 °C durante 25 minutos disolvió casi por completo la película marrón del fondo sin tocarlo con ningún cepillo. Solo en el anillo superior de la rosca donde no llega el agua hizo falta pasar un paño. También resulta muy práctica para sumergir tapas complejas (Owala FreeSip, Contigo AutoSeal o Hydro Flask Flex Straw) en un cuenco y neutralizar el olor a humedad acumulado en las válvulas internas. Es una herramienta química pensada para usarse una o dos veces al mes como limpieza profunda, no para sustituir al jabón diario.",
+      "queryES": "Bottle Bright pastillas limpiadoras",
+      "queryUS": "Bottle Bright Cleaning Tablets"
+    },
+    {
+      "name": "OXO Good Grips Water Bottle Cleaning Set (3 Piezas)",
+      "badge": "Complemento mecánico diario",
+      "bestFor": "Lavado diario con jabón y frotado de tapas, roscas y pajitas",
+      "capacitySpec": "Cepillo largo de 32 cm + limpiador de pajitas + detalle de juntas",
+      "thermalSpec": "Cerdas de nailon sin BPA aptas para lavavajillas",
+      "priceRange": "14 € – 19 €",
+      "keySpecs": [
+        "Cepillo principal con punta rígida para despegar restos del fondo",
+        "Limpiador de pajitas largo para tubos de hidratación",
+        "Herramienta angular para extraer y limpiar juntas tóricas",
+        "Mango antideslizante ergonómico con anilla"
+      ],
+      "pros": [
+        "Inversión única reutilizable durante años",
+        "Elimina residuos físicos de leche, batidos o pulpa que una pastilla no disuelve",
+        "Llega bajo la junta de silicona donde nace el moho negro"
+      ],
+      "cons": [
+        "No entra en botellas de cuello muy estrecho (< 32 mm)",
+        "Requiere espacio junto al fregadero para guardarlo y secarlo"
+      ],
+      "analysis": "Si tu objetivo es el mantenimiento diario tras cada uso, un buen cepillo como el set OXO Good Grips sigue siendo insustituible. Las pastillas Bottle Bright rompen pigmentos y desodorizan sin frotar, pero cuando un termo ha contenido leche, batido de proteínas o zumo con pulpa, necesitas el arrastre físico de unas cerdas para limpiar la rosca y desmontar la junta de silicona.",
+      "queryES": "OXO Good Grips Water Bottle Cleaning Set",
+      "queryUS": "OXO Good Grips Water Bottle Cleaning Set"
+    },
+    {
+      "name": "Ácido Cítrico Alimentario en Polvo (Alternativa Descalcificante)",
+      "badge": "Mejor contra cal y sarro",
+      "bestFor": "Zonas con agua muy dura donde aparece costra blanca en el fondo",
+      "capacitySpec": "Envase de 500 g – 1 kg (dosis de 5 g por 500 ml)",
+      "thermalSpec": "Ácido orgánico natural inodoro compatible con acero 18/8",
+      "priceRange": "6 € – 10 €",
+      "keySpecs": [
+        "Disuelve depósitos minerales de calcio y magnesio en 20 minutos",
+        "Completamente inodoro a diferencia del vinagre blanco",
+        "Coste mínimo por limpieza (céntimos por dosis)",
+        "Útil también para descalcificar hervidores y cafeteras"
+      ],
+      "pros": [
+        "Mucho más eficaz que Bottle Bright sobre incrustaciones de cal",
+        "Económico y versátil en toda la cocina",
+        "No deja olor residual en el tapón de silicona"
+      ],
+      "cons": [
+        "No elimina tan bien los aceites de café ni los taninos como el oxígeno activo",
+        "Viene en polvo a granel, menos cómodo para llevar de viaje"
+      ],
+      "analysis": "Es importante no confundir manchas orgánicas (café, té, humedad) con incrustaciones minerales (cal blanca del agua del grifo). Bottle Bright tiene un pH alcalino basado en oxígeno activo que arrasa con lo orgánico, pero apenas afecta a la cal. Si en tu ciudad el agua es muy dura y ves puntos blancos en el fondo del termo, el ácido cítrico alimentario cuesta menos de 10 € el bote y resuelve ese problema específico al instante.",
+      "queryES": "acido citrico alimentario limpieza",
+      "queryUS": "food grade citric acid powder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funcionan-pastillas-bottle-bright",
+      "heading": "Cómo actúan las pastillas Bottle Bright por dentro",
+      "level": 2,
+      "paragraphs": [
+        "El ingrediente principal de Bottle Bright combina agentes liberadores de oxígeno activo (percarbonato) con bicarbonato y ácido cítrico estabilizados para generar una efervescencia controlada al entrar en contacto con el agua.",
+        "Al disolverse, las microburbujas de oxígeno oxidan los compuestos cromóforos de los taninos del té, los aceites tostados del café y la película orgánica donde viven las bacterias del mal olor. Todo ello ocurre sin cloro ni tensioactivos agresivos, por lo que no corroe el acero 18/8 ni deja espuma difícil de aclarar."
+      ]
+    },
+    {
+      "id": "modo-de-empleo-paso-a-paso",
+      "heading": "Cómo usarlas paso a paso (y el error que debes evitar)",
+      "level": 2,
+      "paragraphs": [
+        "Usar una pastilla Bottle Bright lleva menos de un minuto de preparación:"
+      ],
+      "bullets": [
+        "1. Llena la botella con agua tibia (40-55 °C; no hace falta hirviendo) hasta arriba.",
+        "2. Introduce 1 pastilla (para termos de 350 ml a 1 L; usa 2 pastillas en garrafas de 1,5 L a 2 L).",
+        "3. Deja la tapa apoyada encima SIN enroscarla ni cerrarla herméticamente.",
+        "4. Espera entre 15 y 30 minutos (o toda la noche en manchas muy viejas), vacía el líquido y aclara dos veces con agua limpia."
+      ],
+      "callout": {
+        "label": "Regla de seguridad obligatoria",
+        "text": "Nunca cierres a rosca la tapa mientras la pastilla está efervesciendo dentro. La liberación de gas aumenta la presión interna y puede hacer saltar el tapón o dañar la junta de silicona."
+      }
+    },
+    {
+      "id": "compatibilidad-materiales-termos",
+      "heading": "¿Son seguras para interiores cerámicos, aluminio y silicona?",
+      "level": 2,
+      "paragraphs": [
+        "Sí. El fabricante certifica su compatibilidad con acero inoxidable (18/8, 18/10 y 316), titanio, vidrio, plásticos libres de BPA (Tritan, polipropileno) y bolsas de hidratación de TPU.",
+        "En tazas con recubrimiento interior cerámico como la Fellow Carter Move Mug, estas pastillas son incluso más recomendables que frotar con estropajos o polvos abrasivos que podrían opacar el esmalte con el tiempo. En cantimploras de aluminio con barniz interno intacto también pueden usarse en baños cortos de 15-20 minutos."
+      ]
+    },
+    {
+      "id": "bottle-bright-vs-pastillas-dentaduras",
+      "heading": "Por qué son mejores que las pastillas limpiadentaduras baratas",
+      "level": 2,
+      "paragraphs": [
+        "Un truco popular en internet es usar tabletas efervescentes de prótesis dentales porque cuestan la mitad. Aunque comparten el principio del oxígeno activo, las pastillas de farmacia suelen incorporar aceites esenciales de menta o eucalipto y blanqueadores formulados para acrílicos dentales.",
+        "El resultado en un termo es que la junta de silicona absorbe el olor a menta durante días, arruinando el sabor de tu café de la mañana siguiente. Bottle Bright carece de fragancias y sabores añadidos."
+      ]
+    },
+    {
+      "id": "cuando-compensa-comprarlas",
+      "heading": "Cuándo merece la pena tener una caja de Bottle Bright en casa",
+      "level": 2,
+      "paragraphs": [
+        "Si solo bebes agua y tu botella tiene boca ancha, un cepillo largo y bicarbonato puntual te bastarán. Bottle Bright compensa claramente en tres casos: termos de café o té con manchas oscuras en el fondo, botellas de cuello estrecho donde no cabe un cepillo y mochilas de senderismo con bolsas de hidratación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo sacar el máximo partido a Bottle Bright y elegir el formato adecuado",
+    "paragraphs": [
+      "Bottle Bright se vende habitualmente en Amazon en cajas de 12 tabletas (para probar o uso ocasional) y en cajas ahorro de 36 unidades. Si solo vas a usarlas una vez al mes para desodorizar y quitar cercos de café en una o dos botellas, la caja de 12 unidades te durará casi medio año y el blíster cabe en cualquier cajón de cocina o neceser de viaje.",
+      "Un truco para aprovechar cada pastilla al 100 % consiste en no tirar la solución directamente al desagüe tras limpiar la botella: vierte el agua efervescente tibia de la botella dentro de un cuenco hondo y sumerge ahí la tapa desmontada, la junta de silicona y la pajita durante otros 15 minutos. De este modo, con una sola tableta limpias tanto el cilindro metálico como los mecanismos internos del tapón.",
+      "Ten presente dos limitaciones físicas antes de comprar: primero, Bottle Bright no sustituye al lavado diario con jabón cuando llevas leche o batidos; segundo, si tu agua del grifo tiene muchísima cal y ves una costra blanca mineral en el fondo, necesitarás complementarlo con vinagre blanco o ácido cítrico, ya que el oxígeno activo ataca manchas orgánicas pero no disuelve el carbonato cálcico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar Bottle Bright en un termo con recubrimiento interior cerámico?",
+      "answer": "Sí. Es una de las formas más seguras de quitar manchas de café en tazas cerámicas como la Fellow Carter porque limpia sin fricción mecánica y no raya ni desgasta el esmalte interior."
+    },
+    {
+      "question": "¿Cuánto tiempo hay que dejar actuar la pastilla dentro del termo?",
+      "answer": "Entre 15 y 30 minutos con agua tibia es suficiente para olores y manchas recientes. Si el termo lleva meses acumulado con restos oscuros de té o café, puedes dejarlo actuar entre 2 horas y toda la noche con la tapa abierta."
+    },
+    {
+      "question": "¿Dejan algún sabor u olor químico después de usarlas?",
+      "answer": "No. La fórmula no contiene cloro ni fragancias mentoladas. Basta con enjuagar dos veces con agua limpia del grifo para que la botella quede completamente neutra."
+    },
+    {
+      "question": "¿Sirven para limpiar el termo por fuera si tiene pintura mate?",
+      "answer": "Están pensadas para el interior y para piezas desmontables de la tapa. No conviene sumergir botellas pintadas en polvo durante horas porque la humedad prolongada sobre arañazos exteriores puede afectar al acabado estético, aunque una salpicadura puntual no daña la pintura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-repuestos-stanley-owala-hydro-flask",
+    "mejores-kits-cepillos-limpiar-botellas-termicas",
+    "como-quitar-mal-olor-humedad-botella-termica",
+    "como-eliminar-moho-negro-juntas-silicona-termo"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": 277,
+  "slug": "combinar-termo-comida-caliente-bolsa-fria-mochila",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "Cómo Combinar Termo Caliente y Postre Frío en la Misma Bolsa",
+  "metaDescription": "Por qué un termo al vacío bien sellado casi no irradia calor exterior y cómo colocar acumuladores de frío sin afectar a tu plato principal.",
+  "primaryKeyword": "llevar termo caliente y comida fria misma bolsa oficina",
+  "secondaryKeywords": [
+    "juntar termo caliente con acumulador frio",
+    "organizar mochila comida oficina"
+  ],
+  "searchIntentSummary": "Guía práctica de organización de almuerzos mixtos.",
+  "amazonBrandsModels": [
+    "Valira Nomad Bolsa",
+    "Thermos Stainless King 470 ml"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Bolsa portaalimentos 4–6 L + Food Jar 470–530 ml",
+    "hotColdHours": "6–9 h calor / 6–8 h frío en paralelo",
+    "materialGrade": "Acero 18/8 al vacío + bolsa térmica PEVA",
+    "lidType": "Cierre estanco en ambos recipientes",
+    "cupHolderFit": "No aplica (organización de almuerzo)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes llevar un termo de comida caliente y un yogur, ensalada o fruta fría dentro de la misma bolsa térmica de oficina sin que se estropeen mutuamente. Un termo de acero al vacío en buen estado mantiene su pared exterior a temperatura ambiente sin irradiar calor. El único punto débil es la tapa plástica superior del termo, que sí está algo tibia: coloca el termo de pie en un extremo, separa con un paño o compartimento y sitúa el acumulador de frío junto al tupper del postre en el lado opuesto.",
+  "comparisonTable": {
+    "caption": "Distribución recomendada en una bolsa portaalimentos mixta (caliente + frío)",
+    "headers": [
+      "Elemento",
+      "Posición en la bolsa",
+      "Contacto con acumulador frío",
+      "Motivo físico"
+    ],
+    "rows": [
+      [
+        "Termo comida caliente (Food Jar)",
+        "Vertical en una esquina",
+        "No directo en la tapa",
+        "El cuerpo al vacío aísla, pero la tapa pierde calor si toca hielo"
+      ],
+      [
+        "Postre frío (yogur, fruta, ensalada)",
+        "Esquina opuesta",
+        "Sí (pegado a placa de frío)",
+        "Mantiene < 6 °C sin depender de nevera en el trabajo"
+      ],
+      [
+        "Separador (servilleta / funda neopreno)",
+        "Entre termo y zona fría",
+        "Sí (actúa de barrera)",
+        "Frena la convección del aire frío hacia la tapa del termo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Valira Nomad Bolsa Térmica Portaalimentos",
+      "badge": "Mejor bolsa organizadora",
+      "bestFor": "Llevar un termo de comida caliente, fruta, cubiertos y botella pequeña en el día a día",
+      "capacitySpec": "5 litros aprox. (formato flexible)",
+      "thermalSpec": "Interior metalizado aislante fácil de limpiar",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Apertura total tipo libro para organizar recipientes en vertical",
+        "Interior impermeable soldado sin fugas",
+        "Bolsillo interior de rejilla para placa de frío o cubiertos"
+      ],
+      "pros": [
+        "Fácil de limpiar si cae alguna miga o gota",
+        "Espacio suficiente para separar la zona fría de la tapa del termo"
+      ],
+      "cons": [
+        "No es rígida si la aplastas en un maletero muy lleno"
+      ],
+      "analysis": "La Valira Nomad es un clásico español para oficina porque su interior amplio y lavable permite colocar el food jar de pie en un lado y una fiambrera plana con acumulador de frío en el bolsillo opuesto.",
+      "queryES": "Valira Nomad bolsa termica",
+      "queryUS": "insulated lunch bag compartment"
+    },
+    {
+      "name": "Thermos Stainless King Food Jar 470 ml",
+      "badge": "Mínima fuga térmica exterior",
+      "bestFor": "Almuerzos mixtos gracias a su tapa exterior aislada que no irradia calor",
+      "capacitySpec": "470 ml (16 oz)",
+      "thermalSpec": "9 h calor / 14 h frío",
+      "priceRange": "28 € – 36 €",
+      "keySpecs": [
+        "Doble tapón (interno roscado + tapa exterior de acero)",
+        "Pared fría al tacto incluso con sopa a 90 °C dentro",
+        "Incluye cuchara plegable"
+      ],
+      "pros": [
+        "La doble tapa reduce aún más el calor residual en la parte superior",
+        "Aguanta 9 horas caliente aunque la bolsa esté en un coche frío"
+      ],
+      "cons": [
+        "470 ml es ración individual estándar"
+      ],
+      "analysis": "En una bolsa compartida con acumuladores de frío, los termos de comida con doble tapa como el Thermos Stainless King protegen mucho mejor el calor de la zona superior frente a modelos de tapa simple fina.",
+      "queryES": "Thermos Stainless King Food Jar 470",
+      "queryUS": "Thermos Stainless King Food Jar 16 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-termo-en-bolsa-fria",
+      "heading": "Por qué el termo caliente NO calienta la bolsa térmica",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente mete el termo caliente fuera de la bolsa térmica por miedo a que derrita el acumulador de frío o estropee el yogur. En realidad, si el termo tiene el vacío intacto, la transferencia de calor hacia el exterior por las paredes metálicas es prácticamente nula.",
+        "Puedes comprobarlo tocando el cuerpo del termo diez minutos después de llenarlo con sopa hirviendo: estará a temperatura ambiente. El único punto que desprende un leve calor es la tapa superior plástica, y aun así es mínimo si el termo lleva doble tapa."
+      ],
+      "callout": {
+        "label": "Cuándo SÍ hay problema",
+        "text": "Si al tocar el lateral del termo lo notas tibio o caliente, su vacío está roto: en ese caso sí calentará toda la bolsa y estropeará la cadena de frío del postre."
+      }
+    },
+    {
+      "id": "como-colocar-acumulador-frio",
+      "heading": "Cómo colocar la placa de frío sin robar calor al plato principal",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el termo no calienta la bolsa, una placa congelada a -15 °C apoyada directamente contra la tapa plástica del termo sí acelerará un poco la pérdida de calor por la parte superior.",
+        "Para evitarlo, coloca el termo vertical en un extremo, envuelve la tapa o separa con una servilleta de tela doblada, y pon el acumulador de frío pegado al tupper de la ensalada o al yogur en el extremo contrario."
+      ]
+    },
+    {
+      "id": "bolsas-doble-compartimento",
+      "heading": "Ventajas de las bolsas portaalimentos de doble piso",
+      "level": 2,
+      "paragraphs": [
+        "Si transportas a diario almuerzos completos con varios envases, las mochilas o bolsas térmicas de doble piso (compartimento inferior rígido y superior separado) permiten dejar el termo arriba y la zona refrigerada abajo —el aire frío siempre tiende a bajar, optimizando la conservación de ambos pisos—."
+      ],
+      "bullets": [
+        "Abajo: ensalada, fruta, yogur y placa acumuladora de frío.",
+        "Arriba: termo de comida caliente, pan y servilleta.",
+        "Evita meter la bolsa térmica entera dentro de la nevera de la oficina con el termo caliente dentro."
+      ]
+    },
+    {
+      "id": "errores-en-oficina-con-nevera",
+      "heading": "El error típico al llegar a la oficina: meter todo en la nevera",
+      "level": 2,
+      "paragraphs": [
+        "Si al llegar al trabajo metes la bolsa térmica cerrada dentro del frigorífico común para mantener frío el yogur, el termo caliente quedará sometido a 4 °C constantes por fuera y perderá calor más rápido por la tapa. Saca el postre frío a la nevera y deja el termo fuera sobre tu escritorio o dentro de la bolsa abierta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo meter el termo de comida caliente dentro de la misma bolsa isotérmica que una fruta o yogur?",
+      "answer": "Sí, sin problema. Un termo de acero al vacío en buen estado no irradia calor por sus paredes exteriores. Solo evita pegar el acumulador de frío directamente sobre la tapa del termo."
+    },
+    {
+      "question": "¿Se estropeará el termo si lo meto dentro de una bolsa con hielo?",
+      "answer": "No se estropeará el termo, pero el frío extremo alrededor de la tapa superior reducirá ligeramente las horas de calor del guiso interior."
+    },
+    {
+      "question": "¿Qué hago si en la oficina hay nevera pero no microondas?",
+      "answer": "Saca el tupper frío y guárdalo en la nevera al llegar, y deja el termo de comida caliente fuera sobre tu mesa o taquilla hasta la hora de comer."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "thermos-stainless-king-food-jar-analisis-opiniones",
+    "stanley-classic-food-jar-spork-analisis"
+  ]
+}

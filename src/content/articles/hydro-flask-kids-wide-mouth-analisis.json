@@ -1,0 +1,222 @@
+{
+  "id": 222,
+  "slug": "hydro-flask-kids-wide-mouth-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termos-infantiles-bebes",
+  "title": "Hydro Flask Kids Wide Mouth (355 / 591 ml): Análisis con Bota",
+  "metaDescription": "Análisis de la Hydro Flask infantil con bota protectora de silicona incluida y tapa Straw Lid: retención 24 h en verano y comodidad para niños de 4 a 10 años.",
+  "primaryKeyword": "hydro flask kids wide mouth analisis",
+  "secondaryKeywords": [
+    "hydro flask niños opiniones",
+    "hydro flask 12 oz infantil",
+    "botella escolar bota silicona"
+  ],
+  "searchIntentSummary": "Reseña individual de la Hydro Flask Kids.",
+  "amazonBrandsModels": [
+    "Hydro Flask Kids Wide Mouth",
+    "YETI Rambler Jr",
+    "Owala Kids FreeSip"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "355 ml (12 oz) / 591 ml (20 oz)",
+    "hotColdHours": "24 h frío con hielo (TempShield)",
+    "materialGrade": "Acero 18/8 + pintura Color Last + bota silicona",
+    "lidType": "Tapa Straw Lid abatible con asa integrada",
+    "cupHolderFit": "Sí en 355 ml y 591 ml (73–76 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Hydro Flask Kids Wide Mouth (355 ml y 591 ml) es la botella escolar mejor equilibrada para niños de 4 a 10 años: pesa menos en la mochila que la YETI Rambler Jr (~275 g en 12 oz), incluye de serie una bota perforada de silicona que amortigua golpes y ruidos en el pupitre, y ofrece 24 horas reales de agua fría en verano. Su único punto débil frente a la Owala Kids FreeSip es que la boquilla abatible queda expuesta al aire libre si el niño no la pliega.",
+  "comparisonTable": {
+    "caption": "Hydro Flask Kids Wide Mouth frente a YETI Rambler Jr y Owala Kids FreeSip",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Protector de base incluido",
+      "Peso vacío (12 oz)",
+      "Tipo de tapa",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Hydro Flask Kids Wide Mouth",
+        "355 ml (12 oz) / 591 ml (20 oz)",
+        "Sí (bota silicona perforada)",
+        "~275 g",
+        "Boquilla abatible Straw Lid",
+        "28 € – 36 €"
+      ],
+      [
+        "YETI Rambler Jr",
+        "355 ml (12 oz)",
+        "No (acero desnudo grueso)",
+        "~340 g",
+        "Boquilla abatible Straw Cap",
+        "30 € – 38 €"
+      ],
+      [
+        "Owala Kids FreeSip",
+        "473 ml (16 oz)",
+        "No",
+        "~310 g",
+        "Botón con tapa cubre-boquilla",
+        "26 € – 34 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hydro Flask Kids Wide Mouth (355 ml / 591 ml)",
+      "badge": "Análisis principal",
+      "bestFor": "Colegio, campamentos de verano, extraescolares deportivas y familias que valoran ligereza + bota",
+      "capacitySpec": "355 ml (12 oz) / 591 ml (20 oz)",
+      "thermalSpec": "24 h frío (TempShield)",
+      "priceRange": "28 € – 36 €",
+      "keySpecs": [
+        "Bota protectora de silicona flexible incluida en la base",
+        "Tapa Straw Lid estanca con boquilla plegable y asa de transporte",
+        "Recubrimiento Color Last antideslizante apto para lavavajillas",
+        "Acero inoxidable 18/8 de boca ancha (58 mm) fácil de llenar con hielo"
+      ],
+      "pros": [
+        "65 g más ligera que la YETI Rambler Jr en talla de 355 ml",
+        "La bota de silicona evita abolladuras en el borde inferior y ruidos en clase",
+        "Disponible en 591 ml (20 oz) para niños mayores de 8–12 años"
+      ],
+      "cons": [
+        "Hay que quitar la bota de silicona periódicamente para limpiar arena o humedad",
+        "La boquilla rígida abatible puede morderse si el niño tiene manía de morder tapas"
+      ],
+      "analysis": "La Hydro Flask Kids Wide Mouth acierta justo donde otras botellas infantiles fallan: el equilibrio entre peso en la mochila y protección contra caídas escolares. Como el acero de Hydro Flask es algo más ligero y fino que el de YETI, la marca compensa la vulnerabilidad del borde inferior incluyendo de serie una bota perforada de silicona a juego. Esa funda amortigua el impacto cuando la botella cae verticalmente de la mesa del comedor o del patinete, evitando el clásico golpe que rompe el vacío térmico. Su boca ancha permite introducir cubitos grandes de casa y limpiarla con escobilla sin rincones estrechos, y la tapa Straw Lid cierra de forma hermética cuando la boquilla está plegada. Además, ofrecer talla de 20 oz (591 ml) con bota la convierte en una opción excelente para niños de primaria que pasan todo el día fuera.",
+      "queryES": "Hydro Flask Kids 12 oz",
+      "queryUS": "Hydro Flask Kids Wide Mouth 12 oz"
+    },
+    {
+      "name": "YETI Rambler Jr 12 oz",
+      "badge": "Alternativa más blindada",
+      "bestFor": "Niños que tiran la mochila al suelo sin cuidado y uso diario en lavavajillas",
+      "capacitySpec": "355 ml (12 oz)",
+      "thermalSpec": "24 h frío",
+      "priceRange": "30 € – 38 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 ultragrueso sin necesidad de bota",
+        "Acabado DuraCoat ultrarresistente",
+        "Tapa Straw Cap estanca sin botones",
+        "Totalmente apta para lavavajillas"
+      ],
+      "pros": [
+        "Soporta golpes laterales en el cuerpo mejor que Hydro Flask",
+        "No acumula suciedad bajo ninguna bota de goma"
+      ],
+      "cons": [
+        "Pesa 65 g más vacía y solo existe en 355 ml",
+        "Hace ruido metálico al apoyarla en pupitres"
+      ],
+      "analysis": "La YETI Rambler Jr es más pesada que la Hydro Flask Kids, pero resiste mejor impactos directos en la zona media del cilindro donde no llega la bota de silicona. Si tu hijo necesita más de 355 ml, Hydro Flask gana al ofrecer la talla de 591 ml.",
+      "queryES": "YETI Rambler Jr 12 oz",
+      "queryUS": "YETI Rambler Jr 12 oz"
+    },
+    {
+      "name": "Owala Kids FreeSip 16 oz (473 ml)",
+      "badge": "Alternativa tapa higiénica",
+      "bestFor": "Niños que tiran la botella en el patio con arena y necesitan boquilla cubierta",
+      "capacitySpec": "473 ml (16 oz)",
+      "thermalSpec": "24 h frío",
+      "priceRange": "26 € – 34 €",
+      "keySpecs": [
+        "Tapa abatible con botón que cubre por completo la boquilla",
+        "Boquilla 2-en-1 para sorber con pajita o beber directo",
+        "Capacidad intermedia ideal de 473 ml",
+        "Asa plegable integrada en la tapa"
+      ],
+      "pros": [
+        "Mantiene la zona donde bebe el niño libre de polvo y manos sucias",
+        "Fácil de abrir pulsando un botón"
+      ],
+      "cons": [
+        "Sin bota protectora de silicona incluida",
+        "La tapa con botón tiene más recovecos para lavar"
+      ],
+      "analysis": "La Owala Kids FreeSip de 16 oz resuelve el principal punto mejorable de Hydro Flask y YETI en el patio escolar: la tapa superior cubre por completo la boquilla al cerrar, evitando que el niño toque la zona de bebida con manos llenas de tierra.",
+      "queryES": "Owala Kids FreeSip 16 oz",
+      "queryUS": "Owala Kids FreeSip 16 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bota-silicona-perforada-funcion",
+      "heading": "Por qué importa tanto la bota de silicona perforada en niños",
+      "level": 2,
+      "paragraphs": [
+        "El 80 % de las roturas de vacío en botellas infantiles se producen por un golpe seco en la esquina inferior del cilindro al resbalar de la mesa o del bolsillo lateral de la mochila.",
+        "La bota de silicona que incluye Hydro Flask Kids absorbe esa energía de impacto y elimina el sonido metálico en clase silenciosa. Tiene pequeños orificios en la base para que salga el aire al ponerla y quitarla; conviene retirarla una vez por semana al fregar para que no quede agua jabonosa o arena atrapada entre la goma y la pintura."
+      ],
+      "callout": {
+        "label": "Solo para bebidas frías",
+        "text": "Como todas las botellas con tapa Straw Lid y pajita interna, la Hydro Flask Kids está diseñada exclusivamente para agua fría, agua con hielo o bebidas frescas. Nunca la uses con leche o té caliente."
+      }
+    },
+    {
+      "id": "355ml-vs-591ml-edades",
+      "heading": "¿355 ml (12 oz) o 591 ml (20 oz)? Qué talla elegir por edad",
+      "level": 2,
+      "paragraphs": [
+        "La talla de 355 ml (12 oz) pesa unos 275 gramos vacía y es perfecta para niños de 3 a 6 años (infantil y primero de primaria), ya que llena pesa poco más de 630 gramos y cabe en mochilas pequeñas.",
+        "A partir de los 7–8 años o para campamentos de verano de todo el día, la talla de 591 ml (20 oz) evita que el niño se quede sin agua fresca a media tarde sin resultar excesivamente ancha."
+      ]
+    },
+    {
+      "id": "etiquetado-y-pintura-color-last",
+      "heading": "Pintura Color Last y cómo marcar el nombre con la bota",
+      "level": 2,
+      "paragraphs": [
+        "El acabado en polvo Color Last ofrece muy buen agarre incluso cuando los niños salen de la piscina o tienen las manos húmedas. Eso sí, al ser una superficie ligeramente rugosa, las pegatinas escolares finas pueden despegarse antes: es preferible usar vinilo laminado extra fuerte en la zona superior o colocar una banda de silicona personalizada."
+      ]
+    },
+    {
+      "id": "limpieza-tapa-straw-lid",
+      "heading": "Limpieza semanal de la tapa Straw Lid y recambios",
+      "level": 2,
+      "paragraphs": [
+        "La tapa Wide Mouth Straw Lid permite desmontar la pajita interna tirando hacia abajo y abrir la boquilla para cepillar el codo superior. Tanto la tapa como el cuerpo resisten el lavavajillas, aunque retirar la bota de silicona antes de meterla garantiza un aclarado perfecto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuándo elegir la Hydro Flask Kids Wide Mouth",
+    "paragraphs": [
+      "La Hydro Flask Kids Wide Mouth es la opción más equilibrada si buscas una botella escolar ligera, con protector de base incluido de serie, buena retención de frío en verano y opciones de tamaño tanto para pequeños (355 ml) como para niños mayores (591 ml).",
+      "Si el niño suele tirar la botella al suelo de cemento sin funda o prefieres no quitar nunca una bota para limpiar, la YETI Rambler Jr resiste más golpes en bruto; si priorizas proteger la boquilla del polvo en exteriores, la Owala Kids FreeSip es la mejor alternativa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Hydro Flask Kids gotea si se tumba en la mochila del colegio?",
+      "answer": "No. Siempre que la boquilla abatible de la tapa Straw Lid esté bajada hasta el tope, la botella es estanca y puede ir tumbada sin derrames."
+    },
+    {
+      "question": "¿Los niños de 3 o 4 años pueden abrir solos la boquilla de la Hydro Flask Kids?",
+      "answer": "A partir de los 4 años suelen abrirla sin problema empujando la pestaña con el pulgar. Para niños de 2 a 3 años con menos fuerza en los dedos puede resultar algo firme al principio frente a una tapa de botón pulsador."
+    },
+    {
+      "question": "¿Se puede usar la bota de silicona de la Hydro Flask Kids en otros modelos?",
+      "answer": "Sí, la bota pequeña (Small Boot) encaja en botellas Hydro Flask de 12 oz a 24 oz de diámetro estándar (~73 mm), e incluso en otras marcas de diámetro similar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-infantiles-colegio",
+    "mejores-termos-papillas-biberon-bebe",
+    "como-llevar-agua-caliente-termo-biberon-formula-oms",
+    "biberon-preparado-portabiberon-vs-agua-en-termo"
+  ]
+}

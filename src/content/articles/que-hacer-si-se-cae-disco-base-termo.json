@@ -1,0 +1,190 @@
+{
+  "id": 15,
+  "slug": "que-hacer-si-se-cae-disco-base-termo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vasos-termicos-tumblers",
+  "title": "¿Qué Pasa si se Cae el Disco Circular de la Base de tu Termo?",
+  "metaDescription": "Por qué nunca debes seguir usando un termo si la tapa metálica inferior se desprende y expone el sello de vacío, y cómo tramitar la garantía oficial.",
+  "primaryKeyword": "se despego disco inferior base termo plomo garantia",
+  "secondaryKeywords": [
+    "tapa inferior termo desprendida",
+    "pellet sellado vacio expuesto",
+    "garantia stanley base rota"
+  ],
+  "searchIntentSummary": "Guía de seguridad práctica ante daños en la base de termos al vacío.",
+  "amazonBrandsModels": [
+    "Hydro Flask Wide Mouth",
+    "Bota Protectora Silicona 7.5 cm"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Compatible con bases de 70 a 78 mm (12 a 40 oz)",
+    "hotColdHours": "Un sello roto anula el aislamiento térmico",
+    "materialGrade": "Disco inferior de acero 304 + bota protectora de silicona",
+    "lidType": "Aplica a botellas y tumblers al vacío",
+    "cupHolderFit": "La bota de silicona añade 2–3 mm de diámetro"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si el disco circular metálico de la base de tu termo se despega o se cae, debes dejar de usarlo inmediatamente. Esa pieza protege el punto de sellado al vacío —que en muchos modelos tradicionales contiene una pequeña pastilla de plomo— y su pérdida suele indicar que el vacío también se ha dañado. No lo pegues con pegamento: fotografía el número de serie y solicita sustitución por garantía.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el daño observado en la base del termo",
+    "headers": [
+      "Estado de la base",
+      "Riesgo sanitario",
+      "¿Mantiene el vacío térmico?",
+      "Acción recomendada"
+    ],
+    "rows": [
+      [
+        "Abolladura leve sin soltarse el disco",
+        "Nulo (sello cubierto)",
+        "Sí, salvo grieta en soldadura",
+        "Colocar bota de silicona y vigilar condensación"
+      ],
+      [
+        "Disco suelto o caído exponiendo el centro",
+        "Alto en modelos con soldadura de plomo",
+        "Frecuentemente comprometido",
+        "Retirar de uso, lavar manos y tramitar garantía"
+      ],
+      [
+        "Sonido metálico interno (disco intacto)",
+        "Bajo (pieza absorbente o sello suelto interno)",
+        "Depende si hay fuga de vacío",
+        "Probar con agua hirviendo si la pared exterior se calienta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bota Protectora de Silicona para Termo (75 mm)",
+      "badge": "Prevención más económica",
+      "bestFor": "Amortiguar caídas y evitar que el disco de la base se despegue o raye el coche",
+      "capacitySpec": "Diámetro 72–76 mm (tumblers 30–40 oz y botellas 500–750 ml)",
+      "thermalSpec": "Protección mecánica contra impactos en base",
+      "priceRange": "7 € – 11 €",
+      "keySpecs": [
+        "Silicona alimentaria elástica sin BPA de 2 mm de grosor",
+        "Antideslizante y silenciosa al apoyar sobre mesas de cristal o madera",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "Absorbe el golpe directo sobre el borde donde va encajado el disco inferior",
+        "Elimina el ruido metálico al apoyar el termo en la oficina"
+      ],
+      "cons": [
+        "Aumenta el diámetro unos 3 mm, pudiendo ajustar más en portavasos estrechos",
+        "Requiere secar debajo si entra agua tras el lavado"
+      ],
+      "analysis": "Una bota de silicona de menos de diez euros es la mejor póliza de seguro para la base de cualquier termo o tumbler. La mayoría de desprendimientos del disco inferior ocurren cuando el termo lleno cae de canto sobre asfalto, baldosa o grava. El borde de silicona absorbe esa energía cinética y protege la costura del fondo. Además, evita que el esmalte del primer tercio del vaso se pele al rozar con el portavasos del coche.",
+      "queryES": "bota protectora silicona termo 75 mm",
+      "queryUS": "silicone boot tumbler 40 oz"
+    },
+    {
+      "name": "Hydro Flask Wide Mouth 946 ml (32 oz)",
+      "badge": "Reemplazo duradero sin plomo",
+      "bestFor": "Sustituir un termo dañado por un modelo sellado sin plomo",
+      "capacitySpec": "946 ml (32 oz)",
+      "thermalSpec": "24 h frío / 12 h calor",
+      "priceRange": "38 € – 46 €",
+      "keySpecs": [
+        "Sellado al vacío libre de plomo desde fábrica",
+        "Acero inoxidable 18/8 con recubrimiento Color Last",
+        "Compatible con botas de silicona oficiales de Hydro Flask"
+      ],
+      "pros": [
+        "Cero exposición a plomo incluso ante daños severos en el fondo",
+        "Aislamiento muy estable tras años de uso intensivo"
+      ],
+      "cons": [
+        "Precio superior al de marcas genéricas",
+        "Boca ancha sin rejilla antisalpicaduras de serie"
+      ],
+      "analysis": "Si tu termo antiguo perdió la tapa inferior y la garantía ya expiró o compraste una marca sin soporte posventa, el Hydro Flask Wide Mouth es un reemplazo sólido. Su sellado libre de plomo elimina la principal preocupación sanitaria ante futuras caídas, y su acero 18/8 soporta bien el trote diario.",
+      "queryES": "Hydro Flask Wide Mouth 32 oz",
+      "queryUS": "Hydro Flask Wide Mouth 32 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-hay-debajo-del-disco-inferior",
+      "heading": "Qué hay exactamente debajo de esa tapa circular",
+      "level": 2,
+      "paragraphs": [
+        "El disco circular de acero que ves en el fondo de un Stanley, Thermos o vaso genérico no es un adorno estético ni una pegatina decorativa. Es un escudo mecánico soldado por puntos o encajado a presión para cubrir el puerto de evacuación de aire de la cámara de vacío.",
+        "Justo en el centro de ese hueco oculto se encuentra una pequeña gota o pellet de soldadura metálica. En muchos termos fabricados con procesos tradicionales, esa aleación contiene plomo por su bajo punto de fusión. Al caerse el disco, esa soldadura queda al aire y puede rozar con tus manos, la encimera de la cocina o el bolso donde guardas el termo."
+      ]
+    },
+    {
+      "id": "por-que-se-desprende-el-disco",
+      "heading": "Causas habituales por las que se cae la base",
+      "level": 2,
+      "paragraphs": [
+        "El desprendimiento rara vez ocurre sin un detonante físico. Un golpe seco en el borde inferior cuando el termo pesa más de un kilo lleno de agua deforma el aro de acero y rompe los puntos de sujeción del disco.",
+        "La segunda causa más frecuente es el lavavajillas a alta temperatura en termos que ya tenían una microfisura. El agua caliente penetra entre el disco y el fondo; al calentarse o congelarse después, la expansión presiona el disco hacia fuera hasta expulsarlo."
+      ],
+      "bullets": [
+        "Caídas verticales sobre piedra, hormigón o suelo de gimnasio.",
+        "Congelar el termo lleno en el congelador (expande el acero y revienta el fondo).",
+        "Uso frecuente de ciclos de lavado intensivo por encima de 65 °C."
+      ]
+    },
+    {
+      "id": "como-saber-si-se-perdio-el-vacio",
+      "heading": "Cómo comprobar si el termo también ha perdido el vacío",
+      "level": 2,
+      "paragraphs": [
+        "Un golpe lo bastante fuerte como para arrancar la tapa inferior suele agrietar el punto de sellado y dejar entrar aire en la cámara aislante. Cuando eso ocurre, el termo deja de aislar y pasa a comportarse como un simple recipiente metálico de pared única.",
+        "Para verificarlo en dos minutos, vierte agua recién hervida (a unos 95 °C) hasta la mitad del vaso, cierra la tapa y espera cuatro minutos. Si notas que la pared exterior del cuerpo metálico se calienta al tacto, el vacío se ha roto de forma irreversible."
+      ]
+    },
+    {
+      "id": "pasos-para-tramitar-la-garantia",
+      "heading": "Pasos para reclamar la garantía oficial sin complicaciones",
+      "level": 2,
+      "paragraphs": [
+        "Marcas como Stanley, Hydro Flask, YETI o Thermos cubren los defectos de aislamiento y el desprendimiento del disco base dentro de sus garantías limitadas de por vida, siempre que el producto sea original.",
+        "No intentes volver a pegar el disco con epoxi ni lo tires a la basura antes de documentar el fallo. Limpia el área con un paño húmedo, lávate las manos y sigue este orden para agilizar el reemplazo:"
+      ],
+      "bullets": [
+        "Anota el código de lote y la fecha de fabricación grabados junto al disco o en la caja.",
+        "Haz dos fotografías nítidas: una de la base sin el disco y otra del termo completo.",
+        "Accede al formulario oficial de garantía de la marca adjuntando el comprobante de compra de Amazon si lo conservas."
+      ],
+      "callout": {
+        "label": "Advertencia sobre pegamentos",
+        "text": "Volver a pegar la tapa con cianoacrilato o silicona doméstica no restaura el vacío perdido y puede invalidar la garantía oficial del fabricante."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo seguir usando el termo si solo pongo cinta americana o una funda encima?",
+      "answer": "No es recomendable. Si el disco se soltó, el sello de soldadura puede desprender polvo metálico o dejar bordes afilados. Además, si la cámara perdió el vacío, tu bebida perderá el frío o el calor en apenas una hora."
+    },
+    {
+      "question": "¿Qué hago si el disco se cayó pero el termo es una imitación sin garantía?",
+      "answer": "Retíralo del uso alimentario de inmediato, especialmente si hay niños en casa. Al tratarse de una réplica sin control de aleaciones, desconoce si la soldadura expuesta contiene plomo o cadmio. Puedes reciclarlo en un punto limpio de metales."
+    },
+    {
+      "question": "¿Stanley cambia el vaso gratis si se desprende el disco de la base?",
+      "answer": "Sí, Stanley considera la pérdida del disco inferior o la exposición del sello de vacío como un fallo cubierto por su garantía Built for Life en productos auténticos, sustituyendo la unidad tras validar las fotos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vasos-termicos-asa-sorbete-tumblers",
+    "mejores-vasos-termicos-antifugas-para-coche",
+    "stanley-quencher-h20-flowstate-analisis-opiniones",
+    "stanley-quencher-protour-flip-straw-analisis"
+  ]
+}

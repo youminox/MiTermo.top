@@ -1,0 +1,198 @@
+{
+  "id": 257,
+  "slug": "botella-termica-playa-evitar-arena-rosca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-termicas-deportivas",
+  "title": "Cómo Evitar que la Arena de la Playa Arruine la Rosca de tu Termo",
+  "metaDescription": "Consejos prácticos para proteger juntas de silicona y roscas finas frente a granos de sílice, limpiar mecanismos atascados y evitar fugas en verano.",
+  "primaryKeyword": "proteger botella termica arena playa rosca",
+  "secondaryKeywords": [
+    "arena en tapa botella termica",
+    "limpiar rosca botella playa",
+    "botella para playa hielo"
+  ],
+  "searchIntentSummary": "Guía práctica de protección y limpieza de termos frente a arena de playa.",
+  "amazonBrandsModels": [
+    "YETI Rambler Chug",
+    "Owala FreeSip"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Aplica a botellas de 500 ml a 1,5 L en verano",
+    "hotColdHours": "Protege el sellado hermético de la tapa",
+    "materialGrade": "Sílice abrasivo (arena) vs rosca PP5 y silicona",
+    "lidType": "Rosca gruesa Chug Cap vs botones/bisagras",
+    "cupHolderFit": "No aplica (guía de mantenimiento)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La arena de la playa está formada por granos de sílice más duros que el plástico de la tapa y casi tan duros como el acero, capaces de rayar la junta de silicona y atascar botones automáticos en un solo día. Para evitarlo en la playa, elige tapas de rosca gruesa sencilla (como YETI Chug Cap) en lugar de botones con muelle, apoya la botella sobre la bolsa o toalla (nunca en la arena suelta) y enjuaga la rosca antes de forzarla si notas crujido al girar.",
+  "comparisonTable": {
+    "caption": "Resistencia de los distintos tipos de tapa frente a la arena de playa",
+    "headers": [
+      "Tipo de tapa",
+      "Vulnerabilidad a la arena",
+      "Facilidad de limpieza en playa",
+      "Recomendación playera"
+    ],
+    "rows": [
+      [
+        "Rosca cónica gruesa (YETI Chug Cap / Hydro Flex Cap)",
+        "Muy baja (sin resortes ni bisagras)",
+        "Muy alta (basta un chorro de agua)",
+        "Mejor opción para playa y viento"
+      ],
+      [
+        "Boquilla abatible protegida con botón (Owala FreeSip)",
+        "Media (arena en bisagra del botón)",
+        "Media (requiere enjuagar el resorte)",
+        "Buena si va dentro de la bolsa"
+      ],
+      [
+        "Vaso abierto con pajita (Stanley Quencher)",
+        "Alta (entra arena en la pajita y ranura)",
+        "Media-baja (entra en la bebida)",
+        "Solo con cubre-pajita y sobre silla"
+      ],
+      [
+        "Tapas complejas AutoSeal con muelle interno",
+        "Muy alta (se atasca el émbolo interno)",
+        "Baja en la playa (necesita desmontaje)",
+        "Evitar en playa con viento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "YETI Rambler 26 oz / 36 oz con Chug Cap",
+      "badge": "La más resistente a la arena",
+      "bestFor": "Playa, barco, dunas y días de viento sin mecanismos que se atasquen",
+      "capacitySpec": "769 ml (26 oz) / 1,06 L (36 oz)",
+      "thermalSpec": "Acero 18/8 al vacío (24+ h frío con hielo)",
+      "priceRange": "40 € – 52 €",
+      "keySpecs": [
+        "Tapa Chug Cap de rosca gruesa sin resortes ni botones",
+        "Boquilla estrecha superior para beber fácil sin que caigan hielos",
+        "Desmontaje total en dos piezas lisas fáciles de enjuagar",
+        "Acabado muy resistente a rozaduras con arena"
+      ],
+      "pros": [
+        "Prácticamente inmune a atascos por arena o salitre",
+        "Se limpia en segundos con un poco de agua dulce",
+        "Mantiene el hielo intacto bajo el sol de verano"
+      ],
+      "cons": [
+        "Requiere dos manos para desenroscar",
+        "Peso elevado en vacío"
+      ],
+      "analysis": "La YETI Rambler con Chug Cap es la botella ideal para llevar a la playa porque carece de bisagras, muelles o válvulas ocultas donde pueda clavarse un grano de sílice. Su rosca ancha y profunda se limpia de un vistazo antes de volver a cerrar.",
+      "queryES": "YETI Rambler 26 oz Chug Cap",
+      "queryUS": "YETI Rambler 26 oz Bottle Chug Cap"
+    },
+    {
+      "name": "Owala FreeSip 24 oz / 32 oz (Protegida con Funda o Bolsa)",
+      "badge": "Boquilla cubierta del viento",
+      "bestFor": "Mantener la boquilla limpia de arena voladora mientras va guardada",
+      "capacitySpec": "710 ml (24 oz) / 946 ml (32 oz)",
+      "thermalSpec": "Triple capa al vacío (24 h frío)",
+      "priceRange": "32 € – 42 €",
+      "keySpecs": [
+        "Tapa abatible que cubre por completo la boquilla al cerrar",
+        "Pajita interna protegida del polvo y arena en suspensión",
+        "Asa plegable cómoda",
+        "Base estable sobre toalla o silla"
+      ],
+      "pros": [
+        "La boquilla nunca queda expuesta al viento ni a las manos con arena",
+        "Muy cómoda para beber sin inclinar",
+        "Aislamiento excelente todo el día"
+      ],
+      "cons": [
+        "Si cae arena mojada en el botón frontal hay que enjuagarlo antes de pulsar",
+        "Requiere limpieza de la junta al volver a casa"
+      ],
+      "analysis": "La gran ventaja de la Owala FreeSip en días de viento en la playa es que la boquilla queda totalmente encerrada bajo la tapa. Basta con no apoyarla directamente en la arena húmeda y enjuagar la bisagra al llegar a casa.",
+      "queryES": "Owala FreeSip 24 oz",
+      "queryUS": "Owala FreeSip 24 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-arena-arruina-roscas-y-juntas",
+      "heading": "Por qué unos pocos granos de arena estropean la estanqueidad",
+      "level": 2,
+      "paragraphs": [
+        "La arena de playa está compuesta principalmente por cuarzo (sílice), un mineral con una dureza de 7 en la escala de Mohs —mucho más duro que el polipropileno PP5 de la tapa, la silicona de la junta e incluso más duro que el acero inoxidable 304 (5,5-6).",
+        "Cuando un grano de arena se cuela en la rosca y giras con fuerza, actúa como papel de lija: araña los hilos plásticos, deja surcos en la goma de silicona y provoca que la botella empiece a gotear dentro de la mochila a la vuelta."
+      ]
+    },
+    {
+      "id": "que-hacer-si-ya-cruje-la-rosca",
+      "heading": "Regla de oro si notas un «crujido» al girar la tapa",
+      "level": 2,
+      "paragraphs": [
+        "En el instante en que sientas resistencia o el clásico sonido arenoso al empezar a desenroscar o cerrar, DETENTE. No fuerces el giro hasta el fondo.",
+        "Desenrosca despacio, vierte un chorrito de agua limpia de tu propia botella o de las duchas de la playa sobre la rosca del cuello y sobre la junta de la tapa, limpia con un dedo húmedo o esquina de toalla y vuelve a cerrar cuando gire suave y en silencio."
+      ],
+      "callout": {
+        "label": "Cuidado con el agua de mar",
+        "text": "Nunca enjuagues la rosca o el interior de tu termo con agua salada de mar si puedes evitarlo, salvo emergencia: la sal se cristaliza al secarse y puede atascar válvulas y botones."
+      }
+    },
+    {
+      "id": "habitos-simples-en-la-playa",
+      "heading": "4 hábitos sencillos para mantener la botella libre de arena",
+      "level": 2,
+      "paragraphs": [
+        "Evitar el problema en la arena requiere apenas dos segundos de atención:"
+      ],
+      "bullets": [
+        "1. Nunca claves la botella en la arena ni la apoyes tumbada en el suelo: guárdala dentro de la bolsa de playa o colgada de la silla.",
+        "2. Usa una tapa cubre-pajita (Straw Cover) si llevas un vaso tipo Stanley Quencher.",
+        "3. Sécate o sacúdete las manos antes de coger la tapa al beber para no transferir arena pegada con crema solar.",
+        "4. Al volver a casa, desmonta la junta tórica de silicona y enjuaga todo bajo el grifo para eliminar granos microscópicos."
+      ]
+    },
+    {
+      "id": "como-desatascar-boton-con-arena",
+      "heading": "Cómo limpiar un botón o bisagra atascado tras un día de playa",
+      "level": 2,
+      "paragraphs": [
+        "Si la arena se metió en el botón de una Owala, Hydro Flask Flex Straw o Contigo y ya no sube suave, sumerge la tapa entera en un cuenco con agua tibia y unas gotas de lavavajillas durante 10 minutos, y pulsa el botón varias veces bajo el agua para expulsar los granos de cuarzo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede meter una botella térmica en la bolsa de playa con crema solar?",
+      "answer": "Sí, pero evita que la crema solar se quede pegada días sobre la pintura mate o las juntas de silicona, porque los aceites de la crema atraen arena y pueden degradar algunas gomas con el tiempo."
+    },
+    {
+      "question": "¿Qué hago si la junta de silicona se rayó por la arena y ahora gotea?",
+      "answer": "Si el grano de arena ha hecho un corte visible en el labio de la junta de silicona, no hay forma de repararlo: sustituye la junta por un recambio nuevo compatible (cuestan unos 8 € el pack en Amazon)."
+    },
+    {
+      "question": "¿El agua salada del mar oxida una botella de acero 18/8?",
+      "answer": "El contacto puntual con agua salada en el exterior no la oxida al instante, pero si dejas salitre seco acumulado en las roscas o arañazos durante semanas puede aparecer corrosión puntual. Enjuaga con agua dulce al volver de la playa."
+    },
+    {
+      "question": "¿Cuál es la mejor botella térmica para llevar a la playa con niños?",
+      "answer": "Una botella con tapa abatible que cubra la boquilla (como b.box, Laken Jannu o Owala Kids), ya que protege la zona de beber de la arena voladora y de las manos manchadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-acero-inoxidable",
+    "mejores-botellas-termicas-deportivas-gimnasio-ciclismo",
+    "owala-freesip-analisis-opiniones",
+    "yeti-rambler-chug-bottle-analisis-opiniones"
+  ]
+}

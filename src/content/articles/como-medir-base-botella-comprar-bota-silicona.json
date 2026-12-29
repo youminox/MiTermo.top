@@ -1,0 +1,201 @@
+{
+  "id": 152,
+  "slug": "como-medir-base-botella-comprar-bota-silicona",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-repuestos-termos",
+  "title": "Cómo Elegir la Talla Exacta de Bota de Silicona (7,5 cm vs 9 cm)",
+  "metaDescription": "Tabla de diámetros de base exactos para Stanley Quencher, Owala FreeSip 24/32/40 oz, Hydro Flask y YETI para que la funda ajuste sin salirse ni quedar pequeña.",
+  "primaryKeyword": "que medida bota silicona necesita mi botella termica",
+  "secondaryKeywords": [
+    "talla bota silicona stanley 40 oz",
+    "diametro base owala 32 oz",
+    "medida protector base hydro flask"
+  ],
+  "searchIntentSummary": "Guía de tallas para comprar botas de silicona sin devoluciones.",
+  "amazonBrandsModels": [
+    "Bota Silicona 7.5 cm",
+    "Bota Silicona 9 cm"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Tallas estándar 7,2–7,5 cm y 8,8–9,1 cm",
+    "hotColdHours": "Protege la cámara de vacío ante caídas",
+    "materialGrade": "Silicona alimentaria elástica sin BPA",
+    "lidType": "Funda base antideslizante",
+    "cupHolderFit": "Añade ~3 mm al diámetro total"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las dos medidas estándar de botas protectoras de silicona en Amazon son 7,5 cm (2,95 pulgadas) para botellas compatibles con portavasos —como Stanley Quencher 30/40 oz, Owala FreeSip 24 oz y Hydro Flask 18/21/24 oz— y 9 cm (3,55 pulgadas) para botellas anchas de 32 oz y 40 oz de Owala, Hydro Flask, Iron Flask o Simple Modern. Mide siempre el diámetro exacto de la base en milímetros antes de comprar.",
+  "comparisonTable": {
+    "caption": "Tabla de compatibilidad exacta de botas de silicona por marca y capacidad",
+    "headers": [
+      "Marca y modelo",
+      "Capacidad",
+      "Diámetro real de base",
+      "Talla de bota recomendada",
+      "¿Cabe en portavasos con bota?"
+    ],
+    "rows": [
+      [
+        "Stanley Quencher H2.0 / ProTour",
+        "30 oz / 40 oz",
+        "75 mm (base estrecha)",
+        "7,5 cm (72–76 mm)",
+        "Sí (justo en ~78 mm)"
+      ],
+      [
+        "Owala FreeSip",
+        "24 oz (710 ml)",
+        "81 mm",
+        "8,0 cm (específica Owala 24 oz)",
+        "Justo en consolas amplias"
+      ],
+      [
+        "Owala FreeSip",
+        "32 oz / 40 oz",
+        "87–91 mm",
+        "9,0 cm (87–92 mm)",
+        "No"
+      ],
+      [
+        "Hydro Flask Wide Mouth",
+        "32 oz / 40 oz",
+        "91 mm",
+        "9,0 cm (Medium / Large)",
+        "No"
+      ],
+      [
+        "Hydro Flask Standard / Wide",
+        "18 / 21 / 24 oz",
+        "73–74 mm",
+        "7,5 cm (Small)",
+        "Sí"
+      ],
+      [
+        "YETI Rambler Tumbler",
+        "20 oz / 30 oz",
+        "70–76 mm (cónica)",
+        "7,5 cm",
+        "Sí"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bota Protectora de Silicona 7,5 cm (2,95\")",
+      "badge": "Talla para portavasos y Stanley",
+      "bestFor": "Stanley Quencher 30/40 oz, Hydro Flask 18–24 oz, Iron Flask 14–22 oz y YETI 20–30 oz",
+      "capacitySpec": "Compatible con bases de 71 mm a 76 mm",
+      "thermalSpec": "Silicona elástica de 2 mm de grosor",
+      "priceRange": "7 € – 11 €",
+      "keySpecs": [
+        "Orificio inferior de ventilación para evitar efecto ventosa al colocarla",
+        "Reduce golpes metálicos en mesas y protege el sellado de vacío",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "Evita que la base pintada de tu Stanley o Hydro Flask se raye en el portavasos",
+        "Silencia el ruido al apoyar el vaso sobre escritorios"
+      ],
+      "cons": [
+        "Añade unos 3–4 mm de ancho: en portavasos muy estrechos puede entrar justa"
+      ],
+      "analysis": "La bota de 7,5 cm es la talla más vendida porque sirve tanto para botellas cilíndricas de 500–650 ml como para la base escalonada estrecha de los populares Stanley Quencher de 30 y 40 oz. Su espesor de 2 mm amortigua golpes secos contra el suelo sin impedir que el vaso entre en la consola central del coche.",
+      "queryES": "bota silicona botella 7.5 cm stanley",
+      "queryUS": "silicone boot 2.95 inch stanley 40 oz hydro flask"
+    },
+    {
+      "name": "Bota Protectora de Silicona 9 cm (3,55\")",
+      "badge": "Talla para botellas anchas 32–40 oz",
+      "bestFor": "Owala FreeSip 32/40 oz, Hydro Flask 32/40 oz, Simple Modern 32/40 oz y Iron Flask 32/40 oz",
+      "capacitySpec": "Compatible con bases de 87 mm a 92 mm",
+      "thermalSpec": "Silicona alimentaria antideslizante",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Altura lateral de 4,5 cm para proteger el borde inferior",
+        "Fácil instalación gracias al orificio de purga de aire",
+        "Disponible en decenas de colores para combinar"
+      ],
+      "pros": [
+        "Protege botellas pesadas de casi 1 litro donde una caída abolla fácil el acero",
+        "Ajuste firme que no se sale al sacar la botella del bolsillo de la mochila"
+      ],
+      "cons": [
+        "No sirve para la Owala de 24 oz (que mide 81 mm y queda bailando)"
+      ],
+      "analysis": "Una botella de 1 litro llena pesa casi 1,4 kilos. Si se resbala de la mano al bajar del coche, el impacto en la arista inferior puede romper la soldadura de la cámara de vacío. La bota de 9 cm absorbe esa energía y evita tanto abolladuras como arañazos en la pintura en polvo.",
+      "queryES": "bota silicona botella 9 cm 32 oz 40 oz",
+      "queryUS": "silicone boot 3.55 inch 32 oz 40 oz bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-base-sin-regla-especial",
+      "heading": "Cómo medir la base de tu botella en 10 segundos sin calibre",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al comprar una bota de silicona es guiarse solo por los mililitros de la botella. Por ejemplo, una Stanley Quencher de 40 oz (1,18 L) tiene una base estrecha de 75 mm porque su cuerpo es cónico, mientras que una Hydro Flask de 40 oz (1,18 L) es cilíndrica y mide 91 mm en la base.",
+        "Para no equivocarte, coloca la botella boca abajo sobre una regla escolar o cinta métrica haciendo coincidir el cero con un borde exterior del metal (sin contar curvas biseladas de menos de 1 mm) y lee la distancia hasta el borde opuesto."
+      ],
+      "callout": {
+        "label": "Si no tienes regla: usa un folio",
+        "text": "Rodea la base de la botella con una tira de papel, marca donde se cruza y mide el perímetro con el móvil o regla. Divide esa cifra entre 3,1416 y obtendrás el diámetro exacto en milímetros."
+      }
+    },
+    {
+      "id": "por-que-owala-24-oz-tiene-medida-propia",
+      "heading": "El caso especial de la Owala FreeSip 24 oz (81 mm)",
+      "level": 2,
+      "paragraphs": [
+        "Mientras casi todo el mercado se reparte entre 73–75 mm y 89–91 mm, la Owala FreeSip de 24 oz (710 ml) tiene una base intermedia de 81 mm. Si le compras una bota estándar de 7,5 cm tendrás que forzarla al límite y puede rajarse; si compras la de 9 cm, se caerá sola cada vez que levantes la botella.",
+        "Para ese modelo concreto, busca botas específicas etiquetadas como «para Owala 24 oz» o con rango de 79–82 mm."
+      ]
+    },
+    {
+      "id": "truco-poner-y-quitar-bota-sin-esfuerzo",
+      "heading": "Cómo poner y quitar la bota de silicona sin pelearte con el vacío",
+      "level": 2,
+      "paragraphs": [
+        "Las botas de calidad traen un pequeño agujero en el centro de la base para dejar escapar el aire al presionarlas. Si tu bota no lo tiene o entra muy justa, moja ligeramente el borde interior con agua y una gota de jabón, o introduce una pajita fina entre la silicona y el acero mientras empujas para que salga el aire atrapado."
+      ]
+    },
+    {
+      "id": "beneficio-oculto-proteger-punto-vacio",
+      "heading": "Más allá de la estética: por qué protege la cámara de vacío",
+      "level": 2,
+      "paragraphs": [
+        "En el centro de la base de casi todas las botellas térmicas hay un pequeño punto de soldadura o tapón metálico (cubierto por una chapa o embellecedor) por donde se extrajo el aire durante la fabricación. Un golpe seco en la base puede fisurar ese sellado y arruinar el aislamiento para siempre. La bota de silicona actúa como paragolpes justo en esa zona crítica."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cabe mi Stanley Quencher de 40 oz en el portavasos del coche con bota puesta?",
+      "answer": "En la mayoría de coches sí, pero entra muy justa porque la bota de 7,5 cm suma unos 3–4 mm al diámetro total (pasando de 75 mm a ~79 mm). Si tu portavasos es muy estrecho, elige una bota de perfil fino (1,5 mm de pared)."
+    },
+    {
+      "question": "¿Hay que quitar la bota de silicona para lavar la botella?",
+      "answer": "Conviene retirarla cada dos o tres semanas si ha caído agua, café o lluvia dentro, para secar el fondo de acero y evitar que se acumule suciedad o humedad entre la silicona y el metal."
+    },
+    {
+      "question": "¿Sirve la misma bota para una botella con base cónica y una recta?",
+      "answer": "Sí, siempre que coincida el diámetro inferior. En vasos cónicos como el Stanley Quencher o el YETI Rambler, la bota sube unos 4 cm abrazando la ligera inclinación gracias a la elasticidad de la silicona."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-repuestos-stanley-owala-hydro-flask",
+    "mejores-kits-cepillos-limpiar-botellas-termicas",
+    "oxo-good-grips-set-limpieza-botellas-analisis",
+    "bottle-bright-pastillas-limpiadoras-termos-analisis"
+  ]
+}

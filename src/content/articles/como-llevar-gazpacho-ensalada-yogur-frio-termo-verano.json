@@ -1,0 +1,183 @@
+{
+  "id": 229,
+  "slug": "como-llevar-gazpacho-ensalada-yogur-frio-termo-verano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "Cómo Llevar Gazpacho, Yogur o Fruta Fría en Termo en Verano",
+  "metaDescription": "Técnica de preenfriado con hielo 10 minutos antes de llenar el food jar para mantener recetas frías por debajo de 5 °C durante 10–12 horas a 35 °C.",
+  "primaryKeyword": "llevar gazpacho yogur fruta fria termo comida verano",
+  "secondaryKeywords": [
+    "termo para gazpacho frio",
+    "llevar yogur frio sin nevera",
+    "comida fria verano oficina"
+  ],
+  "searchIntentSummary": "Guía de uso en frío para termos de comida sólida.",
+  "amazonBrandsModels": [
+    "Mepal Ellipse Lunch Pot",
+    "Hydro Flask Food Jar"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Food jars de 350 ml a 600 ml de boca ancha",
+    "hotColdHours": "10–14 h por debajo de 6 °C preenfriando el termo",
+    "materialGrade": "Acero inoxidable 18/8 al vacío (sin condensación)",
+    "lidType": "Rosca ancha hermética",
+    "cupHolderFit": "No aplica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, un termo para comida sólida funciona igual de bien para mantener gazpacho, salmorejo, yogur o fruta fría por debajo de 5 °C durante 10–12 horas en verano. El secreto para ganar hasta 4 horas extra de frío es preenfriar el interior: llena el tarro con agua fría y cubitos de hielo durante 10 minutos (o déjalo abierto en la nevera por la noche) antes de verter el alimento recién sacado del frigorífico.",
+  "comparisonTable": {
+    "caption": "Temperatura conservada a las 8 horas en verano (32 °C exterior) con y sin preenfriado",
+    "headers": [
+      "Alimento frío",
+      "Sin preenfriar el termo",
+      "Con preenfriado (hielo 10 min)",
+      "Seguridad alimentaria"
+    ],
+    "rows": [
+      [
+        "Gazpacho / Salmorejo (inicio 4 °C)",
+        "9 °C – 11 °C",
+        "4 °C – 6 °C",
+        "Excelente (hasta 12 h)"
+      ],
+      [
+        "Yogur griego / Kéfir (inicio 4 °C)",
+        "10 °C – 12 °C",
+        "5 °C – 7 °C",
+        "Óptimo (consumir antes de 10 h)"
+      ],
+      [
+        "Fruta cortada (sandía, melón, uvas)",
+        "11 °C – 13 °C",
+        "5 °C – 7 °C",
+        "Crujiente y fresca todo el día"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mepal Ellipse Lunch Pot Térmico (500 ml + 200 ml)",
+      "badge": "Ideal para yogur + granola o fruta",
+      "bestFor": "Desayunos fríos de verano separando muesli crujiente del yogur",
+      "capacitySpec": "500 ml (acero térmico) + 200 ml (tapa superior seca)",
+      "thermalSpec": "10 h caliente / 16 h frío",
+      "priceRange": "28 € – 35 €",
+      "keySpecs": [
+        "Vaso inferior de acero inoxidable al vacío para yogur o gazpacho",
+        "Compartimento superior transparente enroscado para toppings secos (granola, picatostes)",
+        "100 % estanco para llevar en bolso o mochila de playa"
+      ],
+      "pros": [
+        "Permite llevar picatostes con el gazpacho o granola con el yogur sin que se reblandezcan",
+        "Diseño compacto que cabe en cualquier bolsa"
+      ],
+      "cons": [
+        "La tapa superior donde van los toppings no está refrigerada",
+        "El recipiente de acero debe lavarse a mano"
+      ],
+      "analysis": "El Mepal Ellipse Lunch Pot térmico resuelve el clásico problema de los desayunos y comidas frías de verano: dónde meter los ingredientes crujientes. Abajo va el yogur frío o el gazpacho a 4 °C dentro del cilindro al vacío, y en el compartimento superior independiente viajan los frutos secos, semillas o picatostes para mezclar justo al abrir.",
+      "queryES": "Mepal Ellipse Lunch Pot termico",
+      "queryUS": "Mepal Insulated Lunch Pot Ellipse"
+    },
+    {
+      "name": "Hydro Flask Insulated Food Jar 591 ml (20 oz)",
+      "badge": "Mejor para raciones grandes de gazpacho",
+      "bestFor": "Ensaladas de pasta fría, gazpacho abundante o fruta en playa y oficina",
+      "capacitySpec": "591 ml (20 oz)",
+      "thermalSpec": "12–24 h frío / 6–8 h caliente",
+      "priceRange": "35 € – 44 €",
+      "keySpecs": [
+        "Boca ancha de 9,5 cm para comer con cuchara cómodamente",
+        "Acero 18/8 libre de plomo con recubrimiento Color Last",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "Cero condensación por fuera aunque haga 35 °C en la playa",
+        "Fácil de enfriar en la nevera antes de llenar"
+      ],
+      "cons": [
+        "No incluye cuchara ni compartimento superior para toppings",
+        "Más ancho que un portavasos de coche"
+      ],
+      "analysis": "Su boca ancha y su tapa ergonómica hacen del Hydro Flask Food Jar de 591 ml un cuenco portátil perfecto para llevar ensaladas frías, gazpacho o sandía cortada a la playa o a la oficina sin que el exterior sude ni moje la mochila.",
+      "queryES": "Hydro Flask Insulated Food Jar 20 oz",
+      "queryUS": "Hydro Flask Insulated Food Jar 20 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tecnica-del-preenfriado-con-hielo",
+      "heading": "La técnica del preenfriado: cómo ganar 4 horas de frío real",
+      "level": 2,
+      "paragraphs": [
+        "El acero inoxidable de la pared interior de un termo guardado en el armario está a 24–28 °C en verano. Si metes yogur o gazpacho a 4 °C directamente dentro, los primeros minutos el alimento cede frío al metal hasta equilibrarse, subiendo de golpe a 8–9 °C antes incluso de salir de casa.",
+        "Para evitarlo, tienes dos métodos igual de eficaces:"
+      ],
+      "bullets": [
+        "Método rápido (10 min): llena el termo vacío con agua del grifo y 4 o 5 cubitos de hielo mientras desayunas; tira el agua helada y mete enseguida el gazpacho o la fruta.",
+        "Método nocturno (sin hielo): deja el termo abierto y limpio dentro de la nevera por la noche; por la mañana el acero ya estará a 4 °C."
+      ],
+      "callout": {
+        "label": "Nunca metas el termo en el congelador",
+        "text": "Enfriar en la nevera (4 °C) es seguro, pero meter un termo al vacío en el congelador (-18 °C) puede dañar las juntas de silicona y forzar las soldaduras si queda humedad."
+      }
+    },
+    {
+      "id": "seguridad-alimentaria-con-lacteos-y-cremas-frias",
+      "heading": "Seguridad alimentaria: cuántas horas aguantan lácteos y huevo",
+      "level": 2,
+      "paragraphs": [
+        "Las bacterias proliferan con rapidez entre 5 °C y 60 °C. En alimentos ácidos como el gazpacho (con vinagre y tomate) o yogures fermentados, el margen de seguridad ronda las 8 a 12 horas si salen a 4 °C de un termo preenfriado.",
+        "En cambio, si preparas ensaladilla rusa con mayonesa casera, crema pastelera o platos con pollo y salsa láctea no ácida, consúmelos dentro de las primeras 6 horas o añade una pequeña bolsa de gel frío dentro de la funda térmica exterior."
+      ]
+    },
+    {
+      "id": "como-evitar-que-la-fruta-se-aplaste-o-oxide",
+      "heading": "Trucos para llevar fruta cortada o ensalada sin que se oxide",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a llevar melón, sandía, piña o fresas, sécalas ligeramente con papel de cocina tras lavarlas para que no queden encharcadas en el fondo. En frutas que se oxidan rápido (manzana o pera), unas gotas de zumo de limón mantienen el color intacto hasta la tarde.",
+        "En el caso de ensaladas verdes, añade un trozo de papel absorbente limpio en el fondo del termo y guarda el aliño de aceite y vinagre en un botecito aparte para verterlo justo al comer."
+      ]
+    },
+    {
+      "id": "limpieza-tras-gazpacho-y-yogur",
+      "heading": "Limpieza rápida tras llevar ajo, tomate o lácteos",
+      "level": 2,
+      "paragraphs": [
+        "El tomate del gazpacho y el ajo pueden dejar rastro aromático en la junta de silicona de la tapa si pasan 10 horas cerrados. Lava la tapa el mismo día separando la goma con agua caliente y jabón, y deja el tarro destapado toda la noche."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El acero inoxidable 18/8 reacciona con el tomate y el vinagre del gazpacho?",
+      "answer": "No durante una jornada normal de 8–12 horas. El acero 18/8 (AISI 304) es resistente a ácidos alimentarios suaves como el tomate y el vinagre sin liberar metales ni alterar el sabor."
+    },
+    {
+      "question": "¿Puedo poner un cubito de hielo dentro del gazpacho para que aguante más frío?",
+      "answer": "No es recomendable porque al derretirse aguará el gazpacho. Es mucho mejor preenfriar el termo vacío con hielo y agua durante 10 minutos y vaciarlo antes de verter el gazpacho."
+    },
+    {
+      "question": "¿El termo suda por fuera en la playa si llevo comida muy fría?",
+      "answer": "No, siempre que el sellado al vacío esté intacto. La doble pared impide que el frío alcance el exterior, evitando que se forme condensación y moje la bolsa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "thermos-stainless-king-food-jar-analisis-opiniones",
+    "stanley-classic-food-jar-spork-analisis"
+  ]
+}

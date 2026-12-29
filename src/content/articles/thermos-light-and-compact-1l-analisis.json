@@ -1,0 +1,272 @@
+{
+  "id": 196,
+  "slug": "thermos-light-and-compact-1l-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Thermos Light & Compact 1 L: Análisis del Termo Ligero de Ruta",
+  "metaDescription": "Revisión del Thermos Light & Compact (500 ml y 1 L): solo 530 g vacío, tapón de botón rápido desmontable y 24 h de calor para senderismo y viajes en coche.",
+  "primaryKeyword": "thermos light and compact 1l analisis",
+  "secondaryKeywords": [
+    "thermos light and compact opiniones",
+    "termo 1 litro ligero senderismo",
+    "thermos fbb 1000"
+  ],
+  "searchIntentSummary": "Reseña individual del Thermos Light & Compact.",
+  "amazonBrandsModels": [
+    "Thermos Light & Compact 1L",
+    "Thermos Ultimate Series MK2",
+    "Esbit Majoris"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "thermosSpecBadge": {
+    "capacitySpec": "1.0 L (también 0.35 L, 0.5 L y 0.75 L)",
+    "hotColdHours": "24 h caliente / 24 h frío",
+    "materialGrade": "Acero inoxidable 18/8 (AISI 304)",
+    "lidType": "Tapón botón desmontable + taza-tapa",
+    "cupHolderFit": "No (diámetro 80 mm)"
+  },
+  "directAnswer": "El Thermos Light & Compact de 1 litro (serie FBB-1000) es uno de los termos de ruta con mejor equilibrio entre peso, volumen y retención térmica: pesa apenas 530 gramos vacío, mantiene agua o caldo calientes durante 24 horas reales y su tapón de botón se desmonta en piezas para limpiarlo sin restos. Ideal para senderismo de día, nieve y viajes en coche.",
+  "comparisonTable": {
+    "caption": "Thermos Light & Compact 1 L frente a rivales directos de montaña",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Peso vacío",
+      "Calor / Frío declarado",
+      "Tipo de tapón",
+      "Precio Amazon"
+    ],
+    "rows": [
+      [
+        "Thermos Light & Compact",
+        "1,000 ml",
+        "530 g",
+        "24 h calor / 24 h frío",
+        "Botón rápido desmontable",
+        "32–39 €"
+      ],
+      [
+        "Thermos Ultimate Series MK2",
+        "900 ml",
+        "390 g",
+        "24 h calor / 24 h frío",
+        "Rosca media vuelta dos piezas",
+        "44–52 €"
+      ],
+      [
+        "Esbit Majoris / VF1000ML",
+        "1,000 ml",
+        "537–590 g",
+        "24 h calor (hasta ~60 °C)",
+        "Botón + tapón rosca extra",
+        "28–36 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos Light & Compact 1 L (FBB-1000)",
+      "badge": "Referencia clásica en rutas",
+      "bestFor": "Senderistas, familias de excursión y conductores que buscan un termo de 1 litro ligero, fiable y fácil de cebar.",
+      "capacitySpec": "1.0 L (gama disponible en 350 ml, 500 ml y 750 ml)",
+      "thermalSpec": "24 h caliente / 24 h frío",
+      "priceRange": "32–39 €",
+      "keySpecs": [
+        "Cuerpo de acero inoxidable 18/8 irrompible con tecnología de vacío Thermax",
+        "Peso contenido de 530 g y diámetro compacto de 80 mm para bolsillos de mochila",
+        "Tapón pulsador Push-Button desmontable para limpieza higiénica sin herramientas",
+        "Tapa exterior de acero que funciona como vaso-taza de servicio"
+      ],
+      "pros": [
+        "Relación ligereza-rendimiento térmico excelente en formato de 1 litro",
+        "El tapón desmontable evita olores acumulados en el muelle interno",
+        "Cabe fácilmente en bolsillos laterales elásticos de mochilas de trekking"
+      ],
+      "cons": [
+        "El botón de plástico requiere cierto cuidado si se cae abierto sobre rocas",
+        "No incluye tapón secundario de rosca ciega como algunos modelos Esbit"
+      ],
+      "analysis": "El Thermos Light & Compact de 1 litro (código FBB-1000) lleva años siendo el estándar silencioso en mochilas de montaña y guanteras de coche por una razón sencilla: logra 24 horas de aislamiento real sin lastrar la espalda con los 800 gramos de un termo clásico de obra tipo Stanley. Su secreto está en un perfil estilizado de 80 mm de diámetro y 31 cm de altura que aprovecha muy bien el volumen cilíndrico y entra sin forzar en el bolsillo lateral de casi cualquier mochila de 25 o 30 litros. La estrella funcional es el tapón Push-Button: pulsas para abrir el paso del líquido, sirves en su propia taza metálica sin retirar el tapón entero (reduciendo la pérdida de calor por evaporación) y vuelves a pulsar para cerrar. A diferencia de otros tapones de botón antiguos que acumulaban posos de café o té en el mecanismo interior, este se desenrosca y se separa por completo en segundos para lavarlo bajo el grifo. No es un termo blindado para alpinismo extremo con guantes gruesos, pero para el 90 % de rutas, campings y viajes cumple con nota.",
+      "queryES": "Thermos Light and Compact 1 L",
+      "queryUS": "Thermos Light and Compact 1L"
+    },
+    {
+      "name": "Thermos Ultimate Series MK2 (900 ml)",
+      "badge": "Alternativa alpinismo ultraligero",
+      "bestFor": "Alpinistas, esquiadores de travesía y usuarios con guantes en temperaturas bajo cero.",
+      "capacitySpec": "900 ml (también en 500 ml)",
+      "thermalSpec": "24 h calor / 24 h frío",
+      "priceRange": "44–52 €",
+      "keySpecs": [
+        "Peso ultraligero de solo 390 g en 900 ml",
+        "Anillos protectores de silicona en cuerpo y base para agarre con guantes",
+        "Tapón de rosca de doble paso sin muelles que puedan congelarse"
+      ],
+      "pros": [
+        "140 gramos más ligero que el Light & Compact",
+        "Mecánica de rosca más fiable a -15 °C donde los botones pueden atascarse"
+      ],
+      "cons": [
+        "Precio notablemente superior y 100 ml menos de capacidad",
+        "Menos práctico para servir rápido con una mano en el coche"
+      ],
+      "analysis": "Dentro de la propia marca Thermos, el Ultimate Series MK2 de 900 ml es el hermano técnico orientado a alta montaña. Al sustituir el tapón pulsador por una rosca simple de media vuelta y afinar la lámina exterior, baja hasta unos asombrosos 390 gramos. Además, añade aros de silicona antideslizantes para manipularlo con manoplas. Si haces alpinismo invernal es mejor opción, pero para senderismo convencional o uso familiar el Light & Compact resulta más cómodo y económico.",
+      "queryES": "Thermos Ultimate Series 900 ml",
+      "queryUS": "Thermos Ultimate Flask 900ml"
+    },
+    {
+      "name": "Esbit Vacuum Flask VF1000ML (1 L)",
+      "badge": "Alternativa con dos tapones",
+      "bestFor": "Quienes quieren un termo económico con tapón de botón y tapón de rosca clásico en la misma caja.",
+      "capacitySpec": "1.0 L",
+      "thermalSpec": "24 h caliente (desde 98 °C hasta ~60 °C)",
+      "priceRange": "28–36 €",
+      "keySpecs": [
+        "Incluye dos tapones intercambiables: pulsador y rosca de vertido",
+        "Dos tazas apilables integradas en la tapa superior",
+        "Recubrimiento exterior negro rugoso en la versión clásica"
+      ],
+      "pros": [
+        "Doble taza útil si vas en pareja de excursión",
+        "Incluye dos tipos de tapón sin coste adicional"
+      ],
+      "cons": [
+        "Ligeramente más pesado (590 g) y algo más tosco en acabado que Thermos",
+        "El recubrimiento negro puede rayarse en mochilas con material metálico"
+      ],
+      "analysis": "Esbit ofrece una propuesta muy competitiva en precio frente al Thermos Light & Compact. Su mayor baza es incluir dos tapones distintos y una segunda taza interior para compartir infusión o caldo en ruta. Sin embargo, el Thermos es más ligero (530 g frente a 590 g), tiene un acero inoxidable cepillado que disimula mejor los roces y su tapón desmontable ofrece un tacto más preciso al abrir y cerrar.",
+      "queryES": "Esbit termo 1 litro VF1000ML",
+      "queryUS": "Esbit Vacuum Flask 1L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peso-dimensiones-mochila",
+      "heading": "Peso de 530 g y perfil estilizado: por qué marca la diferencia en ruta",
+      "level": 2,
+      "paragraphs": [
+        "Cuando llenas un termo de 1 litro con agua o caldo, ya cargas un kilogramo neto de líquido. Si el envase pesa 800 gramos, acabas llevando casi dos kilos en la mochila; si pesa 530 gramos como el Thermos Light & Compact FBB-1000, el ahorro cercano a 270 gramos se nota tras cuatro horas de desnivel.",
+        "Además, su diámetro de apenas 80 mm (frente a los 94-100 mm de termos anchos con asa lateral) permite deslizarlo en el bolsillo exterior de la mochila sin desequilibrar la carga ni ocupar espacio dentro del compartimento principal."
+      ],
+      "bullets": [
+        "Dimensiones exactas (1 L): 31.0 cm de alto x 8.0 cm de diámetro.",
+        "Versión 500 ml (FBB-500): solo 350 g vacío y 24.5 cm de altura, ideal para salidas cortas.",
+        "Acabado acero cepillado sin pintura: no se desconcha con el roce de cantimploras o bastones."
+      ]
+    },
+    {
+      "id": "tapon-boton-desmontable",
+      "heading": "El tapón pulsador desmontable: comodidad y limpieza sin olores",
+      "level": 2,
+      "paragraphs": [
+        "Servir líquido con un tapón de botón tiene una ventaja térmica directa: el aire frío del exterior entra muy poco porque solo se abre un canal estrecho durante unos segundos. Frente a desenroscar una tapa completa, conservas entre un 10 % y un 15 % más de temperatura tras tres o cuatro servicios a lo largo del día.",
+        "El problema histórico de los tapones pulsadores era la higiene: al tener muelle y junta oculta, el café con leche o los caldos acababan generando olor rancio dentro. Thermos solucionó esto diseñando un tapón de dos piezas que se desenrosca por la base, permitiendo enjuagar el pistón y la junta de silicona después de cada excursión."
+      ],
+      "callout": {
+        "label": "Uso como termo de mate",
+        "text": "Aunque no tiene pico cebador curvo específico, el chorro del tapón pulsador del FBB-1000 es fino y controlado, por lo que muchos usuarios lo emplean con éxito para cebar mate en viajes sin derramar agua."
+      }
+    },
+    {
+      "id": "rendimiento-termico-real",
+      "heading": "Pruebas de retención térmica: qué esperar a las 12 y 24 horas",
+      "level": 2,
+      "paragraphs": [
+        "Thermos homologa la serie Light & Compact para 24 horas en caliente y 24 horas en frío. En condiciones reales de montaña con temperatura exterior en torno a 5 °C, si precalientas el interior durante 2 minutos con agua hirviendo antes de llenarlo definitivamente a 95 °C, tras 12 horas el líquido ronda los 74-76 °C (caliente como recién salido de cafetera) y a las 24 horas sigue cerca de los 55-58 °C, perfectamente caliente para té o sopa instantánea.",
+        "Con bebidas frías y cubitos en verano, mantiene el agua helada durante más de un día completo sin condensación exterior en la pared metálica."
+      ],
+      "table": {
+        "caption": "Gama Thermos Light & Compact: comparativa de tamaños",
+        "headers": [
+          "Modelo",
+          "Capacidad",
+          "Peso vacío",
+          "Calor declarado",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "FBB-350",
+            "350 ml",
+            "260 g",
+            "12 h calor / 24 h frío",
+            "Café individual o papilla líquida"
+          ],
+          [
+            "FBB-500",
+            "500 ml",
+            "350 g",
+            "18 h calor / 24 h frío",
+            "Oficina o excursión de medio día"
+          ],
+          [
+            "FBB-750",
+            "750 ml",
+            "460 g",
+            "20 h calor / 24 h frío",
+            "Senderismo individual jornada completa"
+          ],
+          [
+            "FBB-1000",
+            "1,000 ml",
+            "530 g",
+            "24 h calor / 24 h frío",
+            "Rutas en pareja, nieve y viajes en coche"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidados-y-limitaciones",
+      "heading": "Limitaciones y cuidados para que el vacío dure años",
+      "level": 2,
+      "paragraphs": [
+        "Como cualquier termo de vacío fino para ahorrar peso, el punto vulnerable del Light & Compact son los impactos secos contra piedra en la base. No lleva protector de goma inferior, así que conviene apoyarlo con cuidado en terreno rocoso.",
+        "No lo metas en el lavavajillas ni uses lejía para limpiar el acero; basta agua tibia, una gota de jabón neutro o una cucharadita de bicarbonato mensual, y dejarlo secar boca abajo con el tapón desmontado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si el Thermos Light & Compact 1 L es para ti",
+    "paragraphs": [
+      "El mercado de termos de 1 litro suele dividirse en dos extremos: modelos pesados estilo clásico con asa grande pensados para maletero o obra, y botellas técnicas ultraligeras de alpinismo sin tapón rápido. El Thermos Light & Compact FBB-1000 ocupa justo el centro práctico.",
+      "Es la compra acertada si haces senderismo habitual, esquí de pista, salidas en camper o viajes largos por carretera y quieres servir agua caliente, té o caldo rápido en su propia taza sin cargar peso muerto innecesario.",
+      "Solo deberías descartarlo en favor de su hermano Thermos Ultimate Series MK2 si vas a moverte habitualmente a temperaturas inferiores a -10 °C con guantes gruesos, ya que los tapones con muelle pueden congelarse si queda humedad residual, mientras que una rosca simple jamás se bloquea."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Thermos Light & Compact de 1 L es apto para lavavajillas?",
+      "answer": "No se recomienda lavar el cuerpo metálico en el lavavajillas, ya que las altas temperaturas y detergentes agresivos pueden deteriorar las juntas y el sellado del vacío a largo plazo. Lávalo a mano y desmonta el tapón bajo el grifo."
+    },
+    {
+      "question": "¿Se puede comprar el tapón de repuesto si se pierde o se gasta la junta?",
+      "answer": "Sí. Thermos comercializa tapones Push-Button originales de recambio compatibles con toda la gama FBB (500, 750 y 1000 ml comparten el mismo diámetro de boca), además de juntas de silicona sueltas en Amazon."
+    },
+    {
+      "question": "¿Sirve este termo para llevar comida sólida como lentejas o puré?",
+      "answer": "No es adecuado para comida sólida porque tiene boca estrecha de unos 44 mm pensada para líquidos. Para guisos, pasta o purés necesitas un food jar de boca ancha como el Thermos Stainless King Food Jar."
+    },
+    {
+      "question": "¿Mantiene realmente 24 horas caliente en invierno?",
+      "answer": "Sí, siempre que lo llenes casi hasta el borde (cuanto menos aire quede dentro, menor pérdida) con agua recién hervida y realices un precalentamiento previo de 1 o 2 minutos. A las 24 horas el agua seguirá por encima de 55 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "como-funciona-aislamiento-al-vacio-doble-pared",
+    "como-precalentar-templar-termo-ganar-horas-calor"
+  ]
+}

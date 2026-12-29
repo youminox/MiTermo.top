@@ -1,0 +1,188 @@
+{
+  "id": 235,
+  "slug": "como-quitar-olor-cafe-rancio-termo-acero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-cafe-viaje",
+  "title": "Cómo Quitar el Olor y Sabor a Café Rancio de un Termo de Acero",
+  "metaDescription": "Protocolo eficaz con bicarbonato de sodio, percarbonato o pastillas limpiadoras para disolver aceites oxidados del café y devolver el sabor neutro al metal.",
+  "primaryKeyword": "como quitar olor sabor cafe viejo termo acero inoxidable",
+  "secondaryKeywords": [
+    "eliminar manchas cafe termo",
+    "bicarbonato para limpiar termo cafe",
+    "quitar sabor cafe botella agua"
+  ],
+  "searchIntentSummary": "Tutorial de alta demanda en Google Trends para limpieza de termos de café.",
+  "amazonBrandsModels": [
+    "Bottle Bright Pastillas Limpiadoras",
+    "OXO Good Grips Set Limpieza"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Válido para termos de 300 ml a 1.500 ml",
+    "hotColdHours": "Tiempo de remojo: 20–30 minutos destapado",
+    "materialGrade": "Seguro en acero 18/8, cerámica y silicona",
+    "lidType": "Desmontar siempre juntas y válvulas de botón",
+    "cupHolderFit": "No aplica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar el olor y sabor a café rancio de un termo de acero inoxidable, debes disolver los aceites oxidados tanto del cilindro metálico como de la junta de silicona de la tapa (donde se concentra el 80 % del mal olor). Llena el termo con agua caliente y una cucharadita de percarbonato sódico o una pastilla limpiadora sin cloro durante 20–30 minutos sin tapar, y sumerge la tapa desmontada en la misma solución.",
+  "comparisonTable": {
+    "caption": "Eficacia de cada método para eliminar sabor y manchas oscuras de café",
+    "headers": [
+      "Limpiador",
+      "Disuelve aceites rancios",
+      "Quita manchas marrones",
+      "Seguro para silicona y acero"
+    ],
+    "rows": [
+      [
+        "Jabón de platos normal",
+        "Parcial (solo superficial)",
+        "No (requiere frotar fuerte)",
+        "Sí"
+      ],
+      [
+        "Bicarbonato de sodio + agua caliente",
+        "Media-alta (desodoriza bien)",
+        "Media",
+        "Sí (muy seguro)"
+      ],
+      [
+        "Percarbonato sódico / Bottle Bright",
+        "Muy alta (oxígeno activo)",
+        "Muy alta (deja el acero brillante)",
+        "Sí (aclarar bien después)"
+      ],
+      [
+        "Vinagre blanco diluido",
+        "Media (mejor para cal que grasa)",
+        "Baja",
+        "Sí, pero deja olor si no se aclara con bicarbonato"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bottle Bright Pastillas Limpiadoras para Termos (12/24 uds)",
+      "badge": "Solución rápida sin frotar",
+      "bestFor": "Eliminar costra negra de café y olor rancio de tapas complejas sin fragancias",
+      "capacitySpec": "1 pastilla hasta 1 L",
+      "thermalSpec": "Acción efervescente en agua tibia (15–30 min)",
+      "priceRange": "9 € – 15 €",
+      "keySpecs": [
+        "Oxígeno activo biodegradable libre de cloro y perfumes",
+        "Limpia el fondo del termo y el interior de válvulas Autoseal o One-Touch",
+        "No raya ni daña recubrimientos cerámicos"
+      ],
+      "pros": [
+        "Deja el interior como nuevo sin esfuerzo físico",
+        "No deja aroma a menta ni a jabón perfumado"
+      ],
+      "cons": [
+        "Coste por uso mayor que el bicarbonato a granel",
+        "Requiere dejar el termo abierto durante la reacción"
+      ],
+      "analysis": "Cuando un termo de café lleva meses usándose solo con aclarados rápidos, se forma una película marrón de aceites oxidados en el fondo y dentro de la tapa. Una pastilla Bottle Bright en agua tibia desprende burbujas de oxígeno activo que levantan esa capa sin tener que rascar con estropajos.",
+      "queryES": "Bottle Bright pastillas limpiadoras",
+      "queryUS": "Bottle Bright cleaning tablets"
+    },
+    {
+      "name": "OXO Good Grips Set de Limpieza para Botellas y Pajitas",
+      "badge": "Imprescindible para juntas y tapas",
+      "bestFor": "Fregar mecánicamente ranuras de silicona y fondos de termos altos",
+      "capacitySpec": "3 herramientas en 1",
+      "thermalSpec": "Cerdas de nailon antirrayaduras",
+      "priceRange": "12 € – 16 €",
+      "keySpecs": [
+        "Cepillo largo con mango antideslizante",
+        "Limpiador específico para ranuras de roscas y gomas",
+        "Cepillo fino para pajitas y boquillas"
+      ],
+      "pros": [
+        "Llega a los recovecos de tapas Contigo, Zojirushi y Emsa",
+        "No raya acero electropulido ni cerámica"
+      ],
+      "cons": [
+        "Hay que aclararlo y secarlo bien tras su uso",
+        "Conviene combinarlo con bicarbonato si hay olor incrustado"
+      ],
+      "analysis": "Las ranuras donde asienta la junta de silicona de la tapa acumulan posos oscuros que el agua sola no arrastra. El limpiador fino de lazos del set OXO permite sacar esa suciedad sin pinchar ni rasgar la goma.",
+      "queryES": "OXO Good Grips cepillo botellas",
+      "queryUS": "OXO Good Grips water bottle brush set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-pega-el-olor-rancio-en-el-termo",
+      "heading": "Dónde se esconde realmente el olor a café viejo",
+      "level": 2,
+      "paragraphs": [
+        "El acero inoxidable 18/8 es un metal no poroso: si lo frotas bien, prácticamente no retiene olores. Cuando un termo huele a café rancio o a leche agria incluso después de lavarlo, el 80 % del problema está en dos sitios: las juntas de silicona de la tapa (un material poroso que absorbe los lípidos del café) y los muelles o válvulas internas donde queda humedad atrapada."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-bicarbonato-y-percarbonato",
+      "heading": "Protocolo paso a paso para dejar el termo con sabor neutro",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres recuperar un termo de café muy impregnado o reutilizarlo para agua sin sabor residual, sigue estos cuatro pasos:"
+      ],
+      "bullets": [
+        "1. Desmonta por completo la tapa: saca las juntas de silicona con la punta de una cucharilla y abre la leva Easy-Clean o el módulo Snapclean si tu termo lo tiene.",
+        "2. Prepara el baño de oxígeno activo: llena el termo con agua caliente (60–70 °C) y añade 1 cucharadita de percarbonato sódico (o 1 cucharada de bicarbonato si no tienes percarbonato) o 1 pastilla Bottle Bright.",
+        "3. Sumerge las piezas de la tapa en un bol con la misma mezcla caliente y deja todo reposar 25 minutos SIN tapar el termo.",
+        "4. Cepilla el interior y las ranuras de la tapa, aclara tres veces con agua limpia y deja secar destapado boca arriba toda la noche."
+      ],
+      "callout": {
+        "label": "Truco para la silicona muy olorosa",
+        "text": "Si tras el lavado la junta de silicona sigue oliendo a café fuerte o jabón perfumado, hornéala sola sobre papel vegetal a 110 °C durante 15 minutos para volatilizar los aceites atrapados."
+      }
+    },
+    {
+      "id": "errores-que-empeoran-el-olor",
+      "heading": "3 errores habituales que arruinan el sabor de tu termo",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno es guardar el termo cerrado con la tapa enroscada mientras todavía está húmedo por dentro; la humedad estancada multiplica el olor a cerrado en horas. El segundo es usar estropajos metálicos que rayan el acero interior creando micro-surcos donde se incrustan los taninos. Y el tercero es usar lejía, que pica el acero y deja olor a cloro permanente."
+      ]
+    },
+    {
+      "id": "frecuencia-recomendada-de-limpieza-profunda",
+      "heading": "Cada cuánto hacer limpieza profunda según tu tipo de café",
+      "level": 2,
+      "paragraphs": [
+        "Si tomas café solo sin azúcar, basta con aclarar con agua caliente y jabón neutro cada día y hacer el remojo con bicarbonato o percarbonato cada 15 días. Si tomas café con leche o bebidas vegetales, desmonta las juntas diariamente y haz limpieza profunda cada semana."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El café con hielo o el café de filtro manchan menos el termo que el espresso?",
+      "answer": "El espresso y el café de cafetera italiana tienen mayor concentración de aceites emulsionados (la crema) que se adhieren más rápido a la silicona y al acero que el café filtrado en papel."
+    },
+    {
+      "question": "¿Sirve el vinagre blanco para quitar el olor a café?",
+      "answer": "El vinagre ayuda contra la cal, pero el bicarbonato y el percarbonato sódico son mucho más eficaces contra los ácidos y aceites grasos del café y no dejan olor avinagrado."
+    },
+    {
+      "question": "¿Puedo usar el mismo termo para café por la mañana y agua fría por la tarde?",
+      "answer": "No es lo más recomendable porque la junta de silicona retiene el aroma del café durante horas. Si alternas bebidas, un termo con interior cerámico o tener una junta de repuesto dedicada ayuda mucho."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "contigo-west-loop-autoseal-analisis-opiniones",
+    "zojirushi-sm-sd-one-touch-analisis-opiniones"
+  ]
+}

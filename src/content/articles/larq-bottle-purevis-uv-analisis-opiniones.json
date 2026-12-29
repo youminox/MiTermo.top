@@ -1,0 +1,230 @@
+{
+  "id": 79,
+  "slug": "larq-bottle-purevis-uv-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "botellas-diseno-materiales-especiales",
+  "title": "LARQ Bottle PureVis UV-C: Análisis de la Botella Autolimpiable",
+  "metaDescription": "Prueba técnica de la botella inteligente LARQ PureVis con LED UV-C en la tapa: eficacia contra olores y bacterias, batería USB, peso y si justifica su precio.",
+  "primaryKeyword": "larq bottle purevis uv analisis opiniones",
+  "secondaryKeywords": [
+    "larq purevis opiniones",
+    "botella autolimpiable luz uv",
+    "larq bottle amazon"
+  ],
+  "searchIntentSummary": "Reseña individual de la LARQ Bottle PureVis.",
+  "amazonBrandsModels": [
+    "LARQ Bottle PureVis",
+    "LARQ Bottle PureVis 2",
+    "Philips GoZero UV"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "500 ml (17 oz) / 740 ml (25 oz)",
+    "hotColdHours": "12 h calor / 24 h frío (doble pared al vacío)",
+    "materialGrade": "Acero 18/8 electropulido + módulo LED UV-C 280 nm",
+    "lidType": "Tapón roscado recargable USB (IPX7 resistente al agua)",
+    "cupHolderFit": "Sí en 500 ml (73 mm de diámetro)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1450,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La LARQ Bottle PureVis cumple lo que promete: su LED UV-C integrado en el tapón se activa automáticamente cada 2 horas y elimina hasta el 99,9 % de bacterias causantes de mal olor en botellas de agua sin necesidad de pastillas ni lavados diarios. Mantiene el frío 24 horas en acero 18/8 electropulido y su batería dura cerca de un mes. Eso sí, no filtra sedimentos ni metales pesados, y cuesta casi el triple que una botella convencional.",
+  "comparisonTable": {
+    "caption": "LARQ Bottle PureVis frente a LARQ PureVis 2 y Philips GoZero UV",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Tecnología UV",
+      "Filtro físico incluido",
+      "Autonomía batería",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "LARQ Bottle PureVis",
+        "500 / 740 ml",
+        "LED UV-C 280 nm + ciclo cada 2 h",
+        "No",
+        "~30 días (Micro-USB)",
+        "95 € – 115 €"
+      ],
+      [
+        "LARQ Bottle PureVis 2",
+        "680 / 1.000 ml",
+        "LED UV-C + app seguimiento hidratación",
+        "Sí (Nano Zero opcional en pajita)",
+        "~21 días (USB-C)",
+        "120 € – 139 €"
+      ],
+      [
+        "Philips GoZero UV",
+        "590 ml",
+        "LED UV-C manual + ciclo cada 2 h",
+        "No",
+        "~30 días (USB magnético)",
+        "55 € – 70 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "LARQ Bottle PureVis 500 ml (17 oz)",
+      "badge": "Referencia en autolimpieza UV-C",
+      "bestFor": "Viajeros, oficina y gimnasio que solo llevan agua y odian el olor a humedad",
+      "capacitySpec": "500 ml (17 oz) · también en 740 ml (25 oz)",
+      "thermalSpec": "12 h caliente / 24 h frío",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "LED UV-C de 280 nm en la cara inferior del tapón sin mercurio",
+        "Modo Normal (60 s), Modo Aventura (3 min) y Autolimpieza cada 2 horas",
+        "Cuerpo de acero inoxidable 18/8 con doble pared al vacío"
+      ],
+      "pros": [
+        "Elimina por completo el olor a agua estancada sin fregar todos los días",
+        "Acabado mate muy cuidado y tapa impermeable IPX7"
+      ],
+      "cons": [
+        "Precio elevado (en torno a 100 €) y puerto Micro-USB en la generación 1",
+        "La luz UV-C desinfecta microorganismos pero no filtra cloro ni turbidez"
+      ],
+      "analysis": "La LARQ Bottle PureVis ataca el problema más común de las botellas térmicas de agua: olvidar el recipiente cerrado en la mochila durante el fin de semana y encontrarse el lunes con olor a agua estancada o biopelícula en las paredes. Su tapón aloja un chip LED UV-C de 280 nanómetros que emite luz germicida hacia el interior electropulido del cilindro cada 2 horas durante 10 segundos, inhibiendo la proliferación bacteriana sin químicos. Si viajas a países con agua del grifo dudosa, un doble toque en el botón superior activa el Modo Aventura de 3 minutos para neutralizar bacterias y virus en agua transparente. La construcción térmica está a la altura de marcas como S'well o 24Bottles (24 h frío / 12 h calor), y una carga dura alrededor de un mes de uso normal.",
+      "queryES": "LARQ Bottle PureVis 500 ml",
+      "queryUS": "LARQ Bottle PureVis 17 oz"
+    },
+    {
+      "name": "LARQ Bottle PureVis 2 (680 ml / 1 L)",
+      "badge": "Nueva generación con USB-C y filtro",
+      "bestFor": "Quienes quieren además filtrar sabor a cloro y medir hidratación en app",
+      "capacitySpec": "680 ml (23 oz) / 1.000 ml (34 oz)",
+      "thermalSpec": "24 h frío",
+      "priceRange": "120 € – 139 €",
+      "keySpecs": [
+        "Puerto de carga USB-C estándar y asa desmontable en el tapón",
+        "Pajita filtrante Nano Zero extraíble contra cloro y PFAS",
+        "Sensores de medición de ingesta sincronizados con app móvil"
+      ],
+      "pros": [
+        "Combina desinfección UV-C con filtración física real del sabor del grifo",
+        "Carga moderna por USB-C en lugar de Micro-USB"
+      ],
+      "cons": [
+        "Todavía más cara y requiere comprar recambios del filtro cada 2 meses",
+        "No diseñada para bebidas calientes si usas la pajita filtrante"
+      ],
+      "analysis": "La PureVis 2 corrige las dos carencias de la primera LARQ: cambia el obsoleto Micro-USB por USB-C y añade un filtro físico en pajita para mejorar el sabor del agua corriente con mucho cloro. Si tu presupuesto alcanza los 130 € y quieres todo en uno, es más completa; si solo buscas autolimpieza térmica sin consumibles, la PureVis original sigue siendo más ligera y sencilla.",
+      "queryES": "LARQ Bottle PureVis 2",
+      "queryUS": "LARQ Bottle PureVis 2"
+    },
+    {
+      "name": "Philips GoZero UV Botella Térmica 590 ml",
+      "badge": "Alternativa UV más económica",
+      "bestFor": "Probar la autolimpieza UV-C gastando entre 35 y 45 € menos",
+      "capacitySpec": "590 ml (20 oz)",
+      "thermalSpec": "12 h caliente / 24 h frío",
+      "priceRange": "55 € – 70 €",
+      "keySpecs": [
+        "Tapón UV-C con activación automática cada 2 horas",
+        "Acero inoxidable 18/8 de doble pared al vacío",
+        "Batería recargable con cable magnético USB"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que la LARQ ofreciendo la misma física UV-C",
+        "Capacidad intermedia de 590 ml muy práctica"
+      ],
+      "cons": [
+        "Cable de carga magnético propietario fácil de perder",
+        "Acabado de tapa y pintura menos refinado que LARQ"
+      ],
+      "analysis": "Philips GoZero UV demuestra que la tecnología LED UV-C ya no es exclusiva de LARQ. Ofrece el mismo ciclo de autolimpieza cada 2 horas y aislamiento térmico de 24 horas por unos 60 €, aunque el cable magnético propietario y el tacto de los botones quedan un peldaño por debajo en diseño industrial.",
+      "queryES": "Philips GoZero UV botella 590 ml",
+      "queryUS": "Philips GoZero UV bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-luz-uv-c-280nm-en-botella",
+      "heading": "Cómo funciona el LED UV-C de 280 nm dentro del acero electropulido",
+      "level": 2,
+      "paragraphs": [
+        "La radiación ultravioleta de onda corta (UV-C en torno a 280 nanómetros) destruye el ADN y ARN de bacterias, virus y protozoos, impidiendo que se reproduzcan. A diferencia de las antiguas lámparas UV de mercurio, los LED modernos son diminutos, resisten golpes y consumen muy poca batería.",
+        "Para que la luz llegue a toda la columna de agua sin zonas de sombra, el interior de la LARQ PureVis está electropulido a espejo: la pared de acero refleja los rayos UV-C rebotando hasta el fondo del recipiente."
+      ]
+    },
+    {
+      "id": "que-hace-y-que-no-hace-la-larq-purevis",
+      "heading": "Qué purifica realmente la LARQ y qué NO puede eliminar",
+      "level": 2,
+      "paragraphs": [
+        "Es fundamental entender los límites físicos de cualquier botella UV antes de gastar 100 €. La luz UV-C inactiva microorganismos biológicos en agua clara y transparente, pero no filtra partículas sólidas, arena, cloro disuelto, cal ni metales pesados.",
+        "Tampoco debe usarse el ciclo UV para 'limpiar' leche, batidos proteicos, café con azúcar o zumos turbios: la luz no atraviesa líquidos opacos y las proteínas adheridas requieren lavado tradicional con agua, jabón y cepillo."
+      ],
+      "bullets": [
+        "Sí elimina: bacterias de olor, biopelícula temprana y patógenos en agua clara.",
+        "No elimina: sabor a cloro, cal, barro en suspensión ni restos grasos de bebidas.",
+        "Modo Normal (60 s): agua potable de grifo o fuente.",
+        "Modo Aventura (3 min): agua de fuentes no tratadas en viajes (siempre agua clara)."
+      ],
+      "callout": {
+        "label": "Seguridad ocular",
+        "text": "El tapón PureVis cuenta con un sensor que impide encender el LED UV-C si no está enroscado o si detecta luz exterior directa, evitando daños en ojos o piel."
+      }
+    },
+    {
+      "id": "bateria-lavado-y-durabilidad-del-tapon",
+      "heading": "Autonomía de batería, lavado del tapón y uso con agua caliente",
+      "level": 2,
+      "paragraphs": [
+        "Con el ciclo automático de autolimpieza activado cada 2 horas, la batería interna de litio aguanta entre 3 y 4 semanas antes de pedir carga mediante el puerto sellado (Micro-USB en PureVis 1, USB-C en PureVis 2). Aunque la tapa tiene certificación IPX7 frente a salpicaduras e inmersión accidental, no debe meterse nunca en el lavavajillas ni hervirse por la electrónica interna.",
+        "La botella metálica sí mantiene agua caliente hasta 12 horas, pero LARQ recomienda no activar el ciclo UV con agua muy caliente encima para no someter la electrónica del tapón a vapor continuo."
+      ]
+    },
+    {
+      "id": "tallas-500-y-740-ml-y-peso-en-mano",
+      "heading": "Tallas de 500 ml y 740 ml: peso, diámetro y ajuste en coche",
+      "level": 2,
+      "paragraphs": [
+        "La LARQ PureVis de 500 ml mide 73 mm de diámetro y pesa unos 380 gramos en vacío debido al módulo electrónico del tapón, entrando sin dificultad en portavasos estándar de coche. La versión de 740 ml (25 oz) sube a 82 mm de anchura y unos 480 gramos, orientada a excursiones o escritorio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Vale la pena pagar ~100 € por la LARQ PureVis?",
+    "paragraphs": [
+      "La LARQ Bottle PureVis tiene todo el sentido del mundo en dos perfiles concretos: primero, personas olvidadizas que usan la botella solo para agua en oficina o gimnasio y odian tener que fregarla y desinfectarla con pastillas cada pocos días; segundo, viajeros frecuentes a destinos donde el agua corriente no es fiable pero el agua embotellada genera residuos plásticos.",
+      "Por el contrario, si sueles usar tu botella para café, té, isotónicos o batidos, la luz UV no sustituye al cepillo ni al jabón, por lo que una botella estándar de 30 € como 24Bottles Clima o Hydro Flask te dará el mismo servicio por un tercio del precio.",
+      "Fíjate también en el puerto de carga al comprar en Amazon: si prefieres cargar con el mismo cable USB-C de tu móvil, busca directamente la PureVis 2 o revisa en la ficha si el modelo es la generación original Micro-USB."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La LARQ PureVis quita el sabor a cloro del agua del grifo?",
+      "answer": "No el modelo PureVis original, porque solo emite luz UV-C y no lleva filtro de carbón activo. Si quieres eliminar el sabor a cloro, necesitas la nueva LARQ PureVis 2 con filtro Nano Zero o una botella filtrante."
+    },
+    {
+      "question": "¿Puedo meter café o té caliente dentro de la LARQ PureVis?",
+      "answer": "El cuerpo de acero 18/8 mantiene líquidos calientes hasta 12 horas, pero no debes activar el ciclo UV-C sobre café o té (el líquido opaco bloquea la luz y mancha el cristal de cuarzo del tapón)."
+    },
+    {
+      "question": "¿Cuánto dura la batería del tapón con una sola carga?",
+      "answer": "Alrededor de 30 días en modo Normal con autolimpieza cada 2 horas. Si usas con frecuencia el Modo Aventura de 3 minutos en viajes, la autonomía baja a unas 2 semanas."
+    },
+    {
+      "question": "¿Se puede meter el tapón de LARQ en el lavavajillas?",
+      "answer": "No. El tapón contiene batería, placa electrónica y LED UV-C; aunque es resistente al agua (IPX7), el calor del lavavajillas lo dañará. Límpialo a mano con un paño húmedo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-diseno-ultraligeras-uv",
+    "mejores-botellas-termicas-titanio-vidrio-ceramica",
+    "acero-inoxidable-18-8-vs-18-10-vs-316-termos",
+    "botellas-titanio-vs-acero-inoxidable-comparativa"
+  ]
+}

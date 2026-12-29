@@ -1,0 +1,231 @@
+{
+  "id": 69,
+  "slug": "zojirushi-mr-bento-lunch-jar-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "Zojirushi Mr. Bento y Ms. Bento: Análisis del Termo Menú Completo",
+  "metaDescription": "Análisis del icónico porta-alimentos térmico japonés con 4 cuencos internos aptos para microondas, palillos/tenedor y bolsa de transporte para menú completo.",
+  "primaryKeyword": "zojirushi mr bento lunch jar analisis",
+  "secondaryKeywords": [
+    "zojirushi mr bento opiniones",
+    "termo comida 3 compartimentos",
+    "bento termico acero inoxidable"
+  ],
+  "searchIntentSummary": "Reseña individual de Zojirushi Mr. Bento y Ms. Bento.",
+  "amazonBrandsModels": [
+    "Zojirushi Mr. Bento",
+    "Zojirushi Ms. Bento",
+    "Laken Thermo Food 1.5L"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "1.230 ml totales (Mr. Bento: 450+300+280+200 ml) / Ms. Bento: 840 ml",
+    "hotColdHours": "6 h caliente (≥ 69 °C) / frío en cuencos superiores",
+    "materialGrade": "Cilindro acero 18/8 al vacío + 4 cuencos PP sin BPA",
+    "lidType": "Tapa exterior con cierres laterales + cuencos internos herméticos",
+    "cupHolderFit": "No (formato fiambrera vertical de 15 x 13,5 x 21 cm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Zojirushi Mr. Bento (SL-JAE14) es el porta-alimentos térmico más completo si quieres llevar primer plato, guarnición, ensalada y postre separados en un solo cilindro de acero al vacío. Incluye 4 cuencos aptos para microondas (dos en zona caliente y dos en zona superior templada/fría), cuchara-tenedor con funda y bolsa de transporte. Para raciones más ligeras, el Ms. Bento reduce el volumen a 840 ml.",
+  "comparisonTable": {
+    "caption": "Zojirushi Mr. Bento frente a Ms. Bento y Laken Thermo Food 1,5 L",
+    "headers": [
+      "Modelo",
+      "Capacidad total",
+      "Cuencos incluidos",
+      "Apto microondas (cuencos)",
+      "Calor real",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Zojirushi Mr. Bento (SL-JAE14)",
+        "1.230 ml",
+        "4 cuencos (2 calientes, 2 fríos)",
+        "Sí (sin tapas)",
+        "6 h (≥ 69 °C)",
+        "55 € – 68 €"
+      ],
+      [
+        "Zojirushi Ms. Bento (SL-MEE07)",
+        "840 ml",
+        "3 cuencos (2 calientes, 1 frío)",
+        "Sí (sin tapas)",
+        "6 h (≥ 65 °C)",
+        "48 € – 58 €"
+      ],
+      [
+        "Laken Thermo Food 1,5 L",
+        "1.500 ml",
+        "2 fiambreras internas",
+        "No (acero) / Sí (PP según versión)",
+        "8–10 h",
+        "36 € – 44 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zojirushi Mr. Bento Stainless Lunch Jar (SL-JAE14)",
+      "badge": "Menú completo 4 en 1",
+      "bestFor": "Comer fuera de casa con primer plato, segundo y guarnición sin mezclar sabores",
+      "capacitySpec": "1.230 ml totales (450 + 300 + 280 + 200 ml)",
+      "thermalSpec": "≥ 69 °C tras 6 horas",
+      "priceRange": "55 € – 68 €",
+      "keySpecs": [
+        "Cilindro exterior de acero inoxidable 18/8 con vacío de doble pared",
+        "4 cuencos internos de polipropileno libre de BPA aptos para microondas",
+        "Incluye tenedor-cuchara (spork) integrado y bolsa de lona con asa"
+      ],
+      "pros": [
+        "Separa comida caliente (sopa, arroz, guiso) de ensalada o fruta fresca en el mismo cuerpo",
+        "Los dos cuencos inferiores son herméticos para caldos y salsas"
+      ],
+      "cons": [
+        "Voluminoso para mochilas estrechas (15 x 13,5 x 21 cm) y peso ~1,1 kg vacío",
+        "Cuatro recipientes más sus tapas implican más piezas que fregar"
+      ],
+      "analysis": "El Zojirushi Mr. Bento es la solución de ingeniería japonesa para el problema clásico del táper único: llevar crema o lentejas calientes junto a arroz blanco y una ensalada sin que todo acabe convertido en una masa tibia. Su arquitectura vertical apila cuatro recipientes dentro de un termo al vacío de acero 18/8. Los dos inferiores (el de 450 ml para plato principal y el de 280 ml estanco para sopa o salsa) quedan sumergidos en la cámara térmica al vacío, manteniendo la comida por encima de 69 °C tras 6 horas. Encima, una tapa aislante separa el compartimento superior donde viajan el recipiente de 300 ml para guarnición templada y el de 200 ml para fruta o ensalada fresca. Todos los cuencos internos se pueden meter al microondas sin tapa si necesitas recalentar algo a última hora, y la bolsa incluida tiene bolsillo lateral para el cubierto.",
+      "queryES": "Zojirushi Mr. Bento",
+      "queryUS": "Zojirushi Mr. Bento Lunch Jar"
+    },
+    {
+      "name": "Zojirushi Ms. Bento (SL-MEE07)",
+      "badge": "Versión compacta para ración moderada",
+      "bestFor": "Quienes buscan el mismo concepto bento en bolso de mano o mochila diaria",
+      "capacitySpec": "840 ml totales (310 + 200 + 330 ml)",
+      "thermalSpec": "≥ 65 °C tras 6 horas",
+      "priceRange": "48 € – 58 €",
+      "keySpecs": [
+        "3 cuencos internos libres de BPA aptos para microondas",
+        "Formato más estrecho y ligero (0,8 kg vacío)",
+        "Incluye bolsa de transporte y tenedor-cuchara"
+      ],
+      "pros": [
+        "Cabe mucho mejor en mochilas urbanas de portátil",
+        "Menos piezas que lavar y ración realista para una comida de oficina"
+      ],
+      "cons": [
+        "El cuenco de sopa de 200 ml puede quedarse corto para platos de cuchara",
+        "Retiene ligeramente menos calor que el Mr. Bento por menor masa térmica"
+      ],
+      "analysis": "El Ms. Bento conserva la misma calidad constructiva que el Mr. Bento pero recorta un cuenco y reduce el diámetro total para hacerlo transportable en bolsos diarios. Sus 840 ml repartidos en tres recipientes son suficientes para un menú equilibrado de oficina sin cargar con el volumen del hermano mayor.",
+      "queryES": "Zojirushi Ms. Bento",
+      "queryUS": "Zojirushi Ms. Bento Lunch Jar"
+    },
+    {
+      "name": "Laken Thermo Food 1,5 L con 2 Contenedores",
+      "badge": "Alternativa española económica",
+      "bestFor": "Obra, camión o campo buscando mayor capacidad total a menor precio",
+      "capacitySpec": "1.500 ml totales (con 2 fiambreras internas)",
+      "thermalSpec": "8–10 h caliente / 24 h frío",
+      "priceRange": "36 € – 44 €",
+      "keySpecs": [
+        "Cuerpo de acero inoxidable 18/8 libre de BPA",
+        "Dos contenedores internos de polipropileno herméticos",
+        "Funda de neopreno incluida según edición"
+      ],
+      "pros": [
+        "Mayor capacidad bruta y precio ~20 € inferior al Zojirushi",
+        "Retención térmica muy alta si se precalienta con agua hirviendo"
+      ],
+      "cons": [
+        "Solo 2 compartimentos frente a los 4 del Mr. Bento",
+        "Acabado de tapas y bolsa menos refinado que Zojirushi"
+      ],
+      "analysis": "Si quieres un termo vertical con fiambreras internas pero no necesitas cuatro subdivisiones, el Laken Thermo Food de 1,5 litros ofrece más volumen útil por bastante menos dinero. Es muy popular entre conductores profesionales y trabajadores de exterior, aunque la separación entre zona fría y caliente es menos marcada que en Zojirushi.",
+      "queryES": "Laken Thermo Food 1.5 L",
+      "queryUS": "Laken Thermo Food 1.5 L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-organizan-los-4-cuencos",
+      "heading": "Cómo se organizan los 4 cuencos internos y qué cabe en cada uno",
+      "level": 2,
+      "paragraphs": [
+        "Entender la distribución térmica del Zojirushi Mr. Bento es clave para no poner una ensalada donde acabará cocida ni un guiso donde se enfriará. De abajo arriba, el orden fijo dentro del cilindro es el siguiente:",
+        "En el fondo va el cuenco de sopa (280 ml), que lleva una junta de silicona en su tapa roscada para ser 100 % estanco. Justo encima encaja el cuenco principal (450 ml) para arroz, pasta, legumbres o carne. Ambos quedan dentro de la zona de vacío."
+      ],
+      "bullets": [
+        "Nivel 1 (fondo, caliente): 280 ml estanco para caldos, cremas, lentejas o salsa.",
+        "Nivel 2 (medio-bajo, caliente): 450 ml para plato principal sólido.",
+        "Nivel 3 (encima del separador térmico, templado): 300 ml para guarnición, pan o tortilla.",
+        "Nivel 4 (arriba del todo, fuera del vacío): 200 ml para fruta, yogur o ensalada fría."
+      ]
+    },
+    {
+      "id": "rendimiento-termico-real-y-precalentado",
+      "heading": "Rendimiento térmico real y truco del precalentado japonés",
+      "level": 2,
+      "paragraphs": [
+        "Zojirushi certifica 69 °C tras 6 horas partiendo de 95 °C en un ambiente de 20 °C. En la práctica diaria, si metes comida recién cocinada a unos 80–85 °C sin precalentar el cilindro metálico, la temperatura a las 5 horas ronda los 58–62 °C: caliente agradable para comer de inmediato, pero no abrasadora.",
+        "Si comes 7 u 8 horas después de salir de casa, llena el cilindro vacío con agua hirviendo durante 2 minutos mientras calientas la comida, vacía el agua y mete los cuencos calientes enseguida. Ese gesto suma entre 6 °C y 8 °C extra al mediodía."
+      ],
+      "callout": {
+        "label": "Seguridad alimentaria en comida caliente",
+        "text": "Para evitar la zona de riesgo bacteriano (entre 5 °C y 60 °C), introduce siempre los alimentos muy calientes (> 80 °C) en los dos cuencos inferiores y consúmelos dentro de las primeras 6 horas."
+      }
+    },
+    {
+      "id": "limpieza-microondas-y-recambios",
+      "heading": "Uso en microondas, limpieza y recambios disponibles",
+      "level": 2,
+      "paragraphs": [
+        "Los cuatro cuencos internos de plástico PP son aptos para microondas (retirando siempre sus tapas) y para bandeja superior del lavavajillas. El cilindro exterior de acero al vacío, en cambio, debe limpiarse únicamente a mano con un paño húmedo o agua jabonosa sin sumergirlo por completo.",
+        "Un punto fuerte de Zojirushi es que vende juegos de cuencos y tapas de repuesto en Amazon y en su web oficial, de modo que si pierdes una tapa tras tres años de uso puedes reponerla sin cambiar el termo."
+      ]
+    },
+    {
+      "id": "que-comidas-funcionan-mejor-en-el-bento",
+      "heading": "Qué platos conservan mejor la textura en el Mr. Bento",
+      "level": 2,
+      "paragraphs": [
+        "Los guisos con salsa, curris, lentejas, albóndigas, arroz salteado y sopas aguantan 6 horas sin resecarse dentro de los cuencos cerrados. En cambio, las frituras crujientes (empanados o patatas fritas) se ablandan por el vapor retenido en el recipiente hermético.",
+        "Aprovecha el cuenco superior fuera del vacío para llevar fruta troceada, frutos secos o ensalada aliñada aparte, manteniendo el contraste fresco frente al plato principal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Mr. Bento vs Ms. Bento vs Food Jar clásico: cómo acertar",
+    "paragraphs": [
+      "Antes de comprar el Mr. Bento, mide el espacio de tu bolsa o mochila: con 15 x 13,5 cm de base y 21 cm de altura, no cabe en mochilas planas de portátil de 15 pulgadas; necesitarás usar la bolsa de transporte que trae incluida. Si llevas todo en una sola mochila urbana, el Ms. Bento (840 ml) es mucho más manejable.",
+      "También pregúntate si realmente comes cuatro platos distintos cada día. Si normalmente llevas un único plato de cuchara (lentejas, cocido, curry o crema) y una pieza de fruta aparte, un food jar ancho de 500–700 ml conserva el calor más horas porque el alimento toca directamente el acero caliente sin plásticos intermedios y solo fregas un recipiente.",
+      "El Mr. Bento brilla de verdad cuando valoras separar texturas —por ejemplo, arroz seco, pollo en salsa y verduras— y quieres comer sin hacer cola en el microondas de la oficina."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Zojirushi Mr. Bento mantiene la comida caliente sin microondas?",
+      "answer": "Sí, ese es su propósito principal. Mantiene los dos cuencos inferiores calientes durante 5 a 6 horas si introduces la comida bien caliente y llenas los recipientes casi hasta el borde."
+    },
+    {
+      "question": "¿Se puede meter el cilindro metálico exterior en el lavavajillas?",
+      "answer": "No. El cuerpo exterior de acero al vacío debe lavarse a mano sin sumergirlo prolongadamente. Solo los cuatro cuencos internos de plástico son aptos para microondas y lavavajillas."
+    },
+    {
+      "question": "¿Gotea si pongo sopa o caldo en el Mr. Bento?",
+      "answer": "No gotea si pones el caldo en el cuenco inferior de 280 ml (que lleva tapa roscada con junta de silicona) y transportas el termo en posición vertical dentro de su bolsa."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Mr. Bento y Ms. Bento?",
+      "answer": "El Mr. Bento ofrece 1.230 ml totales repartidos en 4 cuencos (incluyendo dos de zona caliente grandes), mientras que el Ms. Bento reduce el tamaño a 840 ml en 3 cuencos para resultar más compacto y ligero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "seguridad-alimentaria-horas-comida-caliente-termo",
+    "que-comidas-aguantan-mejor-termo-solidos"
+  ]
+}

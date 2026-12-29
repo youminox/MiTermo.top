@@ -1,0 +1,187 @@
+{
+  "id": 269,
+  "slug": "por-que-sopas-aguantan-mas-calientes-que-comida-seca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "Por Qué Sopas y Guisos Caldosos Aguantan Más Calientes en Termo",
+  "metaDescription": "Explicación de calor específico del agua (4,18 J/g°C) y ausencia de bolsas de aire frente a alimentos secos troceados dentro de un food jar.",
+  "primaryKeyword": "por que sopas aguantan mas calor en termo que comida seca",
+  "secondaryKeywords": [
+    "calor especifico agua termo comida",
+    "truco salsa extra termo comida",
+    "comida seca se enfria en termo"
+  ],
+  "searchIntentSummary": "Explicación física aplicada a comida en termos.",
+  "amazonBrandsModels": [
+    "Thermos Stainless King Food Jar",
+    "Zojirushi SW-EAE50"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "470 ml – 500 ml (food jars)",
+    "hotColdHours": "Sopas 7–9 h vs secos 3–4 h",
+    "materialGrade": "Acero inoxidable 18/8",
+    "lidType": "Boca ancha hermética",
+    "cupHolderFit": "No"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las sopas, cremas y guisos caldosos aguantan casi el doble de horas calientes que los filetes troceados o la pasta seca dentro del mismo termo por dos leyes físicas: el agua tiene un calor específico altísimo (4,18 J/g°C, lo que la convierte en una batería térmica enorme) y el líquido ocupa todo el volumen sin dejar bolsas de aire aisladas ni huecos entre piezas sólidas.",
+  "comparisonTable": {
+    "caption": "Retención térmica real en un food jar de 500 ml precalentado según textura",
+    "headers": [
+      "Tipo de plato",
+      "Contenido en agua libre",
+      "Bolsas de aire internas",
+      "Temperatura estimada a las 5 h",
+      "Resultado al comer"
+    ],
+    "rows": [
+      [
+        "Sopa, crema o lentejas caldosas",
+        "Muy alto (80–90 %)",
+        "Casi nulas",
+        "65–70 °C",
+        "Bien caliente y segura"
+      ],
+      [
+        "Pasta con salsa abundante o risotto",
+        "Medio-alto (55–65 %)",
+        "Pocas",
+        "58–63 °C",
+        "Caliente agradable"
+      ],
+      [
+        "Arroz blanco suelto o cuscús",
+        "Medio-bajo (40 %)",
+        "Moderadas",
+        "50–55 °C",
+        "Templado"
+      ],
+      [
+        "Pechuga troceada o croquetas secas",
+        "Bajo",
+        "Muy altas (entre trozos)",
+        "42–48 °C",
+        "Tibio / riesgo enfriamiento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos Stainless King Food Jar (470 ml)",
+      "badge": "Excelente sellado para sopas y guisos",
+      "bestFor": "Llevar lentejas, cocido, cremas o pasta con salsa bien calientes al trabajo",
+      "capacitySpec": "470 ml (16 oz)",
+      "thermalSpec": "9 h calor / 14 h frío",
+      "priceRange": "26 € – 34 €",
+      "keySpecs": [
+        "Doble pared al vacío de acero 18/8",
+        "Cuchara plegable alojada en el tapón",
+        "Tapa exterior convertible en cuenco"
+      ],
+      "pros": [
+        "Mantiene sopas y legumbres por encima de 62 °C durante toda la mañana",
+        "Cierre muy estanco incluso con caldos líquidos"
+      ],
+      "cons": [
+        "Con comida seca sin salsa también cae antes de temperatura por física pura"
+      ],
+      "analysis": "El Thermos Stainless King de 470 ml es el laboratorio perfecto para comprobar esta diferencia: con una crema de calabaza o unas lentejas recién hervidas llega abrasando al mediodía, mientras que con trozos de pollo a la plancha se queda simplemente tibio a las cuatro horas.",
+      "queryES": "Thermos Stainless King Food Jar 470 ml",
+      "queryUS": "Thermos Stainless King 16 oz Food Jar"
+    },
+    {
+      "name": "Zojirushi SW-EAE50 (500 ml)",
+      "badge": "Máxima retención japonesa",
+      "bestFor": "Sacar el máximo partido térmico incluso a platos densos con poca salsa",
+      "capacitySpec": "500 ml",
+      "thermalSpec": "≥ 64 °C tras 6 horas (norma estricta japonesa)",
+      "priceRange": "36 € – 46 €",
+      "keySpecs": [
+        "Aislamiento al vacío japonés de pared ultrafina con recubrimiento interior SlickSteel",
+        "Tapón con junta especial de baja pérdida térmica y liberación de presión",
+        "Boca ancha de 80 mm"
+      ],
+      "pros": [
+        "Su tapón sella mejor que la media, ganando 1–2 horas extra en platos menos caldosos",
+        "Interior muy liso donde no se pega la salsa"
+      ],
+      "cons": [
+        "No incluye cuchara plegable"
+      ],
+      "analysis": "Zojirushi certifica sus termos bajo pruebas reales de 6 horas partiendo de 95 °C. Si necesitas llevar platos más densos como arroz con pollo o estofado con poca salsa, su tapón de baja conductividad reduce la caída térmica mejor que la mayoría de tarros occidentales.",
+      "queryES": "Zojirushi SW-EAE50 termo comida 500 ml",
+      "queryUS": "Zojirushi SW-EAE50 Stainless Food Jar 17 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calor-especifico-agua-4-18",
+      "heading": "El calor específico del agua: una batería térmica natural",
+      "level": 2,
+      "paragraphs": [
+        "En termodinámica, el calor específico mide cuánta energía almacena un gramo de sustancia por cada grado de temperatura. El agua líquida tiene uno de los valores más altos de la naturaleza: 4,18 julios por gramo y grado centígrado, casi el doble que el aceite o las proteínas secas.",
+        "Cuando llenas un termo de 500 ml con sopa o lentejas caldosas, estás metiendo casi medio kilo de agua caliente que almacena muchísima energía térmica. Aunque el termo pierda un poco de calor por la tapa cada hora, esa gran reserva hace que la temperatura descienda muy despacio."
+      ],
+      "callout": {
+        "label": "Truco práctico para platos secos",
+        "text": "Si quieres llevar albóndigas, pasta o pollo en el termo, añade siempre un extra de salsa tomate, caldo o jugo por encima para rellenar los huecos entre trozos. Ganarás hasta 10 °C extra a la hora de comer."
+      }
+    },
+    {
+      "id": "bolsas-de-aire-y-densidad-aparente",
+      "heading": "El problema de los huecos de aire en la comida troceada",
+      "level": 2,
+      "paragraphs": [
+        "Un filete cortado en dados o unas croquetas dejan decenas de cámaras de aire entre las piezas. Ese aire pesa poquísimo y apenas almacena calor, por lo que 500 ml de volumen ocupado por pollo troceado pueden contener en realidad solo 250 gramos de alimento y mucho aire vacío.",
+        "Además, al haber poca masa térmica total, el propio acero del termo (incluso precalentado) y la tapa plástica enfrían rápidamente la superficie exterior de cada trozo."
+      ]
+    },
+    {
+      "id": "efecto-ebullicion-homogenea-antes-envasar",
+      "heading": "Temperatura inicial: por qué un guiso sale más caliente que un filete",
+      "level": 2,
+      "paragraphs": [
+        "Una sopa o crema se lleva a ebullición uniforme a 98–100 °C justo antes de verterla al termo. En cambio, un plato de pasta o carne calentado en microondas suele tener zonas a 75 °C y otras a 55 °C, partiendo con una desventaja térmica de 20 grados desde el minuto cero."
+      ]
+    },
+    {
+      "id": "seguridad-alimentaria-segun-tipo-plato",
+      "heading": "Implicaciones en seguridad alimentaria: cuándo evitar el termo",
+      "level": 2,
+      "paragraphs": [
+        "Por esta misma razón física, si tu pausa del almuerzo es más de 5 horas después de salir de casa, reserva el termo sólido para sopas, cremas, potajes, arroces caldosos o pasta con abundante salsa, que se mantendrán por encima del umbral seguro de 60 °C. Para filetes a la plancha o ensaladas, una fiambrera tradicional o eléctrica es mejor opción."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se quedan blandas las patatas o la pasta en el termo si lleva caldo?",
+      "answer": "Porque al mantenerse entre 65 °C y 85 °C dentro de un medio húmedo durante 5 horas, el almidón continúa hidratándose (sobrecocción pasiva). Para evitar que la pasta se pase, cuécela 2 minutos menos de lo normal en casa."
+    },
+    {
+      "question": "¿Puedo poner un poco de agua hirviendo en el fondo antes de meter comida más seca?",
+      "answer": "En alimentos como arroz o cuscús funciona bien añadir dos cucharadas de caldo hirviendo, pero en rebozados o patatas fritas los reblandecerá por completo. Los fritos nunca quedan bien en un termo cerrado."
+    },
+    {
+      "question": "¿Influye llenar el termo al 100 % o al 60 %?",
+      "answer": "Muchísimo. Un termo lleno hasta el 90 % de su capacidad conserva el calor varias horas más que el mismo termo lleno solo a la mitad, porque evitas el aire frío superior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "thermos-stainless-king-food-jar-analisis-opiniones",
+    "stanley-classic-food-jar-spork-analisis"
+  ]
+}

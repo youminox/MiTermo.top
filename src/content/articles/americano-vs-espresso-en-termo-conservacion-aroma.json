@@ -1,0 +1,175 @@
+{
+  "id": 315,
+  "slug": "americano-vs-espresso-en-termo-conservacion-aroma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-cafe-viaje",
+  "title": "Café de Filtro vs Espresso vs Americano: Cuál Aguanta Mejor en Termo",
+  "metaDescription": "Cómo influyen los aceites en suspensión y el tueste en la evolución del sabor tras 4 horas en termo, y qué método de extracción se mantiene más limpio.",
+  "primaryKeyword": "cafe americano vs filtro en termo cual aguanta mejor",
+  "secondaryKeywords": [
+    "mejor metodo cafe para llevar",
+    "cafe de filtro en termo",
+    "evitar cafe amargo oficina"
+  ],
+  "searchIntentSummary": "Guía especializada sobre métodos de extracción para llevar en termo.",
+  "amazonBrandsModels": [
+    "Fellow Carter Move Mug",
+    "Zojirushi SM-SD"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Tazas térmicas de 240 ml a 480 ml",
+    "hotColdHours": "Evolución del sabor entre 0 h y 6 h",
+    "materialGrade": "Cerámica True Taste vs. acero inoxidable",
+    "lidType": "Evaluación de espresso, americano y filtro V60",
+    "cupHolderFit": "Temperatura óptima de llenado: 82–88 °C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El café de filtro en papel (V60, Chemex, AeroPress con filtro de papel o cafetera de goteo) es el que mejor aguanta 4 a 6 horas en un termo sin volverse amargo ni rancio, porque el papel retiene los aceites y sedimentos finos que se oxidan con el calor prolongado. El espresso solo y el americano contienen mayor carga de aceites emulsionados que se degradan rápido en cámara cerrada; si llevas americano, usa un termo con interior cerámico como el Fellow Carter.",
+  "products": [
+    {
+      "name": "Fellow Carter Move Mug",
+      "badge": "El mejor para filtro y americano",
+      "bestFor": "Conservar matices florales y acidez limpia en cafés de filtro durante 4–6 h",
+      "category": "Vaso térmico cerámico",
+      "capacitySpec": "355 ml (12 oz) / 473 ml (16 oz)",
+      "thermalSpec": "12 horas calor",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Revestimiento cerámico True Taste que evita reacciones con ácidos del café",
+        "Protector antisalpicaduras y cierre estanco 100 % para mochila",
+        "Compatible con portavasos de coche (77 mm)"
+      ],
+      "pros": [
+        "Mantiene el café de filtro con sabor limpio sin notas metálicas",
+        "Labio fino agradable al beber"
+      ],
+      "cons": [
+        "Lavado a mano obligatorio para cuidar el esmalte cerámico"
+      ],
+      "analysis": "Para cafés preparados con filtro de papel (V60, Kalita, Batch Brew), el Fellow Carter Move Mug es el recipiente más fiel al sabor de taza recién hecha. Su interior cerámico evita la ligera astringencia metálica que aparece en termos de acero desnudo tras tres horas.",
+      "queryES": "Fellow Carter Move Mug",
+      "queryUS": "Fellow Carter Move Mug"
+    },
+    {
+      "name": "Zojirushi SM-SD",
+      "badge": "Máxima retención térmica",
+      "bestFor": "Llevar café americano o filtro muy caliente más de 6 horas en mochila",
+      "category": "Termo de café ultraligero",
+      "capacitySpec": "360 ml / 480 ml",
+      "thermalSpec": "> 71 °C tras 6 horas",
+      "priceRange": "32 € – 42 €",
+      "keySpecs": [
+        "Interior antiadherente o SlickSteel electropulido fácil de limpiar",
+        "Peso pluma de 205 g y tapa One-Touch con bloqueo",
+        "Retención de calor extrema incluso en invierno"
+      ],
+      "pros": [
+        "Mantiene el café caliente toda la jornada sin perder temperatura",
+        "Muy fácil de enjuagar sin que queden aceites pegados"
+      ],
+      "cons": [
+        "Si metes café a 93 °C quema al beber durante las primeras horas"
+      ],
+      "analysis": "Si preparas un americano en casa por la mañana para beberlo a media tarde, el Zojirushi SM-SD48 conserva la temperatura por encima de 70 °C durante seis horas. Conviene dejar enfriar el café un par de minutos antes de cerrar la tapa para frenar el recocido aromático.",
+      "queryES": "Zojirushi SM-SD48",
+      "queryUS": "Zojirushi SM-SD48"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-aceites-y-sedimentos-en-termo",
+      "heading": "Por qué los aceites y finos del café cambian el sabor dentro de un termo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el café permanece cerrado en un termo a 75–85 °C durante varias horas, continúa produciéndose una lenta hidrólisis de los ácidos clorogénicos (que aumenta la acidez punzante) y una oxidación de los lípidos del grano.",
+        "Cuantos más aceites en suspensión y micropartículas sólidas (fines) tenga la extracción, más rápido aparece ese regusto amargo, plano o ligeramente rancio. Por eso el método de filtrado previo determina cuánto tiempo sabrá bien tu café en la oficina."
+      ],
+      "table": {
+        "caption": "Evolución del sabor tras 4 horas en termo según método de extracción",
+        "headers": [
+          "Método de café",
+          "Aceites / sedimentos",
+          "Evolución a las 4 h en termo",
+          "Consejo práctico"
+        ],
+        "rows": [
+          ["Filtro de papel (V60 / Goteo)", "Mínimos (retenidos en papel)", "Excelente (sabor limpio y dulce)", "El mejor método para termo de viaje"],
+          ["AeroPress (filtro papel)", "Bajos", "Muy buena (cuerpo limpio)", "Ideal en Fellow Carter 12 oz"],
+          ["Americano (espresso + agua)", "Medios-altos (crema emulsionada)", "Aceptable (pierde crema y amarga algo)", "Mezclar agua a 80 °C, no hirviendo"],
+          ["Prensa francesa / Cafetera italiana", "Muy altos (sin filtro papel)", "Regular (se vuelve turbio y amargo)", "Decantar o filtrar antes de envasar"],
+          ["Espresso solo en termo grande", "Muy altos + mucho aire encima", "Mala (se oxida y enfría rápido)", "Usar termo mini de 240 ml o menos"]
+        ]
+      }
+    },
+    {
+      "id": "error-espresso-solo-en-termo-grande",
+      "heading": "Por qué un espresso solo aguanta mal en un termo de 350–470 ml",
+      "level": 2,
+      "paragraphs": [
+        "Un espresso doble ocupa apenas 40–60 ml. Si lo viertes dentro de un termo de 355 ml o 470 ml, el 85 % del recipiente queda lleno de aire con oxígeno. Ese aire roba calor al instante y oxida la crema aromática en menos de 45 minutos.",
+        "Si te gusta el espresso fuerte en lugar del café filtrado, prepara un americano añadiendo 150–200 ml de agua caliente a 80–85 °C para llenar el termo casi hasta arriba, o utiliza un termo diminuto de 200–240 ml."
+      ],
+      "callout": {
+        "label": "Temperatura ideal de llenado",
+        "text": "Nunca cierres el termo con café recién hervido a 95 °C si lo vas a beber en las próximas 3 horas: el exceso de calor 'recuece' los aromas en el espacio cerrado. Deja que baje a 80–85 °C antes de enroscar."
+      }
+    },
+    {
+      "id": "tueste-y-leche-en-termo",
+      "heading": "Cómo influyen el grado de tueste y la leche en la conservación",
+      "level": 2,
+      "paragraphs": [
+        "Los cafés de tueste oscuro o torrefacto tienen mayor proporción de aceites en la superficie del grano y compuestos amargos que se acentúan al mantenerse calientes en un termo. Un tueste medio de especialidad en filtro de papel evoluciona de forma mucho más dulce conforme baja de 80 °C a 60 °C.",
+        "Si añades leche, recuerda que la leche caliente durante más de 3–4 horas en un termo empieza a desarrollar olor ácido y bacterias lácticas si baja de 60 °C. Para café con leche, lleva el café solo caliente en el termo o consúmelo dentro de las primeras 3 horas."
+      ],
+      "bullets": [
+        "Usa filtro de papel siempre que vayas a beber el café más de 2 horas después.",
+        "Llena el termo al menos al 80 % de su capacidad para reducir el oxígeno interior.",
+        "Elige interior cerámico (Fellow Carter) o acero electropulido (Zojirushi SlickSteel) para evitar olores."
+      ]
+    },
+    {
+      "id": "cold-brew-la-alternativa-mas-estable",
+      "heading": "Cold brew: el formato que aguanta 24 horas sin cambiar de sabor",
+      "level": 2,
+      "paragraphs": [
+        "En meses cálidos, el café infusionado en frío (cold brew) filtrado en papel es prácticamente indestructible en un termo: al no estar sometido a calor continuo y tener menor acidez titular, mantiene intacto su sabor achocolatado durante 24 horas en cualquier botella térmica con hielo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el café de cafetera italiana (Moka) sabe amargo tras dos horas en termo?",
+      "answer": "La cafetera italiana extrae el café sin filtro de papel, dejando pasar aceites y posos muy finos que siguen sobreextrayéndose y oxidándose con el calor dentro del termo. Pasar el café por un filtro de papel o usar goteo/V60 evita ese amargor."
+    },
+    {
+      "question": "¿Es mejor hacer americano con agua a 80 °C o a 100 °C para llevar en termo?",
+      "answer": "Es mucho mejor usar agua entre 80 °C y 85 °C. Mantiene el café bien caliente durante horas sin quemar los compuestos aromáticos del espresso ni hacer que tardes dos horas en poder dar un sorbo sin quemarte."
+    },
+    {
+      "question": "¿Cuánto tiempo puede estar un café con leche en un termo de forma segura?",
+      "answer": "Por seguridad alimentaria y sabor, se recomienda consumir el café con leche dentro de las primeras 2 a 3 horas si se mantiene por encima de 60 °C, o bien llevarlo frío con hielo."
+    },
+    {
+      "question": "¿Qué material de termo altera menos el sabor del café de especialidad?",
+      "answer": "El recubrimiento cerámico interior (como el Fellow Carter Move Mug) es el más neutro para cafés de filtro delicados, seguido del acero inoxidable electropulido (como Zojirushi SlickSteel)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "contigo-west-loop-autoseal-analisis-opiniones",
+    "zojirushi-sm-sd-one-touch-analisis-opiniones"
+  ]
+}

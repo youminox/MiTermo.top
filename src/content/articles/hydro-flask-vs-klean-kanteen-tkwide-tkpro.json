@@ -1,0 +1,241 @@
+{
+  "id": 308,
+  "slug": "hydro-flask-vs-klean-kanteen-tkwide-tkpro",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Hydro Flask vs Klean Kanteen: Aislamiento, Plásticos y Durabilidad",
+  "metaDescription": "Comparativa entre las dos grandes marcas outdoor sostenibles: recubrimientos Klean Coat vs powder coat, opciones 0% plástico y tapas compatibles.",
+  "primaryKeyword": "hydro flask vs klean kanteen comparativa",
+  "secondaryKeywords": [
+    "klean kanteen o hydro flask",
+    "mejor botella montaña sostenible"
+  ],
+  "searchIntentSummary": "Duelo comercial Hydro Flask vs Klean Kanteen.",
+  "amazonBrandsModels": [
+    "Hydro Flask Wide Mouth",
+    "Klean Kanteen TKWide",
+    "Klean Kanteen TKPro"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "592 ml (20 oz) a 1.000 ml (32 oz)",
+    "hotColdHours": "24–66 h frío / 12–38 h calor (según modelo)",
+    "materialGrade": "Acero 18/8 (90 % reciclado en Klean Kanteen)",
+    "lidType": "Flex Cap vs. TK Closure interna / TKPro acero",
+    "cupHolderFit": "20 oz TKWide cabe mejor que 32 oz Wide Mouth"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Elige Hydro Flask Wide Mouth si buscas la máxima ligereza relativa en 946 ml (440 g), compatibilidad oficial con lavavajillas gracias al acabado Color Last y una enorme variedad de tapas deportivas. Elige Klean Kanteen TKWide si prefieres acero 90 % reciclado certificado, rosca interna suave para beber y tapa Café Cap para café; o da el salto al Klean Kanteen TKPro si exiges un termo clásico de montaña 100 % libre de plástico.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: Hydro Flask Wide Mouth vs Klean Kanteen TKWide y TKPro",
+    "headers": [
+      "Criterio",
+      "Hydro Flask Wide Mouth (32 oz)",
+      "Klean Kanteen TKWide (20 / 32 oz)",
+      "Klean Kanteen TKPro (750 ml / 1 L)"
+    ],
+    "rows": [
+      [
+        "Acero reciclado certificado",
+        "Acero 18/8 estándar",
+        "Acero 18/8 90 % reciclado",
+        "Acero 18/8 90 % reciclado"
+      ],
+      [
+        "Lavavajillas cuerpo",
+        "Sí (Color Last)",
+        "Solo acero sin pintar (color a mano)",
+        "Lavado a mano recomendado"
+      ],
+      [
+        "Contacto con plástico",
+        "Tapón de polipropileno",
+        "Cero con tapa Loop Steel / PP en Café Cap",
+        "0 % plástico (todo acero + silicona)"
+      ],
+      [
+        "Calor / Frío declarado",
+        "12 h calor / 24 h frío",
+        "17 h calor / 66 h helado (20 oz)",
+        "28–38 h calor / 90–100 h helado"
+      ],
+      [
+        "Rango de precio",
+        "38 € – 48 €",
+        "32 € – 42 €",
+        "44 € – 56 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hydro Flask Wide Mouth",
+      "badge": "Rey del lavavajillas y deporte",
+      "bestFor": "Uso mixto gimnasio, oficina y excursiones con limpieza en máquina",
+      "category": "Botella térmica boca ancha",
+      "capacitySpec": "946 ml (32 oz)",
+      "thermalSpec": "24 h frío / 12 h calor (TempShield)",
+      "priceRange": "38 € – 48 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 con recubrimiento Color Last apto lavavajillas",
+        "Boca ancha de 58 mm compatible con filtros de agua de montaña",
+        "Peso contenido de 440 g en vacío en talla de 32 oz",
+        "Ecosistema completo de tapas Flex Cap, Chug Cap y Flex Straw"
+      ],
+      "pros": [
+        "Apta para lavavajillas en todos sus colores actuales",
+        "Gran variedad de tapones rápidos para deporte y coche",
+        "Boca de 58 mm estándar muy cómoda para hielo y lavado"
+      ],
+      "cons": [
+        "La base fina puede abollarse si cae llena sin bota de silicona",
+        "La rosca exterior resulta algo áspera si bebes directo sin boquilla Chug"
+      ],
+      "analysis": "La Hydro Flask Wide Mouth sigue siendo la referencia cuando buscas comodidad de mantenimiento y versatilidad de tapas deportivas. Su gran ventaja práctica sobre Klean Kanteen está en el recubrimiento Color Last: puedes meter la botella entera en el lavavajillas sin que el color pierda intensidad ni se levante. Además, sus 440 gramos en 32 oz la hacen manejable para el día a día y su boca de 58 mm encaja con los filtros de agua más populares del mercado outdoor.",
+      "queryES": "Hydro Flask Wide Mouth 32 oz",
+      "queryUS": "Hydro Flask Wide Mouth 32 oz"
+    },
+    {
+      "name": "Klean Kanteen TKWide",
+      "badge": "Mejor borde labial y sostenibilidad",
+      "bestFor": "Alternar café y agua fría con acero reciclado 90 % y rosca interna",
+      "category": "Botella térmica boca ancha TK",
+      "capacitySpec": "592 ml (20 oz) / 946 ml (32 oz)",
+      "thermalSpec": "17 h calor / 58–66 h helado",
+      "priceRange": "32 € – 42 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 certificado 90 % reciclado posconsumo",
+        "Rosca interna TK Closure que deja el borde exterior liso para los labios",
+        "Compatible con tapa Café Cap antifugas y tapa Loop de acero",
+        "Pintura Klean Coat muy resistente a golpes y desconchones"
+      ],
+      "pros": [
+        "Beber directamente del borde sin tapón es mucho más cómodo que en Hydro Flask",
+        "Retención térmica ligeramente superior en bebidas calientes (17 h frente a 12 h)",
+        "Trazabilidad ecológica B Corp y acero 90 % reciclado"
+      ],
+      "cons": [
+        "Los modelos pintados de color requieren lavado a mano",
+        "Menor oferta de tapas rápidas tipo botón en comparación con Hydro Flask"
+      ],
+      "analysis": "La Klean Kanteen TKWide supera a la Hydro Flask en un detalle que notas cada vez que bebes directo de la botella: la rosca está tallada por dentro del cuello, dejando el borde superior completamente liso y redondeado. Además, esa geometría TK Closure permite que el tapón asiente más abajo dentro del cuello, mejorando la retención de calor hasta las 17 horas en formato de 20 oz. Si a esto sumas su fabricación con un 90 % de acero reciclado y la opción de usar tapa Café Cap estanca, resulta superior para quien combina café de mañana y agua fría de tarde.",
+      "queryES": "Klean Kanteen TKWide 592 ml",
+      "queryUS": "Klean Kanteen TKWide 20 oz"
+    },
+    {
+      "name": "Klean Kanteen TKPro",
+      "badge": "Termo 0 % plástico para montaña",
+      "bestFor": "Expediciones, mate, té caliente e infusiones sin contacto plástico",
+      "category": "Termo clásico todo acero",
+      "capacitySpec": "750 ml / 1.000 ml",
+      "thermalSpec": "28–38 h calor / 90–100 h helado",
+      "priceRange": "44 € – 56 €",
+      "keySpecs": [
+        "Construcción 100 % libre de plástico (acero 18/8 y silicona alimentaria)",
+        "Tapón cebador de vertido 360° con media vuelta sin desmontar",
+        "Vaso superior integrado de doble pared que no quema las manos",
+        "Aislamiento Climate Lock de nivel expedición"
+      ],
+      "pros": [
+        "Cero plástico tocando agua hirviendo o infusiones ácidas",
+        "Mantiene el calor el doble de horas que una botella deportiva convencional"
+      ],
+      "cons": [
+        "Más pesado y alto para llevar en mochila urbana pequeña",
+        "No pensado para beber a sorbos rápidos mientras caminas"
+      ],
+      "analysis": "El Klean Kanteen TKPro juega en la liga de los termos clásicos de montaña frente a los que Hydro Flask no tiene un equivalente directo con vaso integrado. Al eliminar por completo el plástico del tapón y sustituirlo por acero inoxidable con junta de silicona y canal cebador de 360°, ofrece hasta 38 horas de calor en el modelo de 1 litro. Es la elección indiscutible para rutas invernales, campamentos o quienes buscan un termo de té o mate sin polímeros.",
+      "queryES": "Klean Kanteen TKPro 1L",
+      "queryUS": "Klean Kanteen TKPro 32 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rosca-interna-tk-vs-rosca-externa",
+      "heading": "Rosca interna TK Closure frente a rosca externa: comodidad y calor",
+      "level": 2,
+      "paragraphs": [
+        "Hydro Flask utiliza el diseño clásico de rosca tallada en el exterior del cuello de acero. Es fácil de limpiar y permite acoplar filtros de agua estándar de montaña, pero resulta algo molesta si apoyas los labios directamente sobre los hilos metálicos.",
+        "Klean Kanteen TKWide invierte el diseño colocando la rosca en el interior del cuello. Eso deja un labio exterior liso, agradable al tacto y capaz de alojar el tapón más abajo dentro de la zona de vacío, ganando varias horas de calor en líquidos calientes."
+      ],
+      "callout": {
+        "label": "Impacto en limpieza",
+        "text": "La rosca interna de Klean Kanteen TKWide requiere pasar el cepillo por las estrías interiores del cuello si tomas café con leche o batidos, mientras que la rosca externa de Hydro Flask queda más expuesta al lavado directo."
+      }
+    },
+    {
+      "id": "sostenibilidad-y-plasticos-en-contacto",
+      "heading": "Acero reciclado y ausencia de plásticos: la ventaja ética de Klean Kanteen",
+      "level": 2,
+      "paragraphs": [
+        "Ambas marcas fabrican con acero inoxidable 18/8 libre de BPA y ofrecen garantía de por vida frente a defectos de aislamiento. Sin embargo, Klean Kanteen ha dado un paso más al certificar que el 90 % de su acero proviene de chatarra reciclada posconsumo y al ofrecer el TKPro completamente libre de plástico.",
+        "Si te preocupa evitar el contacto de líquidos a 90 °C con tapones de polipropileno, Klean Kanteen (con tapa Loop Steel en TKWide o con el modelo TKPro) te da esa tranquilidad."
+      ]
+    },
+    {
+      "id": "pintura-color-last-vs-klean-coat",
+      "heading": "Lavavajillas y resistencia de la pintura: Color Last vs Klean Coat",
+      "level": 2,
+      "paragraphs": [
+        "En durabilidad frente a arañazos en roca o mochila, tanto el Color Last de Hydro Flask como el Klean Coat de Klean Kanteen aguantan muy bien el trato duro sin descascarillarse con facilidad.",
+        "La diferencia práctica está en la rutina de limpieza: Hydro Flask certifica todas sus botellas actuales para lavavajillas, mientras Klean Kanteen sigue recomendando lavar a mano las versiones pintadas para preservar intacto el acabado."
+      ],
+      "bullets": [
+        "Lavavajillas diario + tapas deportivas rápidas: Hydro Flask Wide Mouth.",
+        "Café y agua en el mismo termo + borde liso + acero reciclado: Klean Kanteen TKWide.",
+        "Montaña invernal + 0 % plástico + vaso incluido: Klean Kanteen TKPro."
+      ]
+    },
+    {
+      "id": "peso-y-portavasos-en-uso-real",
+      "heading": "Peso en mochila y ajuste en portavasos de coche",
+      "level": 2,
+      "paragraphs": [
+        "En capacidades de 20 oz (591–592 ml), tanto la Hydro Flask Wide Mouth como la Klean Kanteen TKWide rondan los 75 mm de diámetro y encajan en la mayoría de portavasos modernos, aunque la Hydro Flask Standard Mouth (73 mm) entra todavía más holgada en coches compactos.",
+        "En 32 oz (946 ml), ninguna de las dos cabe en portavasos estándar de coche sin adaptador, y ambas superan 1,35 kg llenas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar según tu prioridad principal",
+    "paragraphs": [
+      "Tanto Hydro Flask como Klean Kanteen representan la gama alta del outdoor fiable, por lo que ninguna te defraudará en retención térmica de 24 horas en frío. La decisión se reduce a tres hábitos cotidianos concretos.",
+      "Elige Hydro Flask Wide Mouth si metes tus botellas en el lavavajillas con frecuencia, usas filtros de agua en montaña o te encantan las tapas rápidas con pajita o boquilla Chug.",
+      "Elige Klean Kanteen TKWide si alternas café caliente por la mañana y agua fría por la tarde valorando un borde suave sin roscas en los labios, o ve directo al TKPro si buscas un termo de expedición clásico totalmente libre de plástico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál mantiene más horas el frío y el calor: Hydro Flask o Klean Kanteen?",
+      "answer": "En agua fría de 24 horas ambas empatan en la práctica. En bebidas calientes, la Klean Kanteen TKWide (17 h) y especialmente la TKPro (hasta 38 h) superan a la Hydro Flask Wide Mouth (12 h)."
+    },
+    {
+      "question": "¿Son intercambiables las tapas de Hydro Flask y Klean Kanteen?",
+      "answer": "No. Hydro Flask usa rosca externa de 58 mm (Wide) o 48 mm (Standard), mientras Klean Kanteen TKWide usa rosca interna de 66 mm. Cada marca requiere sus propias tapas."
+    },
+    {
+      "question": "¿Qué marca es más resistente a golpes y abolladuras?",
+      "answer": "Ambas emplean acero inoxidable 18/8 de espesor similar. Para evitar abolladuras en la base al caer llenas sobre piedra o asfalto, conviene poner una bota de silicona en cualquiera de las dos."
+    },
+    {
+      "question": "¿Cuál tiene menor contacto de la bebida con plástico?",
+      "answer": "Klean Kanteen gana claramente en este punto: su termo TKPro es 100 % libre de plástico (solo acero y silicona) y a la TKWide se le puede poner tapa Loop Cap de acero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "como-funciona-aislamiento-al-vacio-doble-pared",
+    "como-precalentar-templar-termo-ganar-horas-calor"
+  ]
+}

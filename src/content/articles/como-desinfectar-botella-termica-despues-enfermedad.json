@@ -1,0 +1,189 @@
+{
+  "id": 128,
+  "slug": "como-desinfectar-botella-termica-despues-enfermedad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-repuestos-termos",
+  "title": "Cómo Desinfectar tu Botella Térmica Tras una Gripe o Infección",
+  "metaDescription": "Protocolo seguro con agua a 75–85 °C, jabón enzimático, peróxido de hidrógeno al 3% en boquillas y renovación de pajitas de silicona sin usar cloro.",
+  "primaryKeyword": "como desinfectar botella agua despues gripe gastroenteritis",
+  "secondaryKeywords": [
+    "desinfectar termo virus bacterias",
+    "limpiar boquilla despues enfermo",
+    "higiene botella agua"
+  ],
+  "searchIntentSummary": "Guía práctica de salud e higiene doméstica.",
+  "amazonBrandsModels": [
+    "Bottle Bright Pastillas",
+    "Pajitas Repuesto Silicona"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Aplicable a botellas de adulto e infantiles",
+    "hotColdHours": "Desinfección térmica a 75–85 °C en 10 min",
+    "materialGrade": "Acero 18/8, silicona platino y Tritan",
+    "lidType": "Desmontaje completo de boquillas, juntas y pajitas",
+    "cupHolderFit": "No aplica (protocolo higiénico)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para desinfectar una botella térmica después de una gripe, faringitis o gastroenteritis sin dañar el acero inoxidable 18/8, desmonta por completo la tapa, las juntas de silicona y la pajita; lava todo con agua caliente y jabón enzimático; sumerge las piezas desmontadas en agua oxigenada (peróxido de hidrógeno al 3 %) o una pastilla de oxígeno activo durante 15 minutos, y realiza un choque térmico llenando el cuerpo metálico con agua a 80 °C durante 10 minutos. Nunca uses lejía clorada.",
+  "comparisonTable": {
+    "caption": "Agentes desinfectantes seguros frente a productos que dañan tu termo",
+    "headers": [
+      "Agente limpiador",
+      "Eficacia desinfectante",
+      "Seguridad en acero 18/8",
+      "Seguridad en silicona/plástico"
+    ],
+    "rows": [
+      [
+        "Agua caliente a 75–85 °C (10 min)",
+        "Alta (inactiva virus y bacterias)",
+        "100 % seguro",
+        "Seguro en silicona y PP/Tritan"
+      ],
+      [
+        "Peróxido de hidrógeno al 3 % (agua oxigenada)",
+        "Muy alta (oxígeno activo)",
+        "100 % seguro",
+        "Seguro (enjuagar bien después)"
+      ],
+      [
+        "Pastillas limpiadoras Bottle Bright",
+        "Alta (oxígeno activo + bicarbonato)",
+        "100 % seguro",
+        "Seguro (elimina biofilm)"
+      ],
+      [
+        "Lejía / hipoclorito sódico",
+        "Alta",
+        "Peligroso (picaduras de óxido)",
+        "Degrada la silicona"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bottle Bright Pastillas Limpiadoras",
+      "badge": "Desinfección sin cloro",
+      "bestFor": "Higienizar termos y eliminar biofilm oculto tras una infección sin usar lejía",
+      "capacitySpec": "Pack de 12–36 pastillas efervescentes",
+      "thermalSpec": "Activas en agua tibia o caliente",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Fórmula biodegradable sin cloro ni perfumes artificiales",
+        "Libera oxígeno activo que despega biofilm y restos orgánicos",
+        "Segura para acero inoxidable 18/8, silicona y plásticos sin BPA"
+      ],
+      "pros": [
+        "Llega a zonas internas donde no alcanza el cepillo",
+        "No corroe el acero ni deja olor químico"
+      ],
+      "cons": [
+        "En botellas con tapa compleja conviene desmontar las juntas igualmente"
+      ],
+      "analysis": "Las pastillas efervescentes de oxígeno activo como Bottle Bright son una alternativa mucho más segura que la lejía para limpiar botellas térmicas tras un proceso vírico o bacteriano, ya que rompen la película orgánica donde se refugian los microorganismos sin atacar el acero.",
+      "queryES": "Bottle Bright pastillas limpiadoras",
+      "queryUS": "Bottle Bright cleaning tablets"
+    },
+    {
+      "name": "Kit Pajitas de Repuesto de Silicona o Tritan",
+      "badge": "Renovación higiénica",
+      "bestFor": "Sustituir pajitas mordidas o desgastadas tras una gastroenteritis o infección bucal",
+      "capacitySpec": "Packs universales recortables",
+      "thermalSpec": "Silicona alimentaria / Tritan libre de BPA",
+      "priceRange": "7 € – 12 €",
+      "keySpecs": [
+        "Incluye cepillo largo de nailon para limpieza interior",
+        "Silicona platino libre de BPA",
+        "Recambio rápido y económico"
+      ],
+      "pros": [
+        "Elimina cualquier duda si la pajita tenía marcas de dientes o arañazos",
+        "Coste muy bajo"
+      ],
+      "cons": [
+        "Comprueba el diámetro exacto de tu boquilla antes de pedir"
+      ],
+      "analysis": "Si la boquilla o la pajita de tu botella (especialmente en niños) presenta grietas o marcas de mordida, los microarañazos dificultan la desinfección completa. Cambiar la pajita tras una infección fuerte es la opción más tranquila.",
+      "queryES": "pajitas repuesto silicona botella agua",
+      "queryUS": "replacement silicone straws water bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "protocolo-4-pasos-desinfeccion",
+      "heading": "Protocolo completo en 4 pasos tras pasar una gripe o gastroenteritis",
+      "level": 2,
+      "paragraphs": [
+        "Durante una infección respiratoria o gastrointestinal, los patógenos se concentran sobre todo en la zona de contacto con los labios (boquilla, rosca superior y junta de goma), no solo en el agua. Seguir este orden asegura una limpieza real:"
+      ],
+      "bullets": [
+        "1. Desmontaje total: retira la tapa, extrae la junta tórica de silicona con un palillo o punta roma y saca la pajita interna.",
+        "2. Lavado mecánico con jabón: frota boquilla, roscas y tubo con cepillo fino y agua caliente con lavavajillas para arrastrar la saliva y el biofilm.",
+        "3. Baño de oxígeno activo o agua oxigenada: sumerge tapa, junta y pajita en un bol con agua oxigenada al 3 % (farmacia) o solución con pastilla de oxígeno activo durante 15 minutos.",
+        "4. Choque térmico en el cuerpo: llena el cuerpo de acero con agua a 80 °C (sin llegar a hervir a borbotones si vas a tapar, déjalo destapado) durante 10 minutos, vacía y deja secar boca abajo toda la noche."
+      ],
+      "callout": {
+        "label": "Por qué no usar lejía en botellas de acero",
+        "text": "El cloro de la lejía destruye la capa protectora de cromo del acero inoxidable 18/8, provocando puntos de oxidación permanente y deterioro prematuro en las juntas de silicona."
+      }
+    },
+    {
+      "id": "cuando-cambiar-boquilla-o-pajita",
+      "heading": "Cuándo conviene tirar la pajita o boquilla y poner una nueva",
+      "level": 2,
+      "paragraphs": [
+        "El acero inoxidable liso del cuerpo es muy fácil de desinfectar por calor. En cambio, las boquillas blandas de silicona que tienen pequeñas mordidas, pliegues en la válvula o restos oscuros en el interior pueden retener microorganismos.",
+        "Si acabas de pasar una infección bacteriana intensa o una gastroenteritis vírica y la boquilla lleva más de un año de uso con marcas de desgaste, sustituir la pajita o la goma por un repuesto nuevo cuesta menos de 5 € y te da seguridad total."
+      ]
+    },
+    {
+      "id": "que-no-hacer-al-desinfectar",
+      "heading": "Tres errores peligrosos al intentar esterilizar un termo en casa",
+      "level": 2,
+      "paragraphs": [
+        "Con las prisas por desinfectar tras una gripe, es frecuente cometer errores que estropean la botella para siempre. El primero es hervir el cuerpo metálico completo dentro de una olla: aunque no explota como en seco si está destapado, el choque térmico y el contacto con el fondo caliente pueden dañar la pintura exterior.",
+        "El segundo error es usar alcohol puro o lejía en las juntas de silicona, que reseca la goma y la agrieta. El tercero es volver a cerrar el termo mientras aún está húmedo por dentro: si queda vapor tibio atrapado, las pocas bacterias supervivientes se multiplican rápido."
+      ]
+    },
+    {
+      "id": "secado-y-almacenamiento-higienico",
+      "heading": "Secado completo y prevención de recontaminación",
+      "level": 2,
+      "paragraphs": [
+        "La desinfección termina solo cuando todas las piezas están secas al 100 %. Coloca el cuerpo metálico boca abajo en un escurridor con ventilación y deja la tapa, la junta extraída y la pajita sobre papel de cocina limpio durante toda la noche.",
+        "Mientras estés enfermo, evita beber directamente del mismo termo que usas para el resto de la familia y lava la boquilla con agua caliente y jabón cada noche."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hervir la tapa y la pajita de silicona en una olla para desinfectarlas?",
+      "answer": "Las piezas de silicona pura (juntas y boquillas blandas) suelen soportar 3–5 minutos en agua a 85–95 °C, pero las tapas rígidas de plástico complejo o con muelles pueden deformarse si tocan el fondo caliente de la olla. Es más seguro sumergirlas en agua oxigenada al 3 % o usar el ciclo de 70 °C del lavavajillas."
+    },
+    {
+      "question": "¿El vinagre blanco desinfecta igual que el agua oxigenada tras una gripe?",
+      "answer": "No. El vinagre sirve muy bien para quitar cal y malos olores, pero es un desinfectante débil frente a muchos virus resistentes. Para desinfección tras enfermedad es mucho más eficaz el choque térmico a 80 °C y el peróxido de hidrógeno al 3 %."
+    },
+    {
+      "question": "¿Sirve el alcohol de 70° para limpiar la boquilla?",
+      "answer": "Sí, pasar un algodón con alcohol de 70° por el exterior de una boquilla rígida ayuda a desinfectar la superficie, aunque conviene enjuagar con agua limpia después antes de volver a beber y no usarlo en exceso sobre gomas delicadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-repuestos-stanley-owala-hydro-flask",
+    "mejores-kits-cepillos-limpiar-botellas-termicas",
+    "oxo-good-grips-set-limpieza-botellas-analisis",
+    "bottle-bright-pastillas-limpiadoras-termos-analisis"
+  ]
+}

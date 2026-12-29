@@ -1,0 +1,194 @@
+{
+  "id": 40,
+  "slug": "como-evitar-pasta-arroz-pasados-termo-comida",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "Cómo Llevar Pasta o Arroz en Termo sin que Queden Pasados",
+  "metaDescription": "Truco de cocción 2 minutos menos (al dente), proporción de aceite o salsa aparte y precalentado justo para comer pasta y arroz en su punto a las 5 horas.",
+  "primaryKeyword": "como llevar pasta arroz en termo sin que se pasen",
+  "secondaryKeywords": [
+    "arroz blando en termo comida",
+    "truco pasta al dente termo",
+    "llevar macarrones termo"
+  ],
+  "searchIntentSummary": "Consejo culinario práctico de alta búsqueda.",
+  "amazonBrandsModels": [
+    "Mepal Ellipse Insulated Lunch Pot",
+    "Zojirushi Mr. Bento"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "470 ml – 700 ml (o formato 2 compartimentos 500 + 200 ml)",
+    "hotColdHours": "4–6 h recomendadas para pasta y arroz al dente",
+    "materialGrade": "Acero inoxidable 18/8 (AISI 304) o bento con cuencos PP",
+    "lidType": "Doble compartimento estanco o food jar boca ancha",
+    "cupHolderFit": "No aplica (técnica culinaria para termos)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que la pasta o el arroz no queden pasados ni hechos una masa en el termo, cuécelos exactamente 2 a 3 minutos menos de lo indicado en el paquete, córtales la cocción bajo el grifo frío si los preparaste la noche anterior, engrásalos ligeramente con una cucharadita de aceite de oliva y, siempre que puedas, lleva la salsa caliente en un compartimento separado o en el fondo para mezclarla al comer.",
+  "comparisonTable": {
+    "caption": "Ajuste de cocción y formato según el tipo de pasta o arroz para termo (4–6 horas)",
+    "headers": [
+      "Variedad",
+      "Tiempo de cocción en olla",
+      "Salsa / líquido",
+      "Resultado tras 5 horas en termo"
+    ],
+    "rows": [
+      [
+        "Macarrones, penne o fusilli (sémola 100 %)",
+        "2–3 min menos del tiempo del paquete",
+        "Aparte o solo 1 cucharada de aceite + salsa espesa",
+        "Firme y suelta, sin romperse"
+      ],
+      [
+        "Espaguetis o tallarines finos",
+        "3 min menos del tiempo del paquete",
+        "Poco recomendables en food jar (se apelmazan)",
+        "Tienden a pegarse en bloque"
+      ],
+      [
+        "Arroz basmati o vaporizado",
+        "2 min menos + reposo destapado",
+        "10 % menos agua en cocción + 1 cdta aceite",
+        "Grano entero y suelto"
+      ],
+      [
+        "Arroz redondo (bomba) o risotto",
+        "3 min menos (muy entero)",
+        "Alto riesgo de pasta blanda si va con caldo",
+        "Se pasa con facilidad tras 3 h"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mepal Ellipse Insulated Lunch Pot (500 + 200 ml)",
+      "badge": "Mejor solución para separar pasta y salsa",
+      "bestFor": "Llevar pasta o arroz caliente abajo y queso, salsa espesa o toppings arriba",
+      "capacitySpec": "500 ml (vaso térmico inox) + 200 ml (compartimento superior)",
+      "thermalSpec": "6–8 h calor / 12 h frío en el vaso inferior",
+      "priceRange": "30 € – 38 €",
+      "keySpecs": [
+        "Vaso inferior de acero inoxidable 18/8 al vacío",
+        "Compartimento superior roscado de 200 ml 100 % estanco e independiente",
+        "Apto para llevar queso rallado, pesto o frutos secos sin humedad"
+      ],
+      "pros": [
+        "Evita que el queso o los toppings se derritan antes de tiempo o reblandezcan la pasta",
+        "Tamaño ideal para una ración individual de 250–300 g de pasta o arroz"
+      ],
+      "cons": [
+        "El compartimento superior de 200 ml no es térmico (pensado para salsas a temperatura ambiente como pesto o queso)"
+      ],
+      "analysis": "El Mepal Ellipse Lunch Pot destaca especialmente con pasta y arroz porque resuelve uno de los dos factores que arruinan el plato: la humedad añadida de toppings y salsas frías o untuosas. Puedes mantener unos fusilli al dente calientes en el vaso inferior de acero al vacío y guardar pesto, queso parmesano o verduras asadas en el compartimento superior de 200 ml para combinarlos al abrir.",
+      "queryES": "Mepal Ellipse Lunch Pot termico",
+      "queryUS": "Mepal Ellipse insulated lunch pot"
+    },
+    {
+      "name": "Zojirushi Mr. Bento (SL-JAE14)",
+      "badge": "Mejor sistema para arroz y guiso separados",
+      "bestFor": "Llevar arroz blanco caliente en un bol y el curry o salsa en el cuenco estanco",
+      "capacitySpec": "4 cuencos internos (450 ml + 280 ml en zona caliente)",
+      "thermalSpec": "6 h por encima de 67 °C",
+      "priceRange": "68 € – 85 €",
+      "keySpecs": [
+        "Cuenco inferior de 280 ml con junta de silicona para salsas o sopas calientes",
+        "Cuenco principal de 450 ml específico para arroz o pasta caliente",
+        "Incluye spork metálico y bolsa térmica"
+      ],
+      "pros": [
+        "Permite llevar arroz blanco caliente por un lado y salsa boloñesa o curry caliente por otro",
+        "Cero absorción excesiva de humedad durante la mañana"
+      ],
+      "cons": [
+        "Precio y peso superiores a un food jar simple"
+      ],
+      "analysis": "Diseñado originalmente para el almuerzo japonés tradicional, el Zojirushi Mr. Bento resuelve de raíz el problema del arroz o la pasta pasados: mantiene el carbohidrato caliente a 67 °C en su propio bol seco mientras el cuenco inferior conserva la salsa o el caldo igualmente caliente en paralelo hasta que los mezclas en tu escritorio.",
+      "queryES": "Zojirushi Mr. Bento",
+      "queryUS": "Zojirushi Mr. Bento"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-pasan-pasta-y-arroz",
+      "heading": "Por qué se siguen cociendo la pasta y el arroz dentro del termo",
+      "level": 2,
+      "paragraphs": [
+        "Un termo al vacío no es una nevera ni un plato normal: es una cámara aislada a 70–80 °C llena de vapor de agua. Aunque apagues el fuego de la cocina, el almidón de la pasta y del arroz sigue absorbiendo humedad y gelatinizándose por encima de los 60 °C durante las siguientes horas.",
+        "Si metes macarrones ya cocidos en su punto exacto y cubiertos de salsa de tomate líquida, cinco horas después habrán recibido el equivalente a 15 minutos extra de cocción suave al vapor. El resultado inevitable es un bloque blando y pastoso."
+      ]
+    },
+    {
+      "id": "metodo-cuatro-pasos-al-dente",
+      "heading": "Método en 4 pasos para comerlos firmes a las 5 horas",
+      "level": 2,
+      "paragraphs": [
+        "Corregir este problema no requiere ingredientes raros, sino ajustar el momento en que cortas la cocción y cómo gestionas el agua libre antes de cerrar la tapa.",
+        "Si cocinas por la mañana, escurre la pasta o el arroz cuando aún tengan un núcleo blanco ligeramente firme al morder. Si cocinaste la noche anterior, enjuaga un segundo con agua fría tras escurrir para frenar la inercia térmica, guarda en la nevera y calienta con un golpe rápido de sartén o vapor antes de meter en el termo precalentado."
+      ],
+      "bullets": [
+        "Resta 2 a 3 minutos al tiempo oficial del fabricante (en pastas de 10 minutos, escurre a los 7 minutos).",
+        "Escurre muy bien y mezcla enseguida con 1 cucharadita de aceite de oliva virgen extra para sellar la superficie del almidón.",
+        "Evita salsas muy aguadas dentro del mismo bote: usa salsas densas (boloñesa reducida, pesto espeso) o llévalas en recipiente aparte.",
+        "Elige formatos cortos y gruesos (penne, rigatoni, fusilli, arroz basmati o vaporizado) en lugar de pasta fina o arroz bomba."
+      ]
+    },
+    {
+      "id": "mejor-arroz-y-pasta-para-termo",
+      "heading": "Qué variedades de pasta y arroz resisten mejor el calor prolongado",
+      "level": 2,
+      "paragraphs": [
+        "En pasta, la sémola de trigo duro de extrusión lenta (pasta italiana tradicional de color mate y textura rugosa) aguanta mucho mejor la estructura que las pastas rápidas económicas o las pastas frescas al huevo, que se deshacen con rapidez. Las formas tubulares cortas como rigatoni o macarrones dejan circular el calor sin apelmazarse.",
+        "En arroz, el arroz vaporizado (parboiled) y el arroz basmati de grano largo contienen mayor proporción de amilosa y menos amilopectina pegajosa que el arroz redondo español. Eso significa granos sueltos tras cinco horas en termo, incluso mezclados con verduras salteadas o trozos de pollo."
+      ],
+      "callout": {
+        "label": "Nota de seguridad alimentaria",
+        "text": "El arroz cocido es especialmente sensible a Bacillus cereus si pasa horas tibio por debajo de 60 °C. Precalienta siempre el termo y asegúrate de que el arroz entre muy caliente (>75 °C) si vas a comerlo más de 3 horas después."
+      }
+    },
+    {
+      "id": "alternativa-salsa-arriba-o-abajo",
+      "heading": "El orden de capas dentro de un food jar tradicional",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un único termo de comida convencional (sin compartimentos separados), el orden en que colocas los ingredientes cambia el resultado. Nunca pongas la pasta en el fondo sumergida en salsa muy caliente y líquida durante cinco horas.",
+        "Coloca la salsa espesa caliente en el fondo (ayuda a retener el calor en la base), pon encima la pasta o arroz al dente engrasado con aceite y deja un pequeño espacio libre antes de cerrar. Al llegar la hora de comer, remueve con el cubierto para integrar todo en el acto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas horas aguanta la pasta en un termo sin pasarse?",
+      "answer": "Aplicando el truco de cocerla 2–3 minutos menos, escurrirla bien y engrasarla con aceite, aguanta en un punto muy agradable entre 4 y 5 horas. A partir de 7–8 horas en calor húmedo cualquier pasta empieza a ablandarse notablemente."
+    },
+    {
+      "question": "¿Funciona llevar pasta sin gluten o de legumbres en termo?",
+      "answer": "La pasta sin gluten (maíz y arroz) suele romperse mucho más rápido que la de trigo duro en ambientes húmedos y calientes. Conviene cocerla 3 minutos menos y llevarla siempre sin caldo libre, mejor en formato bento separado."
+    },
+    {
+      "question": "¿Puedo hacer la pasta por la noche, guardarla en la nevera y calentarla por la mañana?",
+      "answer": "Sí, es incluso mejor método si la dejas al dente, la enfrías rápido y la salteas 2 minutos en sartén con un hilo de aceite antes de meterla en el termo precalentado. Al partir de un grano firme ya sellado, absorbe menos agua."
+    },
+    {
+      "question": "¿Es mejor el arroz integral o el arroz blanco para el termo?",
+      "answer": "El arroz integral conserva su salvado exterior y resiste muchísimo mejor la sobrecocción en termo que el arroz blanco redondo, manteniendo una textura agradable incluso tras 6 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "thermos-stainless-king-food-jar-analisis-opiniones",
+    "stanley-classic-food-jar-spork-analisis"
+  ]
+}

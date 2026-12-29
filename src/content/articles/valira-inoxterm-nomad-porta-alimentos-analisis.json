@@ -1,0 +1,235 @@
+{
+  "id": 101,
+  "slug": "valira-inoxterm-nomad-porta-alimentos-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "Valira Inoxterm y Bolsa Nomad: Análisis del Clásico Español",
+  "metaDescription": "Evaluación de los termos de sólidos Inoxterm y bolsas isotérmicas Nomad de Valira fabricadas en España: tuppers PBT herméticos, limpieza y retención térmica.",
+  "primaryKeyword": "valira inoxterm nomad porta alimentos analisis",
+  "secondaryKeywords": [
+    "valira nomad opiniones",
+    "termo comida valira inoxterm",
+    "bolsa termica tupper oficina"
+  ],
+  "searchIntentSummary": "Reseña comercial individual de Valira Inoxterm y Bolsa Nomad.",
+  "amazonBrandsModels": [
+    "Valira Inoxterm",
+    "Valira Nomad Soft",
+    "Tatay Urban Food"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Inoxterm 0,5-0,75 L | Bolsa Nomad con tuppers 0,75 L + 0,5 L",
+    "hotColdHours": "Inoxterm: 6 h calor | Nomad: 3-4 h (requiere microondas)",
+    "materialGrade": "Acero 18/10 (Inoxterm) | Polímero PBT sin BPA (Nomad)",
+    "lidType": "Tapa roscada con válvula (Inoxterm) / Cremallera + clip",
+    "cupHolderFit": "No aplica (porta alimentos de oficina)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Valira ofrece dos soluciones complementarias según tengas o no microondas en el trabajo: el termo Valira Inoxterm de acero inoxidable 18/10 mantiene sopas, cremas y guisos calientes unas 6 horas reales sin necesidad de recalentar, mientras que la bolsa isotérmica Valira Nomad Soft con tuppers de PBT españoles (fabricados en Reus) es la referencia si prefieres llevar menú completo de dos platos para calentar en oficina.",
+  "comparisonTable": {
+    "caption": "Valira Inoxterm frente a Valira Nomad Soft y Tatay Urban Food",
+    "headers": [
+      "Producto",
+      "Tipo de sistema",
+      "Conserva comida caliente sin microondas",
+      "Contenedores aptos para microondas",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Valira Inoxterm (500 / 750 ml)",
+        "Termo de sólidos al vacío (acero 18/10)",
+        "Sí (5 – 6 horas reales)",
+        "No (el acero no va al microondas)",
+        "28 € – 36 €"
+      ],
+      [
+        "Valira Nomad Soft + 2 Tuppers PBT",
+        "Bolsa isotérmica + tuppers herméticos",
+        "No (solo mantiene temperatura 2-3 h)",
+        "Sí (tuppers PBT hasta 200 °C)",
+        "32 € – 42 €"
+      ],
+      [
+        "Tatay Urban Food Casual (4 tuppers)",
+        "Bolsa térmica + tuppers PP",
+        "No (requiere microondas)",
+        "Sí (polipropileno hasta 100 °C)",
+        "22 € – 28 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Valira Inoxterm Porta-Alimentos 500 ml / 750 ml",
+      "badge": "Producto analizado #1 (sin microondas)",
+      "bestFor": "Comer guisos, lentejas, cremas o pasta calientes en obra, coche o campo",
+      "capacitySpec": "500 ml y 750 ml",
+      "thermalSpec": "Acero 18/10 doble pared al vacío (6 h caliente / 12 h frío)",
+      "priceRange": "28 € – 36 €",
+      "keySpecs": [
+        "Interior de acero inoxidable 18/10 de alta resistencia a sales y tomate",
+        "Boca ancha de 85 mm fácil de llenar y comer directo",
+        "Válvula de liberación de presión en la tapa para abrir sin esfuerzo",
+        "Incluye recipiente interior extraíble o diseño directo según versión"
+      ],
+      "pros": [
+        "Mantiene la comida caliente sin depender de microondas",
+        "Acero 18/10 fácil de limpiar que no coge olor a sofrito ni cúrcuma",
+        "Cierre hermético fiable para caldos y sopas en mochila"
+      ],
+      "cons": [
+        "No permite separar primer y segundo plato con guarnición crujiente",
+        "En 500 ml la retención cae si no se precalienta con agua hirviendo"
+      ],
+      "analysis": "El Valira Inoxterm es el termo sólido clásico de la marca catalana para quien come fuera sin acceso a enchufes ni microondas. Su boca ancha facilita tanto introducir cucharones de potaje como lavar el fondo con esponja sin rozar los nudillos. Frente a termos de sólidos más modernos como el Thermos Stainless King Food Jar, el Inoxterm ofrece una retención térmica ligeramente inferior (unas 6 horas reales frente a 8-9 horas del Thermos si se precalienta), pero sigue siendo más que suficiente para salir de casa a las 8:00 y comer a las 14:00 por encima de los 60 °C de seguridad alimentaria. El acero 18/10 resiste sin manchas ni picaduras salsas ácidas de tomate o escabeches, y su botón despresurizador en el tapón evita que el vacío formado al enfriarse el vapor bloquee la rosca a mediodía.",
+      "queryES": "Valira Inoxterm termo comida",
+      "queryUS": "Valira Inoxterm food flask"
+    },
+    {
+      "name": "Valira Nomad Soft Bolsa Isotérmica + 2 Tuppers PBT",
+      "badge": "Producto analizado #2 (con microondas)",
+      "bestFor": "Oficina, universidad o estudio con microondas donde quieres dos platos",
+      "capacitySpec": "1 tupper de 750 ml + 1 tupper de 500 ml + bolsa flexible",
+      "thermalSpec": "Interior textil metalizado aislante (no calienta ni mantiene 6 h)",
+      "priceRange": "32 € – 42 €",
+      "keySpecs": [
+        "Contenedores fabricados en España en polímero PBT libre de BPA",
+        "Soportan hasta +200 °C en microondas y horno (sin tapa) y -20 °C",
+        "No se tiñen con tomate ni retienen olores de pescado o ajo",
+        "Bolsa con apertura total tipo libro para usar de mantel individual"
+      ],
+      "pros": [
+        "Los mejores tuppers plásticos del mercado frente a manchas y olores",
+        "Cierre 100 % hermético real para cremas y salsas",
+        "Bolsa ligera lavable con asa de mano y cinta bandolera"
+      ],
+      "cons": [
+        "No es un termo al vacío: necesitas microondas para comer caliente",
+        "La cremallera de la bolsa puede sufrir si se fuerza muy llena"
+      ],
+      "analysis": "La Valira Nomad Soft es probablemente el porta-alimentos más icónico de las oficinas españolas por una razón muy concreta: la calidad de sus fiambreras de PBT. A diferencia del polipropileno barato que se vuelve naranja tras calentar macarrones con tomate dos veces y acaba oliendo a comida vieja, el PBT cerámico-táctil de Valira sale del lavavajillas blanco y sin olores durante años. La bolsa exterior tiene un aislante textil que frena los cambios bruscos de temperatura en el trayecto en metro o coche (y aguanta bien 3-4 horas con un acumulador frío en verano), aunque para comer caliente a mediodía requiere microondas.",
+      "queryES": "Valira Nomad Soft bolsa porta alimentos",
+      "queryUS": "Valira Nomad lunch bag"
+    },
+    {
+      "name": "Tatay Urban Food Casual (Bolsa + 4 Tuppers)",
+      "badge": "Alternativa económica",
+      "bestFor": "Presupuesto ajustado con necesidad de varios recipientes pequeños",
+      "capacitySpec": "2 tuppers de 500 ml + 2 tuppers redondos de 200 ml",
+      "thermalSpec": "Bolsa textil triple capa aislante",
+      "priceRange": "22 € – 28 €",
+      "keySpecs": [
+        "Incluye 4 contenedores de polipropileno libre de BPA",
+        "Aptos para microondas hasta 100 °C y congelador",
+        "Bolsa compacta con bolsillo interior de rejilla para cubiertos",
+        "Amplia variedad de colores y estampados"
+      ],
+      "pros": [
+        "Más barata que la Valira Nomad e incluye el doble de recipientes",
+        "Muy práctica para llevar fruta, yogur y plato principal separados",
+        "Fácil de encontrar en Amazon con repuestos sueltos"
+      ],
+      "cons": [
+        "Los tuppers de PP sí acaban tiñéndose con salsas de tomate o curry",
+        "Hermeticidad buena, pero inferior al encaje de silicona de Valira PBT"
+      ],
+      "analysis": "Tatay Urban Food es el gran rival español de la Valira Nomad en Amazon. Por unos 10 € menos incluye cuatro fiambreras en lugar de dos, ideal si llevas raciones pequeñas variadas. Sin embargo, al usar polipropileno estándar en lugar de PBT, los recipientes envejecen antes estéticamente con el microondas y el tomate frito.",
+      "queryES": "Tatay Urban Food Casual",
+      "queryUS": "Tatay Urban Food lunch bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-inoxterm-y-nomad",
+      "heading": "Inoxterm frente a Nomad: no sirven para lo mismo",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual confundir ambos productos dentro del catálogo de Valira, pero responden a necesidades opuestas. El Valira Inoxterm es un termo de acero inoxidable con cámara de vacío real: conserva la comida caliente sin electricidad durante unas 6 horas, pero no puedes meterlo al microondas ni separar varios alimentos.",
+        "La Valira Nomad es una bolsa porta-alimentos con aislante textil flexible y fiambreras de plástico técnico PBT. No mantiene un guiso a 65 °C desde la mañana hasta las dos de la tarde por sí sola, pero te permite llevar primer plato, segundo y postre perfectamente ordenados para calentarlos en la oficina."
+      ]
+    },
+    {
+      "id": "por-que-importa-el-plastico-pbt-de-valira",
+      "heading": "Por qué los tuppers de PBT de Valira duran años sin mancharse",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de fiambreras económicas están fabricadas en polipropileno (PP), un plástico poroso a nivel microscópico cuando se calienta en el microondas con aceites y pigmentos como el licopeno del tomate o la cúrcuma.",
+        "Valira fabrica sus contenedores en tereftalato de polibutileno (PBT), un polímero técnico más denso, rígido y resistente térmicamente (hasta 200 °C). Su superficie lisa impide que la grasa penetre, evitando esas manchas anaranjadas permanentes y el olor rancio tras decenas de lavados."
+      ],
+      "callout": {
+        "label": "Truco para el Inoxterm",
+        "text": "Si usas el termo Valira Inoxterm en invierno, llénalo 3 minutos con agua hirviendo mientras terminas de calentar el guiso al fuego. Vacía el agua, mete la comida muy caliente y ganarás hasta 2 horas extra de temperatura."
+      }
+    },
+    {
+      "id": "hermeticidad-en-sopas-y-caldos",
+      "heading": "Prueba de hermeticidad: ¿gotean en la mochila?",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el Inoxterm como los tuppers PBT de la Nomad llevan juntas de silicona perimetrales eficaces. En posición vertical dentro de la bolsa Nomad, aguantan perfectamente cremas de verduras, lentejas o salsas sin derrames.",
+        "Un detalle importante en los tuppers PBT de Valira: al cerrarlos en caliente, deja la válvula o una esquina ligeramente abierta hasta que pierda el exceso de vapor, o al enfriarse se creará un vacío tan fuerte que costará levantar la tapa en la oficina."
+      ]
+    },
+    {
+      "id": "limpieza-y-mantenimiento-bolsa-textil",
+      "heading": "Cómo limpiar la bolsa isotérmica Nomad sin estropear el aislante",
+      "level": 2,
+      "paragraphs": [
+        "Mientras los contenedores PBT y el cuerpo del Inoxterm van al lavavajillas sin problema (las tapas con junta mejor en bandeja superior), la bolsa textil Nomad no debe meterse en ciclos de lavadora con agua caliente ni secadora.",
+        "Para limpiarla por dentro basta con pasar una bayeta húmeda con jabón neutro sobre el revestimiento plateado interior y dejarla abierta al aire. Si se mancha por fuera, cepilla en frío con agua y jabón suave."
+      ]
+    },
+    {
+      "id": "eleccion-segun-tu-lugar-de-trabajo",
+      "heading": "Cuál elegir según dónde vayas a comer",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas en oficina, hospital, colegio o universidad con microondas disponible, la Valira Nomad Soft es infinitamente más cómoda y versátil que un termo cilíndrico. Si trabajas en carretera, obra, reparto o salidas de montaña sin microondas, el Valira Inoxterm de 750 ml (o un Thermos Food Jar) es la única forma de comer caliente con seguridad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Claves para elegir el modelo Valira adecuado antes de comprar",
+    "paragraphs": [
+      "El primer filtro es comprobar si dispones de microondas en tu lugar de comida. Muchas personas compran una bolsa Valira Nomad pensando que es un termo y se llevan una decepción al ver que la comida llega tibia tras cinco horas. La Nomad es una bolsa isotérmica pensada para proteger los alimentos del calor exterior y evitar que se estropeen en verano (especialmente si añades una placa de hielo), no para mantener comida hirviendo sin recalentar.",
+      "Si necesitas retención térmica real sin microondas, elige el Valira Inoxterm en capacidad de 500 ml (ración individual estándar de crema o guiso) o 750 ml (ración generosa para adultos con buen apetito). Recuerda que en cualquier termo de sólidos la seguridad alimentaria exige mantener la comida por encima de 60 °C hasta el momento de comerla, por lo que precalentar el vaso con agua hirviendo antes de llenarlo es clave.",
+      "En el caso de la Nomad, revisa el formato de bolsa: la Nomad Soft es flexible, ligera y se aplasta un poco si solo llevas un tupper; la Nomad Satin o modelos rígidos protegen mejor la fruta blanda, aunque ocupan algo más de volumen en la taquilla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La bolsa Valira Nomad mantiene la comida caliente sin microondas?",
+      "answer": "Solo durante 2 a 3 horas de forma moderada (llega templada, no hirviendo). No tiene cámara de vacío como un termo de acero; está diseñada para transportar comida cómodamente y recalentarla después en el microondas."
+    },
+    {
+      "question": "¿Se pueden meter los tuppers de Valira en el microondas con la tapa puesta?",
+      "answer": "Se recomienda apoyar la tapa encima sin cerrarla herméticamente (o retirarla) para que salga el vapor al calentar. Los contenedores de PBT resisten hasta 200 °C sin deformarse ni liberar sustancias."
+    },
+    {
+      "question": "¿El termo Valira Inoxterm sirve para mantener comida fría como ensaladilla o fruta?",
+      "answer": "Sí. El vacío de acero inoxidable 18/10 aísla en ambos sentidos: mantiene ensaladas, gazpacho o yogur con fruta fríos durante 10 a 12 horas en verano si los metes bien fríos de la nevera."
+    },
+    {
+      "question": "¿Se venden repuestos de las tapas y juntas de Valira?",
+      "answer": "Sí. Al ser una marca española muy extendida, tanto en Amazon como en la web oficial de Valira es fácil encontrar tuppers PBT sueltos, tapas de repuesto y juntas de silicona sin tener que cambiar todo el conjunto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "seguridad-alimentaria-horas-comida-caliente-termo",
+    "que-comidas-aguantan-mejor-termo-solidos"
+  ]
+}

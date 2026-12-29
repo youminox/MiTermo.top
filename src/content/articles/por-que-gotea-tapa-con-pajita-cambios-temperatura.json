@@ -1,0 +1,206 @@
+{
+  "id": 98,
+  "slug": "por-que-gotea-tapa-con-pajita-cambios-temperatura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vasos-termicos-tumblers",
+  "title": "Por Qué Escupe Agua la Pajita de una Botella Térmica (Efecto Sifón)",
+  "metaDescription": "Explicación física de la expansión del aire interior con bebidas templadas, calor del coche o altitud, y truco de 2 segundos para despresurizar antes de abrir.",
+  "primaryKeyword": "por que sale agua por la pajita botella termica",
+  "secondaryKeywords": [
+    "pajita botella tira agua sola",
+    "efecto sifon vaso termico",
+    "presion interna botella pajita"
+  ],
+  "searchIntentSummary": "Explicación física y solución al goteo por presión en tapas con pajita.",
+  "amazonBrandsModels": [
+    "Owala FreeSip",
+    "Stanley IceFlow Flip Straw"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Afecta a botellas de 500 ml a 1,2 L con pajita",
+    "hotColdHours": "Ocurre sobre todo al pasar de frío a templado",
+    "materialGrade": "Física de gases en cámara hermética",
+    "lidType": "Tapas Flip Straw, FreeSip y Flex Straw",
+    "cupHolderFit": "No aplica (fenómeno físico de presión)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una botella térmica con pajita escupe agua al abrirla porque el aire atrapado entre el líquido y la tapa se expande por aumento de temperatura, por altitud (avión o puerto de montaña) o por agitación. Como la pajita llega hasta el fondo sumergido y la válvula está cerrada, esa presión empuja el agua hacia arriba por el tubo en cuanto abres la boquilla. El truco de 2 segundos es desenroscar media vuelta la tapa antes de levantar la pajita.",
+  "comparisonTable": {
+    "caption": "Causas físicas del efecto sifón en botellas con pajita y cómo evitarlas",
+    "headers": [
+      "Causa del aumento de presión",
+      "Por qué empuja el agua",
+      "Situación típica",
+      "Solución inmediata"
+    ],
+    "rows": [
+      [
+        "Expansión térmica del aire",
+        "El aire frío se calienta y aumenta de volumen",
+        "Botella olvidada en coche al sol o bebida tibia",
+        "Desenroscar media vuelta la tapa antes de abrir boquilla"
+      ],
+      [
+        "Descenso de presión exterior (altitud)",
+        "La presión dentro supera a la de la cabina/montaña",
+        "Viaje en avión o subida a puerto de montaña",
+        "Vaciar o abrir la tapa en tierra / antes de succionar"
+      ],
+      [
+        "Bebida carbonatada o fermentada",
+        "El gas CO2 disuelto se libera dentro del termo",
+        "Agua con gas, refrescos, kombucha",
+        "No usar tapas con pajita para bebidas con gas"
+      ],
+      [
+        "Válvula de silicona pegada",
+        "No iguala presiones al abrir la boquilla",
+        "Restos de azúcar o falta de limpieza en la tapa",
+        "Limpiar y pellizcar suavemente la válvula de aire"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Owala FreeSip 24 oz / 32 oz (Botella Térmica con Tapa Botón)",
+      "badge": "Boquilla protegida",
+      "bestFor": "Uso diario urbano con doble opción de sorbo por pajita o trago directo",
+      "capacitySpec": "710 ml (24 oz) / 945 ml (32 oz)",
+      "thermalSpec": "Acero 18/8 de triple capa al vacío (hasta 24 h frío)",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Tapa abatible con botón que cubre por completo la boquilla",
+        "Pajita interna integrada que permite beber sin inclinar",
+        "Asa plegable con bloqueo de seguridad",
+        "Base de 75 mm en 24 oz apta para portavasos"
+      ],
+      "pros": [
+        "Boquilla 100 % protegida del polvo y suciedad",
+        "Muy cómoda para beber conduciendo",
+        "Fácil de desmontar para limpiar la pajita"
+      ],
+      "cons": [
+        "Puede salpicar si se abre tras subir en avión o dejarla al sol con líquido tibio",
+        "No apta para bebidas calientes ni carbonatadas"
+      ],
+      "analysis": "La Owala FreeSip es una de las botellas más cómodas del mercado, pero al sellar herméticamente su pajita interna bajo una tapa con botón, es sensible a los cambios bruscos de presión en aviones o coches cálidos. Basta con girar medio giro la tapa si notas que ha estado al sol antes de pulsar el botón.",
+      "queryES": "Owala FreeSip botella termica",
+      "queryUS": "Owala FreeSip Insulated Water Bottle"
+    },
+    {
+      "name": "Stanley IceFlow Flip Straw Tumbler 30 oz (887 ml)",
+      "badge": "Vaso térmico estanco con pajita",
+      "bestFor": "Coche, gimnasio y escritorio sin derrames al volcar",
+      "capacitySpec": "887 ml (30 oz)",
+      "thermalSpec": "Acero 18/8 al vacío (12 h frío / 48 h hielo)",
+      "priceRange": "42 € – 50 €",
+      "keySpecs": [
+        "Pajita rígida abatible integrada en la tapa roscada",
+        "Base estrechada compatible con portavasos de coche",
+        "Asa superior abatible resistente",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "Mucho más estanco que el Stanley Quencher clásico",
+        "Mantiene el hielo intacto durante dos días",
+        "Cuerpo robusto resistente a golpes"
+      ],
+      "cons": [
+        "Si se deja dentro de un coche caliente puede expulsar un chorro al levantar la pajita",
+        "Peso elevado cuando está lleno"
+      ],
+      "analysis": "El Stanley IceFlow Flip Straw corrige las fugas del Quencher gracias a su boquilla plegable a presión. Precisamente por ese sellado firme, si lo dejas en el coche al sol con agua del grifo sin hielo, conviene liberar la presión desenroscando ligeramente la tapa antes de levantar la boquilla.",
+      "queryES": "Stanley IceFlow Flip Straw 30 oz",
+      "queryUS": "Stanley IceFlow Flip Straw Tumbler 30 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-efecto-sifon-en-pajitas",
+      "heading": "La física detrás del chorro: por qué sube el agua sola por la pajita",
+      "level": 2,
+      "paragraphs": [
+        "Cuando llenas una botella térmica con pajita y enroscas la tapa, creas un recipiente cerrado con dos cámaras: la parte inferior ocupada por el agua y una pequeña bolsa de aire en la parte superior. La pajita atraviesa esa bolsa de aire y tiene su extremo inferior sumergido en el fondo.",
+        "Si la presión del aire atrapado arriba aumenta aunque sea un poco respecto al aire exterior de la habitación, ese aire comprimido empuja hacia abajo sobre la superficie del agua. Como el único camino de escape disponible es el tubo de la pajita, en el instante en que abres la boquilla el líquido sale disparado hacia arriba."
+      ]
+    },
+    {
+      "id": "tres-situaciones-donde-ocurre-siempre",
+      "heading": "Las 3 situaciones en las que una botella con pajita escupe agua",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en botellas nuevas de marcas como Owala, Hydro Flask o Stanley, este fenómeno aparece en tres escenarios concretos:"
+      ],
+      "bullets": [
+        "Cambios de temperatura: llenas la botella con agua fría de nevera y aire frío, y luego la dejas dentro de un coche cerrado o al sol. El aire interior se calienta, se expande y presuriza el recipiente. También ocurre al revés si pones líquido templado o caliente.",
+        "Subidas de altitud y vuelos: en un avión la presión de cabina equivale a unos 2.400 metros de altura, menor que la presión al nivel del mar donde cerraste la botella. Al abrir la boquilla en vuelo o en un puerto de montaña, el aire interior a mayor presión expulsa agua por la pajita.",
+        "Bebidas con gas: el agua con gas o los refrescos liberan dióxido de carbono al agitarse al caminar, multiplicando la presión interna."
+      ]
+    },
+    {
+      "id": "truco-de-2-segundos-para-evitarlo",
+      "heading": "El truco de 2 segundos para despresurizar antes de beber",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta cambiar de botella ni reclamar garantía porque no es un defecto de fabricación. Si sabes que tu botella ha estado en el coche al sol, ha subido en altitud o lleva agua templada, sigue esta rutina automática:",
+        "Gira la tapa entera apenas media vuelta hacia la izquierda hasta oír un leve «psss» de aire escapando, y vuelve a cerrarla. En dos segundos habrás igualado la presión interior con la exterior y podrás levantar la pajita sin que salga ni una gota."
+      ],
+      "callout": {
+        "label": "En aviones, mejor tapa sin pajita",
+        "text": "Si viajas en avión con frecuencia, lleva la botella vacía en el control de seguridad y llénala después, o usa una tapa de rosca ciega (como la Chug Cap) en lugar de una tapa con pajita."
+      }
+    },
+    {
+      "id": "cuando-es-culpa-de-la-valvula-o-pajita",
+      "heading": "Cuándo el goteo sí indica un problema en la junta o la pajita",
+      "level": 2,
+      "paragraphs": [
+        "Si la botella gotea de forma continua incluso estando tumbada y con la boquilla cerrada a presión, ya no es efecto sifón por presión sino fallo de estanqueidad.",
+        "Comprueba dos puntos: que el extremo superior de la pajita esté bien encajado hasta el fondo en su alojamiento de silicona, y que la pequeña válvula de aireación de la tapa no esté atascada con restos de bebida isotónica o mordida."
+      ]
+    },
+    {
+      "id": "por-que-pasa-menos-con-hielo",
+      "heading": "Por qué las botellas llenas de hielo escupen menos agua",
+      "level": 2,
+      "paragraphs": [
+        "Una buena botella térmica de doble pared al vacío mantiene el aire interior frío si está llena de cubitos de hielo, evitando que se caliente y se expanda rápidamente. En cambio, cuando solo pones agua del grifo o bebida tibia, la pequeña variación térmica dentro de la tapa basta para generar presión positiva."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi Owala o Hydro Flask tira agua al abrirla en el avión?",
+      "answer": "Al despegar, la presión atmosférica dentro de la cabina del avión disminuye respecto al nivel del suelo. El aire que quedó atrapado dentro de tu botella al cerrarla en tierra tiene mayor presión y empuja el agua hacia arriba por la pajita en cuanto pulsas el botón. Desenrosca media vuelta la tapa entera primero."
+    },
+    {
+      "question": "¿Se estropea la botella térmica por esa presión interna?",
+      "answer": "Con agua normal por cambios de temperatura o altitud no se daña el acero inoxidable. Sin embargo, si pones bebidas muy calientes o con gas en una tapa con pajita, la presión excesiva puede llegar a desencajar la junta de silicona."
+    },
+    {
+      "question": "¿Puedo quitar la pajita interna para que no escupa agua?",
+      "answer": "Sí, en modelos como Owala FreeSip o Hydro Flask Flex Straw puedes retirar la pajita si vas a volar, aunque entonces tendrás que inclinar la botella hacia arriba para beber como si fuera una boquilla tradicional."
+    },
+    {
+      "question": "¿Por qué gotea mi tapa con pajita cuando la llevo tumbada en la mochila?",
+      "answer": "Si gotea tumbada con la boquilla cerrada, revisa la junta tórica de la rosca y el encaje de la boquilla abatible. Si tiene varios meses de uso o ha sufrido caídas, es probable que la silicona esté deformada o sucia y necesite limpieza o recambio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vasos-termicos-asa-sorbete-tumblers",
+    "mejores-vasos-termicos-antifugas-para-coche",
+    "stanley-quencher-h20-flowstate-analisis-opiniones",
+    "stanley-quencher-protour-flip-straw-analisis"
+  ]
+}

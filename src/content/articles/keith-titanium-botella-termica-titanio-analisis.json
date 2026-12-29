@@ -1,0 +1,241 @@
+{
+  "id": 111,
+  "slug": "keith-titanium-botella-termica-titanio-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "botellas-diseno-materiales-especiales",
+  "title": "Keith Titanium Ti3032: Análisis de la Botella Térmica de Titanio",
+  "metaDescription": "Análisis técnico de la botella al vacío de titanio puro grado 1 Keith Titanium: peso pluma de 215 g, biocompatibilidad absoluta y cero regusto metálico.",
+  "primaryKeyword": "keith titanium botella termica titanio analisis",
+  "secondaryKeywords": [
+    "botella termica titanio opiniones",
+    "keith titanium vacio",
+    "termo titanio ultraligero"
+  ],
+  "searchIntentSummary": "Reseña comercial individual de Keith Titanium botella de titanio.",
+  "amazonBrandsModels": [
+    "Keith Titanium Ti3032",
+    "Snow Peak Kanpai",
+    "Boundless Voyage Titanium"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "450 ml – 550 ml (según versión térmica/simple)",
+    "hotColdHours": "8-12 h calor / 18 h frío (versión doble pared al vacío)",
+    "materialGrade": "Titanio puro Grado 1 (> 99,9 % Ti)",
+    "lidType": "Rosca directa estanca con junta de silicona",
+    "cupHolderFit": "Sí (diámetro de 70-73 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las botellas de la serie Keith Titanium (como la Ti3032 en pared simple ultraligera de 112 g o los modelos Keith de doble pared al vacío de ~215 g) ofrecen la máxima ligereza y pureza de sabor del mercado gracias al titanio Grado 1 sin recubrimientos. No alteran el gusto de cafés ácidos, tés o cítricos y no se corroen jamás, aunque cuestan más del doble que una botella de acero 18/8 y retienen algo menos de calor en doble pared.",
+  "comparisonTable": {
+    "caption": "Keith Titanium frente a Snow Peak Kanpai y Boundless Voyage Titanium",
+    "headers": [
+      "Modelo",
+      "Tipo de pared",
+      "Peso vacío aprox.",
+      "Aislamiento térmico",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Keith Titanium (Doble Pared 450-500 ml)",
+        "Doble pared al vacío (Ti Grado 1)",
+        "210 g – 230 g",
+        "8 – 12 h calor / 18 h frío",
+        "65 € – 85 €"
+      ],
+      [
+        "Keith Titanium Ti3032 (550 ml)",
+        "Pared simple (apta para hornillo)",
+        "112 g",
+        "0 h (sin cámara de vacío)",
+        "52 € – 68 €"
+      ],
+      [
+        "Snow Peak Kanpai Bottle 500 ml",
+        "Doble pared al vacío (acero/Ti según ed.)",
+        "260 g",
+        "6 – 10 h calor / 12+ h frío",
+        "75 € – 95 €"
+      ],
+      [
+        "Boundless Voyage Titanium 500 ml",
+        "Doble pared al vacío (Ti Grado 1)",
+        "220 g",
+        "8 – 10 h calor / 16 h frío",
+        "48 € – 62 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Keith Titanium Botella de Titanio Grado 1 (Ti3032 / Serie Térmica)",
+      "badge": "Producto analizado #1",
+      "bestFor": "Senderismo ultraligero, alergia al níquel y puristas del café o té sin sabor metálico",
+      "capacitySpec": "450 ml – 550 ml",
+      "thermalSpec": "8-12 h calor (versión doble pared) | 0 h (Ti3032 pared simple)",
+      "priceRange": "55 € – 85 €",
+      "keySpecs": [
+        "Titanio puro Grado 1 al 99,9 % sin barnices ni revestimientos",
+        "Peso un 35-45 % inferior al acero inoxidable 18/8 equivalente",
+        "Inmune a ácidos cítricos, sal marina y taninos de té",
+        "Certificación alimentaria internacional (FDA y LFGB)"
+      ],
+      "pros": [
+        "Sabor completamente neutro comparable al cristal, pero irrompible",
+        "Ligereza espectacular en mochila de montaña o viaje",
+        "Cero corrosión incluso tras años de uso con agua salada o isotónicos",
+        "Acabado arenado mate elegante que no deja huellas"
+      ],
+      "cons": [
+        "Precio muy superior al acero inoxidable 18/8 (más del doble)",
+        "En versiones con tapón íntegramente de titanio, la rosca metal-metal chirría al girar"
+      ],
+      "analysis": "Keith Titanium es el fabricante de referencia en equipamiento de titanio en Amazon por su control de tolerancias y soldaduras limpias. Antes de comprar, es fundamental distinguir dos formatos dentro de su catálogo: la famosa Ti3032 de 550 ml es de pared simple (pesa solo 112 gramos y sirve para hervir agua directamente al fuego quitando el tapón, pero NO conserva temperatura), mientras que sus modelos térmicos de doble pared al vacío pesan unos 215-230 gramos y sí mantienen el café caliente entre 8 y 12 horas. En ambos casos, el atractivo principal del titanio Grado 1 es sensorial y químico: si alguna vez has notado un leve regusto metálico al beber agua tibia o café ácido en acero 18/8, el titanio elimina ese problema por completo sin la fragilidad de las botellas de vidrio ni el desgaste de los esmaltes cerámicos. Eso sí, al tener paredes muy delgadas para maximizar la ligereza, conviene proteger la base frente a golpes fuertes sobre roca.",
+      "queryES": "Keith Titanium botella titanio",
+      "queryUS": "Keith Titanium Water Bottle Ti3032"
+    },
+    {
+      "name": "Snow Peak Kanpai Bottle 500 ml",
+      "badge": "Alternativa japonesa de lujo",
+      "bestFor": "Versatilidad en camping con 3 tapas incluidas (lata, caliente y frío)",
+      "capacitySpec": "500 ml",
+      "thermalSpec": "Doble pared al vacío (6-10 h calor)",
+      "priceRange": "75 € – 95 €",
+      "keySpecs": [
+        "Incluye 3 tapas intercambiables (rosca térmica, enfriador y vaso)",
+        "Diseño de precisión japonés capaz de enfriar latas dentro",
+        "Acabado premium minimalista",
+        "Juntas de silicona de alta durabilidad"
+      ],
+      "pros": [
+        "Sistema modular de tapas único en el mercado",
+        "Calidad de mecanizado y roscas mucho más suaves y silenciosas",
+        "Diseño icónico de equipamiento outdoor"
+      ],
+      "cons": [
+        "Precio muy elevado cercano a los 90 €",
+        "Menor retención de calor extremo que termos clásicos de acero"
+      ],
+      "analysis": "Snow Peak juega en la liga del equipamiento japonés de colección. Su botella Kanpai ofrece roscas más suaves que Keith y un ingenioso sistema de tres tapas, pero su coste es tan alto que solo compensa si buscas específicamente esa modularidad.",
+      "queryES": "Snow Peak Kanpai botella",
+      "queryUS": "Snow Peak Kanpai Bottle 500ml"
+    },
+    {
+      "name": "Boundless Voyage Botella Térmica de Titanio 500 ml",
+      "badge": "Alternativa económica en titanio",
+      "bestFor": "Probar el titanio de doble pared gastando algo menos",
+      "capacitySpec": "450 ml – 500 ml",
+      "thermalSpec": "Doble pared al vacío (8-10 h calor / 16 h frío)",
+      "priceRange": "48 € – 62 €",
+      "keySpecs": [
+        "Titanio Grado 1 al 99,8 %",
+        "Peso ligero de unos 220 g",
+        "Incluye funda textil de neopreno o malla según pack",
+        "Tapón con anilla plegable"
+      ],
+      "pros": [
+        "Entre 10 € y 20 € más barata que Keith o Snow Peak",
+        "Suele incluir bolsa de transporte en el paquete",
+        "Buen rendimiento en salidas cortas de montaña"
+      ],
+      "cons": [
+        "Control de calidad de las juntas y roscas algo más irregular",
+        "Tapón plástico menos refinado en detalles"
+      ],
+      "analysis": "Boundless Voyage ofrece botellas de titanio muy similares en especificaciones a Keith a un precio algo más contenido. Es una puerta de entrada válida al titanio ultraligero, aunque el acabado de las soldaduras y la suavidad del tapón suelen ser superiores en Keith Titanium.",
+      "queryES": "Boundless Voyage botella titanio termica",
+      "queryUS": "Boundless Voyage Titanium Vacuum Bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pared-simple-vs-doble-pared-en-keith",
+      "heading": "Cuidado al elegir: Ti3032 pared simple frente a doble pared al vacío",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno al comprar una botella Keith Titanium en Amazon es confundir la versión monocapa (Single Wall, como la Ti3032 estándar de 112 g) con la versión térmica al vacío (Double Wall Vacuum, de ~220 g).",
+        "La versión de pared simple está pensada para alpinistas que quieren ahorrar hasta el último gramo y poder hervir agua directamente en el hornillo quitando el tapón; si echas agua fría en verano, sudará por fuera y se templará en 20 minutos. Si quieres conservar frío o calor, verifica que la ficha indique explícitamente «Doble Pared» o «Vacuum Insulated»."
+      ],
+      "callout": {
+        "label": "Advertencia de fuego directo",
+        "text": "Solo las botellas de titanio de pared simple pueden ponerse al fuego (siempre sin tapón). Nunca pongas una botella térmica de doble pared al vacío sobre un hornillo: el calor extremo puede hacer estallar la cámara sellada."
+      }
+    },
+    {
+      "id": "por-que-el-titanio-conserva-menos-calor-que-acero",
+      "heading": "Rendimiento térmico real: por qué aguanta 8-12 h y no 24 h",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en su versión de doble pared al vacío, una botella térmica de titanio suele retener el calor entre 8 y 12 horas frente a las 18-24 horas de un termo grueso de acero 18/8 como Stanley o Thermos.",
+        "Esto se debe a que el titanio tiene una conductividad térmica algo mayor que el acero 304 (21,9 frente a 16,2 W/m·K) y a que se fabrica con láminas muy finas sin revestimiento de cobre para mantener el peso por debajo de los 230 gramos."
+      ]
+    },
+    {
+      "id": "sabor-neutro-y-biocompatibilidad",
+      "heading": "Sabor 100 % neutro y apta para alergias al níquel",
+      "level": 2,
+      "paragraphs": [
+        "Donde Keith Titanium brilla sin competencia es en la pureza química. El titanio Grado 1 no contiene níquel ni cromo y forma una película inerte de dióxido de titanio. El café de especialidad, el té verde y las limonadas mantienen su sabor original sin ningún matiz metálico."
+      ]
+    },
+    {
+      "id": "el-chirrido-de-la-rosca-y-mantenimiento",
+      "heading": "El chirrido de la rosca metal-metal y cómo suavizarlo",
+      "level": 2,
+      "paragraphs": [
+        "En los modelos de Keith con tapón de titanio puro roscando directamente sobre cuello de titanio, la fricción seca produce un chirrido agudo característico al abrir y cerrar. Muchos usuarios eligen los modelos con collarín interno de polipropileno en el tapón, que cierran en silencio y con mayor suavidad."
+      ]
+    },
+    {
+      "id": "veredicto-para-quien-compensa-keith-titanium",
+      "heading": "Cuándo merece la pena pagar 65-85 € por Keith Titanium",
+      "level": 2,
+      "paragraphs": [
+        "Para uso urbano cotidiano en oficina o coche, un termo de acero 18/8 ofrece el doble de retención térmica por la mitad de precio. Keith Titanium compensa si haces trekking ultraligero de varios días, si tienes sensibilidad al níquel o si eres un purista del sabor que quiere la neutralidad del vidrio en un cuerpo irrompible."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para acertar con tu botella Keith Titanium en Amazon",
+    "paragraphs": [
+      "Antes de confirmar el pedido, revisa dos datos técnicos en la descripción: primero, si es pared simple (Single Wall, ~112 g, apta para hervir agua pero no térmica) o doble pared al vacío (Double Wall, ~215-230 g, conserva temperatura 8-12 h). Segundo, el tipo de tapón: los tapones con interior de titanio puro evitan cualquier contacto con plástico, pero chirrían ligeramente al girar; los tapones con inserto de polipropileno sin BPA son silenciosos y muy cómodos en el día a día.",
+      "Ten en cuenta también la capacidad: la mayoría de botellas de titanio oscilan entre 450 ml y 550 ml porque embutir cilindros profundos de 1 litro en titanio dispara el coste de fabricación por encima de los 120 €.",
+      "Si tu prioridad es simplemente reducir peso manteniendo 24 horas de agua helada a un precio más razonable, compara antes con una botella de acero ultrafino como la Hydro Flask Trail Series."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las botellas Keith Titanium son realmente 100 % titanio sin recubrimiento?",
+      "answer": "Sí. Utilizan titanio puro comercial Grado 1 (superior al 99,9 % Ti) sin lacas, barnices ni recubrimientos interiores. La única pieza no metálica es la junta tórica de silicona alimentaria del tapón."
+    },
+    {
+      "question": "¿Se puede meter una botella Keith Titanium en el lavavajillas?",
+      "answer": "El titanio resiste perfectamente el lavavajillas y no se oxida jamás, aunque en las versiones de doble pared al vacío siempre es más prudente lavar a mano con agua tibia y jabón para preservar el sellado inferior."
+    },
+    {
+      "question": "¿Por qué pesa tan poco comparada con mi termo de acero?",
+      "answer": "Porque la densidad del titanio (4,51 g/cm³) es casi la mitad que la del acero inoxidable 18/8 (7,93 g/cm³). A igualdad de volumen y espesor, una botella de titanio pesa entre un 35 % y un 45 % menos."
+    },
+    {
+      "question": "¿Puedo usarla para zumo de limón o bebidas isotónicas todo el día?",
+      "answer": "Sí. A diferencia del aluminio o de aceros baratos, el titanio es completamente inerte frente a ácidos cítricos, sales minerales y taninos, por lo que no se pica ni altera el sabor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-diseno-ultraligeras-uv",
+    "mejores-botellas-termicas-titanio-vidrio-ceramica",
+    "acero-inoxidable-18-8-vs-18-10-vs-316-termos",
+    "botellas-titanio-vs-acero-inoxidable-comparativa"
+  ]
+}

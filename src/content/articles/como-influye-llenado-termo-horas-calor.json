@@ -1,0 +1,190 @@
+{
+  "id": 92,
+  "slug": "como-influye-llenado-termo-horas-calor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Por Qué un Termo Medio Vacío se Enfría el Doble de Rápido",
+  "metaDescription": "Explicación física de la masa térmica del líquido frente a la cámara de aire superior y cómo elegir el tamaño justo en lugar de comprar un termo sobredimensionado.",
+  "primaryKeyword": "influye llenar termo hasta arriba para mantener calor",
+  "secondaryKeywords": [
+    "termo grande medio lleno se enfria",
+    "espacio de aire en termo",
+    "cuanto llenar un termo"
+  ],
+  "searchIntentSummary": "Principio clave de termodinámica aplicada al uso diario.",
+  "amazonBrandsModels": [
+    "Thermos Light & Compact 500 ml",
+    "Stanley Classic 1L"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Comparativa 500 ml lleno vs 1.000 ml al 50 %",
+    "hotColdHours": "Hasta un 40–50 % menos de horas si va medio vacío",
+    "materialGrade": "Acero 18/8 doble pared al vacío",
+    "lidType": "Cualquier tapón térmico",
+    "cupHolderFit": "N/A (guía física)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Llenar 500 ml de café en un termo de 1 litro hace que se enfríe casi el doble de rápido que llevar esos mismos 500 ml en un termo de medio litro lleno hasta arriba. Al dejar la mitad del recipiente vacío, la menor masa térmica del líquido tiene que calentar una gran cámara de aire interior y ceder energía a través de una superficie exterior de acero el doble de grande.",
+  "comparisonTable": {
+    "caption": "Temperatura estimada de 500 ml de agua a 95 °C iniciales según el tamaño del termo",
+    "headers": [
+      "Escenario de llenado",
+      "Volumen de aire interno",
+      "Temp. a las 4 horas",
+      "Temp. a las 10 horas",
+      "Resultado práctico"
+    ],
+    "rows": [
+      [
+        "500 ml en termo de 500 ml (lleno al 95 %)",
+        "~25 ml (mínimo)",
+        "82 °C",
+        "70 °C",
+        "Muy caliente todo el día"
+      ],
+      [
+        "500 ml en termo de 1.000 ml (medio vacío)",
+        "500 ml (enorme cámara)",
+        "69 °C",
+        "51 °C",
+        "Tibio antes de la tarde"
+      ],
+      [
+        "1.000 ml en termo de 1.000 ml (lleno al 95 %)",
+        "~50 ml (mínimo)",
+        "86 °C",
+        "76 °C",
+        "Máxima inercia térmica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos Light & Compact 500 ml",
+      "badge": "Tamaño justo individual",
+      "bestFor": "Quienes llevan 2 tazas de café o caldo (450–500 ml) y quieren máxima temperatura",
+      "capacitySpec": "500 ml (17 oz)",
+      "thermalSpec": "12–18 h calor / 24 h frío",
+      "priceRange": "24 € – 32 €",
+      "keySpecs": [
+        "Volumen compacto optimizado para ración individual",
+        "Peso ultraligero de ~310 g en vacío",
+        "Tapón pulsador desmontable de dos piezas",
+        "Acero inoxidable 18/8 al vacío"
+      ],
+      "pros": [
+        "Al ir lleno al 95 %, conserva 500 ml mucho más calientes que un termo de 1 L medio vacío",
+        "Cabe en cualquier bolso o bolsillo lateral de mochila"
+      ],
+      "cons": [
+        "No alcanza para excursiones de grupo ni rondas largas de mate",
+        "El tapón pulsador requiere limpieza periódica"
+      ],
+      "analysis": "El Thermos Light & Compact de 500 ml demuestra por qué 'más grande' no siempre significa 'mejor' si no vas a llenarlo. Para una persona que solo toma dos tazas de café o té durante la jornada laboral, llenar hasta el cuello este termo de medio litro entrega mejor temperatura a las 15:00 que cargar un termo gigante de 1 litro lleno solo hasta la mitad.",
+      "queryES": "Thermos Light and Compact 500ml",
+      "queryUS": "Thermos Light and Compact 17 oz"
+    },
+    {
+      "name": "Stanley Classic Legendary 1L",
+      "badge": "Óptimo cuando se llena al 95 %",
+      "bestFor": "Jornadas largas donde realmente consumes entre 850 ml y 1.000 ml de bebida caliente",
+      "capacitySpec": "1,0 L (34 oz)",
+      "thermalSpec": "24 h calor / 24 h frío",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Gran masa térmica cuando se llena hasta 2 cm bajo el cuello",
+        "Tapón vertedor de media vuelta que frena la entrada de aire",
+        "Acero 18/8 grueso con pintura Hammertone",
+        "Taza aislada de 236 ml"
+      ],
+      "pros": [
+        "Lleno completo supera las 22–24 horas por encima de 60 °C",
+        "Resistencia extrema a golpes"
+      ],
+      "cons": [
+        "Si solo metes 400 ml de sopa o café, pierde el calor mucho antes de lo esperado",
+        "Pesa 807 g vacío"
+      ],
+      "analysis": "El Stanley Classic de 1 litro es imbatible cuando se aprovecha su capacidad completa. Pero conviene recordar que, a medida que lo vas vaciando a lo largo del día, el último tercio de agua se enfriará más deprisa porque comparte la cámara con 700 ml de aire recién entrado.",
+      "queryES": "Stanley Classic Legendary 1L",
+      "queryUS": "Stanley Classic Legendary 1L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "masa-termica-agua-vs-aire",
+      "heading": "Masa térmica: por qué el volumen de líquido manda",
+      "level": 2,
+      "paragraphs": [
+        "El agua tiene un calor específico altísimo (4,18 J/g·°C): almacena mucha energía térmica por cada centilitro. El aire, en cambio, almacena casi cuatro veces menos energía por gramo y es un gas muy poco denso. Cuando llenas un termo hasta arriba, el 95 % de su interior es masa térmica densa cediendo calor muy despacio.",
+        "Si solo llenas la mitad del termo, reduces a la mitad la energía total almacenada, pero la superficie de las paredes y el tamaño del cuello por donde escapa el calor siguen siendo exactamente igual de grandes. Resultado: cada grado perdido cuesta la mitad de tiempo."
+      ],
+      "callout": {
+        "label": "Regla de los dos centímetros",
+        "text": "Para exprimir al máximo las horas anunciadas por cualquier fabricante, llena el termo hasta 1,5 o 2 centímetros por debajo de la base del tapón. Nunca lo dejes a medias si buscas retención de larga duración."
+      }
+    },
+    {
+      "id": "conveccion-interna-y-vapor",
+      "heading": "Qué ocurre dentro de la cámara de aire cuando queda medio vacío",
+      "level": 2,
+      "paragraphs": [
+        "Cuando queda un hueco grande de aire entre el café y el tapón, el líquido caliente evapora humedad hacia esa cámara vacía y calienta el aire en contacto con la superficie. Ese aire caliente asciende por convección natural hasta la parte inferior del tapón —el punto menos aislado del termo— y cede allí su calor al exterior.",
+        "Al enfriarse, el aire vuelve a bajar hacia el líquido formando un circuito continuo de pérdida térmica interna. Cuanto más pequeño es ese espacio de aire superior, menos convección interna puede producirse."
+      ]
+    },
+    {
+      "id": "problema-termos-comida-medios",
+      "heading": "El mismo error en food jars de comida sólida",
+      "level": 2,
+      "paragraphs": [
+        "En termos de comida sólida el efecto es aún más acusado que en líquidos. Si metes una ración pequeña de 300 ml de lentejas dentro de un tarro de 750 ml, a las cuatro horas estará tibia, no porque el termo esté defectuoso, sino porque más de la mitad del recipiente es aire.",
+        "Por eso conviene tener un food jar de 470–500 ml para raciones individuales normales en lugar de comprar uno de 750 ml o 1 litro 'por si acaso'."
+      ],
+      "bullets": [
+        "Calcula cuántas tazas bebes realmente al día (1 taza = 200–250 ml) antes de elegir tamaño.",
+        "Si te sobra poco líquido en un termo grande a media tarde, bébelo pronto porque se enfriará rápido.",
+        "Con bebida fría y hielo pasa igual: menos aire vacío significa menos deshielo."
+      ]
+    },
+    {
+      "id": "como-elegir-talla-exacta",
+      "heading": "Cómo elegir la talla justa según tu rutina",
+      "level": 2,
+      "paragraphs": [
+        "Para café individual de mañana en coche u oficina, 350–500 ml es el tamaño óptimo. Para jornada completa de infusiones o caldo de una persona, 750 ml funciona mejor que 1 litro si rara vez terminas el litro entero. Reserva el formato de 1 L o 1,2 L únicamente para compartir, para rondas de mate o para días en los que realmente llenas y consumes todo el volumen."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el fabricante dice que aguanta 24 horas y a mí a las 8 horas ya está tibio?",
+      "answer": "Casi siempre ocurre por una combinación de tres factores: llenar el termo solo al 50–60 % de su capacidad, no precalentarlo previamente con agua hirviendo durante 3 minutos, o abrir la tapa varias veces dejando entrar aire frío."
+    },
+    {
+      "question": "¿Puedo llenar el termo hasta el mismo borde metálico?",
+      "answer": "No conviene llenarlo hasta rebosar: deja siempre entre 1,5 y 2 cm libres por debajo de la rosca para que el tapón asiente sin desbordar líquido hirviendo al enroscarlo y evitar quemaduras."
+    },
+    {
+      "question": "¿Si pongo más hielo en un termo medio lleno de agua fría dura más?",
+      "answer": "Sí. Rellenar el espacio vacío con cubitos de hielo macizos elimina la cámara de aire caliente superior y aumenta enormemente la reserva de frío por el calor latente de fusión del hielo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "stanley-classic-legendary-bottle-analisis-opiniones",
+    "thermos-stainless-king-1-2l-analisis-opiniones"
+  ]
+}

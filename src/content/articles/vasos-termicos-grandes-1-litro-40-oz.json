@@ -1,0 +1,260 @@
+{
+  "id": 266,
+  "slug": "vasos-termicos-grandes-1-litro-40-oz",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "vasos-termicos-tumblers",
+  "title": "Vasos Térmicos Grandes de 1,2 Litros (40 oz): Cuál Elegir",
+  "metaDescription": "Guía de compra de vasos de gran formato (1,18 L) para hidratarte toda la mañana con una sola recarga, analizando ergonomía del asa y peso lleno.",
+  "primaryKeyword": "vasos termicos grandes 1 litro 40 oz",
+  "secondaryKeywords": [
+    "vaso termico 1.2 litros",
+    "vaso gigante con pajita",
+    "mejor tumbler 40 oz amazon"
+  ],
+  "searchIntentSummary": "Subcategoría por capacidad extragrande de 40 oz / 1,2 L.",
+  "amazonBrandsModels": [
+    "Stanley Quencher 40 oz",
+    "Simple Modern Trek 40 oz",
+    "BrüMate Era 40 oz",
+    "YETI Rambler 42 oz"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "1,18 L (40 oz) / 1,24 L (42 oz)",
+    "hotColdHours": "40–48 h hielo / 11–12 h frío",
+    "materialGrade": "Acero inoxidable 18/8 (AISI 304)",
+    "lidType": "Tapa con pajita (antisalpicaduras o 100 % estanca)",
+    "cupHolderFit": "Sí (base cónica 74–76 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los vasos térmicos de 40 oz (1,18 litros) permiten cubrir más de la mitad de tu hidratación diaria con un solo llenado y caben en el portavasos del coche gracias a su base cónica. El Stanley Quencher H2.0 es el icono original por su asa cómoda; el Simple Modern Trek ofrece el mismo formato con mejor precio e incluye dos pajitas; pero si buscas que no gotee ni una gota aunque se tumbe en el asiento, el BrüMate Era 40 oz es el único 100 % antifugas.",
+  "comparisonTable": {
+    "caption": "Comparativa de vasos térmicos gigantes de 40–42 oz en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Peso vacío",
+      "¿100 % antifugas tumbado?",
+      "Asa ergonómica",
+      "Cabe en portavasos"
+    ],
+    "rows": [
+      [
+        "Stanley Quencher H2.0",
+        "1,18 L (40 oz)",
+        "650 g",
+        "No (gotea por pajita)",
+        "Sí (inserto suave)",
+        "Sí (75 mm)"
+      ],
+      [
+        "Simple Modern Trek",
+        "1,18 L (40 oz)",
+        "580 g",
+        "No (solo antisalpicaduras)",
+        "Sí (ergonómica)",
+        "Sí (75 mm)"
+      ],
+      [
+        "BrüMate Era 40 oz",
+        "1,18 L (40 oz)",
+        "640 g",
+        "Sí (válvula Ü-Turn bloqueo)",
+        "Sí (acolchada)",
+        "Sí (75 mm)"
+      ],
+      [
+        "YETI Rambler Straw Mug",
+        "1,24 L (42 oz)",
+        "780 g",
+        "No (tapa a presión)",
+        "Sí (acero sólido)",
+        "Sí (base cónica)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BrüMate Era 40 oz (1,18 L)",
+      "badge": "Único 40 oz 100 % antifugas",
+      "bestFor": "Coche, tren y bolso donde el vaso puede volcarse sin derramar ni una gota",
+      "capacitySpec": "1,18 L (40 oz)",
+      "thermalSpec": "24+ h frío (aislamiento BevGuard con capa de cobre)",
+      "priceRange": "46 € – 56 €",
+      "keySpecs": [
+        "Tapa Ü-Turn con válvula interna que sella por completo el paso de la pajita",
+        "Pajita híbrida: tubo interior de acero inoxidable + boquilla superior suave de silicona",
+        "Base cónica de 75 mm compatible con portavasos de coche",
+        "Asa ergonómica con agarre cómodo"
+      ],
+      "pros": [
+        "Puedes girarlo boca abajo con el bloqueo puesto y no cae ni una gota",
+        "La pajita metálica interna no coge olores ni sabor a plástico",
+        "Soporta bebidas con gas cuando está bloqueado sin fugar por la boquilla"
+      ],
+      "cons": [
+        "Precio ligeramente superior al de Simple Modern",
+        "Desmontar la válvula Ü-Turn requiere seguir los pasos del fabricante"
+      ],
+      "analysis": "El gran talón de Aquiles de casi todos los vasos gigantes de 40 oz con pajita es que, en cuanto se tumban en el asiento del coche o en la bolsa de gimnasio, empiezan a gotear alrededor del sorbete. BrüMate resolvió ese problema con su tapa Ü-Turn: giras la ruleta superior a posición cerrada y una válvula interna sella por completo el conducto. Además, su pajita combina acero inoxidable abajo y silicona suave arriba.",
+      "queryES": "Brumate Era 40 oz vaso termico antifugas",
+      "queryUS": "Brumate Era 40 oz leakproof tumbler"
+    },
+    {
+      "name": "Stanley Quencher H2.0 FlowState (40 oz / 1,18 L)",
+      "badge": "El clásico más cómodo de sujetar",
+      "bestFor": "Escritorio, casa y coche en posición vertical",
+      "capacitySpec": "1,18 L (40 oz)",
+      "thermalSpec": "48 h hielo / 11 h frío / 7 h calor",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 reciclado al 90 %",
+        "Tapa giratoria FlowState de 3 posiciones (pajita, sorbo directo, cerrada)",
+        "Asa ancha con inserciones de silicona antideslizante",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "El asa más cómoda del mercado para cargar 1,8 kg de peso cuando va lleno",
+        "Retención de hielo sobresaliente (hasta 2 días)",
+        "Enorme disponibilidad de colores y accesorios compatibles"
+      ],
+      "cons": [
+        "No es hermético si se vuelca lateralmente",
+        "650 g vacío (casi 1,85 kg lleno)"
+      ],
+      "analysis": "El Stanley Quencher de 40 oz sigue siendo el rey indiscutible de los escritorios y portavasos. Su secreto no es solo la estética: al pesar casi 1,85 kilos cuando lo llenas de agua y hielo, tener un asa ancha con recubrimiento gomoso que reparta el peso en cuatro dedos marca la diferencia frente a asas estrechas que se clavan.",
+      "queryES": "Stanley Quencher H2.0 40 oz",
+      "queryUS": "Stanley Quencher H2.0 FlowState 40 oz"
+    },
+    {
+      "name": "Simple Modern Trek 40 oz (1,18 L)",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Conseguir la experiencia 40 oz con menor peso y precio más bajo",
+      "capacitySpec": "1,18 L (40 oz)",
+      "thermalSpec": "24+ h frío (doble pared con capa de cobre)",
+      "priceRange": "29 € – 36 €",
+      "keySpecs": [
+        "Solo 580 g vacío (70 g más ligero que Stanley)",
+        "Incluye 2 pajitas en la caja de serie",
+        "Tapa roscada compatible con posición para diestros y zurdos",
+        "Base estrecha compatible con portavasos"
+      ],
+      "pros": [
+        "Cuesta entre 12 y 16 € menos que Stanley o BrüMate con igual capacidad térmica",
+        "Más ligero en la mano gracias a un espesor de acero optimizado",
+        "Recubrimiento de cobre interno que mantiene el hielo todo el día"
+      ],
+      "cons": [
+        "Tapa a rosca que tampoco es 100 % estanca si se tumba"
+      ],
+      "analysis": "Si quieres probar el formato gigante de 1,18 litros sin pagar cincuenta euros, el Simple Modern Trek es la compra más inteligente en Amazon. Pesa 70 gramos menos vacío, rinde igual en conservación de hielo gracias a su baño de cobre interno y permite orientar el sorbete tanto para diestros como para zurdos.",
+      "queryES": "Simple Modern Trek 40 oz vaso termico",
+      "queryUS": "Simple Modern Trek 40 oz tumbler"
+    },
+    {
+      "name": "YETI Rambler 42 oz Straw Mug (1,24 L)",
+      "badge": "Construcción más robusta",
+      "bestFor": "Uso rudo en obra, campo, furgoneta o playa",
+      "capacitySpec": "1,24 L (42 oz)",
+      "thermalSpec": "24+ h frío (acero grueso 18/8)",
+      "priceRange": "45 € – 55 €",
+      "keySpecs": [
+        "Cuerpo de acero inoxidable de mayor grosor resistente a golpes fuertes",
+        "Asa soldada de acero macizo",
+        "Base cónica apta para portavasos grandes",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "Prácticamente indestructible ante golpes en furgonetas o campings",
+        "Pajita ancha de gran caudal muy cómoda para beber rápido"
+      ],
+      "cons": [
+        "Muy pesado (780 g vacío, más de 2 kg lleno)",
+        "La tapa va a presión sin rosca ni bloqueo hermético"
+      ],
+      "analysis": "El YETI Rambler de 42 oz es el tanque de esta categoría. Con 780 gramos en vacío, está pensado para quienes trabajan en exteriores o salen de acampada y buscan un vaso que soporte caídas sin abollarse, aunque en la mano resulta bastante pesado para uso femenino o niños.",
+      "queryES": "YETI Rambler 42 oz Straw Mug",
+      "queryUS": "YETI Rambler 42 oz Straw Mug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peso-real-lleno-1-8-kilos",
+      "heading": "La realidad del peso lleno: 1,8 a 2 kilos en la mano",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar un vaso de 40 oz (1,18 litros) por su estética en redes sociales, haz la cuenta física: el vaso vacío pesa entre 580 y 780 gramos; al añadir un litro de agua y 200 gramos de hielo, el conjunto alcanza entre 1,8 y 2 kilos.",
+        "Para tenerlo fijo en la mesa de trabajo o en el portavasos del coche no supone problema, pero si piensas caminar 30 minutos con él colgado de la mano, puede resultar fatigoso. En ese caso, una talla intermedia de 30 oz (887 ml) es mucho más equilibrada."
+      ],
+      "callout": {
+        "label": "Bota de silicona recomendada",
+        "text": "Con casi dos kilos de peso lleno, un golpe seco contra el suelo abolla fácilmente la base. Añade una bota protectora de 7,5 cm (compatible con la base estrecha de todos estos 40 oz) para evitar abolladuras."
+      }
+    },
+    {
+      "id": "tapa-a-presion-vs-rosca-vs-antifugas",
+      "heading": "Tapa a presión vs rosca vs válvula Ü-Turn",
+      "level": 2,
+      "paragraphs": [
+        "En un vaso de 1,2 litros, una tapa simplemente encajada a presión (como en YETI) puede saltar si el vaso lleno cae de lado desde el asiento del coche. Las tapas de rosca (Stanley, Simple Modern) no saltan ante caídas, pero siguen goteando por el agujero del sorbete. Solo la válvula cerrada de BrüMate Era permite llevar el vaso tumbado con seguridad."
+      ]
+    },
+    {
+      "id": "compatibilidad-portavasos-europa-vs-eeuu",
+      "heading": "¿Cabe un 40 oz en portavasos de coches europeos?",
+      "level": 2,
+      "paragraphs": [
+        "Todos estos modelos reducen su base inferior a 74–76 mm precisamente para entrar en portavasos estándar. Sin embargo, en coches europeos compactos donde la consola central tiene dos huecos muy pegados o un reposabrazos bajo, la parte superior ancha (10 cm) y el asa lateral pueden chocar con la palanca de cambios si el hueco es poco profundo."
+      ]
+    },
+    {
+      "id": "limpieza-pajitas-largas-de-30-cm",
+      "heading": "Limpieza de pajitas extralargas de 30 cm",
+      "level": 2,
+      "paragraphs": [
+        "Los sorbetes de los vasos de 40 oz miden entre 29 y 31 cm de longitud, por lo que los cepillos cortos estándar de cocina no llegan al centro. Asegúrate de tener un limpiapajitas largo de acero flexible para evitar biofilm en la mitad del tubo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué vaso de 40 oz comprar según tu uso real",
+    "paragraphs": [
+      "Si vas a meter el vaso en una mochila, bolsa de gimnasio o en el asiento del coche sin portavasos firme, elige el BrüMate Era 40 oz sin dudarlo: su cierre antifugas real evita desastres. Si lo quieres para el escritorio de casa, la oficina o el portavasos fijo del coche, el Simple Modern Trek ofrece la mejor relación calidad-precio y menor peso, mientras que el Stanley Quencher H2.0 mantiene el trono en comodidad de asa.",
+      "Reserva el YETI Rambler 42 oz únicamente si priorizas resistencia extrema a golpes en entornos duros y no te importa cargar casi 800 gramos de acero vacío."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos litros son 40 oz en un vaso térmico?",
+      "answer": "40 onzas líquidas estadounidenses equivalen exactamente a 1,18 litros (1.183 ml). Con hielo abundante suelen caber unos 900–950 ml reales de agua líquida."
+    },
+    {
+      "question": "¿Puedo usar un vaso de 40 oz con bebidas calientes?",
+      "answer": "Sí en cuanto al acero (soporta calor), pero nunca debes beber líquidos muy calientes (> 55 °C) a través de una pajita porque te quemarás el paladar al succionar directo del fondo. Para bebidas calientes, retira la pajita y usa la abertura de sorbo directo."
+    },
+    {
+      "question": "¿Por qué suda un poco la tapa superior en verano si el cuerpo no suda?",
+      "answer": "El cuerpo metálico tiene doble pared al vacío, pero la tapa de plástico Tritan o polipropileno es de pared simple. Si hace mucha humedad ambiente y llevas hielo dentro, es normal ver algo de condensación ligera sobre el plástico de la tapa."
+    },
+    {
+      "question": "¿Se venden tapas y pajitas de repuesto para 40 oz?",
+      "answer": "Sí, en Amazon hay packs completos de pajitas de Tritan o silicona de 30–31 cm y tapas de repuesto compatibles tanto para Stanley Quencher como para Simple Modern Trek y BrüMate."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vasos-termicos-asa-sorbete-tumblers",
+    "mejores-vasos-termicos-antifugas-para-coche",
+    "tienen-plomo-vasos-stanley-sello-vacio-explicacion",
+    "que-hacer-si-se-cae-disco-base-termo"
+  ]
+}

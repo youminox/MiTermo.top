@@ -1,0 +1,188 @@
+{
+  "id": 184,
+  "slug": "como-reemplazar-boton-resorte-tapa-owala-contigo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-repuestos-termos",
+  "title": "Cómo Cambiar el Botón o Resorte Roto de una Tapa Owala o Contigo",
+  "metaDescription": "Tutorial paso a paso para diagnosticar pestañas partidas, sustituir el muelle interno en 5 minutos con kit de repuesto y ahorrar el coste de una botella nueva.",
+  "primaryKeyword": "arreglar boton roto tapa owala freesip contigo",
+  "secondaryKeywords": [
+    "boton owala no cierra",
+    "cambiar muelle tapa botella",
+    "reparar tapa termos"
+  ],
+  "searchIntentSummary": "Tutorial de reparación práctica paso a paso.",
+  "amazonBrandsModels": [
+    "Kit Boton Repuesto Owala FreeSip",
+    "Tapa Repuesto Contigo West Loop"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "thermosSpecBadge": {
+    "capacitySpec": "Compatible con Owala FreeSip 16–40 oz / Contigo Autoseal",
+    "hotColdHours": "Mantiene 100 % rendimiento térmico original",
+    "materialGrade": "Polipropileno PP + Muelle acero inoxidable 304",
+    "lidType": "Tapa pulsador con resorte de torsión o compresión",
+    "cupHolderFit": "No aplica (reparación de tapa)"
+  },
+  "directAnswer": "Si la tapa de tu Owala FreeSip no engancha al cerrar o el botón ha saltado tras una caída, puedes repararla en 5 minutos sustituyendo únicamente el botón y el muelle interno con un kit de repuesto (unos 6–9 € en Amazon). Solo necesitas hacer palanca suave con un destornillador plano envuelto en tela para extraer el botón dañado, colocar el resorte nuevo en su alojamiento y encajar el botón a presión hasta oír el clic.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido: reparar pieza suelta vs cambiar tapa completa",
+    "headers": [
+      "Avería observada",
+      "Causa mecánica",
+      "Solución más rentable"
+    ],
+    "rows": [
+      [
+        "La tapa Owala no se queda cerrada",
+        "Pestaña de retención del botón partida",
+        "Sustituir botón + muelle (kit de 6–9 €)"
+      ],
+      [
+        "El botón va duro o no regresa",
+        "Muelle oxidado o restos de azúcar/cal",
+        "Limpieza con vinagre o cambio de resorte"
+      ],
+      [
+        "Se rompió la bisagra trasera de la tapa",
+        "Plástico de la carcasa principal partido",
+        "Comprar tapa completa de repuesto (12–18 €)"
+      ],
+      [
+        "Botón Contigo Autoseal no sella",
+        "Vástago interior deformado o muelle suelto",
+        "Sustituir tapa completa West Loop"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kit de Botón y Resorte de Repuesto para Owala FreeSip",
+      "badge": "Reparación en 5 Minutos (< 9 €)",
+      "bestFor": "Tapa Owala FreeSip que no cierra tras golpe o caída",
+      "capacitySpec": "Compatible con Owala 16 oz, 24 oz, 32 oz y 40 oz",
+      "thermalSpec": "Plástico libre de BPA + muelle acero inoxidable",
+      "priceRange": "6 € – 9 €",
+      "keySpecs": [
+        "Incluye 2 o 4 botones de repuesto, muelles y destornillador pequeño",
+        "Compatible con todas las tallas estándar de Owala FreeSip (no Kids flip)",
+        "Instalación por presión sin pegamentos ni tornillos"
+      ],
+      "pros": [
+        "Ahorra comprar una tapa nueva completa o una botella de 35 €",
+        "Viene en varios colores para combinar con tu botella"
+      ],
+      "cons": [
+        "No sirve si lo que se ha partido es el gancho integrado en la compuerta superior"
+      ],
+      "analysis": "El fallo más frecuente en las botellas Owala FreeSip ocurre cuando caen al suelo con la tapa cerrada: la pequeña pestaña plástica del botón frontal se parte o el muelle sale disparado, dejando la tapa inutilizable porque no engancha. En lugar de desechar una tapa entera de acero y silicona perfecta, estos kits de repuesto incluyen botones moldeados con idéntica geometría y muelles de acero inoxidable. En cinco minutos recuperas el clic firme de fábrica.",
+      "queryES": "kit boton repuesto Owala FreeSip",
+      "queryUS": "Owala FreeSip replacement button spring kit"
+    },
+    {
+      "name": "Tapa de Repuesto Original Contigo West Loop Autoseal",
+      "badge": "Solución Segura para Contigo",
+      "bestFor": "Muelles vencidos o válvulas rotas en Contigo West Loop 470 ml",
+      "capacitySpec": "Compatible con vasos Contigo West Loop 16 oz y 20 oz",
+      "thermalSpec": "Polipropileno PP5 libre de BPA apto para lavavajillas",
+      "priceRange": "12 € – 17 €",
+      "keySpecs": [
+        "Mecanismo Autoseal completo sellado de fábrica",
+        "Incluye botón lateral, seguro superior y bisagra abatible Easy-Clean",
+        "Junta tórica perimetral nueva incluida"
+      ],
+      "pros": [
+        "Garantiza estanqueidad 100 % con bebidas calientes bajo presión",
+        "Renueva también las gomas internas que acumulan olor a café"
+      ],
+      "cons": [
+        "Cuesta casi el doble que un simple kit de botón de Owala"
+      ],
+      "analysis": "A diferencia de la Owala FreeSip, el mecanismo Autoseal de Contigo trabaja con muelles internos sometidos a presión térmica de café a 85 °C y sellados en fábrica dentro del cuerpo plástico. Intentar abrir por la fuerza la carcasa sellada suele romper las pestañas de sujeción y provocar fugas calientes. Cuando el muelle o la válvula de Contigo falla tras años de uso, cambiar la tapa completa es la opción más segura y rápida.",
+      "queryES": "tapa repuesto Contigo West Loop",
+      "queryUS": "Contigo West Loop replacement lid"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-previo-boton-o-compuerta",
+      "heading": "Diagnóstico previo: comprueba si falló el botón o la compuerta",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir un kit de recambio, examina con buena luz las dos piezas que encajan al cerrar la Owala FreeSip. Presiona la tapa abatible hacia abajo y observa qué parte está partida: el gancho superior (que forma parte de la compuerta abatible) o el diente inferior (que forma parte del botón móvil).",
+        "En más del 80 % de las caídas se rompe el diente del botón móvil o se pierde el pequeño resorte cilíndrico que lo empuja hacia fuera. Si el diente roto pertenece al botón, el kit de recambio de 7 € lo soluciona por completo; si se partió el gancho de la compuerta superior, necesitarás una tapa completa nueva."
+      ],
+      "bullets": [
+        "Owala FreeSip: botón extraíble por presión lateral con dos guías.",
+        "Contigo West Loop: mecanismo Autoseal encapsulado; solo admite desmontaje de limpieza en la lengüeta interior, no sustitución fácil de muelle."
+      ]
+    },
+    {
+      "id": "paso-a-paso-cambio-boton-owala",
+      "heading": "Paso a paso: sustituir el botón y resorte de Owala en 5 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Trabaja sobre una mesa despejada con un paño debajo para que no ruede el muelle nuevo si resbala. Coloca la tapa con la compuerta abatible abierta hacia arriba para tener acceso libre al hueco del botón.",
+        "1) Envuelve la punta de un destornillador plano fino (o una herramienta plástica de apertura) con un trozo de tela para no arañar el plástico. 2) Introduce la punta por un lateral del botón roto y haz palanca suave hacia fuera hasta liberar una de las dos pestañas guía laterales; el botón saldrá junto con el muelle viejo. 3) Limpia el hueco con un bastoncillo humedecido en agua tibia para retirar polvo o restos secos de bebida."
+      ],
+      "bullets": [
+        "4) Inserta el muelle nuevo en el alojamiento cilíndrico central del botón nuevo.",
+        "5) Alinea las dos guías laterales del botón con las ranuras de la tapa y presiona recto con el pulgar hasta escuchar un clic seco.",
+        "6) Pulsa cinco veces el botón y cierra la compuerta para verificar que engancha firme y salta con agilidad."
+      ]
+    },
+    {
+      "id": "mantenimiento-para-que-no-se-trabe",
+      "heading": "Cómo evitar que el resorte vuelva a atascarse o partirse",
+      "level": 2,
+      "paragraphs": [
+        "Muchos botones se rompen no por una caída, sino porque el usuario fuerza el pulsador cuando está pegado por restos secos de bebidas isotónicas o café con azúcar. Al endurecerse el recorrido, se ejerce el doble de presión con el pulgar sobre una pestaña de plástico de apenas 2 mm.",
+        "Cada dos semanas, sumerge la tapa abierta en un bol con agua tibia y un chorro de vinagre blanco durante 15 minutos, accionando el botón varias veces bajo el agua. Y recuerda usar el asa abatible de Owala como bloqueo solo cuando el botón esté en reposo, nunca forzando el asa sobre un botón medio hundido."
+      ],
+      "callout": {
+        "label": "Precaución con el lavado a alta temperatura",
+        "text": "Si lavas la tapa en el lavavajillas, colócala siempre en la bandeja superior y evita los programas de desinfección a 70 °C, que vuelven quebradizo el polipropileno del botón con el paso de los meses."
+      }
+    },
+    {
+      "id": "prueba-estanqueidad-despues-de-reparar",
+      "heading": "Verificación de estanqueidad tras montar el botón nuevo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de meter la botella reparada en la mochila junto al portátil, realiza una prueba rápida de cierre. Coloca la tapa en el cuerpo con agua del grifo, cierra la compuerta superior hasta que el botón nuevo haga clic y levanta el asa abatible como bloqueo.",
+        "Agita la botella boca abajo sobre el fregadero durante diez segundos y comprueba que la junta inferior de la compuerta asienta plana sobre la boquilla de silicona sin dejar escapar gotas por el borde."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El botón de repuesto de Owala sirve para todos los tamaños de botella?",
+      "answer": "Sí. Owala utiliza exactamente la misma tapa FreeSip roscada en sus modelos de 16 oz (473 ml), 24 oz (710 ml), 32 oz (946 ml) y 40 oz (1,18 L), por lo que el botón y el resorte de repuesto son universales entre esas cuatro tallas."
+    },
+    {
+      "question": "¿Qué hago si mi tapa Contigo West Loop pierde agua por el botón?",
+      "answer": "Primero remoja la tapa en agua caliente con bicarbonato o pastilla limpiadora durante 30 minutos y acciona el botón repetidamente para despegar posibles restos de leche o cal en la válvula. Si tras limpiar sigue goteando, la junta interna está fatigada y conviene sustituir la tapa completa."
+    },
+    {
+      "question": "¿Se puede imprimir en 3D un botón de Owala?",
+      "answer": "Técnicamente existen archivos STL en repositorios de impresión 3D, pero el PLA estándar se deforma con agua caliente y el desgaste por fricción es rápido. Por 6–9 €, un kit moldeado por inyección en polipropileno con muelle de acero inoxidable dura muchísimo más y encaja sin holguras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-repuestos-stanley-owala-hydro-flask",
+    "mejores-kits-cepillos-limpiar-botellas-termicas",
+    "oxo-good-grips-set-limpieza-botellas-analisis",
+    "bottle-bright-pastillas-limpiadoras-termos-analisis"
+  ]
+}

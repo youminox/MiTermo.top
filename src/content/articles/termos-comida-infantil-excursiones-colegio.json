@@ -1,0 +1,265 @@
+{
+  "id": 278,
+  "slug": "termos-comida-infantil-excursiones-colegio",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "termos-infantiles-bebes",
+  "title": "Termos de Comida para Niños (290 a 400 ml) para Excursiones",
+  "metaDescription": "Selección de mini food jars de apertura sencilla que los niños de Primaria pueden desenroscar solos en excursiones escolares sin ayuda.",
+  "primaryKeyword": "termos comida infantil excursiones colegio",
+  "secondaryKeywords": [
+    "termo comida pequeño niños",
+    "termo macarrones colegio",
+    "food jar facil abrir niños"
+  ],
+  "searchIntentSummary": "Subcategoría de termos de comida tamaño infantil.",
+  "amazonBrandsModels": [
+    "Thermos FUNtainer Food Jar 290 ml",
+    "Skip Hop Zoo Food Jar",
+    "Laken Infantil Solidos 350 ml",
+    "b.box Insulated Food Jar"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "290 ml – 350 ml (ración infantil exacta)",
+    "hotColdHours": "5–7 h calor / 7–10 h frío",
+    "materialGrade": "Acero inoxidable 18/8 sin BPA",
+    "lidType": "Tapa ancha antideslizante fácil de abrir para niños",
+    "cupHolderFit": "Altura compacta para mochila escolar pequeña"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "10 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que un niño de Infantil o Primaria pueda comer caliente en una excursión escolar sin depender del profesor para abrir el envase, el mejor termo de comida es el b.box Insulated Food Jar (335 ml) por sus asas integradas que hacen palanca al desenroscar y su tope de silicona antideslizante. Si buscas máxima retención térmica y resistencia probada en patio, el Thermos FUNtainer Food Jar (290 ml) y el Laken Infantil Sólidos (350 ml) son las alternativas más fiables en Amazon.",
+  "comparisonTable": {
+    "caption": "Comparativa de los 4 mejores mini food jars infantiles para excursiones",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Calor / Frío",
+      "Cubierto incluido",
+      "Facilidad apertura niño",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "b.box Insulated Food Jar",
+        "335 ml",
+        "5 h calor / 7 h frío",
+        "Spork de silicona encajado",
+        "Muy alta (asas laterales)",
+        "24 € – 30 €"
+      ],
+      [
+        "Thermos FUNtainer Food Jar",
+        "290 ml",
+        "5 h calor / 7 h frío",
+        "No (290 ml) / Sí (470 ml)",
+        "Alta (tapa con muescas)",
+        "18 € – 25 €"
+      ],
+      [
+        "Laken Infantil Sólidos",
+        "350 ml",
+        "8–10 h calor / 12 h frío",
+        "No (funda neopreno sí)",
+        "Media (tapa lisa)",
+        "22 € – 28 €"
+      ],
+      [
+        "Skip Hop Zoo Food Jar",
+        "325 ml",
+        "7 h calor / 5 h frío",
+        "Spork lateral acoplado",
+        "Alta",
+        "20 € – 26 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "b.box Insulated Food Jar",
+      "badge": "Más fácil de abrir solo",
+      "bestFor": "Niños de 3 a 8 años en excursiones y comedor donde deben abrir el termo sin ayuda",
+      "capacitySpec": "335 ml",
+      "thermalSpec": "5 h calor / 7 h frío",
+      "priceRange": "24 € – 30 €",
+      "keySpecs": [
+        "Asas laterales integradas en la base y tapa texturizada para hacer fuerza en sentido contrario",
+        "Incluye spork blando que encaja en la base de silicona inferior",
+        "Tope de seguridad que impide que los niños aprieten la rosca en exceso",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "El diseño con asas y base de goma permite al niño hacer palanca sin que gire todo el termo",
+        "El cubierto queda guardado en la base sin perderse en la mochila",
+        "Boca muy ancha y cómoda para manos pequeñas"
+      ],
+      "cons": [
+        "La base de silicona abulta un poco más en bolsas térmicas estrechas",
+        "Retención de 5 h justa si salen a las 8:00 y comen a las 14:30 sin precalentar"
+      ],
+      "analysis": "El mayor fallo de los termos de comida para niños no es el aislamiento, sino que la succión del vapor caliente al enfriarse deja la tapa tan dura que un niño de 5 años no puede abrirla en el autobús o el parque. El b.box Insulated Food Jar resuelve esa limitación física con dos asas de agarre en el cuerpo y una tapa ancha con relieve ergonómico: el niño sujeta las asas entre las piernas o con una mano y gira la tapa sin esfuerzo. Además, su spork blando va encajado en el protector inferior y sus 335 ml clavan la ración infantil de pasta, albóndigas o crema.",
+      "queryES": "b.box termo comida 335 ml",
+      "queryUS": "b.box insulated food jar"
+    },
+    {
+      "name": "Thermos FUNtainer Food Jar 290 ml",
+      "badge": "El más compacto y duradero",
+      "bestFor": "Raciones de Infantil (3–6 años), fruta troceada, yogur o pasta corta",
+      "capacitySpec": "290 ml (10 oz)",
+      "thermalSpec": "5 h calor / 7 h frío",
+      "priceRange": "18 € – 25 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 con aislamiento al vacío Thermax",
+        "Tapa ergonómica con muescas profundas antideslizantes para dedos pequeños",
+        "Boca ancha de 70 mm y base antideslizante resistente a golpes",
+        "Disponible en decenas de diseños infantiles oficiales"
+      ],
+      "pros": [
+        "Peso y altura mínimos para mochilas pequeñas de guardería",
+        "Prácticamente irrompible ante caídas en el patio o excursiones",
+        "Cierre 100 % hermético con caldos y cremas"
+      ],
+      "cons": [
+        "El modelo de 290 ml no incluye cuchara plegable (solo la versión de 470 ml)",
+        "Los 290 ml se quedan algo justos a partir de los 8–9 años"
+      ],
+      "analysis": "El Thermos FUNtainer de 290 ml es el estándar escolar más probado año tras año. Sus muescas laterales en la tapa facilitan el agarre sin añadir asas voluminosas, por lo que cabe en cualquier fiambrera infantil estándar. Para que aguante hasta la hora de comer en excursiones de invierno, precaliéntalo 3 minutos con agua hirviendo antes de meter los macarrones o lentejas.",
+      "queryES": "Thermos FUNtainer Food Jar 290 ml",
+      "queryUS": "Thermos FUNtainer Food Jar 10 oz"
+    },
+    {
+      "name": "Laken Infantil Sólidos 350 ml",
+      "badge": "Mayor retención de calor",
+      "bestFor": "Excursiones largas de invierno con muchas horas entre salida y comida",
+      "capacitySpec": "350 ml",
+      "thermalSpec": "8–10 h calor / 12–24 h frío",
+      "priceRange": "22 € – 28 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 fabricado con altos estándares europeos",
+        "Incluye funda de neopreno con asa de velcro para colgar y proteger de golpes",
+        "Capacidad de 350 ml apta hasta los 9–10 años"
+      ],
+      "pros": [
+        "Aguanta caliente 2–3 horas más que los modelos de 290 ml",
+        "La funda de neopreno amortigua caídas y facilita el transporte"
+      ],
+      "cons": [
+        "La tapa lisa puede costar un poco más de abrir a niños menores de 5 años si se aprieta fuerte",
+        "No incluye cuchara"
+      ],
+      "analysis": "La marca española Laken ofrece en este termo de 350 ml un aislamiento claramente superior para excursiones de todo el día en otoño e invierno. La funda de neopreno incluida es un acierto doble: evita abolladuras si cae al suelo de piedra y añade un asa con velcro para sujetarlo a la mochila.",
+      "queryES": "Laken termo solidos 350 ml",
+      "queryUS": "Laken stainless steel food thermos 350 ml"
+    },
+    {
+      "name": "Skip Hop Zoo Food Jar 325 ml",
+      "badge": "Mejor con cubierto lateral",
+      "bestFor": "Niños de 2 a 6 años que reconocen su termo por el diseño de animales",
+      "capacitySpec": "325 ml",
+      "thermalSpec": "7 h calor / 5 h frío",
+      "priceRange": "20 € – 26 €",
+      "keySpecs": [
+        "Incluye tenedor-cuchara acoplado en el soporte lateral del cuerpo",
+        "Acero inoxidable 18/8 con tapa ancha fácil de girar",
+        "Diseño coordinado con mochilas y botellas de la colección Zoo"
+      ],
+      "pros": [
+        "No hace falta recordar meter cubierto aparte",
+        "Muy fácil de identificar entre 25 mochilas iguales en clase"
+      ],
+      "cons": [
+        "El cubierto lateral va al aire (conviene meter el termo en una bolsita)",
+        "Pintura exterior algo sensible al lavavajillas"
+      ],
+      "analysis": "El Skip Hop Zoo Food Jar combina 325 ml de capacidad con un soporte lateral integrado para el spork, evitando que el niño se olvide la cuchara en casa. Su estética animal facilita la autonomía en los más pequeños.",
+      "queryES": "Skip Hop Zoo termo comida 325 ml",
+      "queryUS": "Skip Hop Zoo insulated food jar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "truco-evitar-tapa-pegada-vacio",
+      "heading": "El truco para que la tapa no se quede pegada por vacío en la excursión",
+      "level": 2,
+      "paragraphs": [
+        "Incluso el termo más fácil de abrir se convertirá en un bloque imposible para un niño de 6 años si cierras la tapa justo cuando la comida está hirviendo a 100 °C. Al pasar 5 horas y enfriarse ligeramente el vapor interior, se crea una depresión atmosférica que succiona la tapa hacia dentro.",
+        "Para evitarlo sin perder calor, precalienta el termo 3 minutos con agua caliente, vacía el agua, mete la comida caliente (a unos 80–85 °C), espera 45 segundos con la tapa solo apoyada encima para que salga el exceso de vapor, y luego enrosca firme pero sin apretar con toda tu fuerza de adulto."
+      ],
+      "callout": {
+        "label": "Prueba del niño en casa",
+        "text": "Antes de la excursión, deja que sea tu hijo quien enrosque y desenrosque la tapa vacía en casa; así compruebas que no la cierras más fuerte de lo que sus manos pueden abrir."
+      }
+    },
+    {
+      "id": "que-comidas-llevar-en-excursion",
+      "heading": "Qué comidas funcionan mejor (y cuáles evitar) en excursiones escolares",
+      "level": 2,
+      "paragraphs": [
+        "En una excursión donde los niños comen sentados en la hierba o en bancos de parque, prioriza alimentos húmedos que no necesiten cortarse con cuchillo: macarrones cortos con tomate o boloñesa, arroz a la cubana, albóndigas en salsa, lentejas o purés espesos.",
+        "Evita caldos muy líquidos si el niño aún es pequeño (riesgo de mancharse en el autobús o parque) y evita alimentos fritos crujientes como croquetas o nuggets, que se ablandan con el vapor encerrado."
+      ]
+    },
+    {
+      "id": "capacidad-segun-edad",
+      "heading": "Capacidad recomendada según edad: 290 ml frente a 350–400 ml",
+      "level": 2,
+      "paragraphs": [
+        "Un envase de 290 a 335 ml llena perfectamente a niños de 2 a 6 años sin añadir peso innecesario en su mochila de excursión. A partir de los 7–9 años, conviene subir a 350–400 ml (o 470 ml en preadolescentes) para cubrir su apetito tras una mañana caminando."
+      ],
+      "bullets": [
+        "Precalienta siempre el termo 3 minutos para que llegue a más de 60 °C a las 13:30.",
+        "Envuelve una servilleta alrededor de la cuchara y el termo dentro de una bolsa de tela.",
+        "Marca tanto el cuerpo como la tapa con etiqueta resistente al agua."
+      ]
+    },
+    {
+      "id": "lavado-y-desinfeccion-tras-excursion",
+      "heading": "Lavado rápido al volver de la excursión para evitar olores en la mochila",
+      "level": 2,
+      "paragraphs": [
+        "Al regresar de una excursión escolar, es habitual que queden restos de salsa de tomate o queso fundido pegados a la junta de silicona de la tapa durante horas. Abre el termo nada más llegar a casa, retira la goma de silicona con la punta de una cucharilla y lava ambas piezas con agua caliente y jabón neutro.",
+        "Si ha quedado olor fuerte a tomate o especias, deja el termo una hora con agua tibia y una cucharadita de bicarbonato sódico y déjalo secar boca abajo toda la noche."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el mejor termo de comida infantil para excursiones",
+    "paragraphs": [
+      "El factor decisivo en edades tempranas es la facilidad de apertura autónoma. Si tu hijo tiene entre 3 y 6 años, el b.box Insulated Food Jar de 335 ml le da la mejor palanca gracias a sus asas laterales y además incluye spork acoplado en la base.",
+      "Si buscas algo más compacto para mochilas diminutas de guardería, el Thermos FUNtainer de 290 ml es el más ligero y resistente; mientras que para excursiones de invierno de todo el día donde el calor debe durar 8 horas, el Laken de 350 ml con funda de neopreno ofrece el mejor aislamiento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas horas aguanta caliente la comida en un termo infantil de 300 ml?",
+      "answer": "Al tener menor volumen de masa caliente que un termo de adulto, aguanta entre 5 y 7 horas en buen estado (8 horas si es un modelo como Laken), siempre que lo precalientes antes con agua hirviendo."
+    },
+    {
+      "question": "¿Se puede meter un termo de comida infantil en el microondas del colegio?",
+      "answer": "No, jamás. Todos estos termos térmicos son de acero inoxidable y provocarían chispas en el microondas. La comida se mete ya bien caliente desde casa."
+    },
+    {
+      "question": "¿Qué hago si mi hijo no tiene fuerza para abrir el termo en el parque?",
+      "answer": "No aprietes la tapa al máximo por la mañana, deja salir 45 segundos el primer vapor antes de cerrar y elige modelos con asas o muescas profundas como b.box o Thermos FUNtainer."
+    },
+    {
+      "question": "¿Sirven estos mini food jars para llevar fruta fresca o yogur en verano?",
+      "answer": "Sí. Preenfría el termo 5 minutos con agua fría y hielo, vacíalo e introduce macedonia, sandía o yogur bien frío de nevera: aguantará fresco 7–10 horas sin placa de hielo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-infantiles-colegio",
+    "mejores-termos-papillas-biberon-bebe",
+    "como-llevar-agua-caliente-termo-biberon-formula-oms",
+    "biberon-preparado-portabiberon-vs-agua-en-termo"
+  ]
+}

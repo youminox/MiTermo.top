@@ -1,0 +1,205 @@
+{
+  "id": 144,
+  "slug": "como-medir-rosca-boca-botella-tapas-compatibles",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-repuestos-termos",
+  "title": "Cómo Medir la Boca y Rosca de tu Botella para Acertar con Tapas",
+  "metaDescription": "Guía con regla o calibre (diámetro interior, exterior y paso de rosca) con tabla de compatibilidad cruzada entre Hydro Flask, Simple Modern, Iron Flask y Takeya.",
+  "primaryKeyword": "como medir boca rosca botella termica tapa compatible",
+  "secondaryKeywords": [
+    "tapas compatibles hydro flask iron flask",
+    "medida boca ancha 58 mm",
+    "rosca universal botellas termicas"
+  ],
+  "searchIntentSummary": "Guía técnica de compatibilidad cruzada entre marcas.",
+  "amazonBrandsModels": [
+    "Hydro Flask Flex Straw Cap",
+    "Tapa Repuesto Boca Ancha 58 mm"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Estándar Wide Mouth 58 mm vs Standard Mouth 48 mm",
+    "hotColdHours": "Estanqueidad garantizada solo si coincide paso de rosca",
+    "materialGrade": "Polipropileno PP + junta tórica de silicona",
+    "lidType": "Tapas de pajita, Chug Cap, Loop Cap y Flip Lid",
+    "cupHolderFit": "No aplica (guía de compatibilidad)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para no equivocarte al comprar una tapa de repuesto en Amazon, mide dos cotas en el cuello de tu botella con una regla o calibre: el diámetro interior de la boca (el estándar de boca ancha más universal es ~57–58 mm) y el diámetro exterior incluyendo los filetes de rosca (unos 62–63 mm). Además, verifica el tipo de rosca (rosca exterior en el cuello frente a rosca interior): Hydro Flask Wide Mouth, Iron Flask, Simple Modern Summit y Takeya comparten el estándar de 58 mm y sus tapas suelen ser intercambiables entre sí.",
+  "comparisonTable": {
+    "caption": "Tabla de medidas reales y compatibilidad cruzada entre marcas populares de Amazon",
+    "headers": [
+      "Familia / Marca",
+      "Diámetro interior boca",
+      "Tipo de rosca",
+      "Compatibilidad cruzada frecuente",
+      "Observación clave"
+    ],
+    "rows": [
+      [
+        "Hydro Flask Wide Mouth",
+        "58 mm (2,28\")",
+        "Rosca exterior en cuello",
+        "Iron Flask, Simple Modern Summit, Takeya Actives, Mira",
+        "El estándar más universal en Amazon"
+      ],
+      [
+        "Hydro Flask Standard Mouth",
+        "48 mm (1,91\")",
+        "Rosca exterior estrecha",
+        "Simple Modern Ascent / marcas OEM de 48 mm",
+        "No vale para tapas Wide Mouth"
+      ],
+      [
+        "YETI Rambler Bottle",
+        "65 mm (en base cuello)",
+        "Rosca interior gruesa",
+        "Solo tapas YETI Rambler (Chug, TripleHaul, Straw)",
+        "Paso de rosca propietario exclusivo"
+      ],
+      [
+        "Chilly's / 24Bottles Clima",
+        "32–33 mm",
+        "Rosca interior en cuello estrecho",
+        "Tapas deportivas tipo 'cola' 33 mm",
+        "Verificar si el tapón rosca por dentro o fuera"
+      ],
+      [
+        "Owala FreeSip",
+        "58 mm aprox.",
+        "Rosca exterior propietaria",
+        "Solo tapas originales Owala FreeSip",
+        "Paso de rosca distinto a Hydro Flask"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hydro Flask Wide Mouth Flex Straw Cap",
+      "badge": "Tapa de pajita de referencia (58 mm)",
+      "bestFor": "Añadir pajita abatible estanca a botellas Wide Mouth de 58 mm",
+      "capacitySpec": "Compatible con bocas de 58 mm (12 a 64 oz)",
+      "thermalSpec": "Tapa aislada Honeycomb para mantener el frío",
+      "priceRange": "15 € – 20 €",
+      "keySpecs": [
+        "Junta interior de silicona gruesa y asa flexible Flex Strap",
+        "Pajita recortable adaptable a alturas de 12 oz, 24 oz, 32 oz o 40 oz",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "Encaja perfecta en Hydro Flask Wide Mouth y en la mayoría de clones de 58 mm",
+        "Cierre muy firme cuando la boquilla está abatida"
+      ],
+      "cons": [
+        "No compatible con bebidas calientes ni con gas"
+      ],
+      "analysis": "La Flex Straw Cap de Hydro Flask es una de las tapas más buscadas como repuesto o mejora porque convierte cualquier botella clásica de rosca de 58 mm en una botella deportiva de uso rápido con una mano, manteniendo además compatibilidad con marcas como Iron Flask o Takeya.",
+      "queryES": "Hydro Flask Flex Straw Cap",
+      "queryUS": "Hydro Flask Wide Mouth Flex Straw Cap"
+    },
+    {
+      "name": "Tapa de Repuesto Boca Ancha 58 mm (Tipo Pajita / Chug Compatible)",
+      "badge": "Repuesto económico multimarca",
+      "bestFor": "Sustituir tapas perdidas o rotas en Iron Flask, Simple Modern Summit o Hydro Flask",
+      "capacitySpec": "Diámetro 58 mm (2,28\")",
+      "thermalSpec": "Junta de silicona libre de BPA",
+      "priceRange": "9 € – 14 €",
+      "keySpecs": [
+        "Incluye 2 pajitas largas y cepillo limpiador en la mayoría de packs",
+        "Rosca estándar de 2,28 pulgadas (58 mm)",
+        "Asa rígida superior para mosquetón"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que un repuesto oficial de marca premium",
+        "Resuelve al instante tapas agrietadas por caídas"
+      ],
+      "cons": [
+        "Comprueba que tu botella sea rosca exterior de 58 mm y no YETI u Owala"
+      ],
+      "analysis": "Los repuestos compatibles de 58 mm permiten estrenar tapa con pajita o tapón Chug por unos diez euros. Antes de comprar, asegúrate con una regla de que tu botella mide exactamente 58 mm de hueco interior y tiene la rosca por fuera del cuello metálico.",
+      "queryES": "tapa repuesto botella boca ancha 58 mm",
+      "queryUS": "wide mouth replacement straw lid 58mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tres-medidas-con-regla-o-calibre",
+      "heading": "Las 3 comprobaciones con una regla antes de pedir tu tapa",
+      "level": 2,
+      "paragraphs": [
+        "Muchas devoluciones de tapas en Amazon ocurren porque el comprador mide la parte exterior de la tapa vieja en lugar de medir el cuello de acero de la botella. Para acertar a la primera, apoya una regla milimetrada o un pie de rey sobre la boca abierta de la botella.",
+        "Primero, mide el diámetro interior del agujero (de pared interior a pared interior): si mide 5,7–5,8 cm estás ante el estándar Wide Mouth. Segundo, mide el diámetro exterior incluyendo los hilos de la rosca (unos 6,2–6,3 cm). Tercero, fíjate en si la rosca está tallada por fuera del cuello metálico o por dentro."
+      ],
+      "bullets": [
+        "58 mm interior + rosca exterior: estándar Wide Mouth (Hydro Flask, Iron Flask, Simple Modern Summit, Takeya).",
+        "48 mm interior + rosca exterior: estándar Standard Mouth (Hydro Flask estrecha).",
+        "32–33 mm interior + rosca interior: botellas tipo 'cola' (Chilly's, 24Bottles, Laken Classic estrecha)."
+      ]
+    },
+    {
+      "id": "por-que-dos-botellas-de-58mm-a-veces-no-encajan",
+      "heading": "El detalle oculto: el paso de rosca y la altura de la junta",
+      "level": 2,
+      "paragraphs": [
+        "Aunque dos botellas midan exactamente 58 mm de boca interior, pueden no ser compatibles si cambia el paso de rosca (la inclinación y el número de vueltas del hilo metálico). Es exactamente lo que ocurre con Owala FreeSip o con algunos termos chinos genéricos de supermercado.",
+        "Cuando una tapa compatible entra 'casi bien' pero notas que se endurece a media vuelta o baila ligeramente, no la fuerces: aunque consigas apretarla, la junta de silicona no comprimirá uniforme contra el labio de acero y acabará goteando dentro de la mochila."
+      ],
+      "callout": {
+        "label": "Regla para botellas YETI y Owala",
+        "text": "Ni YETI Rambler ni Owala FreeSip siguen el paso de rosca de Hydro Flask. Para esas dos marcas, compra siempre tapas originales o repuestos que indiquen explícitamente el modelo exacto en el título."
+      }
+    },
+    {
+      "id": "que-hacer-con-altura-de-pajita",
+      "heading": "Cómo ajustar la longitud de la pajita si compras tapa universal",
+      "level": 2,
+      "paragraphs": [
+        "Las tapas de pajita de 58 mm suelen enviarse con tubos largos pensados para botellas de 1 litro o 40 oz (unos 22–24 cm de longitud). Si tu botella es de 500 ml o 650 ml, tendrás que cortar el tubo inferior con unas tijeras.",
+        "Apoya la pajita al lado del cuerpo exterior de la botella (calculando unos 5 mm de margen sobre el fondo para que no haga ventosa contra la base) y realiza un corte limpio en diagonal (en ángulo de 45°): ese bisel evita que el tubo se pegue al fondo y facilita absorber hasta la última gota."
+      ]
+    },
+    {
+      "id": "cuando-cambiar-tapa-vs-solo-junta",
+      "heading": "Cuándo basta con cambiar la junta de silicona y cuándo cambiar la tapa",
+      "level": 2,
+      "paragraphs": [
+        "Antes de gastar 15 € en una tapa nueva porque la tuya gotea, revisa la junta de silicona interior. En el 80 % de los casos el problema es una junta mordida, sucia o dada de sí que cuesta 2 euros reemplazar.",
+        "Solo necesitas comprar una tapa completa si se ha rajado el plástico de la rosca tras una caída, si se ha roto el muelle del botón pulsador o si quieres cambiar de sistema (por ejemplo, pasar de tapón de rosca a tapón con pajita)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las tapas de Hydro Flask sirven para Simple Modern o Iron Flask?",
+      "answer": "Sí, en el formato Wide Mouth de 58 mm las tapas de Hydro Flask, Iron Flask, Simple Modern Summit y Takeya Actives son compatibles entre sí en la gran mayoría de capacidades (de 18 a 64 oz)."
+    },
+    {
+      "question": "¿Sirve una tapa de 58 mm para una botella YETI Rambler?",
+      "answer": "No. Las botellas YETI Rambler tienen una boca más ancha (~65 mm) y rosca interior propietaria, por lo que no admiten tapas estándar de Hydro Flask ni de Iron Flask."
+    },
+    {
+      "question": "¿Cómo sé si mi botella es Wide Mouth o Standard Mouth?",
+      "answer": "Mide el hueco de la boca abierta con una regla: si mide casi 6 cm (57–58 mm) es Wide Mouth; si mide menos de 5 cm (48 mm) es Standard Mouth."
+    },
+    {
+      "question": "¿Qué hago si la tapa nueva encaja en la rosca pero gotea un poco?",
+      "answer": "Comprueba primero que la junta de silicona interior de la tapa nueva esté bien asentada en su canal y limpia. Si sigue goteando al apretar, significa que el cuello de tu botella es ligeramente más corto o tiene distinto paso de rosca y esa tapa no sella bien."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-repuestos-stanley-owala-hydro-flask",
+    "mejores-kits-cepillos-limpiar-botellas-termicas",
+    "oxo-good-grips-set-limpieza-botellas-analisis",
+    "bottle-bright-pastillas-limpiadoras-termos-analisis"
+  ]
+}

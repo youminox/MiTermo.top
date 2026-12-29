@@ -1,0 +1,264 @@
+{
+  "id": 250,
+  "slug": "vasos-termicos-posavasos-coche-base-estrecha",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "vasos-termicos-tumblers",
+  "title": "Vasos Térmicos que Caben en el Posavasos del Coche (≤ 7,6 cm)",
+  "metaDescription": "Listado verificado de tumblers y botellas con base cónica estrecha que encajan en coches europeos y americanos sin adaptadores ni balanceos.",
+  "primaryKeyword": "vasos termicos posavasos coche base estrecha",
+  "secondaryKeywords": [
+    "termo que quepa en el coche",
+    "medida posavasos coche vaso termico",
+    "botella base estrecha coche"
+  ],
+  "searchIntentSummary": "Selección comercial de vasos y termos verificados con base estrecha para coche.",
+  "amazonBrandsModels": [
+    "Stanley Quencher H2.0",
+    "Simple Modern Trek",
+    "Contigo West Loop",
+    "Owala FreeSip Sway"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "470 ml a 1,18 L con base ≤ 76 mm",
+    "hotColdHours": "5-12 h calor / 12-48 h hielo según modelo",
+    "materialGrade": "Acero inoxidable 18/8 libre de BPA",
+    "lidType": "Pajita, botón AutoSeal o rosca",
+    "cupHolderFit": "Verificado ≤ 76 mm (sin adaptadores)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1480,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que un vaso térmico o termo entre sin problemas en el portavasos de un coche europeo estándar sin necesitar adaptadores, su base inferior debe medir 76 mm (7,6 cm) o menos. Los cuatro modelos mejor valorados en Amazon que cumplen esta medida exacta son el Stanley Quencher H2.0 (75 mm incluso en 1,18 L), el Simple Modern Trek (73 mm), el Contigo West Loop AutoSeal (73 mm para café hermético) y el Owala FreeSip Sway.",
+  "comparisonTable": {
+    "caption": "Vasos térmicos y termos verificados con base ≤ 76 mm para posavasos de coche",
+    "headers": [
+      "Modelo",
+      "Diámetro de base real",
+      "Capacidad",
+      "Hermético si vuelca",
+      "Ideal para",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Stanley Quencher H2.0 FlowState",
+        "75 mm (7,5 cm)",
+        "887 ml / 1,18 L",
+        "No (resiste salpicaduras)",
+        "Agua fría todo el día en carretera",
+        "42 € – 52 €"
+      ],
+      [
+        "Simple Modern Trek 40 oz",
+        "73 mm (7,3 cm)",
+        "887 ml / 1,18 L",
+        "No (tapa pajita silicona)",
+        "Coches europeos con huecos muy justos",
+        "30 € – 38 €"
+      ],
+      [
+        "Contigo Autoseal West Loop",
+        "73 mm (7,3 cm)",
+        "470 ml (16 oz)",
+        "Sí (100 % estanco)",
+        "Café caliente con botón 1 mano",
+        "22 € – 30 €"
+      ],
+      [
+        "Owala FreeSip Sway 30 oz",
+        "74 mm (7,4 cm)",
+        "887 ml (30 oz)",
+        "Sí (boquilla cerrada)",
+        "Agua fría en coche + mochila",
+        "36 € – 44 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stanley Quencher H2.0 FlowState 40 oz (1,18 L)",
+      "badge": "Más capacidad en 75 mm",
+      "bestFor": "Viajes largos en carretera con más de 1 litro de agua fría y hielo",
+      "capacitySpec": "887 ml (30 oz) y 1,18 L (40 oz)",
+      "thermalSpec": "11 h frío / 48 h hielo (acero 18/8 reciclado)",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Base estrechada de 75 mm que encaja en posavasos estándar",
+        "Asa lateral ergonómica elevada para no chocar con la consola",
+        "Tapa giratoria FlowState de 3 posiciones con pajita",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "Permite llevar 1,18 litros reales sin usar adaptadores en el coche",
+        "El asa queda por encima de casi todos los posavasos bajos",
+        "Mantiene el hielo durante dos días de viaje"
+      ],
+      "cons": [
+        "Si pones bota de silicona gruesa sube a 79 mm y puede no entrar",
+        "No es estanco si se cae fuera del hueco"
+      ],
+      "analysis": "La razón principal por la que el Stanley Quencher se volvió imprescindible para conductores es su silueta escalonada: arriba es un vaso ancho de 10 cm para meter hielo sin parar, pero los últimos 7 centímetros inferiores se estrechan a exactamente 75 mm. Eso le permite encajar en posavasos donde no cabe ninguna botella cilíndrica de 1 litro. Además, el asa está soldada lo bastante arriba como para librar el borde de la consola central en la mayoría de turismos y SUV, aunque en coches muy compactos conviene medir si hay dos posavasos pegados.",
+      "queryES": "Stanley Quencher H2.0 40 oz",
+      "queryUS": "Stanley Quencher H2.0 FlowState 40 oz"
+    },
+    {
+      "name": "Simple Modern Trek Tumbler 40 oz (1,18 L)",
+      "badge": "Base más estrecha (73 mm)",
+      "bestFor": "Coches europeos compactos con posavasos ajustados de 74-75 mm",
+      "capacitySpec": "887 ml (30 oz) y 1,18 L (40 oz)",
+      "thermalSpec": "Doble pared con revestimiento de cobre (24+ h frío)",
+      "priceRange": "30 € – 38 €",
+      "keySpecs": [
+        "Base cónica de 73 mm (2 mm más estrecha que Stanley)",
+        "Tapa con junta de silicona en la pajita menos propensa a fugas",
+        "Incluye 2 pajitas reutilizables",
+        "Asa ergonómica cómoda"
+      ],
+      "pros": [
+        "Entra en portavasos europeos donde el Stanley queda demasiado apretado",
+        "Cuesta entre 10 € y 14 € menos que el Stanley Quencher",
+        "La junta de silicona de la tapa reduce salpicaduras al frenar"
+      ],
+      "cons": [
+        "Menos robusto frente a golpes fuertes que el acero grueso de Stanley",
+        "Colores con stock algo más cambiante en Amazon España"
+      ],
+      "analysis": "Muchos conductores europeos descubren tarde que el posavasos de su coche mide exactamente 75 mm y que un Stanley Quencher de 75 mm raspa o entra forzado. El Simple Modern Trek recorta la base a 73 mm, ganando esos milímetros vitales de holgura para entrar y salir con una sola mano mientras conduces, y además cuesta unos 12 € menos e incluye dos pajitas.",
+      "queryES": "Simple Modern Trek 40 oz",
+      "queryUS": "Simple Modern Trek 40 oz Tumbler"
+    },
+    {
+      "name": "Contigo Autoseal West Loop 470 ml (16 oz)",
+      "badge": "Mejor para café al volante",
+      "bestFor": "Beber café caliente con una mano sin apartar la vista de la carretera",
+      "capacitySpec": "470 ml (16 oz)",
+      "thermalSpec": "5 h calor / 12 h frío",
+      "priceRange": "22 € – 30 €",
+      "keySpecs": [
+        "Diámetro uniforme de 73 mm en toda la base",
+        "Botón lateral AutoSeal: se sella automáticamente al soltar",
+        "Seguro deslizante superior antiapertura accidental",
+        "100 % hermético en cualquier ángulo"
+      ],
+      "pros": [
+        "Cero riesgo de quemaduras o derrames aunque frenes de emergencia",
+        "Encaja perfecto en portavasos estrechos de cualquier coche",
+        "Muy ligero para manejar con dos dedos mientras conduces"
+      ],
+      "cons": [
+        "Menor capacidad (470 ml) frente a los tumblers grandes",
+        "Retención de calor de 5 horas (suficiente para trayecto y mañana)"
+      ],
+      "analysis": "Para café caliente en carretera, un tumbler con pajita es peligroso e incómodo. El Contigo West Loop mantiene una base estrecha de 73 mm sin asas que estorben junto a la palanca de cambios y permite beber pulsando un botón con el pulgar. En cuanto sueltas el dedo, queda completamente sellado.",
+      "queryES": "Contigo West Loop 470 ml",
+      "queryUS": "Contigo Autoseal West Loop 16 oz"
+    },
+    {
+      "name": "Owala FreeSip Sway 30 oz (887 ml)",
+      "badge": "Estanco + base coche",
+      "bestFor": "Alternar entre el posavasos del coche y llevar la botella tumbada en mochila",
+      "capacitySpec": "887 ml (30 oz) / 1,18 L (40 oz)",
+      "thermalSpec": "Triple capa al vacío (24 h frío)",
+      "priceRange": "36 € – 44 €",
+      "keySpecs": [
+        "Base estrechada de 74 mm apta para portavasos",
+        "Tapa FreeSip hermética con boquilla cubierta por botón",
+        "Asa superior abatible tipo cubo (no lateral)",
+        "Apta para beber por pajita interna o a trago"
+      ],
+      "pros": [
+        "A diferencia del Quencher, es 100 % estanca si la metes en mochila",
+        "Boquilla protegida del polvo en viajes largos",
+        "No tiene asa lateral que choque con el otro posavasos del coche"
+      ],
+      "cons": [
+        "Algo más cara y reciente en el catálogo europeo",
+        "No apta para bebidas calientes"
+      ],
+      "analysis": "La gran pega de la Owala FreeSip clásica de 32 oz era que su base de 87 mm no cabía en el coche. Owala resolvió eso con la serie Sway: mantiene la tapa higiénica hermética con botón y pajita integrada, pero estrecha la parte inferior a 74 mm para encajar en el posavasos del coche sin asas laterales que estorben.",
+      "queryES": "Owala FreeSip Sway 30 oz",
+      "queryUS": "Owala FreeSip Sway 30 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-reales-posavasos-europa-vs-eeuu",
+      "heading": "Por qué los 7,6 cm (76 mm) son la frontera en coches europeos",
+      "level": 2,
+      "paragraphs": [
+        "Los vehículos estadounidenses (SUV y pick-ups) suelen montar posavasos de 85 a 92 mm donde entran casi todas las botellas. En cambio, la gran mayoría de turismos vendidos en Europa y Latinoamérica (Seat, Volkswagen, Peugeot, Renault, Toyota, Kia) montan huecos de entre 74 y 78 mm.",
+        "Si compras un termo con una base de 73 a 75 mm te aseguras de que baje hasta el fondo sin quedar bailando en el aire ni necesitar adaptadores expansores."
+      ]
+    },
+    {
+      "id": "el-problema-oculto-del-asa-lateral",
+      "heading": "Cuidado con el asa lateral si tienes dos posavasos pegados",
+      "level": 2,
+      "paragraphs": [
+        "Además del diámetro inferior, fíjate en la altura a la que empieza el asa lateral en vasos tipo Stanley Quencher o Simple Modern Trek. Si tu coche tiene el freno de mano manual o dos portavasos muy juntos y profundos, el asa puede chocar con el borde o impedir poner otra bebida al lado.",
+        "En consolas centrales muy estrechas, los modelos sin asa lateral (como Contigo West Loop o Owala FreeSip Sway) resultan mucho más cómodos."
+      ],
+      "callout": {
+        "label": "Ojo con las botas de silicona",
+        "text": "Añadir una bota protectora de silicona suma entre 3 y 4 mm al diámetro de la base. Un vaso de 75 mm pasa a 79 mm y dejará de entrar en posavasos europeos ajustados."
+      }
+    },
+    {
+      "id": "seguridad-al-volante-pajita-vs-tapa-boton",
+      "heading": "Pajita frente a botón 1 mano: seguridad al conducir",
+      "level": 2,
+      "paragraphs": [
+        "Para agua fría, la pajita es más segura que desenroscar una botella y echar la cabeza hacia atrás bloqueando tu campo de visión. Para café caliente, evita siempre las pajitas y usa tapas de botón automático (AutoSeal o Trigger-Action) que se sellan al instante si sueltas el vaso."
+      ]
+    },
+    {
+      "id": "como-medir-tu-posavasos-en-10-segundos",
+      "heading": "Cómo medir tu portavasos antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Coge una cinta métrica y mide el diámetro interior en el fondo del hueco (muchos portavasos son ligeramente cónicos y se estrechan abajo), así como la profundidad hasta la consola."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el vaso térmico perfecto para tu coche sin equivocarte de medida",
+    "paragraphs": [
+      "El primer paso es medir el fondo del portavasos de tu coche con una regla. Si mide 75 mm o menos, descarta cualquier vaso de más de 74 mm de base y prioriza modelos cónicos estrechos como el Simple Modern Trek (73 mm), el Contigo West Loop (73 mm) o la Owala FreeSip Sway (74 mm). Si mide entre 78 y 82 mm, el Stanley Quencher H2.0 entrará con holgura incluso con una bota protectora fina.",
+      "El segundo criterio es decidir si la botella va a vivir solo en el coche o si también la vas a meter en una mochila al bajar. Los tumblers con pajita abierta como Stanley Quencher o Simple Modern Trek son comodísimos para hidratarse en carretera, pero gotean si se vuelcan en una bolsa. Si necesitas estanqueidad total al bajar del coche, elige Owala FreeSip Sway (agua fría) o Contigo West Loop (café caliente).",
+      "Finalmente, recuerda que nunca debes comprar un termo de vidrio para el portavasos del coche sin funda gruesa: cualquier bache o frenazo brusco puede golpearlo contra el plástico duro de la consola."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la medida estándar de un posavasos de coche?",
+      "answer": "En turismos europeos y compactos estándar oscila entre 73 y 78 mm (7,3 a 7,8 cm) de diámetro. En SUV grandes y vehículos americanos suele llegar a 85-90 mm."
+    },
+    {
+      "question": "¿Cabe el Stanley Quencher de 40 oz en un coche pequeño europeo?",
+      "answer": "Su base mide 75 mm, por lo que entra en la mayoría de coches actuales, aunque en modelos antiguos con huecos de 72-73 mm puede quedar apoyado a media altura sin llegar al fondo."
+    },
+    {
+      "question": "¿Qué hago si mi botella favorita mide 90 mm y no cabe en el coche?",
+      "answer": "Puedes instalar un adaptador expansor de posavasos (como Swigzy o Seven Sparta) en el hueco original del coche; cuesta entre 15 € y 25 € y permite sujetar botellas de hasta 98 mm sin adaptaciones permanentes."
+    },
+    {
+      "question": "¿Es peligroso llevar un vaso térmico pesado suelto en el asiento del coche?",
+      "answer": "Sí. Una botella de acero llena pesa entre 1 y 1,7 kg; en un frenazo brusco puede rodar bajo los pedales de freno o acelerador, o salir proyectada. Llévala siempre encajada en el posavasos o en un bolsillo cerrado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vasos-termicos-asa-sorbete-tumblers",
+    "mejores-vasos-termicos-antifugas-para-coche",
+    "tienen-plomo-vasos-stanley-sello-vacio-explicacion",
+    "que-hacer-si-se-cae-disco-base-termo"
+  ]
+}

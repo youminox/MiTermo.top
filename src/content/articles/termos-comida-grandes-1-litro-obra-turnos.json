@@ -1,0 +1,257 @@
+{
+  "id": 133,
+  "slug": "termos-comida-grandes-1-litro-obra-turnos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "Termos de Comida Grandes (750 ml a 1,5 L) para Obra y Turnos",
+  "metaDescription": "Los mejores termos de comida de ración generosa para trabajadores sin acceso a microondas durante jornadas de 8 a 12 horas en exterior o carretera.",
+  "primaryKeyword": "termos comida grandes 1 litro obra turnos",
+  "secondaryKeywords": [
+    "termo comida 1 litro racion grande",
+    "termo comida camioneros obra",
+    "termo comida 12 horas calor"
+  ],
+  "searchIntentSummary": "Subcategoría de termos de comida de gran ración.",
+  "amazonBrandsModels": [
+    "Thermos Stainless King 710 ml",
+    "Stanley Classic Food Jar 700 ml",
+    "Laken Thermo Food 1.5L",
+    "Zojirushi SW-JXE75"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1480,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para turnos de 8 a 12 horas en obra, transporte o campo sin microondas, un bote pequeño de 450 ml se queda corto tanto en ración como en inercia térmica. Los termos grandes de 700 ml a 1,5 L conservan el calor por encima de 60 °C muchas más horas gracias a su mayor masa térmica: el Stanley Classic Food Jar de 700 ml lidera en resistencia a golpes, el Thermos Stainless King 710 ml ofrece la mejor relación capacidad-precio, el Zojirushi SW-JXE75 destaca por ligereza y el Laken Thermo Food 1,5 L permite llevar hasta tres platos separados.",
+  "comparisonTable": {
+    "caption": "Comparativa de termos de comida de gran capacidad (700 ml a 1,5 L) para jornadas largas",
+    "headers": [
+      "Modelo",
+      "Capacidad útil",
+      "Calor declarado",
+      "Peso vacío",
+      "Formato interior",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Stanley Classic Food Jar 700 ml",
+        "700 ml",
+        "15 h calor / 18 h frío",
+        "615 g",
+        "Acero directo + spork lateral",
+        "38 € – 48 €"
+      ],
+      [
+        "Thermos Stainless King 710 ml",
+        "710 ml",
+        "14 h calor / 24 h frío",
+        "480 g",
+        "Acero directo + tapa cuenco",
+        "32 € – 40 €"
+      ],
+      [
+        "Zojirushi SW-JXE75",
+        "750 ml",
+        "6 h >71 °C / 6 h <8 °C",
+        "400 g",
+        "Acero SlickSteel + válvula presión",
+        "42 € – 54 €"
+      ],
+      [
+        "Laken Thermo Food 1,5 L",
+        "1,5 L (3 tápers: 2x375 + 250 ml)",
+        "Hasta 10 h nominales (6 h reales)",
+        "980 g",
+        "Cilindro inox + 3 recipientes + funda",
+        "40 € – 52 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stanley Classic Legendary Food Jar + Spork 700 ml",
+      "badge": "Rey de la obra y la carretera",
+      "bestFor": "Trabajos duros al aire libre, camiones, furgonetas y climas fríos de invierno",
+      "capacitySpec": "700 ml (24 oz)",
+      "thermalSpec": "15 h calor / 18 h frío",
+      "priceRange": "38 € – 48 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 de calibre grueso con acabado martillado Hammertone",
+        "Cubierto spork metálico rígido sujeto en clip lateral",
+        "Apto para lavavajillas completo"
+      ],
+      "pros": [
+        "Soporta caídas de cabina, golpes contra herramientas y barro sin perder el vacío",
+        "Hasta 15 horas de calor real para turnos partidos o nocturnos",
+        "El spork de acero sirve tanto para potajes como para pasta o carne"
+      ],
+      "cons": [
+        "Pesa 615 g vacío (más de 1,3 kg cargado con guiso)",
+        "Sin válvula liberadora de presión: deja reposar 45 s antes de cerrar en caliente"
+      ],
+      "analysis": "En entornos de obra, agricultura o transporte pesado, la prioridad no es ahorrar 150 gramos sino que el termo sobreviva al maletero o a la cabina del camión y siga quemando a las 14:00 horas. El Stanley Classic de 700 ml cumple ambas condiciones con nota: su pared gruesa de acero aguanta impactos que abollarían termos más finos y su masa térmica mantiene un cocido o unas alubias por encima de 64 °C tras 9–10 horas en invierno.",
+      "queryES": "Stanley Classic Food Jar 700 ml",
+      "queryUS": "Stanley Classic Legendary Food Jar 24 oz"
+    },
+    {
+      "name": "Thermos Stainless King Food Jar 710 ml",
+      "badge": "Mejor equilibrio peso-precio en 710 ml",
+      "bestFor": "Turnos largos de 8–10 horas buscando menos peso en la bolsa de trabajo",
+      "capacitySpec": "710 ml (24 oz)",
+      "thermalSpec": "14 h calor / 24 h frío",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 al vacío Thermax con 480 g de peso en vacío",
+        "Tapa exterior de acero y PP utilizable como plato hondo pequeño",
+        "Boca ancha de 70 mm y base con disco protector plástico"
+      ],
+      "pros": [
+        "135 g más ligero que el Stanley de 700 ml con prácticamente la misma capacidad",
+        "La tapa-cuenco permite ir sirviendo raciones de sopa sin quemarse",
+        "Precio habitualmente más ajustado"
+      ],
+      "cons": [
+        "La talla de 710 ml no incluye la cuchara plegable que sí trae la versión de 470 ml",
+        "Se recomienda lavar el cuerpo a mano"
+      ],
+      "analysis": "El Thermos Stainless King de 710 ml ofrece casi idéntica capacidad y retención (14 horas nominales) que el Stanley, pero en un cilindro más estilizado y 135 gramos más liviano. Es ideal si llevas el termo en una mochila de trabajo o bolsa térmica de turno y valoras la tapa exterior tipo bol para enfriar cada cucharada de caldo.",
+      "queryES": "Thermos Stainless King 710 ml",
+      "queryUS": "Thermos Stainless King Food Jar 24 oz"
+    },
+    {
+      "name": "Zojirushi SW-JXE75 Stainless Food Jar (750 ml)",
+      "badge": "Mayor retención en menor peso",
+      "bestFor": "Raciones muy generosas sin cargar peso extra y apertura sin esfuerzo",
+      "capacitySpec": "750 ml (25 oz)",
+      "thermalSpec": "6 h por encima de 71 °C / 6 h por debajo de 8 °C",
+      "priceRange": "42 € – 54 €",
+      "keySpecs": [
+        "Solo 400 g de peso en vacío para 750 ml de capacidad útil",
+        "Interior electropulido SlickSteel que no retiene olor a ajo ni pimentón",
+        "Válvula automática en la tapa que elimina el efecto ventosa al abrir"
+      ],
+      "pros": [
+        "215 g más ligero que el Stanley de 700 ml ofreciendo 50 ml más de comida",
+        "Supera los 71 °C a las 6 horas bajo norma JIS (aguanta 10–12 h en uso real)",
+        "Se abre siempre sin hacer fuerza aunque hayas metido sopa hirviendo"
+      ],
+      "cons": [
+        "Pared más fina: requiere algo más de cuidado frente a golpes secos en obra",
+        "No incluye cuchara ni tapa-cuenco"
+      ],
+      "analysis": "El Zojirushi SW-JXE75 es una proeza de eficiencia térmica: con 400 gramos en vacío ofrece 750 ml reales y mantiene 71 °C a las seis horas, lo que garantiza comida segura y caliente en turnos de hasta 10–12 horas. Si trabajas en almacén, hospital, seguridad o desplazamientos donde no va rodando entre herramientas pesadas, es el más cómodo de transportar y limpiar.",
+      "queryES": "Zojirushi SW-JXE75",
+      "queryUS": "Zojirushi SW-JXE75"
+    },
+    {
+      "name": "Laken Thermo Food 1,5 L con 3 Recipientes + Funda",
+      "badge": "Mejor para llevar menú de 2–3 platos separados",
+      "bestFor": "Quienes necesitan primer plato, segundo y guarnición en un solo cilindro",
+      "capacitySpec": "1,5 L exteriores (incluye 2 tápers de 375 ml + 1 de 250 ml = 1 L útil en botes)",
+      "thermalSpec": "Hasta 10 h nominales (5–6 h reales con tápers dentro)",
+      "priceRange": "40 € – 52 €",
+      "keySpecs": [
+        "Termo gigante de acero 18/8 con funda de neopreno y correa bandolera",
+        "Tres contenedores interiores apilables aptos para microondas",
+        "Posibilidad de sacar los tápers para usar los 1,5 L completos en guiso o hielo"
+      ],
+      "pros": [
+        "Permite llevar sopa, carne en salsa y guarnición sin mezclar sabores",
+        "La funda con correa al hombro facilita llevarlo a pie de obra sin ocupar mochila"
+      ],
+      "cons": [
+        "Con los tápers plásticos dentro pierde calor antes que un food jar directo (máximo 5–6 h)",
+        "Volumen considerable (24 cm de alto) y casi 1 kg de peso en vacío"
+      ],
+      "analysis": "Si un solo guiso te resulta monótono durante un turno de 12 horas, el Laken Thermo Food de 1,5 L permite estructurar primer y segundo plato gracias a sus tres tápers interiores. Además, su funda de neopreno con bandolera aguanta bien el trote diario y protege el acero de golpes.",
+      "queryES": "Laken Thermo Food 1.5L",
+      "queryUS": "Laken Thermo Food 1.5L containers"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-700ml-aguanta-mas-que-450ml",
+      "heading": "Física térmica en turnos largos: por qué el tamaño sí da más horas de calor",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas compran un termo de 450 ml pensando que si comen menos ración se mantendrá igual de caliente. En realidad ocurre lo contrario: cuanto mayor es el volumen del recipiente lleno, menor es su relación superficie-volumen y mayor la energía térmica almacenada.",
+        "Un bote de 400–470 ml empieza a acercarse a la franja de 60 °C entre las 6 y 7 horas en invierno. Un termo de 700–750 ml lleno al 90 % conserva fácilmente entre 64 °C y 68 °C a las 8–9 horas, dándote margen de seguridad alimentaria incluso si tu pausa para comer se retrasa."
+      ],
+      "callout": {
+        "label": "Regla de llenado obligatorio",
+        "text": "Un termo de 750 ml solo gana autonomía térmica si lo llenas al menos al 80–85 %. Si metes solo 300 ml de comida en un bote grande, el aire interior absorberá el calor y se enfriará incluso antes que en un termo pequeño."
+      }
+    },
+    {
+      "id": "protocolo-turnos-12-horas",
+      "heading": "Protocolo para turnos de 10–12 horas en frío exterior",
+      "level": 2,
+      "paragraphs": [
+        "Cuando trabajas en enero a 4 °C en el exterior o dejas el termo en una furgoneta sin calefacción, el gradiente térmico contra el ambiente es mucho mayor que en una oficina a 21 °C.",
+        "Para superar las 10 horas con comida bien caliente: 1) precalienta el termo 5 minutos con agua hirviendo; 2) lleva el guiso a ebullición real en olla (no templado); 3) llena hasta 1,5 cm del borde; y 4) guarda el termo dentro de una bolsa acolchada o envuelto en una sudadera o funda de neopreno para añadir una segunda barrera contra el viento frío."
+      ],
+      "bullets": [
+        "Platos ideales para 10–12 h: fabada, lentejas, cocido, carrilleras en salsa, curry o cremas densas.",
+        "Evita en turnos largos: pasta o arroz (se pasan) y carnes a la plancha sin salsa (se enfrían rápido)."
+      ]
+    },
+    {
+      "id": "acero-directo-vs-tapers-en-turnos-largos",
+      "heading": "Comida directa al acero frente a termos grandes con tápers",
+      "level": 2,
+      "paragraphs": [
+        "Si tu prioridad absoluta es llegar a la hora 9 o 10 con la comida humeante sin microondas, elige siempre un termo de contacto directo con el acero (Stanley 700 ml, Thermos 710 ml o Zojirushi 750 ml).",
+        "Los cilindros de 1,5 L con tápers plásticos dentro son muy cómodos para separar platos en turnos de 5–6 horas, pero las paredes de plástico frenan el paso inicial de calor y dejan cámaras de aire entre botes que acortan la autonomía térmica real."
+      ]
+    },
+    {
+      "id": "peso-transporte-y-limpieza-obra",
+      "heading": "Transporte en vehículo y limpieza rápida tras turnos largos",
+      "level": 2,
+      "paragraphs": [
+        "Un termo grande de 700 ml lleno supera el kilo y cuarto de peso. Si va suelto en la cabina o el maletero, conviene encajarlo en una bolsa porta-alimentos o tras el asiento para evitar golpes secos contra herramientas metálicas.",
+        "Al llegar a casa, no lo dejes cerrado hasta el día siguiente con restos de guiso: vacía, añade agua tibia y una gota de jabón, agita y deja secar la junta de silicona retirada del tapón."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar según tu trabajo y entorno",
+    "paragraphs": [
+      "Para obra, maquinaria pesada, agricultura o camión donde el termo va a recibir golpes y necesita aguantar frío exterior, el Stanley Classic Food Jar de 700 ml con su spork lateral de acero es la inversión más segura y duradera.",
+      "Si buscas ahorrar peso en la mochila manteniendo 10+ horas de calor y una apertura sin esfuerzo, el Zojirushi SW-JXE75 (750 ml, 400 g) y el Thermos Stainless King 710 ml (480 g) son superiores en ergonomía. Reserva el Laken de 1,5 L únicamente si necesitas llevar varios platos separados para comer antes de las 6 horas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánta comida cabe realmente en un termo de 700 ml?",
+      "answer": "Equivale a un plato hondo muy generoso de restaurante (unos 600–650 gramos reales de lentejas, fabada, estofado o crema), suficiente para saciar a un adulto en un trabajo físico intenso."
+    },
+    {
+      "question": "¿Puedo usar un termo de 1 litro para líquidos con tapa estrecha para llevar sopa?",
+      "answer": "Puedes llevar caldos claros o cremas muy líquidas en un termo clásico de 1 L (como el Stanley Classic Bottle 1L), pero será muy incómodo limpiarlo si lleva tropezones o grasa. Para comida con trozos, usa siempre boca ancha (≥ 68 mm)."
+    },
+    {
+      "question": "¿Cuánto pesa lleno un termo de comida de 700–750 ml?",
+      "answer": "Entre 1,05 kg (Zojirushi SW-JXE75 lleno) y 1,3 kg (Stanley Classic 700 ml lleno), según el peso en vacío del acero y la densidad del guiso."
+    },
+    {
+      "question": "¿Es seguro comer de un termo tras 10 horas?",
+      "answer": "Solo si el alimento ha permanecido por encima de 60 °C durante todo ese tiempo. Con termos de 700–750 ml precalentados y platos caldosos recién hervidos se supera ese umbral; si al abrirlo está tibio (<55 °C), es más prudente desecharlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "seguridad-alimentaria-horas-comida-caliente-termo",
+    "que-comidas-aguantan-mejor-termo-solidos"
+  ]
+}

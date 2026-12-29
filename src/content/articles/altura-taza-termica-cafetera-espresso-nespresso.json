@@ -1,0 +1,201 @@
+{
+  "id": 203,
+  "slug": "altura-taza-termica-cafetera-espresso-nespresso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-cafe-viaje",
+  "title": "Qué Altura Debe Tener tu Taza Térmica para Caber Bajo Cafetera",
+  "metaDescription": "Tabla de alturas libres (en cm) de las cafeteras Nespresso, Dolce Gusto, De'Longhi y superautomáticas más comunes para comprar el mug exacto sin equivocarte.",
+  "primaryKeyword": "altura maxima taza termica cafetera nespresso espresso",
+  "secondaryKeywords": [
+    "medida vaso cafetera nespresso",
+    "altura taza cafetera delonghi",
+    "mug compacto cafetera"
+  ],
+  "searchIntentSummary": "Guía técnica de compatibilidad física con cafeteras domésticas.",
+  "amazonBrandsModels": [
+    "Kambukka Etna 300 ml",
+    "Fellow Carter Move 355 ml"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "5 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "thermosSpecBadge": {
+    "capacitySpec": "Mugs compactos 240 ml – 355 ml",
+    "hotColdHours": "Altura óptima sin tapa: 9.5–13.5 cm",
+    "materialGrade": "Acero 18/8 / Interior cerámico",
+    "lidType": "Sin tapa bajo el surtidor",
+    "cupHolderFit": "Sí (70–77 mm)"
+  },
+  "directAnswer": "Para extraer el café directamente dentro de una taza térmica sin trasvasar ni manchar, la altura del cuerpo sin tapa debe ser inferior a 10–11 cm en cafeteras Nespresso Original y espresso domésticas de brazo, o inferior a 13–14.5 cm en Nespresso Vertuo, Dolce Gusto y superautomáticas con surtidor regulable. Mide siempre desde la bandeja de goteo (o quitándola) hasta la boquilla.",
+  "products": [
+    {
+      "name": "Kambukka Etna 300 ml (Altura sin tapa ~12.8 cm)",
+      "badge": "Compacto para superautomáticas",
+      "bestFor": "Usuarios de cafeteras superautomáticas, Vertuo o Dolce Gusto que buscan un mug antifugas de 300 ml muy cómodo.",
+      "capacitySpec": "300 ml (10 oz)",
+      "thermalSpec": "5 h caliente / 11 h frío",
+      "priceRange": "22–28 €",
+      "keySpecs": [
+        "Altura total con tapa: 15.3 cm (cuerpo sin tapa ~12.8 cm)",
+        "Tapa 3 en 1 con botón Snapclean desmontable para limpieza profunda",
+        "Base de silicona antideslizante y cierre 100 % hermético"
+      ],
+      "pros": [
+        "Entra bajo la mayoría de surtidores regulables sin tener que quitar la bandeja",
+        "Mecanismo Snapclean comodísimo para limpiar restos de café con leche"
+      ],
+      "cons": [
+        "Para cafeteras Nespresso Essenza Mini sigue requiriendo retirar la bandeja o inclinar el vaso"
+      ],
+      "analysis": "El Kambukka Etna de 300 ml es uno de los vasos térmicos mejor proporcionados de Amazon para cafeteras domésticas. Con apenas 12.8 cm sin tapa, encaja directamente bajo el cabezal de cafeteras superautomáticas (De'Longhi Magnifica, Philips LatteGo) y modelos de cápsulas con soporte abatible, evitando tener que ensuciar otra taza para trasvasar el espresso.",
+      "queryES": "Kambukka Etna 300 ml",
+      "queryUS": "Kambukka Etna Travel Mug 300ml"
+    },
+    {
+      "name": "Fellow Carter Move Mug 8 oz / 12 oz (237 ml / 355 ml)",
+      "badge": "Mejor sabor bajo cafetera",
+      "bestFor": "Amantes del espresso largo o americano que valoran el interior cerámico y una altura contenida.",
+      "capacitySpec": "237 ml (8 oz) — altura sin tapa ~10.4 cm",
+      "thermalSpec": "12 h caliente / 24 h frío",
+      "priceRange": "30–36 €",
+      "keySpecs": [
+        "Versión de 8 oz muy compacta (~10.4 cm sin tapa) compatible con casi cualquier cafetera",
+        "Interior cerámico True Taste que respeta la crema y acidez del espresso",
+        "Cierre hermético con rejilla antisalpicaduras incluida"
+      ],
+      "pros": [
+        "El modelo de 8 oz cabe incluso bajo portafiltros espresso compactos quitando la rejilla",
+        "Conserva intacto el aroma del café recién extraído"
+      ],
+      "cons": [
+        "Precio superior al promedio y lavado a mano recomendado"
+      ],
+      "analysis": "Si tienes una cafetera espresso de brazo o una cápsula compacta con poco espacio libre, la versión de 8 oz (237 ml) del Fellow Carter Move es un acierto seguro: su altura sin tapa ronda los 10.4 cm, permitiéndote extraer un doble espresso o largo directamente sobre el interior cerámico sin perder crema en un trasvase.",
+      "queryES": "Fellow Carter Move 8 oz",
+      "queryUS": "Fellow Carter Move Mug 8 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-alturas-cafeteras",
+      "heading": "Altura libre real de las cafeteras más vendidas en España y Latam",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al comprar un mug de viaje es fijarse únicamente en los mililitros y olvidar que la mayoría de termos de 350–450 ml miden entre 15 y 18 cm de alto. Si no caben bajo la boquilla de tu cafetera, acabarás manchando una taza de cerámica cada mañana para luego verter el café en el termo, perdiendo temperatura y crema por el camino.",
+        "Recuerda que lo que importa al hacer el café es la altura del vaso SIN tapa (normalmente entre 2 y 3 cm menos que la altura total anunciada en Amazon), y en muchos modelos puedes ganar entre 2.5 y 4 cm extra retirando temporalmente la bandeja recoge-gotas inferior."
+      ],
+      "table": {
+        "caption": "Altura máxima de vaso (sin tapa) compatible según tipo de cafetera",
+        "headers": [
+          "Cafetera / Sistema",
+          "Altura libre con bandeja",
+          "Altura libre sin bandeja",
+          "Tamaño de mug recomendado"
+        ],
+        "rows": [
+          [
+            "Nespresso Essenza Mini / Inissia",
+            "8.8 – 9.2 cm",
+            "12.0 – 12.5 cm",
+            "230–300 ml (quitando bandeja)"
+          ],
+          [
+            "Nespresso Citiz / Pixie",
+            "9.0 cm (bandeja abatible)",
+            "14.0 – 14.5 cm (plegada)",
+            "300–355 ml sin problema"
+          ],
+          [
+            "Nespresso Vertuo Pop / Next",
+            "11.5 – 13.5 cm (regulable)",
+            "15.5 cm",
+            "300–400 ml"
+          ],
+          [
+            "Dolce Gusto Piccolo / Genio",
+            "9.5 – 13.5 cm (3 niveles)",
+            "14.5 – 15.0 cm",
+            "300–380 ml en nivel bajo"
+          ],
+          [
+            "Espresso brazo (De'Longhi Dedica)",
+            "8.5 – 9.0 cm",
+            "12.0 cm (sin bandeja)",
+            "237 ml (8 oz) máx. ~11.5 cm"
+          ],
+          [
+            "Superautomática (Magnifica / Philips)",
+            "13.5 – 14.5 cm (cabezal arriba)",
+            "15.0+ cm",
+            "300–360 ml cómodamente"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-medir-tu-cafetera",
+      "heading": "Cómo medir tu cafetera en 10 segundos antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "No te fíes de estimaciones a ojo. Coge una regla o metro y mide exactamente la distancia vertical entre el punto más bajo de la boquilla dispensadora (o la base del portafiltros en cafeteras manuales) y la rejilla donde apoyas la taza.",
+        "Después, retira o pliega la bandeja de goteo y vuelve a medir hasta la base plana de la cafetera. Ten en cuenta un margen mínimo de 5 milímetros para poder inclinar ligeramente el vaso al meterlo y sacarlo sin golpear el surtidor con café caliente."
+      ],
+      "bullets": [
+        "Descuenta 2.5 cm de la altura total de Amazon para estimar la altura del vaso sin tapa.",
+        "Comprueba el diámetro: algunos portafiltros dobles tienen el cuerpo de la cafetera muy pegado detrás; un mug de más de 80 mm puede chocar antes de quedar centrado bajo el chorro.",
+        "Si el mug es 5 mm más alto que el hueco, inclinarlo para meterlo suele hacer que el café salpique fuera al caer."
+      ]
+    },
+    {
+      "id": "consecuencias-trasvasar-cafe",
+      "heading": "Por qué importa tanto extraer directo: pérdida térmica y crema",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes que hacer el café en una jarra o taza fría y luego volcarlo al termo, pierdes entre 6 °C y 10 °C de temperatura de golpe por el contacto con la porcelana fría y la exposición al aire durante el vertido. Además, la crema avellana del espresso se rompe y se queda pegada a las paredes de la primera taza.",
+        "Extraer directamente dentro de un termo compacto previamente templado con un chorrito de agua caliente mantiene la emulsión intacta y te asegura llegar al trabajo con el café en su punto óptimo."
+      ],
+      "callout": {
+        "label": "Truco del espresso largo",
+        "text": "En cafeteras Nespresso o espresso donde solo caben vasos de hasta 9 cm, puedes extraer el café en un vaso medidor pequeño de acero (como un pocillo barista) previamente calentado, o simplemente retirar la rejilla metálica inferior durante los 25 segundos de extracción."
+      }
+    },
+    {
+      "id": "mejores-capacidades-segun-bebida",
+      "heading": "Qué capacidad elegir: 237 ml (8 oz) vs 300 ml (10 oz) vs 355 ml (12 oz)",
+      "level": 2,
+      "paragraphs": [
+        "Un espresso doble mide apenas 60 ml y un café largo o americano estándar ronda los 150-220 ml. Muchos compradores eligen mugs gigantes de 470 ml (16 oz) por inercia y luego descubren que, además de no caber bajo la cafetera, el café queda ocupando solo el tercio inferior del termo, dejando dos tercios llenos de aire que enfrían la bebida mucho más rápido.",
+        "Para café solo, cortado o americano, un vaso compacto de 237 a 300 ml es ideal térmicamente y encaja en casi todas las cafeteras. Reserva los 355 ml (12 oz) únicamente si preparas café con abundante leche espumada o bebida vegetal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura máxima de vaso para una Nespresso Essenza Mini?",
+      "answer": "Con la bandeja de goteo puesta apenas caben tazas de 9 cm. Si retiras el módulo frontal de la bandeja recoge-gotas (se quita tirando hacia delante en un segundo), dispones de unos 12.2 cm libres, suficientes para mugs compactos de 240 a 300 ml sin tapa."
+    },
+    {
+      "question": "¿Cabe una taza térmica Stanley o YETI de 20 oz bajo una cafetera Nespresso?",
+      "answer": "No. Un tumbler clásico de 20 oz (591 ml) suele medir entre 16.5 y 17.5 cm sin tapa, superando la altura libre de prácticamente todas las cafeteras de cápsulas y espresso domésticas."
+    },
+    {
+      "question": "¿Es malo quitar la bandeja de goteo cada mañana para meter el termo?",
+      "answer": "No daña la cafetera en absoluto; de hecho, marcas como Nespresso Citiz o Pixie incluyen bandejas abatibles diseñadas expresamente para eso. Solo recuerda volver a colocarla tras retirar el termo para recoger las gotas residuales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "contigo-west-loop-autoseal-analisis-opiniones",
+    "zojirushi-sm-sd-one-touch-analisis-opiniones"
+  ]
+}

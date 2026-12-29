@@ -1,0 +1,190 @@
+{
+  "id": 199,
+  "slug": "que-significa-libre-bpa-bps-ftalatos-tritan-pp5",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-diseno-materiales-especiales",
+  "title": "Libre de BPA, BPS y Ftalatos: Guía de Plásticos Tritan y PP (#5)",
+  "metaDescription": "Cómo leer los códigos de reciclaje en tapas y pajitas de botellas térmicas, por qué evitar el policarbonato #7 antiguo y por qué Tritan y PP5 son seguros.",
+  "primaryKeyword": "que significa libre de bpa bps ftalatos tritan pp5",
+  "secondaryKeywords": [
+    "que plastico llevan tapas termos",
+    "es seguro plastico pp5 agua caliente",
+    "diferencia bpa y bps"
+  ],
+  "searchIntentSummary": "Guía educativa de seguridad de polímeros alimentarios.",
+  "amazonBrandsModels": [
+    "Owala FreeSip",
+    "Nalgene Sustain Tritan"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "thermosSpecBadge": {
+    "capacitySpec": "Tapas, boquillas y botellas Tritan",
+    "hotColdHours": "Resistencia térmica PP5 (110 °C) / Tritan (95 °C)",
+    "materialGrade": "PP #5, Tritan (copoliéster), Silicona platino",
+    "lidType": "Polímeros certificados contacto alimentario",
+    "cupHolderFit": "No aplica"
+  },
+  "directAnswer": "Que una botella o tapa sea libre de BPA, BPS y ftalatos significa que no utiliza bisfenoles ni plastificantes sospechosos de actuar como disruptores endocrinos al degradarse con el calor. En termos de calidad, las piezas plásticas seguras se fabrican en polipropileno (#5 o PP) para tapas y roscas con líquidos calientes, y en copoliéster Tritan para boquillas transparentes y cantimploras rígidas.",
+  "products": [
+    {
+      "name": "Owala FreeSip Botella Térmica (PP5 + Acero 18/8)",
+      "badge": "Ejemplo seguro en termos",
+      "bestFor": "Quienes buscan una botella térmica con tapa libre de BPA/BPS/ftalatos en polipropileno y acero 18/8.",
+      "capacitySpec": "710 ml / 950 ml (24 oz / 32 oz)",
+      "thermalSpec": "24 h frío",
+      "priceRange": "30–38 €",
+      "keySpecs": [
+        "Cuerpo de acero inoxidable 18/8 de doble pared",
+        "Tapa y boquilla fabricadas en PP #5 y silicona de grado alimentario",
+        "Certificación libre de BPA, BPS y ftalatos"
+      ],
+      "pros": [
+        "Sin bisfenoles en ninguna junta ni en la pajita interna",
+        "Fácil desmontaje de la junta de silicona para higienizar"
+      ],
+      "cons": [
+        "Diseñada para bebidas frías o templadas, no para líquidos hirviendo"
+      ],
+      "analysis": "Owala FreeSip ejemplifica el estándar moderno de seguridad en tapas complejas: combina un cuerpo metálico inerte con polipropileno #5 y silicona alimentaria en todas las zonas en contacto con la boca. No emplea policarbonatos ni PVC blando con ftalatos, evitando migraciones incluso tras meses de uso diario.",
+      "queryES": "Owala FreeSip botella termica",
+      "queryUS": "Owala FreeSip Insulated Water Bottle"
+    },
+    {
+      "name": "Nalgene Sustain Tritan Boca Ancha (1 L)",
+      "badge": "Referencia en Tritan reciclado",
+      "bestFor": "Usuarios de montaña o gimnasio que prefieren plástico transparente ultraligero libre de bisfenoles.",
+      "capacitySpec": "1,000 ml (32 oz)",
+      "thermalSpec": "Sin aislamiento (-40 °C a +100 °C)",
+      "priceRange": "15–20 €",
+      "keySpecs": [
+        "Fabricada en copoliéster Tritan Renew libre de BPA, BPS y estrógenos sintéticos",
+        "Apta para lavavajillas y resistente a impactos fuertes",
+        "Tapón de polipropileno (#5) de alta densidad"
+      ],
+      "pros": [
+        "Extremadamente ligera (177 g) y casi irrompible",
+        "No retiene olores ni sabores tras lavado básico"
+      ],
+      "cons": [
+        "No mantiene la temperatura como un termo de doble pared"
+      ],
+      "analysis": "Nalgene popularizó el salto del policarbonato tradicional al copoliéster Tritan desarrollado por Eastman. Su versión Sustain utiliza además un 50 % de resina reciclada certificada, manteniendo total ausencia de BPA y BPS incluso al verter agua caliente o lavarla en ciclos de lavavajillas.",
+      "queryES": "Nalgene Sustain 1L Tritan",
+      "queryUS": "Nalgene Sustain Wide Mouth 32 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-son-bpa-bps-ftalatos",
+      "heading": "Qué son exactamente el BPA, el BPS y los ftalatos (y por qué evitarlos)",
+      "level": 2,
+      "paragraphs": [
+        "El Bisfenol A (BPA) es un compuesto químico industrial que durante décadas se usó para endurecer plásticos transparentes de policarbonato (#7) y recubrir el interior de latas. El problema aparece cuando ese plástico se raya, se somete a lavavajillas calientes o entra en contacto con líquidos ácidos o hirviendo: pequeñas trazas pueden migrar al agua y actuar como disruptores endocrinos imitando hormonas.",
+        "Cuando la normativa restringió el BPA en biberones y envases infantiles, algunos fabricantes lo sustituyeron por Bisfenol S (BPS) o Bisfenol F (BPF) para poder estampar la etiqueta 'BPA-Free'. Sin embargo, estudios toxicológicos posteriores demostraron que el BPS presenta un comportamiento hormonal muy similar. Por su parte, los ftalatos son plastificantes añadidos para hacer flexibles plásticos rígidos como el PVC (#3), asociados también a alteraciones metabólicas. Por eso los fabricantes serios especifican hoy 'Libre de BPA, BPS y ftalatos'."
+      ]
+    },
+    {
+      "id": "polipropileno-pp5-en-tapas",
+      "heading": "Por qué las tapas de los mejores termos usan Polipropileno (PP #5)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque compres un termo de acero inoxidable 18/8, el líquido caliente casi siempre toca la tapa superior, el tapón pulsador o la pajita. Si das la vuelta a la tapa de marcas como Thermos, Stanley, YETI o Zojirushi, verás un triángulo de reciclaje con el número 5 o las siglas PP.",
+        "El polipropileno (#5) es uno de los polímeros más seguros y estables para contacto alimentario. No necesita BPA ni ftalatos en su síntesis, resiste temperaturas de hasta 110–120 °C sin deformarse ni liberar compuestos y tolera bien el lavavajillas. Además, es químicamente inerte frente a café, té o zumos cítricos."
+      ],
+      "table": {
+        "caption": "Códigos de plásticos y materiales habituales en botellas y termos",
+        "headers": [
+          "Código / Material",
+          "Dónde se usa",
+          "¿Lleva BPA o ftalatos?",
+          "Seguridad con agua caliente"
+        ],
+        "rows": [
+          [
+            "#5 PP (Polipropileno)",
+            "Tapas roscadas, tapones de botón, tuppers",
+            "No",
+            "Muy alta (hasta ~110 °C)"
+          ],
+          [
+            "Tritan (Copoliéster)",
+            "Botellas transparentes, tapas de tumblers",
+            "No (ni BPA ni BPS)",
+            "Alta (hasta ~95–100 °C)"
+          ],
+          [
+            "Silicona platino / alimentaria",
+            "Juntas tóricas, boquillas blandas",
+            "No",
+            "Muy alta (hasta ~200 °C)"
+          ],
+          [
+            "#1 PET",
+            "Botellas desechables de supermercado",
+            "No (pero puede liberar antimonio con calor)",
+            "Baja — no reutilizar con líquidos calientes"
+          ],
+          [
+            "#7 PC (Policarbonato antiguo)",
+            "Bidones antiguos duros y transparentes",
+            "Sí (base de BPA)",
+            "Evitar para uso alimentario"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tritan-que-es-y-ventajas",
+      "heading": "Qué es el plástico Tritan y dónde lo encuentras en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "El Tritan es un copoliéster patentado por Eastman Chemical diseñado específicamente para sustituir al policarbonato con aspecto de cristal pero sin usar ningún tipo de bisfenol (ni BPA, ni BPS, ni otros derivados). En el mundo de los termos aparece sobre todo en dos sitios: en las tapas transparentes de vasos tipo tumbler (como Stanley, YETI o Simple Modern) y en las pajitas rígidas internas.",
+        "Su gran ventaja frente al polipropileno es que es cristalino, no se vuelve opaco en el lavavajillas con el paso de los meses y soporta golpes fuertes sin astillarse. También resiste líquidos calientes hasta unos 95 °C, aunque en termos de café de larga duración sigue siendo preferible el acero o la cerámica en el cuerpo principal."
+      ],
+      "callout": {
+        "label": "Ojo con el código #7",
+        "text": "En reciclaje, la categoría #7 ('Otros') agrupa tanto al antiguo policarbonato con BPA como a plásticos modernos seguros como el propio Tritan. Por eso no basta mirar el número 7: verifica siempre que el fabricante indique expresamente 'Tritan' o 'BPA & BPS Free'."
+      }
+    },
+    {
+      "id": "como-revisar-tu-termo-en-casa",
+      "heading": "Cómo comprobar si tu botella actual es segura en 30 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Para revisar tus termos o botellas de casa, busca el código grabado en relieve en el fondo del recipiente o en la cara interior de la tapa. Si la botella es metálica y de marca reconocida, el acero 18/8 (AISI 304) o 18/10 no contiene plásticos en el interior, salvo en modelos baratos sin marca donde a veces el interior es plástico recubierto o acero fino imantado.",
+        "Desconfía de botellas reutilizables sin etiquetado de material, plásticos muy blandos con olor químico intenso (posible PVC con ftalatos) y bidones transparentes antiguos rayados por dentro. Cambiar una tapa vieja o pasar a un modelo certificado de PP5 y Tritan cuesta poco y elimina por completo la incertidumbre."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El plástico PP #5 suelta microplásticos si echo café hirviendo?",
+      "answer": "El polipropileno (#5) tiene un punto de fusión superior a 160 °C y soporta agua hirviendo sin degradarse químicamente. No obstante, para reducir al mínimo cualquier desgaste mecánico o microdesprendimiento a largo plazo, conviene no frotar las tapas por dentro con estropajos abrasivos ni verter líquidos por encima de 95 °C de forma constante sobre piezas rayadas."
+    },
+    {
+      "question": "¿Es mejor Tritan o acero inoxidable para beber agua a diario?",
+      "answer": "Para uso seguro sin químicos ambos son excelentes. El acero inoxidable 18/8 tiene la ventaja de ser 100 % inerte, aportar aislamiento térmico al vacío y durar décadas sin rayarse ni enturbiarse; el Tritan gana en ligereza extrema y transparencia para ver cuánta agua llevas."
+    },
+    {
+      "question": "¿Las juntas de goma de los termos llevan ftalatos?",
+      "answer": "En marcas fiables (Thermos, Stanley, YETI, Owala, Hydro Flask, Miniland), las juntas tóricas son de silicona de grado alimentario, un elastómero derivado del silicio que no contiene ftalatos, látex ni bisfenoles y soporta temperaturas extremas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-diseno-ultraligeras-uv",
+    "mejores-botellas-termicas-titanio-vidrio-ceramica",
+    "chillys-series-2-bottle-analisis-opiniones",
+    "chillys-original-bottle-analisis-opiniones"
+  ]
+}

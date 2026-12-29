@@ -1,0 +1,189 @@
+{
+  "id": 116,
+  "slug": "vida-util-termo-acero-caduca-pierde-vacio-anos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Vida Útil de un Termo de Acero: ¿Pierde el Vacío con los Años?",
+  "metaDescription": "Cuántas décadas dura un buen termo sin golpes, qué piezas sí se desgastan (juntas de silicona y roscas) y cómo alargar su vida más de 15 años.",
+  "primaryKeyword": "cuantos anos dura un termo de acero pierde vacio solo",
+  "secondaryKeywords": [
+    "caducan los termos de acero",
+    "cuando cambiar termo",
+    "mantenimiento termo largo plazo"
+  ],
+  "searchIntentSummary": "Guía de durabilidad y mantenimiento a largo plazo.",
+  "amazonBrandsModels": [
+    "Juntas Silicona Repuesto",
+    "Stanley Classic Legendary"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Termos de acero 18/8 de 500 ml a 1,5 L",
+    "hotColdHours": "Vida útil superior a 15–25 años sin golpes",
+    "materialGrade": "Acero inoxidable austenítico 18/8 (AISI 304)",
+    "lidType": "Tapones roscados con juntas reemplazables",
+    "cupHolderFit": "No aplica (guía de durabilidad)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un termo de acero inoxidable 18/8 bien fabricado no caduca ni pierde el vacío por el simple paso del tiempo: su cámara sellada al vacío puede durar 20, 30 o más años intacta si no sufre golpes graves en la base ni se congela lleno de agua. Lo que sí envejece cada 2 a 5 años son las juntas de silicona y las roscas plásticas del tapón, piezas baratas y fáciles de sustituir para devolverle la estanqueidad del primer día.",
+  "comparisonTable": {
+    "caption": "Vida útil esperada de cada componente de un termo de acero inoxidable",
+    "headers": [
+      "Componente",
+      "Material habitual",
+      "Duración media",
+      "¿Se puede reemplazar?"
+    ],
+    "rows": [
+      [
+        "Cámara de vacío de acero",
+        "Acero inoxidable 18/8 soldado",
+        "20 – 40+ años (sin golpes)",
+        "No (requiere cambio de termo)"
+      ],
+      [
+        "Juntas tóricas de estanqueidad",
+        "Silicona alimentaria / goma",
+        "2 – 5 años",
+        "Sí (packs económicos en Amazon)"
+      ],
+      [
+        "Tapón cebador o roscado",
+        "Polipropileno (PP) libre de BPA",
+        "5 – 10 años",
+        "Sí (repuesto oficial de marca)"
+      ],
+      [
+        "Recubrimiento exterior",
+        "Pintura en polvo (Powder Coat)",
+        "5 – 15 años según lavado",
+        "Estético (no afecta al aislamiento)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stanley Classic Legendary 1 L",
+      "badge": "Diseñado para durar décadas",
+      "bestFor": "Quien busca un termo clásico de montaña o mate con repuestos disponibles y garantía de por vida",
+      "capacitySpec": "1.000 ml (1 L)",
+      "thermalSpec": "24 h calor / 24 h frío / 120 h hielo",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 de gran espesor resistente a golpes",
+        "Tapón cebador de rosca simple sin muelles complejos",
+        "Garantía de por vida del fabricante frente a pérdida de vacío"
+      ],
+      "pros": [
+        "Aguanta caídas y traslados en campo mejor que termos ligeros",
+        "Fácil encontrar tapones de repuesto en Amazon"
+      ],
+      "cons": [
+        "Pesa 810 g en vacío",
+        "La pintura martillada puede rayarse con rocas si no se protege"
+      ],
+      "analysis": "Los termos clásicos de Stanley demuestran en la práctica que un diseño sin piezas móviles complejas dura décadas. Al carecer de botones con resorte, lo único que puede necesitar renovación tras años de uso diario con agua hirviendo es la junta de goma del tapón, un mantenimiento mínimo.",
+      "queryES": "Stanley Classic Legendary 1L",
+      "queryUS": "Stanley Classic Legendary 1L"
+    },
+    {
+      "name": "Kit Juntas de Silicona de Repuesto",
+      "badge": "Mantenimiento clave",
+      "bestFor": "Recuperar la estanqueidad de un termo antiguo que empieza a resumir por la tapa",
+      "capacitySpec": "Varios diámetros estándar (45–80 mm)",
+      "thermalSpec": "Silicona alimentaria resistente de -40 °C a 200 °C",
+      "priceRange": "6 € – 10 €",
+      "keySpecs": [
+        "Packs de 4 a 8 juntas compatibles con tapas populares",
+        "Silicona libre de BPA sin transferencia de olor",
+        "Instalación sin herramientas en 10 segundos"
+      ],
+      "pros": [
+        "Alarga la vida del termo por menos de 2 € por junta",
+        "Elimina goteos y mejora la retención térmica en la zona superior"
+      ],
+      "cons": [
+        "Conviene medir el diámetro interior de tu tapón antes de pedir"
+      ],
+      "analysis": "Muchas veces se desecha un termo pensando que ha perdido el aislamiento cuando el problema es simplemente una junta tórica endurecida y plana que deja escapar vapor caliente por la rosca. Cambiar esa goma devuelve el rendimiento térmico original.",
+      "queryES": "juntas silicona repuesto termo",
+      "queryUS": "replacement silicone gasket thermos lid"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-caduca-el-vacio",
+      "heading": "Por qué la cámara de vacío no caduca por sí sola",
+      "level": 2,
+      "paragraphs": [
+        "El vacío entre las dos paredes de un termo de acero inoxidable se crea en fábrica dentro de hornos de alta temperatura y se sella herméticamente mediante soldadura por fusión o tapón vítreo en la base. Al ser un recinto metálico completamente estanco sin porosidad, el aire exterior no puede filtrarse con el paso de los años.",
+        "Tampoco el acero inoxidable 18/8 (con 18 % de cromo y 8 % de níquel) se degrada ni libera sustancias al agua aunque pasen 20 años, siempre que no se raye profundamente con estropajos metálicos agresivos ni se exponga de forma continua a lejía clorada."
+      ],
+      "callout": {
+        "label": "Cuándo pierde el vacío realmente un termo",
+        "text": "En el 99 % de los casos, un termo deja de aislar por una caída fuerte sobre la base que fisura la microsoldadura del sello inferior, o por haberlo metido lleno de agua al congelador."
+      }
+    },
+    {
+      "id": "piezas-que-si-se-desgastan",
+      "heading": "Las 2 piezas que sí envejecen: juntas de silicona y tapones plásticos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el cuerpo metálico dure décadas, la tapa trabaja sometida a ciclos constantes de dilatación entre 4 °C y 95 °C. Con el paso de 3 a 5 años, la junta tórica de silicona o caucho pierde elasticidad, se aplana o desarrolla pequeñas grietas.",
+        "Cuando una junta está pasada, el termo sigue teniendo el vacío intacto en el cuerpo, pero el vapor caliente se escapa por la rosca y el agua se enfría mucho antes. Si además notas olor persistente que no sale ni con bicarbonato, cambiar la junta (o el tapón plástico completo) deja el termo como nuevo."
+      ]
+    },
+    {
+      "id": "senales-para-jubilar-termo",
+      "heading": "Cuándo conviene jubilar definitivamente un termo",
+      "level": 2,
+      "paragraphs": [
+        "Solo hay tres situaciones claras en las que merece la pena sustituir el termo completo en lugar de cambiar la junta:"
+      ],
+      "bullets": [
+        "1. Pérdida de vacío comprobada: al llenarlo con agua hirviendo, la pared exterior se calienta al tacto en menos de dos minutos.",
+        "2. Óxido persistente en soldaduras interiores: si aparecen puntos de corrosión roja en el fondo tras usar lejía o salmueras y no salen con ácido cítrico.",
+        "3. Deformación de la rosca metálica del cuello por un golpe que impide cerrar la tapa recta."
+      ]
+    },
+    {
+      "id": "como-alargar-vida-util-15-anos",
+      "heading": "Cuatro hábitos para que tu termo supere los 15 años intacto",
+      "level": 2,
+      "paragraphs": [
+        "Mantener el rendimiento térmico de fábrica durante décadas depende más de evitar abusos físicos que de productos caros. Primero, lava el cuerpo a mano siempre que puedas: aunque muchos fabricantes permiten la bandeja superior del lavavajillas, los ciclos repetidos a 70 °C con detergente alcalino acortan la vida de las juntas y de la pintura exterior.",
+        "Segundo, guarda el termo siempre destapado y completamente seco cuando no lo uses durante días, evitando que la humedad comprima o pudra la goma. Tercero, protege la base con una funda de silicona si lo llevas al campo o al gimnasio; y cuarto, jamás lo metas lleno al congelador."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Pierden eficacia térmica los termos de acero inoxidable con los años?",
+      "answer": "No, salvo que sufran un golpe que rompa el sello de vacío o se deteriore la junta de goma de la tapa. Si el cuerpo está sano y cambias la junta cada pocos años, aislará igual en el año 15 que el primer día."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar la goma o junta del tapón?",
+      "answer": "En uso diario con café o agua caliente conviene revisarla cada 2–3 años. Si la ves endurecida, agrietada, pegajosa o con manchas negras incrustadas que no desaparecen al limpiarla, es momento de sustituirla."
+    },
+    {
+      "question": "¿Es seguro seguir usando un termo de acero que tiene una abolladura por fuera?",
+      "answer": "Sí, desde el punto de vista alimentario no supone ningún riesgo porque la abolladura es en la pared exterior. Solo afecta al rendimiento si el golpe fue tan profundo que llegó a unir ambas paredes y rompió el vacío."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "stanley-classic-legendary-bottle-analisis-opiniones",
+    "thermos-stainless-king-1-2l-analisis-opiniones"
+  ]
+}

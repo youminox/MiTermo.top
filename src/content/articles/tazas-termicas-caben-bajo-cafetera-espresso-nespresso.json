@@ -1,0 +1,256 @@
+{
+  "id": 131,
+  "slug": "tazas-termicas-caben-bajo-cafetera-espresso-nespresso",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "termos-cafe-viaje",
+  "title": "Tazas Térmicas que Caben Bajo Cafetera Espresso y Nespresso",
+  "metaDescription": "Selección verificada de vasos térmicos compactos (≤ 14–15,5 cm de altura) para servir tu café directamente desde la cafetera sin ensuciar otra taza.",
+  "primaryKeyword": "tazas termicas caben bajo cafetera espresso nespresso",
+  "secondaryKeywords": [
+    "vaso termico 300 ml cafetera",
+    "termo bajo nespresso altura",
+    "taza termica pequeña cafe"
+  ],
+  "searchIntentSummary": "Subcategoría específica basada en altura física compatible con cafeteras.",
+  "amazonBrandsModels": [
+    "Kambukka Etna 300 ml",
+    "Fellow Carter Move 355 ml",
+    "Chilly's Coffee Cup 340 ml",
+    "Hydro Flask Coffee 12 oz"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cafeteras Nespresso compactas (Essenza Mini, Pixie, Inissia) dejan entre 9 y 11 cm con la bandeja puesta y hasta 14,5–15 cm al retirarla, mientras que las espresso de brazo y superautomáticas admiten entre 11 y 15,5 cm. Para servir el café directamente dentro del termo sin manchar otra taza, el Kambukka Etna 300 ml (13,5 cm sin tapa), la Chilly's Coffee Cup 340 ml (11,8 cm sin tapa) y la Hydro Flask Coffee 12 oz son las opciones más cómodas y compatibles.",
+  "comparisonTable": {
+    "caption": "Altura sin tapa y compatibilidad con cafeteras de las mejores tazas térmicas compactas",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Altura SIN tapa (clave cafetera)",
+      "Altura CON tapa",
+      "Cierre estanco mochila",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Chilly's Coffee Cup 340 ml",
+        "340 ml",
+        "11,8 cm",
+        "14,5 cm",
+        "No (a prueba de salpicaduras)",
+        "26 € – 32 €"
+      ],
+      [
+        "Hydro Flask Coffee Mug 12 oz",
+        "355 ml",
+        "12,4 cm",
+        "14,0 cm",
+        "No (tapa Sip Lid deslizante)",
+        "28 € – 35 €"
+      ],
+      [
+        "Kambukka Etna 300 ml",
+        "300 ml",
+        "13,5 cm",
+        "15,3 cm",
+        "Sí (100 % antifugas 3 en 1)",
+        "24 € – 30 €"
+      ],
+      [
+        "Fellow Carter Move Mug 12 oz",
+        "355 ml",
+        "14,2 cm",
+        "15,8 cm",
+        "Sí (100 % antifugas + cerámica)",
+        "32 € – 40 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kambukka Etna 300 ml",
+      "badge": "Mejor termo hermético para cafetera",
+      "bestFor": "Meter el vaso directo bajo la cafetera (sin bandeja) y guardarlo en el bolso sin fugas",
+      "capacitySpec": "300 ml (10 oz)",
+      "thermalSpec": "5 h caliente / 11 h frío",
+      "priceRange": "24 € – 30 €",
+      "keySpecs": [
+        "Altura sin tapa de 13,5 cm y diámetro de 71 mm (encaja en portavasos y bajo surtidores)",
+        "Tapa Snapclean 3 en 1: pulsar para beber, abierto fijo o cerrado 100 % estanco",
+        "Mecanismo interior desmontable con un clic para lavar sin residuos de leche"
+      ],
+      "pros": [
+        "Totalmente hermético para meterlo en la mochila o bolso después de servir el café",
+        "El sistema Snapclean se limpia mucho mejor que las tapas deslizantes complejas",
+        "Base de silicona antideslizante que protege la bandeja de la cafetera"
+      ],
+      "cons": [
+        "En cafeteras Nespresso muy bajas como Essenza Mini requiere retirar o plegar la bandeja antigoteo",
+        "5 horas de calor real (algo menos que modelos de 470 ml)"
+      ],
+      "analysis": "El Kambukka Etna de 300 ml es el punto dulce entre compacidad bajo el grifo de la cafetera y estanqueidad absoluta en transporte. Con 13,5 cm de altura sin tapa, entra holgadamente en la mayoría de cafeteras superautomáticas (De'Longhi, Philips, Krups) con el surtidor subido, y en Nespresso retirando la bandeja de tazas cortas. Una vez servido el espresso doble o el café con leche, enroscas su tapa 3 en 1 en posición bloqueada y puedes meterlo tumbado en la mochila sin miedo a manchas.",
+      "queryES": "Kambukka Etna 300 ml",
+      "queryUS": "Kambukka Etna 10 oz travel mug"
+    },
+    {
+      "name": "Chilly's Coffee Cup Series 1 / Series 2 (340 ml)",
+      "badge": "Más baja para cafeteras espresso de brazo",
+      "bestFor": "Cafeteras con poco espacio bajo el portafiltro y consumo en coche o escritorio",
+      "capacitySpec": "340 ml (12 oz)",
+      "thermalSpec": "4 h caliente",
+      "priceRange": "26 € – 32 €",
+      "keySpecs": [
+        "Solo 11,8 cm de altura sin tapa: cabe casi en cualquier cafetera sin desmontar nada",
+        "Acero inoxidable 18/8 con acabado mate de gran agarre",
+        "Versión Series 2 con cuello antimicrobiano y base de goma silenciosa"
+      ],
+      "pros": [
+        "La más bajita de las cuatro: entra incluso bajo portafiltros dobles de cafeteras manuales",
+        "Sensación de taza de cafetería al beber sin tapa"
+      ],
+      "cons": [
+        "No es 100 % hermética para llevar tumbada en bolso o mochila",
+        "La retención térmica es menor (unas 4 horas) porque la tapa abierta o giratoria pierde algo de calor"
+      ],
+      "analysis": "Si tienes una cafetera espresso de brazo (como De'Longhi Dedica, Sage Bambino o Gaggia) donde la distancia entre la boquilla del portafiltro y la bandeja rara vez supera los 12 cm, casi ningún termo alto entra sin inclinarlo. La Chilly's Coffee Cup de 340 ml mide apenas 11,8 cm sin tapa, permitiendo extraer el espresso directo sobre la crema sin perder temperatura en el trasvase. Eso sí, está pensada para llevar en la mano o en el portavasos del coche, no suelta dentro de una mochila.",
+      "queryES": "Chillys Coffee Cup 340 ml",
+      "queryUS": "Chillys insulated coffee cup 340 ml"
+    },
+    {
+      "name": "Fellow Carter Move Mug 12 oz (355 ml)",
+      "badge": "Mejor sabor sin regusto metálico",
+      "bestFor": "Cafeteras superautomáticas o de filtro y amantes del café de especialidad",
+      "capacitySpec": "355 ml (12 oz)",
+      "thermalSpec": "12 h calor / 24 h frío",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Recubrimiento interior cerámico True Taste sobre acero 18/8",
+        "Altura sin tapa de 14,2 cm y diámetro de 77 mm",
+        "Cierre roscado 100 % hermético con protector antisalpicaduras Snap-In"
+      ],
+      "pros": [
+        "Preserva intactos los aromas y matices del café sin sabor metálico",
+        "12 horas reales de calor y estanqueidad total para mochila",
+        "Boca ancha de 62 mm compatible también con conos de goteo tipo V60 o AeroPress"
+      ],
+      "cons": [
+        "Con 14,2 cm sin tapa no cabe bajo cafeteras Nespresso pequeñas con bandeja fija",
+        "Precio superior al de Kambukka o Chilly's"
+      ],
+      "analysis": "La Fellow Carter Move Mug de 355 ml es la reina para café de especialidad gracias a su interior cerámico y su cierre estanco de 12 horas. Aunque sus 14,2 cm de altura sin tapa la dejan fuera de cafeteras espresso muy bajas, encaja perfecta bajo boquillas regulables de superautomáticas, cafeteras de goteo o directamente bajo una AeroPress o un filtro V60.",
+      "queryES": "Fellow Carter Move Mug 355 ml",
+      "queryUS": "Fellow Carter Move Mug 12 oz"
+    },
+    {
+      "name": "Hydro Flask Coffee Mug / All Around Tumbler 12 oz (355 ml)",
+      "badge": "Mejor opción baja con tapa deslizante",
+      "bestFor": "Quienes buscan una taza térmica compacta de 12,4 cm para usar en casa, coche y oficina",
+      "capacitySpec": "355 ml (12 oz)",
+      "thermalSpec": "6 h caliente / 24 h frío",
+      "priceRange": "28 € – 35 €",
+      "keySpecs": [
+        "Altura sin tapa de 12,4 cm que cabe bajo la mayoría de surtidores regulables",
+        "Tapa Press-In con pestaña deslizante suave",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "Muy cómoda de limpiar y apta para lavavajillas",
+        "Buen equilibrio entre altura reducida (12,4 cm) y retención de calor (6 h)"
+      ],
+      "cons": [
+        "Tapa a presión antisalpicaduras, no estanca para meter en bolso tumbada"
+      ],
+      "analysis": "La versión de 12 oz de Hydro Flask con tapa deslizante ofrece una altura sin tapa de solo 12,4 cm, logrando entrar en cafeteras Nespresso sin bandeja y en muchas espresso domésticas. Su punto fuerte es la comodidad de limpieza en lavavajillas y la estética limpia, aunque como la Chilly's requiere viajar vertical en el coche o en la mano.",
+      "queryES": "Hydro Flask Coffee 12 oz",
+      "queryUS": "Hydro Flask 12 oz coffee mug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "alturas-reales-cafeteras-nespresso-espresso",
+      "heading": "Altura libre real según tu tipo de cafetera antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual es mirar la altura total del termo con la tapa puesta, cuando en realidad vas a colocar el vaso destapado bajo la boquilla. Aun así, cada tipo de cafetera impone un techo distinto que conviene medir con una regla antes de hacer el pedido.",
+        "En las cápsulas compactas (Nespresso Essenza Mini, Inissia, Pixie) el hueco con bandeja es de apenas 9–10 cm, pero al retirar o plegar la bandeja sube a 14–15 cm. En las cafeteras espresso manuales con portafiltro fijo el margen suele quedarse entre 10,5 y 12,5 cm, mientras que las superautomáticas modernas suben el dispensador hasta 14,5–16 cm."
+      ],
+      "bullets": [
+        "Hueco de 10 a 12,5 cm: elige Chilly's Coffee Cup 340 ml (11,8 cm) o Hydro Flask 12 oz (12,4 cm).",
+        "Hueco de 13 a 14 cm: entra perfecto el Kambukka Etna 300 ml (13,5 cm) y además es 100 % hermético.",
+        "Hueco de 14,5 cm o más (superautomáticas / AeroPress): Fellow Carter Move 355 ml (14,2 cm)."
+      ]
+    },
+    {
+      "id": "por-que-servir-directo-ahorra-calor",
+      "heading": "Por qué servir el café directo al termo conserva más aroma y temperatura",
+      "level": 2,
+      "paragraphs": [
+        "Cuando extraes un espresso en una taza de cerámica fría y luego lo viertes en el termo, pierdes entre 8 °C y 12 °C en ese trasvase y además dejas parte de la crema pegada a las paredes de la primera taza.",
+        "Al colocar directamente el vaso térmico templado bajo la cafetera (puedes darle un enjuague rápido de 10 segundos con agua caliente del grifo o del propio vaporizador mientras calienta la máquina), el café cae íntegro en el recipiente final manteniendo toda su crema y temperatura."
+      ],
+      "callout": {
+        "label": "Cuidado con el ancho de base",
+        "text": "Además de la altura, comprueba que el diámetro de la base (entre 70 y 78 mm en estos modelos) apoye plano sobre la rejilla de tu cafetera sin tropezar con el frontal curvado del depósito."
+      }
+    },
+    {
+      "id": "hermeticidad-vs-tapa-deslizante",
+      "heading": "Vaso hermético para mochila frente a vaso de coche con tapa deslizante",
+      "level": 2,
+      "paragraphs": [
+        "Existe una compensación física inevitable: las tazas más bajitas de 11,5–12,5 cm suelen llevar tapas a presión con orificio deslizante (Chilly's, Hydro Flask), pensadas para evitar salpicaduras en el coche pero no para ir tumbadas dentro de un bolso.",
+        "Si necesitas meter el termo dentro de la mochila junto al portátil después de hacer el café en casa, necesitas obligatoriamente un cierre roscado con junta de silicona como el Kambukka Etna 300 ml o el Fellow Carter Move 355 ml."
+      ]
+    },
+    {
+      "id": "mantenimiento-sin-residuos-cafeteria",
+      "heading": "Limpieza de aceites del café y restos de leche vaporizada",
+      "level": 2,
+      "paragraphs": [
+        "Al servir espresso directo con su crema natural, los aceites tostados del café se adhieren a las juntas de silicona y a los pulsadores de la tapa. En pocos días, esos aceites se oxidan y aportan un sabor rancio al siguiente café.",
+        "Aclara la tapa con agua caliente nada más terminar y realiza una limpieza semanal sumergiendo las piezas desmontables en agua tibia con una cucharadita de bicarbonato o percarbonato."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido: qué taza cabe en tu cafetera",
+    "paragraphs": [
+      "Mide con una regla la distancia desde la base donde apoya la taza (retirando la bandeja móvil si es extraíble) hasta la boquilla de salida del café. Si tienes entre 13,5 y 14,5 cm y necesitas meter la taza en el bolso sin riesgo de fugas, el Kambukka Etna de 300 ml es la compra más práctica y equilibrada.",
+      "Si tu cafetera espresso es muy baja (12 cm o menos) y vas en coche o caminando con la taza en la mano, la Chilly's Coffee Cup de 340 ml (11,8 cm) o la Hydro Flask 12 oz (12,4 cm) encajan sin inclinar el vaso. Y si usas superautomática con surtidor alto o AeroPress, la Fellow Carter Move de 355 ml ofrece la mejor experiencia de sabor gracias a su interior cerámico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe el Kambukka Etna 300 ml en una Nespresso Essenza Mini o Pixie?",
+      "answer": "Sí, retirando o plegando la bandeja antigoteo inferior. Sin la tapa roscada mide 13,5 cm de altura, entrando justo bajo el surtidor en la mayoría de modelos Nespresso compactos."
+    },
+    {
+      "question": "¿Puedo preparar un café largo o capuchino en un vaso de 300 ml sin que rebose?",
+      "answer": "Sí. Un espresso doble (60 ml) más 150–180 ml de leche vaporizada suman 210–240 ml, dejando margen suficiente de seguridad en un vaso de 300 ml para cerrar la tapa sin que toque el líquido."
+    },
+    {
+      "question": "¿La Chilly's Coffee Cup se puede meter en el bolso?",
+      "answer": "No es recomendable llevarla tumbada dentro de un bolso o mochila. Su tapa a presión frena salpicaduras al caminar o conducir, pero no es 100 % estanca si queda boca abajo."
+    },
+    {
+      "question": "¿Cómo precalentar el vaso bajo la propia cafetera?",
+      "answer": "Antes de colocar la cápsula o el café molido, pulsa el botón de agua sola durante 3–4 segundos dejando caer un chorrito caliente dentro del vaso térmico, agítalo suavemente, tira esa agua y extrae ya tu café."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "por-que-cafe-cambia-sabor-acido-termo-acero",
+    "temperatura-exacta-echar-cafe-en-termo-viaje"
+  ]
+}

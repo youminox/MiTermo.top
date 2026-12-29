@@ -1,0 +1,223 @@
+{
+  "id": 228,
+  "slug": "yeti-rambler-half-gallon-jug-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "YETI Rambler Half Gallon Jug (1,9 L): Análisis de Gran Capacidad",
+  "metaDescription": "Revisión de la garrafa térmica YETI Rambler de medio galón y 1 galón: tapa magnética MagCap, asa robusta de acero y hielo intacto 3 días para obra y camping.",
+  "primaryKeyword": "yeti rambler half gallon jug analisis",
+  "secondaryKeywords": [
+    "garrafa termica yeti",
+    "yeti half gallon opiniones",
+    "termo 2 litros obra camping"
+  ],
+  "searchIntentSummary": "Reseña individual del YETI Rambler Half Gallon Jug.",
+  "amazonBrandsModels": [
+    "YETI Rambler Half Gallon Jug",
+    "RTIC Half Gallon Jug",
+    "Stanley IceFlow Jug"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "1.890 ml (Half Gallon / 64 oz) · también 3.780 ml (1 Gallon)",
+    "hotColdHours": "48–72 h con hielo / 18–24 h caliente",
+    "materialGrade": "Acero 18/8 de calibre grueso con acabado DuraCoat",
+    "lidType": "Tapa roscada ancha con tapón vertedor magnético MagCap",
+    "cupHolderFit": "No (diámetro de 149 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El YETI Rambler Half Gallon Jug (1,89 litros) es la garrafa térmica de acero más resistente del mercado para obras, acampadas, embarcaciones y deportes de equipo. Su doble pared de calibre grueso y tapa aislada de una pulgada conservan hielo sólido hasta 3 días, mientras que su tapón magnético MagCap se queda pegado a la tapa para que no se pierda al servir. Pesa 1,75 kg en vacío y ronda los 130 €.",
+  "comparisonTable": {
+    "caption": "YETI Rambler Half Gallon Jug frente a RTIC Half Gallon y Stanley IceFlow Jug",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Peso vacío",
+      "Sistema vertedor",
+      "Aislamiento tapa",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "YETI Rambler Half Gallon Jug",
+        "1.890 ml",
+        "1.750 g",
+        "MagCap magnético + boca ancha",
+        "Espuma 2,5 cm + acero",
+        "115 € – 135 €"
+      ],
+      [
+        "RTIC Half Gallon Jug",
+        "1.890 ml",
+        "1.420 g",
+        "Tapa roscada abatible",
+        "Doble pared al vacío",
+        "55 € – 70 €"
+      ],
+      [
+        "Stanley IceFlow Fast Flow Jug",
+        "1.890 ml",
+        "1.120 g",
+        "Boquilla abatible con gancho",
+        "Plástico térmico + asa",
+        "65 € – 80 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "YETI Rambler Half Gallon Jug (1,89 L / 64 oz)",
+      "badge": "Garrafa térmica indestructible",
+      "bestFor": "Obra, furgonetas camper, pesca, barbacoas y jornadas de calor extremo",
+      "capacitySpec": "1.890 ml (64 oz) · versión 1 Galón (3,78 L) disponible",
+      "thermalSpec": "48–72 h con hielo / 18–24 h caliente",
+      "priceRange": "115 € – 135 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 de espesor industrial prácticamente inabollable",
+        "Asa de acero robusta con empuñadura de goma antideslizante",
+        "Tapón vertedor MagCap con imán integrado en el lateral de la tapa"
+      ],
+      "pros": [
+        "Soporta caídas en caja de camión o piedra sin perder el vacío",
+        "Boca gigante de 13 cm comodísima para meter bolsas enteras de hielo y fregar"
+      ],
+      "cons": [
+        "Muy pesada: 1,75 kg vacía y más de 3,6 kg llena de agua",
+        "Precio muy elevado frente a garrafas de RTIC o Stanley"
+      ],
+      "analysis": "El YETI Rambler Half Gallon Jug no intenta ser una botella ligera para llevar en la mochila: es un tanque térmico diseñado para ir en la parte trasera de una furgoneta, bajo el sol de una obra o en la cubierta de un barco. Su tapa superior incorpora una pulgada completa de aislamiento rígido para frenar la fuga térmica por arriba, y el pequeño tapón vertedor MagCap incluye un imán de neodimio que lo mantiene sujeto a un lateral de la tapa mientras sirves agua en vasos o bebes directo. Su asa metálica con recubrimiento de goma permite volcar casi 3,6 kg de peso lleno con control total, y toda la garrafa es apta para lavavajillas.",
+      "queryES": "YETI Rambler Half Gallon Jug",
+      "queryUS": "YETI Rambler Half Gallon Jug"
+    },
+    {
+      "name": "RTIC Half Gallon Jug (1,89 L)",
+      "badge": "Alternativa económica muy sólida",
+      "bestFor": "Camping familiar y entrenamientos buscando ahorrar la mitad del precio",
+      "capacitySpec": "1.890 ml (64 oz)",
+      "thermalSpec": "48 h con hielo / 18 h caliente",
+      "priceRange": "55 € – 70 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 de doble pared al vacío con revestimiento de cobre",
+        "Tapa de rosca ancha con boquilla vertedora integrada",
+        "Asa de acero con agarre cómodo"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que el YETI con capacidad idéntica",
+        "330 gramos más ligera en vacío"
+      ],
+      "cons": [
+        "La tapa no lleva imán MagCap ni aislamiento tan grueso como YETI",
+        "Disponibilidad más irregular en Amazon España"
+      ],
+      "analysis": "RTIC replica el formato de medio galón en acero 18/8 por aproximadamente la mitad de precio que YETI. Su rendimiento térmico en frío es excelente durante 48 horas, aunque la tapa es algo más sencilla y la chapa exterior un poco menos gruesa ante golpes severos.",
+      "queryES": "RTIC Half Gallon Jug",
+      "queryUS": "RTIC Half Gallon Jug"
+    },
+    {
+      "name": "Stanley IceFlow Jug con Gancho para Valla (1,89 L)",
+      "badge": "Más ligera para deporte de equipo",
+      "bestFor": "Fútbol, baloncesto, pádel o playa gracias a su menor peso y gancho integrado",
+      "capacitySpec": "1.890 ml (64 oz)",
+      "thermalSpec": "48–60 h con hielo",
+      "priceRange": "65 € – 80 €",
+      "keySpecs": [
+        "Peso de 1,12 kg en vacío (630 g menos que YETI)",
+        "Gancho integrado en el asa para colgar en la valla de la pista",
+        "Boquilla abatible de flujo rápido"
+      ],
+      "pros": [
+        "Mucho más fácil de transportar a pie que la YETI",
+        "Gancho muy práctico en pistas deportivas o campamentos"
+      ],
+      "cons": [
+        "Tapa de plástico térmico menos robusta ante golpes que la YETI",
+        "No pensada para líquidos hirviendo por la boquilla abatible"
+      ],
+      "analysis": "Si tu uso principal es deportivo (torneos de fin de semana, tenis o playa) y vas a caminar con la garrafa en la mano, la Stanley IceFlow de 1,9 L ahorra más de 600 gramos frente a la YETI y cuesta bastante menos. Para obra y maltrato extremo, YETI sigue siendo superior.",
+      "queryES": "Stanley IceFlow Jug 64 oz",
+      "queryUS": "Stanley IceFlow Jug 64 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medio-galon-vs-un-galon-peso-real",
+      "heading": "Medio galón (1,9 L) frente a 1 galón (3,8 L): ojo al peso lleno",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente duda entre la versión de Half Gallon (1,89 L) y la de 1 Gallon (3,78 L). Antes de elegir la grande, haz la cuenta del peso real: la YETI de 1 galón pesa 2,1 kg vacía y casi 5,9 kg llena de agua y hielo. Levantar casi seis kilos con una sola mano para llenar un vaso requiere bastante fuerza.",
+        "La versión de medio galón (1,89 L) suma unos 3,6 kg llena, una cifra mucho más manejable para servir a niños, llevar en camper o tener en el maletero del coche."
+      ]
+    },
+    {
+      "id": "magcap-y-como-evitar-que-se-atasque-la-tapa",
+      "heading": "Tapa MagCap magnética y truco para que no se quede pegada por vacío",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los detalles mejor resueltos de la garrafa YETI es el pequeño tapón de rosca MagCap sobre la tapa principal: cuando lo desenroscas para servir agua, lo apoyas en la base magnética lateral y queda fijado con fuerza para que no ruede por la mesa ni caiga al barro.",
+        "Un aviso importante si la usas con líquidos muy calientes (como caldo o café para un grupo): al tener una tapa principal tan ancha (13 cm), si la enroscas muy fuerte con líquido a 90 °C y se enfría, el vacío puede endurecer la apertura. Usa primero el tapón pequeño MagCap para igualar la presión atmosférica antes de girar la tapa grande."
+      ],
+      "callout": {
+        "label": "Sirve en 2 segundos sin quitar la tapa grande",
+        "text": "Para rellenar botellas pequeñas o vasos en el campo, desenrosca únicamente el tapón magnético MagCap superior; mantiene el hielo dentro sin perder frío por toda la boca."
+      }
+    },
+    {
+      "id": "acabado-duracoat-y-lavavajillas",
+      "heading": "Acabado DuraCoat, base antideslizante y limpieza",
+      "level": 2,
+      "paragraphs": [
+        "La pintura texturizada DuraCoat resiste arañazos en la caja de herramientas y no suda en absoluto por fuera aunque esté llena de hielo a 40 °C ambiente. Al tener una abertura de 13 cm, puedes meter la mano entera con una esponja normal para fregar el fondo y meter tanto el cuerpo como las juntas en el lavavajillas."
+      ]
+    },
+    {
+      "id": "repuestos-magcap-y-juntas-yeti",
+      "heading": "Repuestos disponibles de tapón MagCap y juntas de goma",
+      "level": 2,
+      "paragraphs": [
+        "YETI comercializa en Amazon kits de juntas de repuesto para la tapa principal y tapones MagCap sueltos por si se extravían en el campo. Renovar la goma cada dos o tres años de uso intensivo mantiene la estanqueidad original intacta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo compensa pagar el precio del YETI Rambler Half Gallon Jug",
+    "paragraphs": [
+      "Con un precio entre 115 y 135 €, el YETI Rambler Half Gallon Jug es una compra cara si solo lo vas a usar tres veces al año en la playa. En ese escenario, una Stanley IceFlow Jug o una RTIC de 60–70 € cumplen sobradamente.",
+      "El YETI compensa cuando la garrafa va a sufrir golpes reales diarios —en furgonetas de trabajo, tractores, barcos o rutas 4x4— o cuando necesitas conservar cubitos de hielo durante 48 a 72 horas seguidas en verano sin nevera eléctrica.",
+      "Si la llevas en el coche, recuerda sujetarla en el maletero o detrás del asiento delantero; con 3,6 kg de masa llena nunca debe viajar suelta en el habitáculo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo aguanta el hielo en el YETI Rambler Half Gallon Jug?",
+      "answer": "Llenando al menos la mitad con hielo en cubitos grandes y agua fría, conserva hielo sólido entre 48 y 72 horas incluso en verano, gracias al grosor de su tapa aislada."
+    },
+    {
+      "question": "¿Se puede usar para líquidos calientes como café o caldo para varias personas?",
+      "answer": "Sí, mantiene bebidas calientes entre 18 y 24 horas. Eso sí, abre primero el tapón pequeño MagCap para liberar presión antes de desenroscar la tapa principal."
+    },
+    {
+      "question": "¿Cabe en el portavasos de un coche o furgoneta?",
+      "answer": "No. Su diámetro exterior de 149 mm es casi el doble que un portavasos estándar. Está pensada para suelo, maletero o soporte específico."
+    },
+    {
+      "question": "¿Es apta para lavavajillas?",
+      "answer": "Sí, tanto la garrafa como la tapa y el tapón MagCap son aptos para lavavajillas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "como-funciona-aislamiento-al-vacio-doble-pared",
+    "como-precalentar-templar-termo-ganar-horas-calor"
+  ]
+}

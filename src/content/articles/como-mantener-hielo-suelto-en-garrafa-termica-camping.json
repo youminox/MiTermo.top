@@ -1,0 +1,173 @@
+{
+  "id": 164,
+  "slug": "como-mantener-hielo-suelto-en-garrafa-termica-camping",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Cómo Mantener Cubitos de Hielo Sueltos en un Termo de Camping",
+  "metaDescription": "Truco de secado superficial del hielo, temperatura del congelador y proporciones de agua para transportar hielo utilizable durante 48 horas en excursiones.",
+  "primaryKeyword": "evitar que hielo se pegue en bloque termo camping",
+  "secondaryKeywords": [
+    "llevar hielo de acampada",
+    "hielo en termo sin fundirse",
+    "garrafa termica camping verano"
+  ],
+  "searchIntentSummary": "Guía práctica para camping y escapadas de fin de semana.",
+  "amazonBrandsModels": [
+    "YETI Rambler Half Gallon Jug",
+    "Stanley Classic 1.9L"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "1,9 L (Half Gallon) a 3,8 L (1 Gallon)",
+    "hotColdHours": "48–72 horas de hielo utilizable",
+    "materialGrade": "Acero 18/8 de boca ancha",
+    "lidType": "Tapa roscada ancha para extraer cubitos",
+    "cupHolderFit": "Garrafas de camping con asa superior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cubitos de hielo se sueldan en un bloque sólido dentro de un termo cuando entran húmedos o a 0 °C dentro de un recipiente preenfriado por debajo de cero: esa película de agua superficial se recongela y actúa como pegamento. Para mantener el hielo suelto durante 48 horas de camping, seca superficialmente los cubitos con un paño limpio, usa hielo bien frío (-18 °C) en un termo preenfriado a unos 4 °C (nevera, no congelador) y evita añadir agua si solo quieres transportar cubitos secos.",
+  "products": [
+    {
+      "name": "YETI Rambler Half Gallon Jug",
+      "badge": "Garrafa reina de camping",
+      "bestFor": "Transportar 1,9 L de cubitos sueltos o agua helada para grupo en acampada",
+      "category": "Garrafa térmica de boca ancha",
+      "capacitySpec": "1,89 L (64 oz / Half Gallon)",
+      "thermalSpec": "48–72 horas con hielo",
+      "priceRange": "100 € – 125 €",
+      "keySpecs": [
+        "Boca extra ancha de más de 12 cm para meter la mano o pala de hielo",
+        "Aislamiento de doble pared con tapa gruesa rellena de espuma de 2,5 cm",
+        "Tapa magnética MagCap y asa de acero inoxidable de uso rudo"
+      ],
+      "pros": [
+        "Su boca ancha permite sacar cubitos individuales con pinzas o vaso sin volcar",
+        "Aislamiento de tapa muy superior al de botellas convencionales"
+      ],
+      "cons": [
+        "Peso elevado en vacío (~1,7 kg) y precio alto"
+      ],
+      "analysis": "La YETI Rambler Half Gallon Jug está diseñada específicamente para resolver el problema del hielo en campamentos y jornadas de playa. Su enorme boca permite introducir cubitos grandes secos y extraerlos fácilmente sin que queden atrapados en un cuello estrecho. Además, el grosor de aislamiento de su tapa evita que el sol directo funda la capa superior de hielo en bloque.",
+      "queryES": "YETI Rambler Half Gallon Jug",
+      "queryUS": "YETI Rambler Half Gallon Jug"
+    },
+    {
+      "name": "Stanley Classic 1.9L",
+      "badge": "Alternativa clásica para agua fría",
+      "bestFor": "Llevar bebida fría con hielo picado o cubitos pequeños en rutas",
+      "category": "Termo clásico gran capacidad",
+      "capacitySpec": "1,9 L (2 Qt)",
+      "thermalSpec": "45 horas frío / 4 días con hielo en prueba de fábrica",
+      "priceRange": "50 € – 65 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 de gran grosor con asa plegable lateral",
+        "Boca estándar de ~5 cm con tapón cebador de rosca",
+        "Tapa exterior que sirve como vaso de 240 ml"
+      ],
+      "pros": [
+        "Excelente relación capacidad-precio para mantener agua helada todo el fin de semana",
+        "Casi indestructible en maletero o campamento"
+      ],
+      "cons": [
+        "Su boca de 5 cm no permite meter cubitos grandes ni sacar hielo sólido con facilidad"
+      ],
+      "analysis": "Si tu objetivo en camping es llevar agua o limonada muy fría durante dos días, el Stanley Classic de 1,9 L rinde de maravilla por la mitad de precio que una garrafa YETI. Sin embargo, para transportar cubitos de hielo sueltos y secos para cócteles o refrescos, su boca de 5 cm es estrecha y dificulta la extracción si algún cubito se adhiere.",
+      "queryES": "Stanley Classic 1.9L termo",
+      "queryUS": "Stanley Classic Legendary Bottle 2 Qt"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-hielo-pegado",
+      "heading": "Por qué los cubitos se sueldan en un bloque dentro del termo",
+      "level": 2,
+      "paragraphs": [
+        "El fenómeno por el que diez cubitos sueltos se convierten en una piedra sólida tras cuatro horas de viaje se conoce en física como regelación o fusión y recongelación superficial. Cuando sacas hielo de una bolsa comprada en gasolinera o de la cubitera a temperatura ambiente, una fina película de agua líquida cubre cada cubo.",
+        "Al encerrar esos cubitos húmedos junto a hielo muy frío (-18 °C) dentro de un termo bien aislado, el núcleo helado absorbe el calor de la película de agua superficial y la vuelve a congelar justo en los puntos de contacto entre cubitos, soldándolos entre sí."
+      ],
+      "callout": {
+        "label": "Error típico con bolsa de gasolinera",
+        "text": "El hielo comercial de gasolinera suele estar almacenado a -4 °C o -6 °C y parcialmente húmedo en la superficie. Si lo vuelcas directo a la garrafa sin secarlo ni escurrirlo, se compactará en bloque en menos de dos horas."
+      }
+    },
+    {
+      "id": "metodo-paso-a-paso-hielo-suelto",
+      "heading": "Método en 4 pasos para mantener el hielo suelto 48 horas",
+      "level": 2,
+      "paragraphs": [
+        "Aplicando esta técnica sencilla antes de salir de casa conseguirás abrir la garrafa dos días después y escuchar los cubitos sueltos al agitarla."
+      ],
+      "bullets": [
+        "1. Preenfría la garrafa abierta en la nevera (4 °C) durante 30 minutos o con agua fría, nunca en el congelador.",
+        "2. Extiende los cubitos recién sacados del congelador (-18 °C) sobre un paño de cocina limpio y sécalos ligeramente dando toques.",
+        "3. Introduce cubitos grandes y compactos (menos superficie de contacto que el hielo picado o hueco).",
+        "4. Llena la garrafa al 85–90 % dejando un pequeño margen de aire, cierra hermético y mantenla a la sombra."
+      ]
+    },
+    {
+      "id": "comparativa-metodos-transporte-hielo",
+      "heading": "Hielo seco frente a baño de agua helada: qué conviene según tu objetivo",
+      "level": 2,
+      "paragraphs": [
+        "Según vayas a usar el hielo para enfriar bebidas en vasos o simplemente necesites agua helada para beber, la proporción dentro del termo cambia por completo."
+      ],
+      "table": {
+        "caption": "Configuración recomendada según uso en camping",
+        "headers": [
+          "Objetivo en camping",
+          "Proporción hielo / agua",
+          "Duración útil estimada",
+          "Riesgo de bloqueo"
+        ],
+        "rows": [
+          ["Cubitos sueltos para vasos", "100 % cubitos grandes secos", "36 – 48 horas", "Bajo si se secan antes"],
+          ["Agua helada para beber", "50 % cubitos + 50 % agua fría", "24 – 36 horas", "Nulo (flotan sueltos)"],
+          ["Enfriar latas en garrafa 3,8 L", "60 % hielo + 20 % agua + sal", "24 horas", "Nulo (baño térmico rápido)"]
+        ]
+      }
+    },
+    {
+      "id": "truco-sacar-hielo-si-ya-se-pego",
+      "heading": "Qué hacer si el hielo ya se ha pegado sin dañar el termo",
+      "level": 2,
+      "paragraphs": [
+        "Si abres tu termo en el camping y encuentras un bloque sólido, jamás golpees el bloque con un cuchillo o destornillador metálico: podrías perforar o aboyar la pared interna de acero inoxidable de 0,5 mm y arruinar el vacío.",
+        "Vierte un vaso de agua fría (no caliente, para evitar choque térmico) dentro del termo, cierra la tapa y agita suavemente durante 20 segundos. El agua disolverá los puentes de hielo entre cubitos y los soltará sin desperdiciar el resto del frío."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no se debe meter la garrafa vacía en el congelador para preenfriar?",
+      "answer": "Porque el aislamiento al vacío impide que el aire frío del congelador enfríe la pared interior con rapidez y, si queda humedad residual en las juntas, puede expandirse al helarse. Preenfriar llenando 5 minutos con agua fría del grifo y hielo es mucho más rápido y seguro."
+    },
+    {
+      "question": "¿Dura más el hielo en cubitos grandes o en hielo picado?",
+      "answer": "Los cubitos macizos grandes duran bastante más y se pegan mucho menos porque tienen menor superficie de contacto con el aire y entre sí que el hielo picado o los cubitos huecos de bar."
+    },
+    {
+      "question": "¿Sirve un termo normal de 1 litro para llevar hielo suelto?",
+      "answer": "Sirve para enfriar agua, pero su boca estándar de 45–58 mm dificulta sacar cubitos secos si se agrupan. Para llevar cubitos sueltos en grupo es mucho más práctica una garrafa de boca ancha (> 100 mm)."
+    },
+    {
+      "question": "¿Se puede añadir sal al termo para que dure más el hielo?",
+      "answer": "No. La sal baja el punto de congelación del agua y derrite el hielo más rápido para enfriar el líquido a temperaturas bajo cero (útil en neveras para enfriar latas cerradas), pero arruinaría el sabor del hielo si es para consumo y puede picar el acero 18/8."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "stanley-classic-legendary-bottle-analisis-opiniones",
+    "thermos-stainless-king-1-2l-analisis-opiniones"
+  ]
+}

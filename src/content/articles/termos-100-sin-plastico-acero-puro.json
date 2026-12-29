@@ -1,0 +1,256 @@
+{
+  "id": 260,
+  "slug": "termos-100-sin-plastico-acero-puro",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Termos 100% Libres de Plástico (Sin Contacto Plástico en la Tapa)",
+  "metaDescription": "Selección verificada de termos y botellas donde el líquido toca únicamente acero inoxidable 18/8 y junta de silicona alimentaria: Klean Kanteen, Pura y SIGG.",
+  "primaryKeyword": "termos 100 sin plastico acero puro",
+  "secondaryKeywords": [
+    "termo sin plastico en tapon",
+    "botella acero cero plastico",
+    "tapa acero inoxidable termo"
+  ],
+  "searchIntentSummary": "Subcategoría orientada a usuarios que evitan todo contacto con plásticos.",
+  "amazonBrandsModels": [
+    "Klean Kanteen TKPro",
+    "Klean Kanteen Steel Loop Cap",
+    "Pura Sport Stainless",
+    "SIGG Shield Therm"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "500 ml – 1.000 ml",
+    "hotColdHours": "12–28 h calor / 50–90 h frío",
+    "materialGrade": "Acero 18/8 (304) + junta de silicona médica/alimentaria",
+    "lidType": "Tapón macizo de acero inoxidable (0 % plástico)",
+    "cupHolderFit": "Sí en formatos de 500–530 ml"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de termos anunciados como «sin BPA» siguen teniendo la cara inferior de la tapa fabricada en polipropileno plástico en contacto directo con el vapor caliente. Si buscas termos 100 % libres de plástico donde tu bebida toque únicamente acero inoxidable 18/8 y una fina junta de silicona alimentaria, las mejores opciones verificadas en Amazon son el Klean Kanteen TKPro (termo de montaña con vaso integrado), la Klean Kanteen Classic con Steel Loop Cap y la Pura Kiki/Sport.",
+  "comparisonTable": {
+    "caption": "Termos y botellas verificados sin plástico en contacto con el líquido",
+    "headers": [
+      "Modelo",
+      "Contacto con la bebida",
+      "Capacidad",
+      "Retención calor / frío",
+      "Apto lavavajillas",
+      "Tipo de uso"
+    ],
+    "rows": [
+      [
+        "Klean Kanteen TKPro",
+        "100 % acero 18/8 + silicona",
+        "500 / 750 ml / 1 L",
+        "20–38 h calor / 75–100 h frío",
+        "Recomendado a mano",
+        "Montaña, viaje y oficina"
+      ],
+      [
+        "Klean Kanteen Steel Loop Cap",
+        "100 % acero 18/8 + silicona",
+        "532 / 800 ml / 1,18 L",
+        "24 h calor / 63 h frío",
+        "Acero cepillado sí",
+        "Botella diaria todoterreno"
+      ],
+      [
+        "Pura Sport Insulated",
+        "100 % acero 18/8 + silicona",
+        "475 ml / 650 ml / 850 ml",
+        "8–12 h calor / 24 h frío",
+        "Sí",
+        "Niños, deporte y transición"
+      ],
+      [
+        "SIGG Shield Therm",
+        "Acero 18/8 (verificar tapón ONE vs clásico)",
+        "500 / 750 ml / 1 L",
+        "10–14 h calor / 36–72 h frío",
+        "Lavado manual",
+        "Uso urbano y senderismo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Klean Kanteen TKPro (750 ml / 1 L)",
+      "badge": "Mejor termo de montaña 0 % plástico",
+      "bestFor": "Café, té o caldo muy caliente sin que el vapor toque jamás polipropileno",
+      "capacitySpec": "750 ml (también 500 ml y 1 L)",
+      "thermalSpec": "28 h calor / 90 h hielo (750 ml)",
+      "priceRange": "38 € – 48 €",
+      "keySpecs": [
+        "Construcción íntegra en acero inoxidable 18/8 y junta de silicona alimentaria",
+        "Tapón vertedor de acero con aislamiento interno y canales de 360°",
+        "Vaso integrado de doble pared de acero",
+        "Cero piezas plásticas ni siquiera en el mecanismo de cierre"
+      ],
+      "pros": [
+        "Rendimiento térmico extraordinario (supera a muchos termos con tapón de espuma plástica)",
+        "Viertes por cualquier lado girando media vuelta sin quitar el tapón",
+        "Totalmente libre de microplásticos por fricción de rosca"
+      ],
+      "cons": [
+        "Más pesado en vacío (620 g en 750 ml) por ser todo acero",
+        "Precio cercano a los 45 €"
+      ],
+      "analysis": "El Klean Kanteen TKPro es una rareza técnica admirable: casi todos los termos del mercado usan roscas de plástico para no generar ruido al enroscar ni perder tanto calor. Klean Kanteen diseñó una rosca de acero sobre acero con paso ancho y una junta de silicona que sella de forma silenciosa y estanca. Es la opción definitiva para quienes llevan café o infusiones a 90 °C y no quieren ningún polímero sintético tocando el vapor.",
+      "queryES": "Klean Kanteen TKPro 750 ml",
+      "queryUS": "Klean Kanteen TKPro 25 oz stainless steel"
+    },
+    {
+      "name": "Klean Kanteen Classic Insulated con Steel Loop Cap (532 ml)",
+      "badge": "Mejor botella diaria acero puro",
+      "bestFor": "Uso diario en oficina, gimnasio y mochila sin nada de plástico",
+      "capacitySpec": "532 ml (18 oz) / también 946 ml (32 oz)",
+      "thermalSpec": "24 h calor / 63 h frío (Climate Lock)",
+      "priceRange": "29 € – 36 €",
+      "keySpecs": [
+        "Incluye (o admite) tapón Stainless Steel Loop Cap de acero macizo",
+        "Versión Brushed Stainless (acero cepillado) sin pintura exterior",
+        "Bordes redondeados electrolíticos fáciles de limpiar",
+        "Junta tórica de silicona extraíble"
+      ],
+      "pros": [
+        "Si eliges el acabado acero cepillado, es literalmente eterna y apta para lavavajillas",
+        "El agua no toca plástico ni al llenar ni al beber",
+        "Encaja en portavasos estándar"
+      ],
+      "cons": [
+        "Comprueba al comprar en Amazon que el pack incluya el tapón todo acero (Loop Cap de acero) y no el de polipropileno negro"
+      ],
+      "analysis": "La Klean Kanteen Classic con tapón de acero inoxidable es la botella sin plástico más vendida del mundo. En su versión de acero cepillado sin recubrimiento exterior tampoco lleva barnices ni resinas. Ojo al pedirla: asegúrate de seleccionar la variante con «Stainless Steel Loop Cap» (o comprar el tapón metálico suelto) porque otras versiones traen el tapón Loop estándar de polipropileno.",
+      "queryES": "Klean Kanteen tapón acero inoxidable 532 ml",
+      "queryUS": "Klean Kanteen Classic Insulated Steel Loop Cap"
+    },
+    {
+      "name": "Pura Sport Insulated (650 ml / 22 oz)",
+      "badge": "Certificación MADESAFE 100 % sin plástico",
+      "bestFor": "Familias y deportistas que buscan boquilla deportiva de silicona médica sin plástico",
+      "capacitySpec": "650 ml (22 oz) / también 475 ml y 850 ml",
+      "thermalSpec": "8–12 h calor / 24 h frío",
+      "priceRange": "29 € – 37 €",
+      "keySpecs": [
+        "Única marca con certificación MADESAFE 100 % libre de plástico en todo el producto",
+        "Collarín superior de acero inoxidable + boquilla deportiva de silicona de grado médico",
+        "Compatible con tetinas infantiles, boquillas de pajita o disco plano de sellado",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "Permite beber rápido haciendo deporte sin usar tapas de polipropileno",
+        "Sistema evolutivo: el mismo cuerpo sirve desde bebé hasta adulto cambiando la silicona"
+      ],
+      "cons": [
+        "La funda superior de silicona deportiva no es estanca si se aplasta en una mochila llena"
+      ],
+      "analysis": "Pura nació precisamente para eliminar el plástico de las botellas infantiles y deportivas. Su collarín roscado es de acero inoxidable puro y la boquilla deportiva es de silicona médica gruesa, sin piezas ocultas de polipropileno ni Tritan.",
+      "queryES": "Pura botella termica acero inoxidable 650 ml",
+      "queryUS": "Pura Sport Insulated 22 oz plastic free"
+    },
+    {
+      "name": "SIGG Shield Therm (750 ml)",
+      "badge": "Alternativa suiza robusta",
+      "bestFor": "Senderismo y oficina con estética minimalista suiza",
+      "capacitySpec": "500 ml / 750 ml / 1 L",
+      "thermalSpec": "10–14 h calor / 36–72 h frío",
+      "priceRange": "27 € – 35 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 reciclado de alta calidad",
+        "Versiones con tapón de acero/bambú sin contacto plástico interno en la base",
+        "Ligera y estilizada para bolsillos de mochila"
+      ],
+      "pros": [
+        "Muy buen rendimiento térmico en relación a su peso",
+        "Calidad de fabricación europea contrastada"
+      ],
+      "cons": [
+        "Revisa el modelo concreto: la variante Shield Therm ONE sí lleva boquilla de plástico en el tapón, mientras que los tapones metálicos clásicos evitan el contacto"
+      ],
+      "analysis": "SIGG ofrece modelos térmicos muy bien acabados, aunque conviene distinguir dentro de su gama: si quieres cero plástico, evita los tapones automáticos tipo ONE y opta por sus versiones de tapón metálico roscado.",
+      "queryES": "SIGG Shield Therm 750 ml",
+      "queryUS": "SIGG Shield Therm insulated bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "trampa-sin-bpa-pero-con-polipropileno",
+      "heading": "La trampa del «Sin BPA»: casi todos los tapones llevan plástico",
+      "level": 2,
+      "paragraphs": [
+        "Cuando lees «acero inoxidable 18/8 libre de BPA» en la caja de una botella térmica, es fácil asumir que el agua solo toca metal. Sin embargo, en el 90 % de las marcas comerciales, la cara inferior del tapón que cierra la botella es de polipropileno (PP #5), Tritan o ABS.",
+        "Aunque el polipropileno es un plástico seguro y aprobado para uso alimentario, la fricción repetida al enroscar y el vapor caliente a 85 °C aceleran la liberación de microplásticos. Optar por tapones macizos de acero inoxidable con junta de silicona platino elimina por completo ese contacto."
+      ],
+      "callout": {
+        "label": "Qué pasa con la junta de silicona",
+        "text": "Incluso los termos 100 % sin plástico necesitan una pequeña junta tórica de silicona alimentaria para sellar de forma hermética entre dos piezas de metal. La silicona se fabrica a partir de sílice (arena), no de derivados del petróleo."
+      }
+    },
+    {
+      "id": "ruido-rosca-acero-sobre-acero",
+      "heading": "El detalle práctico de las roscas acero sobre acero",
+      "level": 2,
+      "paragraphs": [
+        "El único inconveniente conocido de los tapones 100 % metálicos tradicionales (como el antiguo tapón de acero de Klean Kanteen) es el ligero chirrido metálico al enroscar metal contra metal. Las versiones modernas como el TKPro y los diseños con rosca amplia reducen mucho esa fricción, y mantener la rosca limpia de restos minerales la hace girar suave."
+      ]
+    },
+    {
+      "id": "diferencia-tapon-bambu-con-base-acero-vs-plastico",
+      "heading": "Ojo con los tapones de bambú: mira la parte inferior",
+      "level": 2,
+      "paragraphs": [
+        "Muchas botellas ecológicas presumen de tapón de bambú por fuera, pero al darles la vuelta tienen un disco de plástico negro pegado por debajo. Si quieres evitar el plástico de verdad, busca tapones donde la cara inferior que mira al agua sea una lámina soldada de acero inoxidable 18/8."
+      ]
+    },
+    {
+      "id": "cuidados-acero-cepillado-eterno",
+      "heading": "Por qué elegir acabado en acero cepillado si buscas cero residuos",
+      "level": 2,
+      "paragraphs": [
+        "Además de eliminar el plástico interior, elegir el cuerpo exterior en acero inoxidable cepillado sin pintura evita disolventes industriales, permite meter la botella al lavavajillas sin miedo a que salte el color y facilita el reciclaje integral del envase al final de su vida útil."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo verificar que un termo es realmente libre de plástico",
+    "paragraphs": [
+      "Antes de comprar, mira siempre la fotografía de la base inferior del tapón en Amazon: debe verse acero inoxidable plateado cubriendo todo el disco que entra en la botella, rodeado únicamente por un anillo fino de silicona. Si buscas un termo de café o montaña con vaso integrado, el Klean Kanteen TKPro es el rey indiscutible.",
+      "Si prefieres una botella ligera para llevar agua al trabajo todos los días, la Klean Kanteen Classic Insulated con Stainless Steel Loop Cap en acabado cepillado te durará décadas sin liberar una sola partícula de plástico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los termos con tapón de acero pierden más rápido el calor?",
+      "answer": "En tapones de acero macizo sin cámara interna (como el Steel Loop Cap plano), se pierde algo más de calor por conducción que en un tapón profundo con espuma, aunque sigue aguantando 20–24 h en modelos buenos. En cambio, el tapón TKPro lleva cámara aislante interior y compite con los mejores termos de montaña."
+    },
+    {
+      "question": "¿La silicona de la junta cuenta como plástico?",
+      "answer": "Técnicamente no es un plástico petroquímico convencional sino un elastómero sintético derivado del silicio (sílice). Es inerte, no libera BPA ni ftalatos y soporta temperaturas de -40 °C a 230 °C sin degradarse."
+    },
+    {
+      "question": "¿Se puede meter el tapón de acero inoxidable en el lavavajillas?",
+      "answer": "Sí, los tapones 100 % acero (sin incrustaciones de bambú ni madera) soportan perfectamente el lavavajillas. Si llevan un adorno superior de bambú pegado, conviene lavarlos a mano para que no se hinche la madera."
+    },
+    {
+      "question": "¿Pura Sport sirve también para adultos o solo para bebés?",
+      "answer": "Pura fabrica botellas térmicas de 475 ml, 650 ml y 850 ml pensadas específicamente para adultos y deportistas, utilizando exactamente la misma boquilla de silicona médica certificada sin plástico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "como-funciona-aislamiento-al-vacio-doble-pared",
+    "como-precalentar-templar-termo-ganar-horas-calor"
+  ]
+}

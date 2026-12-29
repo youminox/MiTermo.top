@@ -1,0 +1,206 @@
+{
+  "id": 106,
+  "slug": "que-capacidad-vaso-necesitas-beber-2-litros-dia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vasos-termicos-tumblers",
+  "title": "Qué Capacidad de Vaso Elegir para Cumplir 2 Litros de Agua al Día",
+  "metaDescription": "Cálculo de recargas diarias según tamaño (500 ml, 750 ml, 900 ml y 1,2 L) y hábitos psicológicos que duplican la hidratación en escritorio y estudio.",
+  "primaryKeyword": "que capacidad botella elegir para beber 2 litros agua dia",
+  "secondaryKeywords": [
+    "cuantas recargas botella 750 ml",
+    "como beber mas agua trabajando",
+    "mejor tamaño vaso escritorio"
+  ],
+  "searchIntentSummary": "Guía práctica de cálculo de recargas y ergonomía para beber 2 litros diarios.",
+  "amazonBrandsModels": [
+    "Stanley Quencher 40 oz",
+    "Owala FreeSip 32 oz"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Comparativa de 500 ml, 750 ml, 950 ml y 1,18 L",
+    "hotColdHours": "El agua fría con pajita aumenta el consumo diario",
+    "materialGrade": "Acero 18/8 al vacío",
+    "lidType": "Pajita rápida vs rosca",
+    "cupHolderFit": "Depende del diámetro (75 mm vs 90 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "5 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cumplir fácilmente con 2 litros de agua al día sin estar levantándote constantemente, la capacidad ideal es entre 950 ml (32 oz) y 1,18 litros (40 oz): solo necesitas 2 llenados diarios (uno por la mañana y otro después de comer). Si usas una botella de 500 ml necesitarás 4 recargas completas, lo que suele provocar que la mayoría de personas se queden en 1 litro real durante la jornada laboral.",
+  "comparisonTable": {
+    "caption": "Recargas diarias necesarias para alcanzar 2 litros de agua según el tamaño del vaso",
+    "headers": [
+      "Capacidad del vaso / botella",
+      "Equivalencia en onzas",
+      "Recargas para 2 litros",
+      "Peso llena aprox.",
+      "Escenario recomendado"
+    ],
+    "rows": [
+      [
+        "500 ml",
+        "17 oz",
+        "4 llenados al día",
+        "~800 g",
+        "Mochila ligera, paseo corto, bolso"
+      ],
+      [
+        "710 – 750 ml",
+        "24 – 25 oz",
+        "2,7 – 3 llenados al día",
+        "~1.080 g",
+        "Coche (portavasos) + oficina con fuente cerca"
+      ],
+      [
+        "946 ml (1 L aprox.)",
+        "32 oz",
+        "2,1 llenados (1 mañana + 1 tarde)",
+        "~1.380 g",
+        "Equilibrio ideal oficina, gimnasio y estudio"
+      ],
+      [
+        "1,18 L (Stanley 40 oz)",
+        "40 oz",
+        "1,7 llenados (ni 2 completos)",
+        "~1.750 g",
+        "Escritorio fijo, teletrabajo y viajes largos en coche"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stanley Quencher H2.0 FlowState 40 oz (1,18 L)",
+      "badge": "Máxima hidratación sin recargas",
+      "bestFor": "Escritorio, teletrabajo y coche para beber 2 litros con menos de 2 llenados",
+      "capacitySpec": "1,18 litros (40 oz)",
+      "thermalSpec": "Acero 18/8 al vacío (11 h frío / 48 h hielo)",
+      "priceRange": "45 € – 52 €",
+      "keySpecs": [
+        "Asa lateral grande cómoda pese a su peso llena",
+        "Pajita reutilizable que facilita dar sorbos continuos sin pensar",
+        "Base estrechada de 75 mm compatible con portavasos de coche",
+        "Con 2 llenados superas los 2,3 litros diarios"
+      ],
+      "pros": [
+        "Reduce al mínimo el esfuerzo de levantarse a rellenar",
+        "Beber por pajita sin desenroscar duplica la frecuencia de sorbos",
+        "Mantiene el agua fría todo el día en el escritorio"
+      ],
+      "cons": [
+        "Pesa 1,75 kg llena (incómoda para llevar en mochila a pie)",
+        "No es 100 % hermética si se tumba"
+      ],
+      "analysis": "El éxito del Stanley Quencher de 40 oz no es casualidad: con 1,18 litros de capacidad, beber un vaso por la mañana y otro por la tarde ya garantiza superar los 2 litros diarios. Además, tener una pajita siempre lista junto al teclado elimina la fricción de desenroscar un tapón cada vez que tienes sed.",
+      "queryES": "Stanley Quencher 40 oz",
+      "queryUS": "Stanley Quencher H2.0 FlowState 40 oz"
+    },
+    {
+      "name": "Owala FreeSip 32 oz (946 ml)",
+      "badge": "Mejor equilibrio para llevar fuera",
+      "bestFor": "Cumplir 2 litros en 2 recargas pudiendo meter la botella en la mochila",
+      "capacitySpec": "946 ml (32 oz)",
+      "thermalSpec": "Triple capa al vacío (hasta 24 h frío)",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Dos llenados equivalen a casi 1,9 litros diarios",
+        "Boquilla abatible protegida con botón y pajita integrada",
+        "100 % hermética para transportar en mochila o bolso",
+        "Asa abatible cómoda para llevar de la oficina al coche"
+      ],
+      "pros": [
+        "Mantiene la regla de 1 llenado mañana + 1 tarde en un formato portátil",
+        "Tapa cerrada mucho más higiénica que una pajita expuesta",
+        "No gotea aunque se caiga de lado"
+      ],
+      "cons": [
+        "Su base de 87 mm no cabe en portavasos estrechos de coche",
+        "Algo más pesada que una botella de 500 ml"
+      ],
+      "analysis": "Si trabajas en movimiento y no puedes llevar un vaso abierto de 40 oz en la mochila, la Owala FreeSip de 32 oz (946 ml) es el punto exacto: con dos recargas alcanzas prácticamente los 2 litros recomendados, pero cuentas con tapa hermética y boquilla protegida.",
+      "queryES": "Owala FreeSip 32 oz",
+      "queryUS": "Owala FreeSip 32 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "psicologia-de-la-friccion-al-beber",
+      "heading": "Por qué el tamaño y la tapa determinan cuánto bebes realmente",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de personas no dejan de beber agua por falta de sed, sino por pura fricción física. Si trabajas concentrado y usas un vaso pequeño de 250 ml o una botella de 500 ml, en cuanto se vacía a media mañana tiendes a posponer el paseo hasta la fuente o el grifo.",
+        "Al pasar a un recipiente de 950 ml o 1,2 litros, el objetivo diario de 2 litros se divide en una regla mental sencillísima: terminar el primer termo antes de la pausa del almuerzo y terminar el segundo antes de salir del trabajo."
+      ]
+    },
+    {
+      "id": "efecto-pajita-en-el-consumo-diario",
+      "heading": "El factor pajita: por qué bebes hasta un 30 % más sin darte cuenta",
+      "level": 2,
+      "paragraphs": [
+        "Los estudios de ergonomía de consumo muestran que cuando una botella requiere desenroscar un tapón ciego con ambas manos e inclinar la cabeza hacia atrás, el usuario da tragos más espaciados.",
+        "Con una tapa de pajita abatible o fija sobre el escritorio (como Stanley Quencher, Owala FreeSip o Hydro Flask Flex Straw), solo tienes que acercar el vaso unos centímetros mientras lees o escribes. Esos micro-sorbos cada 15 minutos suman fácilmente medio litro extra al día sin esfuerzo."
+      ],
+      "callout": {
+        "label": "Regla de oro de las 2 recargas",
+        "text": "1 termo de 1 litro por la mañana + 1 termo de 1 litro por la tarde = 2 litros exactos. Si tu botella es de 500 ml, el doble de paseos hasta el grifo suele reducir tu consumo real."
+      }
+    },
+    {
+      "id": "cuando-el-vaso-grande-es-demasiado-grande",
+      "heading": "Cuándo NO conviene comprar una botella de 1,2 litros",
+      "level": 2,
+      "paragraphs": [
+        "No todo el mundo se beneficia de un tanque de 40 oz. Llena de agua, una botella térmica de 1,18 litros pesa entre 1,65 y 1,80 kg. Si vas caminando al trabajo, usas transporte público o llevas mochila ligera, cargar con casi dos kilos extra acaba provocando que dejes la botella en casa.",
+        "Para quienes se mueven mucho a pie o tienen la fuente de agua a dos metros del escritorio, una botella de 710 ml (24 oz) ofrece el mejor compromiso: cabe en el portavasos del coche, pesa poco más de un kilo llena y cumple los 2 litros con tres llenados."
+      ]
+    },
+    {
+      "id": "el-papel-de-la-temperatura-fria",
+      "heading": "Cómo ayuda el aislamiento térmico al vacío a beber más agua",
+      "level": 2,
+      "paragraphs": [
+        "En una jarra normal de plástico o cristal sobre la mesa, el agua se pone tibia en 45 minutos y pierde atractivo. Mantener el agua fresca a 6-10 °C durante 12 horas en un termo de acero inoxidable hace que apetezca beber durante toda la tarde."
+      ]
+    },
+    {
+      "id": "calculo-rapido-segun-tu-rutina",
+      "heading": "Resumen rápido: qué tamaño elegir según tu rutina",
+      "level": 2,
+      "paragraphs": [
+        "Elige 500-600 ml si caminas mucho o tienes acceso constante a fuentes; 710-750 ml (24 oz) si alternas coche y oficina; 950 ml (32 oz) si buscas 2 recargas al día con mochila; y 1,18 L (40 oz) si pasas horas frente al ordenador o en carretera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos vasos o botellas de 500 ml equivalen a 2 litros de agua?",
+      "answer": "Necesitas exactamente 4 botellas completas de 500 ml al día. Si además añades cubitos de hielo dentro, la capacidad útil de agua líquida baja a unos 380-400 ml por carga, por lo que necesitarías 5 llenados."
+    },
+    {
+      "question": "¿El hielo ocupa mucho espacio en una botella de 1 litro?",
+      "answer": "Sí. Si llenas un termo de 950 ml (32 oz) hasta un tercio con hielo, la capacidad real de agua líquida se queda en unos 700 ml. Tenlo en cuenta al calcular tus recargas diarias."
+    },
+    {
+      "question": "¿Es mejor beber 2 litros de golpe o a sorbos pequeños todo el día?",
+      "answer": "Siempre es mejor hidratarse a sorbos pequeños repartidos durante toda la jornada para que el organismo absorba el agua de forma eficiente sin saturar los riñones de golpe."
+    },
+    {
+      "question": "¿Qué talla cabe mejor en un portavasos estándar de coche europeo?",
+      "answer": "Las botellas de 500 ml a 750 ml (17 a 24 oz) suelen medir entre 72 y 76 mm de base y entran sin problema. En tallas grandes de 40 oz, solo los vasos con base estrechada como el Stanley Quencher encajan en el coche."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vasos-termicos-asa-sorbete-tumblers",
+    "mejores-vasos-termicos-antifugas-para-coche",
+    "stanley-quencher-h20-flowstate-analisis-opiniones",
+    "stanley-quencher-protour-flip-straw-analisis"
+  ]
+}

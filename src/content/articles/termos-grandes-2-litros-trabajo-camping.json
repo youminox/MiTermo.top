@@ -1,0 +1,259 @@
+{
+  "id": 252,
+  "slug": "termos-grandes-2-litros-trabajo-camping",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Termos Grandes de 2 Litros y Medio Galón para Obra y Camping",
+  "metaDescription": "Comparativa de termos y jarras de 1,9 L a 2 L de acero al vacío para cuadrillas, camping familiar o jornadas de 12 horas al aire libre.",
+  "primaryKeyword": "termos grandes 2 litros trabajo camping",
+  "secondaryKeywords": [
+    "termo 2 litros agua caliente",
+    "termo gigante obra",
+    "botella termica 2 litros amazon"
+  ],
+  "searchIntentSummary": "Comparativa comercial de termos y jarras de gran capacidad (1,9 L a 2 L).",
+  "amazonBrandsModels": [
+    "Stanley Classic 1.9L",
+    "Thermos Stainless King 2L",
+    "YETI Half Gallon Jug",
+    "Iron Flask 64 oz"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "1,89 L (64 oz / medio galón) a 2,0 L",
+    "hotColdHours": "24-40 h calor / 36-120 h hielo",
+    "materialGrade": "Acero inoxidable 18/8 de gran calibre",
+    "lidType": "Tapón vertedor con taza-tapa o boca ancha",
+    "cupHolderFit": "No (requiere soporte o suelo)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1470,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En capacidades de 1,9 a 2 litros (medio galón), el Thermos Stainless King 2 L ofrece el mejor equilibrio entre retención térmica extrema (24+ h de calor) y peso manejable para servir café o sopa en cuadrillas y camping. Si buscas máxima resistencia a golpes en obra, el Stanley Classic 1.9 L es el estándar indestructible, mientras que el YETI Half Gallon Jug domina para agua helada con hielo de fin de semana y el Iron Flask 64 oz es la alternativa más económica.",
+  "comparisonTable": {
+    "caption": "Comparativa de los 4 mejores termos y jarras de 2 litros en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad exacta",
+      "Uso principal",
+      "Calor / Frío real",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Stanley Classic Legendary 1.9 L",
+        "1,9 litros (64 oz)",
+        "Obra, camión, café y agua caliente todo el día",
+        "32-40 h calor / 160 h hielo",
+        "55 € – 68 €"
+      ],
+      [
+        "Thermos Stainless King 2.0 L",
+        "2,0 litros (68 oz)",
+        "Camping familiar, caldos y bebidas calientes",
+        "24 h calor / 24 h frío",
+        "44 € – 56 €"
+      ],
+      [
+        "YETI Rambler Half Gallon Jug",
+        "1,89 litros (64 oz)",
+        "Agua helada en verano, playa, barco y deporte",
+        "36+ h frío con hielo (boca ancha)",
+        "95 € – 115 €"
+      ],
+      [
+        "Iron Flask 64 oz Wide Mouth",
+        "1,89 litros (64 oz)",
+        "Hidratación económica en gimnasio u obra",
+        "24 h frío / 12 h calor",
+        "30 € – 38 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stanley Classic Legendary Bottle 1.9 L (64 oz)",
+      "badge": "Rey de la obra y frío extremo",
+      "bestFor": "Jornadas largas en obra, camión, caza o camping con agua hirviendo",
+      "capacitySpec": "1,9 litros (64 oz)",
+      "thermalSpec": "45 h calor declarado (32-36 h reales > 60 °C) / 160 h hielo",
+      "priceRange": "55 € – 68 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 de espesor extra resistente a caídas",
+        "Asa lateral fija plegable muy robusta para verter con guantes",
+        "Tapa exterior aislada de 236 ml utilizable como taza",
+        "Tapón pasante de rosca con canales laterales antigoteo"
+      ],
+      "pros": [
+        "Mantiene el café o caldo caliente incluso tras un día entero a bajo cero",
+        "Prácticamente indestructible frente a golpes en caja de herramientas",
+        "Garantía de por vida del fabricante"
+      ],
+      "cons": [
+        "Pesa más de 1,1 kg en vacío (supera los 3 kg lleno)",
+        "Altura de 37 cm: difícil de lavar el fondo sin cepillo extra largo"
+      ],
+      "analysis": "El Stanley Classic de 1,9 litros es un auténtico tanque térmico. Al duplicar la masa de líquido respecto a un termo de 1 litro, su inercia térmica es enorme: si lo llenas con agua hirviendo tras precalentarlo, al día siguiente sigue saliendo vapor al servir. Su asa lateral plegable permite verter con seguridad incluso llevando guantes de trabajo gruesos, y el tapón pasante solo requiere girar una vuelta para servir sin sacar toda la pieza y perder calor.",
+      "queryES": "Stanley Classic 1.9 L termo",
+      "queryUS": "Stanley Classic Legendary Vacuum Bottle 2QT"
+    },
+    {
+      "name": "Thermos Stainless King 2.0 L (68 oz)",
+      "badge": "Mejor relación precio/rendimiento",
+      "bestFor": "Camping familiar, excursiones en coche y bebidas calientes",
+      "capacitySpec": "2,0 litros",
+      "thermalSpec": "24 h calor / 24 h frío (tecnología Thermax)",
+      "priceRange": "44 € – 56 €",
+      "keySpecs": [
+        "Capacidad real completa de 2 litros",
+        "Tapón vertedor Twist & Pour de giro rápido",
+        "Asa plegable con inserto de goma cómodo",
+        "Más ligero en vacío que el Stanley de 1,9 L"
+      ],
+      "pros": [
+        "Entre 10 € y 15 € más barato que el Stanley equivalente",
+        "Tapa-taza aislada cómoda y fácil de limpiar",
+        "Excelente retención térmica de 24 horas reales"
+      ],
+      "cons": [
+        "Paredes algo más finas ante golpes muy duros en obra",
+        "Boca de 50 mm que limita el tamaño de cubitos grandes"
+      ],
+      "analysis": "Si no necesitas la coraza antibalas de Stanley para tirarlo en la caja de una furgoneta, el Thermos Stainless King de 2 litros ofrece 100 ml más de capacidad, pesa menos en vacío y cuesta bastante menos en Amazon manteniendo 24 horas reales de café o infusión caliente.",
+      "queryES": "Thermos Stainless King 2 litros",
+      "queryUS": "Thermos Stainless King 68 oz Beverage Bottle"
+    },
+    {
+      "name": "YETI Rambler Half Gallon Jug 1.89 L (64 oz)",
+      "badge": "Mejor jarra para agua fría",
+      "bestFor": "Agua helada con mucho hielo en verano, barco, playa o cuadrilla",
+      "capacitySpec": "1,89 litros (64 oz / medio galón)",
+      "thermalSpec": "Doble pared al vacío + 2,5 cm de espuma aislante en la tapa",
+      "priceRange": "95 € – 115 €",
+      "keySpecs": [
+        "Boca extra ancha de 12 cm para meter bloques grandes de hielo y limpiar con la mano",
+        "Tapa MagCap magnética (el tapón se imanta a la tapa al beber)",
+        "Asa superior rígida con recubrimiento de goma",
+        "Base ancha muy estable sobre tierra o cubierta de barco"
+      ],
+      "pros": [
+        "La boca más cómoda de limpiar y llenar de hielo del mercado",
+        "Tapón imantado que nunca se pierde ni toca el suelo",
+        "Indestructible y apto para lavavajillas"
+      ],
+      "cons": [
+        "Precio muy elevado (~100 €) y peso altísimo (1,75 kg en vacío)",
+        "No está pensado para servir café caliente en taza"
+      ],
+      "analysis": "El YETI Half Gallon Jug no es un termo clásico de café sino una jarra térmica de boca gigante. Su tapa tiene más de dos centímetros de aislamiento y un tapón pequeño imantado (MagCap) para beber o servir agua helada cómoda y rápidamente durante todo un fin de semana de acampada.",
+      "queryES": "YETI Rambler Half Gallon Jug",
+      "queryUS": "YETI Rambler Half Gallon Jug 64 oz"
+    },
+    {
+      "name": "Iron Flask 64 oz (1,89 L) Wide Mouth",
+      "badge": "Alternativa económica",
+      "bestFor": "Llevar casi 2 litros de agua fría al gimnasio o trabajo gastando poco",
+      "capacitySpec": "1,89 litros (64 oz)",
+      "thermalSpec": "Acero 18/8 al vacío (24 h frío / 12 h calor)",
+      "priceRange": "30 € – 38 €",
+      "keySpecs": [
+        "Incluye 3 tapas diferentes (pajita, Flip y tapón de asa acero)",
+        "Acero inoxidable 18/8 libre de BPA",
+        "Boca ancha estándar de 58 mm",
+        "Peso más contenido que las jarras gruesas"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que YETI y mucho menos que Stanley",
+        "La tapa con pajita permite beber sin levantar los 2,5 kg de peso",
+        "Buen aislamiento de agua fría para 24 horas"
+      ],
+      "cons": [
+        "Sin asa lateral fija: levantar 2,5 kg con una sola mano cansa",
+        "Menor retención de calor extremo que Stanley o Thermos"
+      ],
+      "analysis": "Para quienes buscan simplemente cumplir la hidratación diaria de 2 litros con un solo llenado en el gimnasio o en el trabajo sin gastar 60-100 €, el Iron Flask de 64 oz ofrece acero 18/8 al vacío, tres tapas incluidas y un precio imbatible.",
+      "queryES": "Iron Flask 64 oz",
+      "queryUS": "Iron Flask 64 oz Water Bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "termo-clasico-vs-jarra-agua-2-litros",
+      "heading": "Termo clásico de bebidas calientes frente a jarra de medio galón",
+      "level": 2,
+      "paragraphs": [
+        "Aunque todos rondan los 2 litros, existen dos diseños muy distintos. Los termos clásicos alargados (Stanley Classic 1.9 L, Thermos 2 L) tienen boca estrecha de 50 mm, tapón cebador y taza incorporada: están optimizados para conservar agua hirviendo, café o caldo durante 24-40 horas.",
+        "Las jarras de medio galón (YETI Half Gallon Jug) y botellas anchas (Iron Flask 64 oz) tienen bocas grandes pensadas para meter bloques de hielo, limonada o agua fría en verano, pero su tapa grande pierde más calor si pones café."
+      ]
+    },
+    {
+      "id": "el-factor-peso-3-kilos-lleno",
+      "heading": "El peso real: casi 3 kilos lleno (la importancia del asa)",
+      "level": 2,
+      "paragraphs": [
+        "Dos litros de agua pesan 2 kilos exactos, más entre 800 g y 1,75 kg del propio recipiente de acero. En total, manejarás entre 2,8 y 3,7 kilos cada vez que sirvas un vaso.",
+        "Por eso, en formatos de 2 litros es fundamental que el termo tenga un asa lateral robusta (Stanley/Thermos) o superior rígida (YETI), o bien una tapa con pajita (Iron Flask) para beber sin tener que levantar la botella en vilo."
+      ],
+      "callout": {
+        "label": "A mayor volumen, más horas de calor",
+        "text": "Por física térmica, un termo de 2 litros lleno conserva el calor casi el doble de horas que uno de 500 ml del mismo fabricante, porque tiene cuatro veces más masa caliente respecto a la boca de fuga."
+      }
+    },
+    {
+      "id": "limpieza-de-termos-de-37-cm-de-alto",
+      "heading": "Cómo limpiar un termo gigante de 37 cm de altura",
+      "level": 2,
+      "paragraphs": [
+        "Un cepillo de botellas estándar de 30 cm no llega al fondo de un Stanley Classic de 1,9 L. Para limpiar el fondo tras llevar café o té, utiliza pastillas efervescentes de oxígeno activo (2 pastillas Bottle Bright por 2 litros de agua tibia) o un cepillo extra largo de al menos 40 cm."
+      ]
+    },
+    {
+      "id": "cuidado-con-tapones-cuando-esta-medio-vacio",
+      "heading": "Cómo evitar que se enfríe rápido cuando queda medio litro",
+      "level": 2,
+      "paragraphs": [
+        "A medida que vas sirviendo café durante el día y el termo queda a un tercio de su capacidad, el aire frío que entra acelera el enfriamiento. Enrosca el tapón nada más servir cada taza para minimizar el intercambio de aire."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu termo de 2 litros según el uso real",
+    "paragraphs": [
+      "Define primero si vas a llevar bebidas calientes (café, té, agua para mate, caldo) o exclusivamente agua fría con hielo. Para calor extremo y servicio en taza durante turnos largos de obra, camión o camping invernal, elige sin dudar el Stanley Classic 1.9 L (si priorizas resistencia a golpes) o el Thermos Stainless King 2.0 L (si priorizas ahorrar 12-15 € y peso).",
+      "Si tu prioridad es hidratar a varias personas en verano con agua helada y hielo picado, la boca ancha de la YETI Half Gallon Jug te facilitará la vida a la hora de llenar hielo y lavar con la mano, mientras que el Iron Flask 64 oz te da esa misma capacidad fría con pajita por un tercio del precio.",
+      "Por último, comprueba dónde lo vas a transportar: ningún termo de 2 litros cabe en portavasos de coche estándar; llévalo en una caja, mochila grande o sujeto en el suelo detrás del asiento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto pesa un termo de 2 litros lleno de agua?",
+      "answer": "Entre 2,8 kg (Iron Flask o Thermos 2 L) y 3,7 kg (YETI Half Gallon Jug), sumando el peso del acero en vacío más los 2 kilos del agua."
+    },
+    {
+      "question": "¿Cuántas tazas de café caben en un termo de 1,9 o 2 litros?",
+      "answer": "Equivale a unas 8 tazas grandes de 240 ml o entre 12 y 15 cafés cortos de máquina, ideal para cuadrillas de trabajo o parejas en camping."
+    },
+    {
+      "question": "¿Cabe un termo de 2 litros en una mochila escolar o de portátil?",
+      "answer": "En el bolsillo lateral exterior nunca cabe (mide entre 11 y 14 cm de diámetro). En el compartimento principal entra justo y ocupa gran parte del espacio por su altura de 35-37 cm."
+    },
+    {
+      "question": "¿Puedo poner sopa o caldo caliente en un Stanley o Thermos de 2 litros?",
+      "answer": "Sí, caldos líquidos o cremas finas se conservan perfectamente calientes 24 horas. Solo asegúrate de limpiar muy bien el tapón vertedor después para que no queden restos de grasa en la rosca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "como-funciona-aislamiento-al-vacio-doble-pared",
+    "como-precalentar-templar-termo-ganar-horas-calor"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": 267,
+  "slug": "como-usar-mismo-termo-para-cafe-y-agua-sin-olor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-cafe-viaje",
+  "title": "¿Se Puede Usar el Mismo Termo para Café y Agua? Cómo Evitar Olor",
+  "metaDescription": "Por qué el olor se queda en la silicona porosa y no en el acero 18/8, y el método de doble junta o lavado ácido para alternar bebidas sin regusto.",
+  "primaryKeyword": "usar mismo termo para cafe y agua sin que sepa a cafe",
+  "secondaryKeywords": [
+    "agua sabe a cafe en botella",
+    "quitar sabor cafe junta silicona",
+    "termo multiusos agua cafe"
+  ],
+  "searchIntentSummary": "Solución práctica a una duda muy frecuente de uso diario.",
+  "amazonBrandsModels": [
+    "Juntas Silicona Repuesto Termo",
+    "Fellow Carter Move"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Aplicable a cualquier termo 350–750 ml",
+    "hotColdHours": "Neutraliza sabor en 15 min",
+    "materialGrade": "Acero 18/8 o cerámica + silicona alimentaria",
+    "lidType": "Rosca con junta extraíble",
+    "cupHolderFit": "No aplica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes usar el mismo termo para café por la mañana y agua fría por la tarde, porque el acero inoxidable 18/8 no absorbe olores. El culpable de que el agua sepa a café viejo es casi siempre la junta tórica de silicona de la tapa, que retiene aceites aromáticos del café en sus microporos. La solución definitiva es tener dos juntas de silicona intercambiables (una marcada para café y otra para agua) o lavar la goma con bicarbonato.",
+  "comparisonTable": {
+    "caption": "Dónde se queda el olor del café y cómo eliminarlo según el componente",
+    "headers": [
+      "Componente del termo",
+      "¿Retiene olor a café?",
+      "Motivo físico",
+      "Solución práctica rápida"
+    ],
+    "rows": [
+      [
+        "Vaso interior de acero 18/8",
+        "Casi nada (solo película superficial)",
+        "Metal no poroso",
+        "Agua caliente + gota de jabón o bicarbonato"
+      ],
+      [
+        "Interior cerámico (Fellow Carter)",
+        "Nulo",
+        "Esmalte vítreo liso",
+        "Aclarado simple con agua tibia"
+      ],
+      [
+        "Tapa de polipropileno / Tritan",
+        "Medio (especialmente en canales)",
+        "Plástico ligeramente lipofílico",
+        "Remojo 15 min en bicarbonato o percarbonato"
+      ],
+      [
+        "Junta tórica de silicona",
+        "Muy alto",
+        "Elastómero poroso absorbe aceites",
+        "Tener 2 juntas intercambiables (café / agua)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pack Juntas de Silicona de Repuesto (Para alternar café y agua)",
+      "badge": "El truco más barato y efectivo",
+      "bestFor": "Alternar café e infusiones aromáticas con agua pura sin rastro de sabor",
+      "capacitySpec": "Packs de 4–6 juntas tóricas alimentarias",
+      "thermalSpec": "Silicona platino resistente de -40 °C a 230 °C",
+      "priceRange": "6 € – 10 €",
+      "keySpecs": [
+        "Permite dedicar una junta exclusivamente a café y otra a agua",
+        "Cambio en 5 segundos sin herramientas",
+        "Libres de BPA y aptas para lavavajillas"
+      ],
+      "pros": [
+        "Elimina el 95 % del problema de sabor cruzado sin comprar dos termos",
+        "Siempre tienes recambio si una goma se daña"
+      ],
+      "cons": [
+        "Hay que medir el diámetro de la tapa para pedir el pack compatible"
+      ],
+      "analysis": "En lugar de pelear cada tarde con el olor residual del café incrustado en la goma, tener una junta de repuesto dedicada solo para agua fría resuelve el problema en cinco segundos: aclaras el vaso de acero con agua y jabón, cambias la junta y el agua sabe completamente neutra.",
+      "queryES": "juntas silicona repuesto termo tapa",
+      "queryUS": "silicone gasket replacement rings thermos lid"
+    },
+    {
+      "name": "Fellow Carter Move Mug (355 ml / 473 ml)",
+      "badge": "Interior cerámico antiadherente",
+      "bestFor": "Cambiar de café a té o agua sin que queden aceites pegados en la pared",
+      "capacitySpec": "355 ml / 473 ml",
+      "thermalSpec": "12 h calor / 24 h frío",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Revestimiento cerámico True Taste que no retiene aceites del café",
+        "Tapa de rosca sencilla sin válvulas ni muelles ocultos",
+        "Junta de silicona fácil de desmontar"
+      ],
+      "pros": [
+        "La pared cerámica se aclara al instante sin película grasa",
+        "Sin conductos complejos en la tapa que atrapen café con leche"
+      ],
+      "cons": [
+        "La junta de la tapa sigue requiriendo lavado si llevas café con leche"
+      ],
+      "analysis": "Si alternas bebidas a menudo, las tapas con mecanismos de botón complejos (como Autoseal) son las peores porque esconden restos de café en los muelles. La Fellow Carter Move combina un interior cerámico ultralisocon una tapa simple de rosca fácil de limpiar.",
+      "queryES": "Fellow Carter Move Mug 355 ml",
+      "queryUS": "Fellow Carter Move Mug 12 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-silicona-absorbe-el-cafe",
+      "heading": "El culpable real: la silicona lipofílica, no el acero",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el café recién hecho (con aceites naturales llamados cafestol y compuestos aromáticos tostados) pasa horas dentro de un termo cerrado, el acero inoxidable simplemente recibe una fina película superficial que sale con jabón. Sin embargo, la junta tórica de silicona que sella la tapa es un material lipofílico: absorbe los aceites del café dentro de su estructura elástica.",
+        "Al llenar después el mismo termo con agua fría, el agua limpia entra en contacto con la tapa y arrastra poco a poco esos aromas atrapados en la goma, dando un regusto desagradable a café aguado."
+      ],
+      "callout": {
+        "label": "Evita tapas con botón para alternar",
+        "text": "Si tu termo tiene tapa con pulsador, pajita o válvula de muelle, alternar café y agua es casi imposible sin desmontar todo el mecanismo cada mediodía. Usa termos de rosca simple."
+      }
+    },
+    {
+      "id": "metodo-doble-junta-o-doble-tapa",
+      "heading": "La solución definitiva: dos juntas o dos tapas para un solo termo",
+      "level": 2,
+      "paragraphs": [
+        "En marcas con tapas intercambiables (Hydro Flask, YETI, Iron Flask, Laken), el truco más práctico consiste en tener dos tapones o dos juntas de silicona: un tapón Chug o de café solo para infusiones calientes, y otro dedicado exclusivamente al agua fría.",
+        "El cuerpo metálico tarda apenas 20 segundos en lavarse con agua caliente y una gota de lavavajillas, y al enroscar la tapa limpia de agua no queda ningún rastro olfativo."
+      ]
+    },
+    {
+      "id": "lavado-rapido-bicarbonato-entre-usos",
+      "heading": "Lavado rápido neutralizador cuando no tienes junta de repuesto",
+      "level": 2,
+      "paragraphs": [
+        "Si solo tienes una tapa y necesitas pasar de café a agua el mismo día, retira la junta de silicona y frótala directamente con una pizca de bicarbonato sódico húmedo entre los dedos durante 15 segundos, o déjala 10 minutos en agua caliente con unas gotas de zumo de limón. El bicarbonato descompone los aceites aromáticos mucho mejor que el jabón normal de platos."
+      ]
+    },
+    {
+      "id": "peligro-cafe-con-leche-y-azucar",
+      "heading": "Café solo frente a café con leche: la diferencia en olor",
+      "level": 2,
+      "paragraphs": [
+        "Alternar café solo americano con agua es relativamente fácil. En cambio, si tomas café con leche o bebidas vegetales en el termo, las proteínas lácteas generan olores mucho más persistentes si no frotas bien la rosca y las gomas con agua caliente inmediatamente después de terminar la toma."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El café estropea el acero inoxidable si luego meto agua?",
+      "answer": "No. El acero inoxidable 18/8 es resistente a la acidez suave del café (pH ~5) y no sufre corrosión ni queda contaminado permanentemente; basta un lavado con agua jabonosa o bicarbonato."
+    },
+    {
+      "question": "¿El método del horno a baja temperatura quita el olor a café de la silicona?",
+      "answer": "Sí, en juntas de silicona pura (sin piezas de plástico pegadas) hornearlas 20–30 minutos a 110–120 °C volatiliza los aceites aromáticos atrapados. Antes de hacerlo, asegúrate de que la pieza es 100 % silicona."
+    },
+    {
+      "question": "¿Sirve el vinagre blanco para quitar el olor a café?",
+      "answer": "Ayuda, pero si no aclaras muy bien después puedes cambiar el olor a café por olor a vinagre. Para neutralizar olores de café en silicona, el bicarbonato sódico o las pastillas de oxígeno activo funcionan mejor y sin dejar aroma."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "contigo-west-loop-autoseal-analisis-opiniones",
+    "zojirushi-sm-sd-one-touch-analisis-opiniones"
+  ]
+}

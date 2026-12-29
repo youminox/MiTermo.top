@@ -1,0 +1,189 @@
+{
+  "id": 7,
+  "slug": "como-preenfriar-botella-termica-hielo-48-horas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-termicas-deportivas",
+  "title": "Cómo Preenfriar una Botella Térmica para que el Hielo Dure 48h",
+  "metaDescription": "Método físico paso a paso para templar en frío el acero inoxidable antes de cargar hielo grande y ganar hasta 14 horas adicionales de agua helada.",
+  "primaryKeyword": "como preenfriar botella termica hielo 48 horas",
+  "secondaryKeywords": [
+    "truco agua fria mas horas termo",
+    "hielo grande vs hielo picado termo",
+    "climatizar botella termica"
+  ],
+  "searchIntentSummary": "Guía práctica de física térmica para maximizar retención en frío.",
+  "amazonBrandsModels": [
+    "YETI Rambler Chug",
+    "Hydro Flask Wide Mouth"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Aplicable a 500 ml – 1.200 ml",
+    "hotColdHours": "Hasta +14 h extra de retención en frío",
+    "materialGrade": "Acero inoxidable 18/8 doble pared al vacío",
+    "lidType": "Cualquier tapón estanco (rosca o Flip Straw)",
+    "cupHolderFit": "No aplica (guía técnica)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que el hielo dure hasta 48 horas en una botella térmica, llena el interior con agua fría del grifo y un par de cubitos durante 5–10 minutos, agita suavemente y vacía esa primera agua antes de hacer la carga definitiva. Este templado previo enfría la pared interna de acero inoxidable desde los 22 °C ambientales hasta casi 2 °C, evitando que el metal robe energía al hielo definitivo. Combinado con cubos grandes y agua ya fría de nevera, ganas entre 8 y 14 horas reales de autonomía.",
+  "comparisonTable": {
+    "caption": "Impacto real en horas de retención de hielo (botella de 750 ml a 24 °C ambiente)",
+    "headers": [
+      "Método de carga",
+      "Temperatura inicial del acero",
+      "Tipo de hielo",
+      "Duración media del hielo"
+    ],
+    "rows": [
+      [
+        "Carga directa con agua del grifo (18 °C)",
+        "24 °C",
+        "Cubitos pequeños / picado",
+        "14 – 18 horas"
+      ],
+      [
+        "Carga directa con agua de nevera (4 °C)",
+        "24 °C",
+        "Cubos medianos",
+        "24 – 28 horas"
+      ],
+      [
+        "Con preenfriado de 5 min + agua de nevera (4 °C)",
+        "2 – 4 °C",
+        "Cubos grandes macizos",
+        "38 – 48 horas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "YETI Rambler Chug Cap 26 oz",
+      "badge": "Máxima retención térmica",
+      "bestFor": "Conservar hielo más de 36–48 horas en excursiones, playa o coche al sol",
+      "capacitySpec": "769 ml (26 oz)",
+      "thermalSpec": "24+ h frío con hielo (acero 18/8 ultragrueso)",
+      "priceRange": "40 € – 48 €",
+      "keySpecs": [
+        "Cámara de vacío de alta eficiencia con pared gruesa",
+        "Boca ancha de 76 mm ideal para cubos de hielo grandes",
+        "Tapón Chug Cap hermético que frena el intercambio de aire"
+      ],
+      "pros": [
+        "Supera con facilidad las 40 horas con hielo si se preenfría",
+        "Resiste golpes sin perder el sello al vacío"
+      ],
+      "cons": [
+        "Pesa 560 g vacía",
+        "No entra en portavasos estrechos"
+      ],
+      "analysis": "Cuanto mejor es la cámara de vacío de la botella, más se nota el preenfriado. La YETI Rambler Chug Cap de 26 oz combina una boca suficientemente amplia para introducir cubos de hielo de gran tamaño (esféricos o de molde de silicona grande) con una tapa gruesa que sella el aire superior. Al templar previamente su pared interior de acero 18/8, la pérdida térmica por conducción a través del cuello se reduce al mínimo y el hielo aguanta dos días completos.",
+      "queryES": "YETI Rambler Chug Cap",
+      "queryUS": "YETI Rambler Chug Cap"
+    },
+    {
+      "name": "Hydro Flask Wide Mouth 32 oz",
+      "badge": "Ligera y boca ancha",
+      "bestFor": "Cargar cubos grandes con comodidad y llevar menos peso en la mochila",
+      "capacitySpec": "946 ml (32 oz)",
+      "thermalSpec": "24 h frío (TempShield)",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Boca de 58 mm compatible con cubiteras de hielo grande",
+        "Tapón Flex Cap con aislamiento interno en panal",
+        "Peso contenido de 440 g vacía"
+      ],
+      "pros": [
+        "Muy fácil de preenfriar y vaciar por su boca ancha",
+        "Tapa aislada que reduce la fuga de frío por la parte superior"
+      ],
+      "cons": [
+        "Conviene usar funda de silicona para evitar abolladuras"
+      ],
+      "analysis": "La Hydro Flask Wide Mouth de 32 oz demuestra en pruebas prácticas por qué el tapón también importa: su estructura interna en panal actúa como barrera térmica en la zona donde se acumula el aire más templado. Si realizas el preenfriado de 5 minutos antes de salir de ruta, el agua se mantiene helada hasta el día siguiente.",
+      "queryES": "Hydro Flask Wide Mouth 32 oz",
+      "queryUS": "Hydro Flask Wide Mouth 32 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-calor-especifico-acero",
+      "heading": "Por qué el acero inoxidable roba frío al hielo nada más llenarlo",
+      "level": 2,
+      "paragraphs": [
+        "Una botella térmica vacía guardada en un armario de cocina está a temperatura ambiente, habitualmente entre 20 °C y 26 °C. Aunque su doble pared tenga vacío en el centro, la lámina interior de acero inoxidable 18/8 (que pesa entre 140 g y 220 g según el modelo) almacena energía térmica.",
+        "En el instante en que echas cubitos de hielo y agua fría dentro, esa pared metálica cede su calor directamente al contenido hasta alcanzar el equilibrio térmico. Ese choque inicial derrite entre el 15 % y el 25 % del hielo durante los primeros diez minutos, elevando la temperatura del agua antes siquiera de que salgas por la puerta."
+      ],
+      "callout": {
+        "label": "Error frecuente que arruina el aislamiento",
+        "text": "Nunca metas una botella térmica al vacío dentro del congelador para enfriarla. El vacío impide que el frío del congelador atraviese la pared exterior con rapidez, y además el choque extremo puede dañar juntas de silicona o recubrimientos pintados."
+      }
+    },
+    {
+      "id": "paso-a-paso-preenfriar-botella",
+      "heading": "Método paso a paso para preenfriar tu botella en 5 minutos",
+      "level": 2,
+      "paragraphs": [
+        "El templado térmico correcto actúa directamente desde el interior de la cámara, donde el contacto con el acero es inmediato:"
+      ],
+      "bullets": [
+        "1. Llena la botella hasta un tercio con agua fría y añade 3 o 4 cubitos de hielo (o usa agua helada que ya tengas en la nevera).",
+        "2. Enrosca el tapón y agita suavemente durante 20 segundos para que el líquido frío bañe toda la pared interior y la cara interna de la tapa.",
+        "3. Deja reposar la botella cerrada entre 5 y 10 minutos mientras preparas la mochila o el desayuno.",
+        "4. Vacía esa agua de templado (puedes aprovecharla para regar plantas) e introduce inmediatamente el hielo definitivo y agua refrigerada a 4 °C."
+      ]
+    },
+    {
+      "id": "hielo-grande-vs-hielo-picado",
+      "heading": "Cubos grandes frente a hielo picado: la regla de la superficie",
+      "level": 2,
+      "paragraphs": [
+        "La velocidad a la que se funde el hielo es proporcional a su superficie expuesta al agua. El hielo picado o en escamas tiene muchísima superficie de contacto, por lo que enfría el agua muy rápido al principio pero desaparece en pocas horas incluso en termos de gama alta.",
+        "Si buscas llegar a las 36 o 48 horas, utiliza cubos macizos de molde de silicona grande o esferas de 4–5 cm (si caben por la boca de tu botella). Además, llena la botella al máximo posible de su capacidad útil: cuanto menos aire quede bajo el tapón, menor será el intercambio térmico por convección interna."
+      ]
+    },
+    {
+      "id": "habitos-durante-el-dia",
+      "heading": "Tres gestos durante el día que multiplican la duración del frío",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un preenfriado perfecto, la forma en que usas la botella a lo largo de la jornada decide cuántas horas sobrevive el hielo. Cada vez que desenroscas un tapón de boca ancha durante 20 segundos, entra aire caliente del exterior que reemplaza al aire frío interior.",
+        "Por eso las botellas con boquilla estrecha o pajita integrada (como Chug Cap o FreeSip) conservan el hielo algo más tiempo en uso real que las de boca ancha abierta, siempre que no las dejes al sol directo dentro de un coche cerrado a 50 °C."
+      ],
+      "bullets": [
+        "Cierra el tapón justo después de beber para no renovar el aire frío interior.",
+        "Evita dejar la botella bajo el sol directo en el salpicadero; guárdala bajo el asiento o en una mochila.",
+        "Si el nivel baja mucho a mediodía y rellenas con agua tibia del grifo, el hielo restante se consumirá rápido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo meter la botella térmica vacía en el congelador para preenfriarla?",
+      "answer": "No es recomendable. Debido a la cámara de vacío entre ambas paredes, el frío del congelador tarda muchísimo en enfriar la pared interior, por lo que apenas funciona y corres el riesgo de dañar el revestimiento exterior o deformar las juntas de goma. Es mucho más rápido y seguro enfriarla por dentro con agua y hielo durante 5 minutos."
+    },
+    {
+      "question": "¿Cuánto tiempo extra gano realmente al preenfriar la botella?",
+      "answer": "En botellas de 750 ml a 1 litro con buen aislamiento al vacío, preenfriar el acero y usar agua fría de nevera en lugar de agua del grifo suele añadir entre 8 y 14 horas adicionales de hielo sólido respecto a la carga directa a temperatura ambiente."
+    },
+    {
+      "question": "¿Funciona el mismo principio para mantener el café caliente más horas?",
+      "answer": "Sí, exactamente a la inversa (precalentado o cebado térmico). Llenar el termo con agua hirviendo durante 3–5 minutos y vaciarla antes de verter el café definitivo evita que el acero frío robe hasta 10 °C de golpe a la bebida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-acero-inoxidable",
+    "mejores-botellas-termicas-deportivas-gimnasio-ciclismo",
+    "owala-freesip-analisis-opiniones",
+    "yeti-rambler-chug-bottle-analisis-opiniones"
+  ]
+}

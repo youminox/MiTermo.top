@@ -1,0 +1,193 @@
+{
+  "id": 136,
+  "slug": "como-recuperar-junta-silicona-huele-mal-horno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-repuestos-termos",
+  "title": "Cómo Quitar el Olor Impregnado de una Junta de Silicona (o Cuándo Cambiarla)",
+  "metaDescription": "Por qué la silicona absorbe aceites esenciales de café, jabón perfumado y sopas, cómo hervirla en solución de bicarbonato y señales de que debes reemplazarla.",
+  "primaryKeyword": "quitar olor goma silicona termo truco horno bicarbonato",
+  "secondaryKeywords": [
+    "goma termo sabe a jabon",
+    "hervir silicona quitar olor",
+    "cuanto dura junta silicona termo"
+  ],
+  "searchIntentSummary": "Truco especializado de mantenimiento para siliconas.",
+  "amazonBrandsModels": [
+    "Juntas Silicona Repuesto Termo",
+    "Bicarbonato Sodio Alimentario"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Juntas tóricas y anillos de tapón (40–90 mm)",
+    "hotColdHours": "Resistencia térmica silicona platino: -40 °C a +200 °C",
+    "materialGrade": "Silicona de grado alimentario libre de BPA",
+    "lidType": "Juntas desmontables de tapas roscadas y boquillas",
+    "cupHolderFit": "No aplica (guía de mantenimiento)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque limpies a fondo el acero del termo, el mal olor casi siempre permanece atrapado en la junta de silicona del tapón, porque la silicona es ligeramente permeable a los aceites del café, las especias y los perfumes del lavavajillas. Para recuperarla, desmonta la goma, hiérvela 5 minutos en agua con una cucharada de bicarbonato de sodio y, si persiste el olor a jabón o rancio, hornéala sola a 120 °C durante 15–20 minutos para volatilizar los compuestos atrapados.",
+  "comparisonTable": {
+    "caption": "Métodos para desodorizar juntas de silicona según el tipo de olor atrapado",
+    "headers": [
+      "Tipo de olor",
+      "Método recomendado",
+      "Tiempo / temperatura",
+      "Eficacia real"
+    ],
+    "rows": [
+      [
+        "Olor a café rancio o leche",
+        "Hervido en agua + bicarbonato sódico",
+        "5 min en ebullición suave + remojo 1 h",
+        "Alta (elimina aceites oxidados)"
+      ],
+      [
+        "Sabor a jabón de lavavajillas perfumado",
+        "Horneado seco en bandeja limpia",
+        "15–20 min a 120 °C (máx. 140 °C)",
+        "Muy alta (evapora fragancias)"
+      ],
+      [
+        "Olor a ajo, curry o caldo graso",
+        "Pasta de bicarbonato + sol directo 4 h",
+        "Frotar y dejar secar al sol UV",
+        "Media-alta"
+      ],
+      [
+        "Moho negro o goma pegajosa",
+        "No recuperar: sustituir junta",
+        "Reemplazo inmediato",
+        "Seguridad e higiene"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kit de Juntas de Silicona de Repuesto Universales (Stanley / Hydro Flask / Thermos)",
+      "badge": "Solución definitiva si la goma está dañada",
+      "bestFor": "Sustituir juntas agrietadas, cedidas o con moho incrustado",
+      "capacitySpec": "Packs de 4 a 8 unidades según diámetro (45 mm – 75 mm)",
+      "thermalSpec": "Silicona alimentaria resistente de -40 °C a +200 °C",
+      "priceRange": "7 € – 12 €",
+      "keySpecs": [
+        "Silicona alimentaria libre de BPA y olores de fábrica",
+        "Incluye pinza plástica o gancho romo en muchos packs para extraer la goma vieja sin rayar la tapa",
+        "Compatible por modelo específico (Stanley Quencher, Hydro Flask Wide Mouth, Thermos Stainless King)"
+      ],
+      "pros": [
+        "Por menos de 10 euros dejas 4 o 5 tapas como recién compradas",
+        "Recupera la estanqueidad 100 % si el termo empezaba a gotear por compresión"
+      ],
+      "cons": [
+        "Debes verificar el diámetro exacto o el modelo concreto de tu tapa antes de pedir"
+      ],
+      "analysis": "Cuando una junta de silicona lleva más de dos años de uso diario o ha desarrollado puntos negros de moho en su interior, ningún lavado la devolverá a su estado original. Tener un pack de repuesto de juntas específicas en el cajón cuesta menos de diez euros y evita tirar un termo entero de 40 euros.",
+      "queryES": "juntas silicona repuesto termo",
+      "queryUS": "silicone gasket replacement thermos lid"
+    },
+    {
+      "name": "Bicarbonato de Sodio Alimentario (Envase 1 kg)",
+      "badge": "Básico de mantenimiento sin tóxicos",
+      "bestFor": "Desodorizar semanalmente juntas, tapas y cuerpos de acero sin perfumes",
+      "capacitySpec": "1 kg",
+      "thermalSpec": "Uso en agua tibia o hirviendo",
+      "priceRange": "4 € – 7 €",
+      "keySpecs": [
+        "Neutralizador alcalino de ácidos orgánicos y aceites de café",
+        "No raya el acero inoxidable ni deja regusto químico como los detergentes perfumados"
+      ],
+      "pros": [
+        "Sirve tanto para el hervido de juntas como para limpiar el interior del termo",
+        "Totalmente seguro en puericultura y termos infantiles"
+      ],
+      "cons": [
+        "No elimina manchas de moho profundo ya penetradas en el elastómero"
+      ],
+      "analysis": "El bicarbonato sódico alimentario es el aliado más seguro y barato para mantener los termos sin olor a jabón ni a café viejo. Neutraliza el pH ácido de los residuos y despega la película grasa de las juntas de silicona sin dejar perfume artificial.",
+      "queryES": "bicarbonato sodio alimentario 1 kg",
+      "queryUS": "food grade baking soda"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-silicona-absorbe-olores",
+      "heading": "Por qué huele la goma si el termo de acero está impecable",
+      "level": 2,
+      "paragraphs": [
+        "El acero inoxidable 18/8 es prácticamente impermeable, pero las juntas tóricas de las tapas están hechas de elastómero de silicona. A nivel microscópico, la silicona es un polímero poroso con gran afinidad lipofílica: atrae y retiene aceites esenciales del café tostado, grasas de guisos y, sobre todo, las fragancias sintéticas de las pastillas del lavavajillas.",
+        "Por eso mucha gente nota que su agua fresca sabe a 'limón de lavavajillas' o a 'café viejo' aunque acaben de fregar la botella: el olor no viene del metal, sino de la junta de goma rozando el líquido o el vapor."
+      ]
+    },
+    {
+      "id": "metodo-hervido-y-horno-paso-a-paso",
+      "heading": "Protocolo paso a paso: hervido en bicarbonato y horneado a 120 °C",
+      "level": 2,
+      "paragraphs": [
+        "Empieza extrayendo la junta con cuidado usando un palillo de madera o una cuchara roma (nunca un cuchillo afilado que pueda mellar la silicona y provocar fugas). Pon a hervir medio litro de agua en un cazo con una cucharada sopera de bicarbonato sódico, sumerge la junta durante 5 minutos a fuego suave y déjala enfriar dentro del agua una hora.",
+        "Si tras aclararla y olerla en frío notas que persiste un olor químico a detergente o especias, seca bien la junta y colócala sobre papel de hornear en el horno precalentado a 120 °C durante 15–20 minutos. El calor seco dilata ligeramente los poros de la silicona y evapora los compuestos aromáticos volátiles."
+      ],
+      "callout": {
+        "label": "Precaución de temperatura",
+        "text": "Hornea ÚNICAMENTE la junta de silicona suelta (resistente hasta 200 °C). Jamás metas en el horno la tapa entera de polipropileno ni piezas de goma blanda TPE de baja calidad que podrían fundirse."
+      }
+    },
+    {
+      "id": "cuando-tirar-y-cambiar-junta",
+      "heading": "Cuatro señales claras de que toca comprar junta nueva",
+      "level": 2,
+      "paragraphs": [
+        "La silicona no es eterna: los ciclos continuos de calor, frío, compresión mecánica y lavado van degradando su elasticidad. Incluso si logras quitarle el olor, hay situaciones donde recuperarla no es seguro ni efectivo.",
+        "Si observas cualquiera de estas cuatro señales, sustitúyela por un repuesto nuevo cuanto antes."
+      ],
+      "bullets": [
+        "Puntos negros o manchas oscuras que no salen al frotar: es moho incrustado dentro de la matriz de la goma.",
+        "Tacto pegajoso o aceitoso permanente: degradación química del polímero tras años de uso o contacto con aceites.",
+        "Grietas finas o aplastamiento plano: la junta ha perdido memoria elástica y el termo empezará a gotear.",
+        "Olor persistente tras hervir y hornear: saturación irreversible por ajo, pimentón o detergente concentrado."
+      ]
+    },
+    {
+      "id": "como-recolocar-la-junta-sin-fugas",
+      "heading": "Cómo recolocar la junta correctamente para evitar fugas",
+      "level": 2,
+      "paragraphs": [
+        "Muchas tapas tienen una orientación exacta para su junta tórica: un lado plano y otro biselado o con pestaña de encaje. Si la montas al revés, el tapón parecerá cerrar bien pero goteará al tumbar la botella.",
+        "Antes de extraerla por primera vez, haz una foto rápida con el móvil de cómo viene asentada de fábrica. Al volver a colocarla, presiona todo el perímetro con el dedo hasta comprobar que no queda ningún tramo retorcido o montado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede meter una junta de silicona en lejía diluida para quitar el moho?",
+      "answer": "La lejía puede blanquear superficialmente la mancha, pero degrada y reseca la silicona alimentaria, además de dejar un olor a cloro muy difícil de eliminar que luego pasa al agua. Si tiene moho negro incrustado, es mucho más seguro cambiar la junta."
+    },
+    {
+      "question": "¿Por qué no debo lavar las juntas de termos con jabón muy perfumado?",
+      "answer": "Los detergentes de lavavajillas con aroma intenso a limón, pino o lavanda contienen aceites fragantes que se quedan adheridos a la silicona y transfieren sabor amargo al agua fría o al café. Usa jabón neutro sin perfume o bicarbonato."
+    },
+    {
+      "question": "¿Cómo evito que la junta coja olor desde el primer día?",
+      "answer": "Retira la junta una vez a la semana para lavar la ranura donde encaja (donde se acumula humedad estancada) y deja secar tanto el termo como la tapa completamente abiertos antes de guardarlos."
+    },
+    {
+      "question": "¿Cada cuánto tiempo suele hacer falta cambiar la junta de un termo de uso diario?",
+      "answer": "Con uso diario de café o comida caliente, lo habitual es reemplazarla cada 18 a 24 meses. En botellas usadas solo con agua limpia pueden durar 3 o 4 años en perfecto estado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-repuestos-stanley-owala-hydro-flask",
+    "mejores-kits-cepillos-limpiar-botellas-termicas",
+    "oxo-good-grips-set-limpieza-botellas-analisis",
+    "bottle-bright-pastillas-limpiadoras-termos-analisis"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": 299,
+  "slug": "por-que-baristas-prefieren-boca-ancha-aroma-cafe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-cafe-viaje",
+  "title": "Por Qué el Café Sabe Mejor en Termos de Boca Ancha (Olfato Retronasal)",
+  "metaDescription": "Ciencia sensorial: hasta el 80% de la percepción del sabor del café es aroma; por qué beber por un orificio pequeño apaga matices frente a un borde abierto.",
+  "primaryKeyword": "por que sabe mejor cafe en termo boca ancha retronasal",
+  "secondaryKeywords": [
+    "aroma cafe taza termica",
+    "borde ancho vaso cafe llevar",
+    "experiencia barista termo"
+  ],
+  "searchIntentSummary": "Artículo divulgativo para entusiastas del café de especialidad.",
+  "amazonBrandsModels": [
+    "Fellow Carter Everywhere Mug",
+    "Fellow Carter Move Mug"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "355 ml – 473 ml (boca ancha ≥ 60–69 mm)",
+    "hotColdHours": "6–12 h de conservación de aroma",
+    "materialGrade": "Acero 18/8 con recubrimiento cerámico True Taste",
+    "lidType": "Tapa de rosca sin ranura estrecha o con rejilla antisalpicaduras",
+    "cupHolderFit": "77 mm en Move Mug / 86 mm en Everywhere"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Hasta el 80 % de lo que percibimos como 'sabor' en un café de especialidad no proviene de la lengua (que solo detecta dulce, ácido, amargo, salado y umami), sino del aroma que sube por la nariz al acercar la taza (olfato ortonasal) y por la vía retronasal al tragar. Cuando bebes por el agujero milimétrico de una tapa de plástico cerrada, bloqueas la nube de compuestos aromáticos volátiles y apagas los matices florales o afrutados del grano.",
+  "comparisonTable": {
+    "caption": "Impacto del diseño de la boca y la tapa en la percepción sensorial del café",
+    "headers": [
+      "Tipo de recipiente",
+      "Acceso del aroma a la nariz",
+      "Contacto con el labio",
+      "Percepción de sabor real"
+    ],
+    "rows": [
+      [
+        "Tapa cerrada con rendija estrecha (5 mm)",
+        "Bloqueado (solo entra líquido)",
+        "Plástico grueso",
+        "Café plano, más amargo y apagado"
+      ],
+      [
+        "Taza térmica boca ancha + rejilla (Carter Move)",
+        "Parcial-alto al abrir",
+        "Borde metálico fino tipo taza",
+        "Muy fiel, preserva acidez y dulzor"
+      ],
+      [
+        "Vaso cerámico boca abierta (Carter Everywhere)",
+        "Total (igual que taza de cafetería)",
+        "Borde fino de 69 mm",
+        "Máxima fidelidad aromática"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fellow Carter Everywhere Mug (355 ml / 473 ml)",
+      "badge": "Experiencia de taza de cafetería",
+      "bestFor": "Escritorio, despacho y café de filtro/especialidad sin perder matices aromáticos",
+      "capacitySpec": "355 ml (12 oz) / 473 ml (16 oz)",
+      "thermalSpec": "12 h calor / 24 h frío",
+      "priceRange": "30 € – 38 €",
+      "keySpecs": [
+        "Boca ancha de 69 mm con labio afilado diseñado para imitar una copa de cata",
+        "Interior cerámico True Taste que no aporta notas metálicas",
+        "Compatible directo con goteros V60, Kalita y AeroPress"
+      ],
+      "pros": [
+        "Permite oler el café exactamente igual que en una taza cerámica abierta",
+        "Cierre 100 % estanco al enroscar la tapa"
+      ],
+      "cons": [
+        "Su ancho de 86 mm no cabe en portavasos estrechos de coche"
+      ],
+      "analysis": "La Fellow Carter Everywhere nació tras consultar a baristas qué odiaban de los termos de viaje tradicionales. Su boca de 69 mm permite que tu nariz quede justo encima del líquido caliente al beber, desbloqueando el olfato ortonasal que da vida a cafés lavados de Etiopía o Kenia.",
+      "queryES": "Fellow Carter Everywhere Mug",
+      "queryUS": "Fellow Carter Everywhere Mug"
+    },
+    {
+      "name": "Fellow Carter Move Mug (355 ml / 473 ml)",
+      "badge": "Equilibrio boca ancha + coche",
+      "bestFor": "Conducción y transporte diario manteniendo buen perfil aromático",
+      "capacitySpec": "355 ml (12 oz) / 473 ml (16 oz)",
+      "thermalSpec": "12 h calor / 24 h frío",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Diámetro de 77 mm compatible con portavasos de coche",
+        "Protector antisalpicaduras Snap-In extraíble con rejilla perforada",
+        "Recubrimiento cerámico True Taste"
+      ],
+      "pros": [
+        "La rejilla deja pasar el aroma hacia la nariz mientras frena el oleaje al caminar",
+        "Cabe en el coche y sella hermética en la mochila"
+      ],
+      "cons": [
+        "Algo menos abierta que la Everywhere, pero infinitamente mejor que una rendija plástica"
+      ],
+      "analysis": "Si necesitas que el vaso entre en el coche, la Carter Move Mug mantiene la filosofía de boca abierta con borde fino de acero, añadiendo una rejilla antisalpicaduras perforada que deja subir el vapor aromático sin que el café te salpique en los baches.",
+      "queryES": "Fellow Carter Move Mug",
+      "queryUS": "Fellow Carter Move Mug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-olfato-ortonasal-y-retronasal",
+      "heading": "Olfato ortonasal y retronasal: por qué la nariz manda sobre la lengua",
+      "level": 2,
+      "paragraphs": [
+        "El café tostado contiene más de 800 compuestos aromáticos volátiles (desde notas de jazmín y bergamota hasta chocolate negro y avellana). Las papilas gustativas de la lengua no pueden distinguir ninguno de esos matices; solo perciben si el café es dulce, ácido o amargo.",
+        "Cuando bebes de una taza abierta o de un termo de boca ancha, ocurren dos fenómenos simultáneos: primero aspiras el vapor aromático directo por las fosas nasales (olfato ortonasal) y, al tragar, los compuestos volátiles suben desde la faringe hacia la cavidad nasal (olfato retronasal). Si tapas toda la superficie con plástico y bebes por un agujero de 4 mm, eliminas por completo la primera fase y reduces drásticamente la experiencia."
+      ]
+    },
+    {
+      "id": "el-efecto-del-plastico-y-el-acero-desnudo",
+      "heading": "El sabor a plástico caliente de las tapas y la importancia del borde",
+      "level": 2,
+      "paragraphs": [
+        "Además del bloqueo aromático, muchas tapas térmicas económicas obligan a apoyar los labios sobre polipropileno caliente por donde acaba de pasar un chorro a 75 °C. Ese contacto plástico interfiere con la percepción táctil y puede aportar un ligero olor sintético si la tapa retiene restos de jabón o café viejo.",
+        "Los termos diseñados por baristas tienen rosca interna o borde metálico fino pulido, de modo que tus labios tocan un canto limpio muy similar al de la porcelana, y el líquido entra oxigenado."
+      ],
+      "callout": {
+        "label": "Prueba rápida en casa",
+        "text": "Haz la prueba con el mismo café: bebe la mitad a través de una tapa de plástico con ranura y la otra mitad desenroscando la tapa por completo. Notarás al instante que destapado sabe mucho más dulce, complejo y menos plano."
+      }
+    },
+    {
+      "id": "como-mantener-calor-sin-sacrificar-aroma",
+      "heading": "Cómo transportar hermético y beber a boca abierta al llegar",
+      "level": 2,
+      "paragraphs": [
+        "El truco de muchos amantes del café de especialidad es sencillo: utilizan un termo de boca ancha 100 % estanco y con interior cerámico para el trayecto en metro o coche, y al llegar al escritorio desenroscan la tapa por completo.",
+        "Al haber conservado el café a unos 65–70 °C sin oxidarse ni coger sabor metálico, al abrirlo en la mesa despliega todo su aroma y baja suavemente hasta la temperatura dulce de 55–60 °C mientras lo disfrutas a sorbos."
+      ]
+    },
+    {
+      "id": "cuidado-de-la-temperatura-de-extraccion",
+      "heading": "Por qué no debes cerrar el termo con café a 95 °C",
+      "level": 2,
+      "paragraphs": [
+        "Si encierras un café recién hecho muy caliente en un termo hermético durante cuatro horas, los ácidos orgánicos siguen evolucionando y degradándose por calor excesivo, apagando las notas frutales y acentuando el amargor.",
+        "Deja reposar el café 2 minutos antes de cerrarlo (alrededor de 72–76 °C) para que se estabilice y conserve su perfil aromático intacto hasta media mañana."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el mismo café sabe distinto en una taza de cerámica que en un termo normal?",
+      "answer": "Por dos razones: la tapa cerrada bloquea el olfato ortonasal (el 80 % de la percepción del sabor) y el acero inoxidable sin recubrimiento cerámico puede reaccionar ligeramente con los ácidos del café tras varias horas."
+    },
+    {
+      "question": "¿No se enfría mucho antes un termo si lo destapas para beber?",
+      "answer": "Si lo dejas destapado en el escritorio mientras trabajas sí bajará de temperatura en 30–40 minutos (ideal para tomarlo a 55–60 °C), pero si bebes y vuelves a apoyar la tapa encima sin enroscar del todo conserva el calor un par de horas con todo el aroma."
+    },
+    {
+      "question": "¿El recubrimiento cerámico interior cambia algo el aroma?",
+      "answer": "Sí, evita que se fijen olores de usos anteriores y elimina cualquier nota metálica ferrosa en cafés de tueste ligero o tés delicados."
+    },
+    {
+      "question": "¿Qué diámetro mínimo de boca recomienda un barista?",
+      "answer": "A partir de 60–69 mm ya permite acercar la nariz con comodidad al borde del líquido y además admite conos de filtrado manual como AeroPress o V60."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "contigo-west-loop-autoseal-analisis-opiniones",
+    "zojirushi-sm-sd-one-touch-analisis-opiniones"
+  ]
+}

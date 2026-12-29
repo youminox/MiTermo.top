@@ -1,0 +1,254 @@
+{
+  "id": 137,
+  "slug": "botellas-termicas-boca-ancha-hielo",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "botellas-termicas-deportivas",
+  "title": "Botellas Térmicas de Boca Ancha para Cubitos de Hielo Grandes",
+  "metaDescription": "Selección de botellas de boca ancha (≥ 5,5 cm) que permiten introducir hielo grande y limpiar el interior con cepillo sin esfuerzo en verano.",
+  "primaryKeyword": "botellas termicas boca ancha hielo",
+  "secondaryKeywords": [
+    "termo boca ancha hielo",
+    "botella facil de limpiar",
+    "botella termica boca grande"
+  ],
+  "searchIntentSummary": "Subcategoría orientada a botellas térmicas de boca ancha.",
+  "amazonBrandsModels": [
+    "Hydro Flask Wide Mouth",
+    "YETI Rambler Chug",
+    "Iron Flask Wide Mouth",
+    "Owala FreeSip"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las botellas de cuello estrecho tipo 'cola' (32–35 mm) obligan a picar el hielo y dificultan el lavado del fondo. Para meter cubitos grandes de gasolinera o cubitera estándar y limpiar con esponja sin esfuerzo necesitas una botella de boca ancha (55 a 65 mm): la Hydro Flask Wide Mouth (58 mm) ofrece compatibilidad universal de tapones, la YETI Rambler Chug combina boca ancha para hielo con boquilla estrecha para beber, la Iron Flask destaca por incluir 3 tapones y la Owala FreeSip permite beber con pajita integrada.",
+  "comparisonTable": {
+    "caption": "Comparativa de las 4 mejores botellas térmicas de boca ancha para hielo",
+    "headers": [
+      "Modelo",
+      "Diámetro de boca",
+      "Capacidades clave",
+      "Tapón para beber cómodo",
+      "Frío / Hielo",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "YETI Rambler Chug Cap (26 / 36 oz)",
+        "65 mm (en cuello) + chug",
+        "769 ml / 1,06 L",
+        "Sí (Chug Cap desenroscable en 2 tramos)",
+        "24–48 h con hielo",
+        "40 € – 50 €"
+      ],
+      [
+        "Hydro Flask Wide Mouth (24 / 32 oz)",
+        "58 mm",
+        "710 ml / 946 ml",
+        "Con Flex Chug o Flex Straw Cap",
+        "24 h frío",
+        "36 € – 46 €"
+      ],
+      [
+        "Owala FreeSip (24 / 32 oz)",
+        "58 mm (abertura amplia)",
+        "710 ml / 946 ml",
+        "Sí (boquilla FreeSip 2 en 1 abatible)",
+        "24 h frío",
+        "28 € – 36 €"
+      ],
+      [
+        "Iron Flask Wide Mouth (22 / 32 oz)",
+        "58 mm",
+        "650 ml / 946 ml",
+        "Sí (incluye 3 tapones distintos)",
+        "24 h frío / 12 h calor",
+        "24 € – 30 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "YETI Rambler Bottle con Chug Cap (769 ml / 1,06 L)",
+      "badge": "Mejor sistema boca ancha + boquilla estrecha",
+      "bestFor": "Playa, coche, barco, camping y verano extremo con hielos grandes",
+      "capacitySpec": "769 ml (26 oz) / 1,06 L (36 oz)",
+      "thermalSpec": "24–48 h agua helada con hielo",
+      "priceRange": "40 € – 50 €",
+      "keySpecs": [
+        "Tapón Chug Cap en dos piezas: quitas la base para meter hielos por la boca de 65 mm y bebes por el cuello estrecho",
+        "Acero 18/8 de grado industrial y recubrimiento DuraCoat",
+        "100 % apta para lavavajillas"
+      ],
+      "pros": [
+        "Resuelve el gran defecto de la boca ancha: no te mojas la cara al beber caminando o en coche",
+        "Admite bloques grandes de hielo y es facilísima de lavar por dentro",
+        "Resistencia extrema a golpes y caídas"
+      ],
+      "cons": [
+        "Bastante pesada en vacío (560–690 g según talla)",
+        "La talla de 36 oz (95 mm de diámetro) no cabe en portavasos de coche estándar"
+      ],
+      "analysis": "Beber directamente de una boca de 6 cm mientras caminas o vas de copiloto suele acabar en camisa mojada porque el agua y los cubitos golpean de golpe. YETI solucionó esto con el tapón Chug Cap: desenroscas el conjunto entero para llenar el cuerpo de hielo a través de su boca ancha y limpiarlo a fondo, pero en el día a día solo desenroscas la parte superior transparente para beber por un cuello estrecho y controlado que retiene los hielos dentro.",
+      "queryES": "YETI Rambler Chug Cap 26 oz",
+      "queryUS": "YETI Rambler 26 oz Chug Cap"
+    },
+    {
+      "name": "Hydro Flask Wide Mouth (710 ml / 946 ml)",
+      "badge": "Estándar universal de 58 mm",
+      "bestFor": "Gimnasio, oficina y montaña con enorme ecosistema de tapas intercambiables",
+      "capacitySpec": "710 ml (24 oz) / 946 ml (32 oz)",
+      "thermalSpec": "24 h frío / 12 h calor (TempShield)",
+      "priceRange": "36 € – 46 €",
+      "keySpecs": [
+        "Boca ancha estándar de 58 mm compatible con tapas de decenas de marcas",
+        "Aislamiento TempShield de doble pared y acero 18/8 Pro-Grade",
+        "Más ligera que YETI a igualdad de capacidad"
+      ],
+      "pros": [
+        "Compatible con Flex Cap, Flex Straw Cap (pajita) y Flex Chug Cap",
+        "Acabado en polvo muy agradable al tacto y apta para lavavajillas",
+        "La versión de 24 oz (710 ml) mantiene un perfil más esbelto que las de 32 oz"
+      ],
+      "cons": [
+        "Con el tapón clásico Flex Cap debes inclinar con cuidado para no salpicar por los 58 mm",
+        "Los accesorios originales (funda Boot o tapón pajita) se venden aparte"
+      ],
+      "analysis": "La Hydro Flask Wide Mouth de 58 mm creó el estándar industrial que hoy comparten Iron Flask, Simple Modern y Takeya. Su gran ventaja es la modularidad: puedes meter cubitos enormes o rodajas de limón sin esfuerzo, lavarla con cualquier estropajo de cocina y elegir si prefieres el tapón clásico hermético de asa flexible o el tapón con pajita abatible.",
+      "queryES": "Hydro Flask Wide Mouth 32 oz",
+      "queryUS": "Hydro Flask Wide Mouth 32 oz"
+    },
+    {
+      "name": "Owala FreeSip Insulated (710 ml / 946 ml)",
+      "badge": "Mejor apertura rápida con botón y hielo",
+      "bestFor": "Uso diario, escritorio, coche y deporte sin desenroscar tapas",
+      "capacitySpec": "710 ml (24 oz) / 946 ml (32 oz)",
+      "thermalSpec": "24 h frío",
+      "priceRange": "28 € – 36 €",
+      "keySpecs": [
+        "Cuerpo de boca ancha desenroscable para meter hielo y limpiar con cepillo",
+        "Tapa abatible con botón pulsador y boquilla patentada FreeSip (pajita + sorbo)",
+        "Asa plegable que bloquea el botón dentro de la mochila"
+      ],
+      "pros": [
+        "Combina llenado fácil de hielo por boca ancha con bebida rápida a una mano sin desenroscar",
+        "La versión de 24 oz (710 ml) cabe en la mayoría de portavasos de coche",
+        "Precio más contenido que YETI o Hydro Flask"
+      ],
+      "cons": [
+        "La tapa requiere algo más de dedicación al limpiar las juntas y la pajita interna",
+        "No recomendada para líquidos calientes ni con gas"
+      ],
+      "analysis": "La Owala FreeSip resuelve la lentitud de las tapas de rosca cuando quieres hidratarte cada diez minutos en el trabajo o el gimnasio. Para cargarla de hielo por la mañana desenroscas toda la tapa superior dejando un cuello amplio, y durante el resto del día solo pulsas el botón con el pulgar para beber con su pajita oculta o a trago libre.",
+      "queryES": "Owala FreeSip 24 oz",
+      "queryUS": "Owala FreeSip 24 oz"
+    },
+    {
+      "name": "Iron Flask Wide Mouth (650 ml / 946 ml)",
+      "badge": "Mejor kit económico con 3 tapas incluidas",
+      "bestFor": "Presupuesto ajustado que quiere tapón de pajita, deportivo y rosca desde el primer día",
+      "capacitySpec": "650 ml (22 oz) / 946 ml (32 oz)",
+      "thermalSpec": "24 h frío / 12 h calor",
+      "priceRange": "24 € – 30 €",
+      "keySpecs": [
+        "Boca ancha de 58 mm compatible con accesorios estándar tipo Hydro Flask",
+        "Incluye de serie 3 tapas: tapa con pajita abatible + 2 pajitas, tapa flip de café y tapa de rosca inox",
+        "Acero inoxidable 18/8 con recubrimiento en polvo"
+      ],
+      "pros": [
+        "Imbatible en precio al incluir tres tapas completas en la caja",
+        "La talla de 22 oz (650 ml) entra en portavasos estándar",
+        "Admite hielo grande y limpieza cómoda"
+      ],
+      "cons": [
+        "No apta para lavavajillas (lavar a mano para proteger la pintura)",
+        "Aislamiento ligeramente inferior en condiciones extremas frente a YETI"
+      ],
+      "analysis": "Si buscas una botella térmica de boca ancha de 58 mm gastando menos de 30 euros y sin comprar tapas adicionales, la Iron Flask ofrece un paquete completísimo. Rinde sin fisuras para gimnasio, oficina y salidas de verano con hielo, y sus tres tapones te permiten adaptar la botella a agua fría o infusiones.",
+      "queryES": "Iron Flask Wide Mouth 32 oz",
+      "queryUS": "Iron Flask Wide Mouth 32 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ventajas-boca-ancha-frente-cuello-estrecho",
+      "heading": "Por qué la boca ancha (≥ 58 mm) gana en verano y en higiene",
+      "level": 2,
+      "paragraphs": [
+        "Las botellas estilizadas tipo 'chilly' tienen un cuello estrecho de 32–34 mm que queda muy elegante, pero resulta frustrante en julio: los cubitos de hielo normales de cubitera o de gasolinera no entran, obligándote a partirlos o a echar agua solo fría que se templa antes.",
+        "Además, en higiene hay un abismo: por una boca de 58–65 mm entra la vista hasta el fondo, puedes introducir hielo con sal gruesa o un cepillo ancho de esponja y frotar cualquier rincón, mientras que las botellas de cuello estrecho acumulan película biológica en los hombros interiores si no tienes cepillos curvos."
+      ]
+    },
+    {
+      "id": "solucion-al-problema-de-beber-en-boca-ancha",
+      "heading": "Cómo evitar mojarte al beber de una botella de boca ancha",
+      "level": 2,
+      "paragraphs": [
+        "El único defecto clásico de las botellas de boca ancha es beber directamente del borde metálico de 58 mm: si hay cubitos flotando, el hielo bloquea el flujo o empuja el agua por las comisuras de la boca.",
+        "Hoy no hace falta elegir entre meter hielo fácil o beber cómodo. Tapas de doble paso como la Chug Cap de YETI o la Flex Chug de Hydro Flask, y tapas de botón con pajita como la Owala FreeSip, mantienen la abertura ancha en el cuerpo para el hielo y reducen el diámetro de salida justo donde apoyas los labios."
+      ],
+      "callout": {
+        "label": "Truco para hielo de 48 horas",
+        "text": "En botellas de boca ancha de 750 ml a 1 L, llena primero un tercio con cubitos grandes y sólidos (se derriten mucho más lento que el hielo picado), añade agua fría de nevera y deja la botella a la sombra."
+      }
+    },
+    {
+      "id": "portavasos-y-tamanos-ideales",
+      "heading": "El límite de los portavasos: 22–24 oz frente a 32–36 oz",
+      "level": 2,
+      "paragraphs": [
+        "Aumentar la capacidad a 946 ml (32 oz) o 1,06 L (36 oz) en formato ancho hace que el diámetro exterior de la botella suba a 90–95 mm. Eso significa que no entrará en la mayoría de portavasos de coche ni en bolsillos laterales pequeños de mochila.",
+        "Si pasas muchas horas conduciendo o en transporte público, quédate en la talla de 22–26 oz (650–769 ml), que conserva la misma boca ancha para cubitos pero mantiene el diámetro por debajo de 76–82 mm."
+      ]
+    },
+    {
+      "id": "limpieza-boca-ancha-sin-cepillos-especiales",
+      "heading": "Ventaja extra en limpieza: acceso directo al fondo y a la rosca",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del hielo en verano, una boca de 58 a 65 mm permite meter la mano con una esponja suave o un cepillo corto estándar de cocina, inspeccionando visualmente si queda algún resto en las esquinas del fondo.",
+        "Las roscas anchas también acumulan menos película biológica que los cuellos estrechos de 33 mm y permiten secar por completo el interior en apenas media hora boca abajo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué botella de boca ancha elegir según tu rutina",
+    "paragraphs": [
+      "Si buscas la experiencia más robusta y cómoda para beber con hielo en carretera, playa o montaña sin salpicaduras, la YETI Rambler de 26 oz con Chug Cap es la referencia indiscutible.",
+      "Para uso diario en oficina o gimnasio donde quieres abrir con un botón sin desenroscar nada, la Owala FreeSip de 24 oz es comodísima. Si prefieres personalizar tapas a tu gusto o gastar menos de 30 euros con tres tapones incluidos, elige Hydro Flask Wide Mouth o Iron Flask respectivamente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Caben cubitos de hielo normales de bolsa de gasolinera en una boca de 58 mm?",
+      "answer": "Sí, los cubitos cilíndricos estándar de bolsa y los cuadrados de cubitera doméstica (3–4 cm) entran sin ningún problema por bocas de 58 mm (Hydro Flask, Iron Flask, Owala) y aún más holgados en los 65 mm de YETI."
+    },
+    {
+      "question": "¿Una botella de boca ancha pierde más frío que una de cuello estrecho?",
+      "answer": "Teóricamente una tapa más ancha tiene algo más de superficie de intercambio, pero en la práctica la diferencia es mínima (1–2 horas) y se compensa sobradamente porque puedes meter cubitos grandes de hielo que mantienen el agua a 0–2 °C durante 24–48 horas."
+    },
+    {
+      "question": "¿Las tapas de Hydro Flask sirven para Iron Flask?",
+      "answer": "Sí, la gran mayoría de botellas de boca ancha de 58 mm (Hydro Flask Wide Mouth, Iron Flask, Simple Modern Summit y Takeya) comparten el mismo paso de rosca y diámetro."
+    },
+    {
+      "question": "¿Se puede meter una botella de boca ancha en el lavavajillas?",
+      "answer": "Depende de la marca: YETI Rambler y las versiones actuales de Hydro Flask y Owala (tapa) admiten lavavajillas; en Iron Flask se recomienda lavar el cuerpo a mano para preservar el recubrimiento exterior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-acero-inoxidable",
+    "mejores-botellas-termicas-deportivas-gimnasio-ciclismo",
+    "tabla-equivalencias-onzas-mililitros-botellas",
+    "como-preenfriar-botella-termica-hielo-48-horas"
+  ]
+}

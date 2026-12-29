@@ -1,0 +1,184 @@
+{
+  "id": 76,
+  "slug": "como-preparar-agua-mate-termo-75-80-grados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Cómo Preparar y Conservar Agua para Mate a 75–80 °C en el Termo",
+  "metaDescription": "Cómo calcular la temperatura exacta sin termómetro, cuánto baja al verterla en un termo sin templar y trucos para no quemar ni lavar la yerba mate.",
+  "primaryKeyword": "temperatura agua mate en termo 75 80 grados sin hervir",
+  "secondaryKeywords": [
+    "agua para mate sin hervir",
+    "cuantos grados agua mate termo",
+    "curar termo para mate"
+  ],
+  "searchIntentSummary": "Guía práctica muy buscada en Latinoamérica y España.",
+  "amazonBrandsModels": [
+    "Stanley Mate System",
+    "Lumilagro Luminox Acero"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Termos de 1.000 ml a 1.200 ml con pico cebador",
+    "hotColdHours": "Rango óptimo de cebado: 75 °C – 80 °C",
+    "materialGrade": "Acero inoxidable 18/8 o ampolla de vidrio",
+    "lidType": "Tapón cebador de precisión (sin salpicaduras)",
+    "cupHolderFit": "No aplica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La temperatura ideal del agua dentro del termo para cebar mate sin quemar ni lavar la yerba es de 75 °C a 80 °C. Si no tienes pava eléctrica regulable ni termómetro, apaga el fuego justo cuando aparezcan burbujas finas en el fondo y el agua empiece a 'silbar' (unos 82–85 °C): al verterla en el termo sin precalentar, bajará de forma natural esos 4–5 °C hasta quedar en el punto exacto.",
+  "comparisonTable": {
+    "caption": "Temperatura del agua para mate y su efecto en la yerba dentro del mate",
+    "headers": [
+      "Temperatura en el termo",
+      "Señal visual sin termómetro",
+      "Efecto en la yerba mate",
+      "Duración de la cebada"
+    ],
+    "rows": [
+      [
+        "65 °C – 70 °C",
+        "Humea suave, sin burbujas",
+        "No extrae bien la espuma ni el cuerpo; mate lavado rápido",
+        "Corta (sabor débil)"
+      ],
+      [
+        "75 °C – 80 °C (Óptimo)",
+        "Burbujas pequeñas pegadas al fondo (inicio de silbido)",
+        "Extracción equilibrada, suave y espumosa",
+        "Larga y pareja (1 L completo)"
+      ],
+      [
+        "90 °C – 100 °C (Hervida)",
+        "Ebullición fuerte con borbotones",
+        "Quema la yerba en los primeros 3 mates y vuelve amargo el sabor",
+        "Se lava muy rápido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stanley Mate System Termo 1,2 L con Pico Cebador",
+      "badge": "Referencia premium para mate",
+      "bestFor": "Cebadas largas al aire libre, viajes en coche y mantener 78 °C durante horas",
+      "capacitySpec": "1.200 ml (también versión 800 ml)",
+      "thermalSpec": "30 h caliente / 30 h frío",
+      "priceRange": "65 € – 78 €",
+      "keySpecs": [
+        "Tapón cebador de alta precisión con gatillo de flujo fino",
+        "Acero inoxidable 18/8 de doble pared al vacío libre de BPA",
+        "Tapa exterior que funciona como mate térmico integrado"
+      ],
+      "pros": [
+        "Chorro fino y vertical que no desarma la montañita de yerba",
+        "Mantiene el agua en el rango de 75–80 °C durante toda la tarde"
+      ],
+      "cons": [
+        "Precio elevado frente a termos clásicos con tapón genérico",
+        "Más pesado que un termo de ampolla de vidrio"
+      ],
+      "analysis": "El Stanley Mate System soluciona el mayor defecto que tenía el Stanley Classic verde tradicional para los materos: el chorro ancho que inundaba el mate de golpe. Su tapón cebador específico dosifica un hilo continuo y preciso directo en el hueco de la bombilla sin deshacer la montañita de yerba seca, y su aislamiento de 1,2 litros conserva el agua a 78 °C sin pérdidas apreciables durante horas.",
+      "queryES": "Stanley Mate System 1.2 L",
+      "queryUS": "Stanley Mate System 1.2 L"
+    },
+    {
+      "name": "Lumilagro Luminox Termo de Acero Inoxidable 1 L",
+      "badge": "Clásico argentino económico",
+      "bestFor": "Uso diario en casa y oficina buscando pico matero tradicional a buen precio",
+      "capacitySpec": "1.000 ml",
+      "thermalSpec": "12–16 h caliente",
+      "priceRange": "28 € – 36 €",
+      "keySpecs": [
+        "Cuerpo de acero inoxidable apto para alimentos",
+        "Tapón matero de rosca con pico vertedor direccional",
+        "Formato compacto y ligero"
+      ],
+      "pros": [
+        "Pico cebador diseñado específicamente para la inclinación del mate",
+        "Precio muy inferior al de Stanley"
+      ],
+      "cons": [
+        "Menor retención térmica que un Stanley o Thermos en invierno extremo",
+        "Acabado más sencillo"
+      ],
+      "analysis": "Para quienes buscan un termo matero de acero resistente para casa o el trabajo sin gastar más de 60 €, el Lumilagro Luminox ofrece un pico vertedor probado durante décadas y un peso más contenido que los termos de montaña.",
+      "queryES": "Lumilagro Luminox termo acero 1 L",
+      "queryUS": "Lumilagro stainless steel mate thermos"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-agua-hervida-arruina-el-mate",
+      "heading": "Por qué el agua hervida quema la yerba y lava el mate",
+      "level": 2,
+      "paragraphs": [
+        "Cuando viertes agua a 95–100 °C sobre la yerba mate, el calor extremo extrae de golpe todos los taninos amargos en los primeros tres o cuatro mates y rompe las paredes celulares de la hoja. El resultado es un primer mate demasiado fuerte y ácido, seguido de una yerba agotada que se 'lava' (pierde sabor y espuma) antes de llegar a la mitad del termo.",
+        "En el rango de 75 °C a 80 °C, en cambio, la extracción de polifenoles y mateína es progresiva, permitiendo cebar un litro completo manteniendo la espuma y el equilibrio de sabor."
+      ]
+    },
+    {
+      "id": "calcular-75-80-grados-sin-termometro",
+      "heading": "Cómo calcular 75–80 °C sin termómetro y cuánto baja al verter",
+      "level": 2,
+      "paragraphs": [
+        "Si calientas el agua en cazo o pava tradicional sobre el fuego, observa el fondo del recipiente: entre los 75 °C y los 82 °C aparecen pequeñas burbujas ('ojos de perdiz') adheridas al metal antes de que suban a la superficie y el agua empieza a hacer un zumbido continuo.",
+        "Ten en cuenta la pérdida térmica del trasvase: al pasar agua a 82 °C desde la pava a un termo de acero de 1 litro que está a temperatura ambiente (20 °C), el metal interior absorbe unos 4 °C a 5 °C iniciales, estabilizando el agua dentro del termo justo en 77–78 °C."
+      ],
+      "bullets": [
+        "Si el agua se te pasó de punto y llegó a hervir (100 °C): añade un chorro de agua fría del grifo (unos 150 ml por cada 850 ml hervidos) para bajarla al instante a ~80 °C.",
+        "En termos de acero muy grueso en invierno: templa primero con un chorrito de agua caliente, tíralo y llena enseguida con agua a 80 °C.",
+        "Para tereré (mate frío): el termo debe enfriarse con hielo previo y llevar agua a 2–5 °C."
+      ],
+      "callout": {
+        "label": "Nota sobre 'curar' el termo de acero",
+        "text": "Un termo de acero inoxidable 18/8 no necesita curarse con yerba ni sal. Basta lavarlo con agua tibia y unas gotas de detergente neutro antes del primer uso."
+      }
+    },
+    {
+      "id": "diferencia-termo-acero-vs-vidrio-para-mate",
+      "heading": "Termo de acero vs ampolla de vidrio para mantener los 78 °C",
+      "level": 2,
+      "paragraphs": [
+        "Los termos tradicionales de ampolla de vidrio conservan muy bien el calor durante las primeras 4 horas y no alteran en absoluto el sabor del agua, pero se rompen con un golpe leve en el coche o en el campo.",
+        "Los termos modernos de acero 18/8 con pico cebador (como Stanley Mate System o Thermos con tapón adaptador) igualan la retención térmica durante 12–24 horas y soportan caídas sin romperse."
+      ]
+    },
+    {
+      "id": "limpieza-del-pico-cebador-y-aroma-neutro",
+      "heading": "Cómo mantener el pico cebador limpio y sin sabor a humedad",
+      "level": 2,
+      "paragraphs": [
+        "Aunque en el termo matero solo pongas agua caliente, el contacto repetido de la tapa con el vapor y el polvo fino de la yerba acaba dejando restos en la junta del pico cebador. Desmonta y aclara el tapón tras cada uso y deja secar el termo boca arriba y destapado durante la noche."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿A qué temperatura hay que poner la pava eléctrica si voy a pasar el agua al termo?",
+      "answer": "Si el termo está a temperatura ambiente y no lo precalientas, programa la pava eléctrica entre 80 °C y 83 °C para que, tras perder 3–4 grados al tocar el acero, quede a 77–79 °C dentro del termo."
+    },
+    {
+      "question": "¿Qué hago si solo tengo agua hirviendo de la cafetera o hervidor rápido?",
+      "answer": "Llena el termo hasta un 80–85 % con el agua recién hervida y completa el 15–20 % restante con agua fría a temperatura ambiente. Esa mezcla sitúa el termo de 1 litro justo alrededor de 78–80 °C."
+    },
+    {
+      "question": "¿Cuánto tiempo aguanta el agua a temperatura de mate en un termo de acero?",
+      "answer": "En un termo de acero 18/8 de buena calidad lleno hasta arriba, el agua se mantiene dentro del rango útil de 70–80 °C entre 6 y 10 horas sin problemas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "stanley-classic-legendary-bottle-analisis-opiniones",
+    "thermos-stainless-king-1-2l-analisis-opiniones"
+  ]
+}

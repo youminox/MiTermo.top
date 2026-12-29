@@ -1,0 +1,230 @@
+{
+  "id": 19,
+  "slug": "zojirushi-sm-sd-one-touch-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termos-cafe-viaje",
+  "title": "Zojirushi SM-SD / SM-VA One-Touch: Análisis del Termo Japonés",
+  "metaDescription": "Análisis a fondo de los termos japoneses Zojirushi SM-SD y SM-VA (360, 480 y 600 ml): solo 205 g, interior SlickSteel, bloqueo seguro y retención térmica récord.",
+  "primaryKeyword": "zojirushi sm sd one touch analisis opiniones",
+  "secondaryKeywords": [
+    "zojirushi opiniones termo cafe",
+    "zojirushi 480 ml amazon",
+    "termo japones cafe caliente"
+  ],
+  "searchIntentSummary": "Análisis comercial individual de los termos de viaje Zojirushi SM-SD/SM-VA.",
+  "amazonBrandsModels": [
+    "Zojirushi SM-SD48",
+    "Zojirushi SM-VA48",
+    "Contigo West Loop Autoseal"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "360 ml (SM-SD36) / 480 ml (SM-SD48) / 600 ml (SM-SD60)",
+    "hotColdHours": "12 h calor (> 71 °C a las 6 h) / 24 h frío (< 8 °C a las 6 h)",
+    "materialGrade": "Acero 18/8 con interior SlickSteel electropulido sin PTFE",
+    "lidType": "Tapa abatible One-Touch de dos tiempos + bloqueo deslizante",
+    "cupHolderFit": "Sí (diámetro de 65–70 mm)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1490,
+  "requiresImage": true,
+  "image": "/images/articles/zojirushi-sm-sd-one-touch-analisis-opiniones.webp",
+  "imageAlt": "Termo japonés Zojirushi negro satinado de perfil ultrafino con tapa abatible de precisión sobre mesa de roble claro junto a cafetera de filtro",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El Zojirushi SM-SD48 (y su serie hermana SM-VA) es el termo de viaje con mejor eficiencia térmica por gramo del mercado. Con apenas 205 gramos en vacío y 65 mm de diámetro, mantiene el café por encima de 71 °C tras 6 horas y supera las 12 horas en rango caliente. Su interior SlickSteel electropulido evita manchas y olores sin usar recubrimientos plásticos, y su tapa One-Touch con bloqueo es 100 % estanca.",
+  "comparisonTable": {
+    "caption": "Zojirushi SM-SD48 frente a SM-VA48 y Contigo West Loop",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Peso vacío",
+      "Interior",
+      "Calor tras 6 h",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Zojirushi SM-SD48",
+        "480 ml",
+        "205 g",
+        "SlickSteel (acero electropulido)",
+        "≥ 71 °C",
+        "36 € – 44 €"
+      ],
+      [
+        "Zojirushi SM-VA48",
+        "480 ml",
+        "210 g",
+        "Recubrimiento antiadherente o SlickSteel según color",
+        "≥ 71 °C",
+        "38 € – 46 €"
+      ],
+      [
+        "Contigo West Loop Autoseal 2.0",
+        "470 ml",
+        "325 g",
+        "Acero 18/8 estándar",
+        "~57 °C",
+        "26 € – 32 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zojirushi SM-SD48 One-Touch (480 ml)",
+      "badge": "Récord de ligereza y aislamiento",
+      "bestFor": "Viajeros, sanitarios, docentes y excursionistas que necesitan calor real todo el día",
+      "capacitySpec": "480 ml (disponible en 360 ml y 600 ml)",
+      "thermalSpec": "≥ 71 °C a las 6 h / ≤ 8 °C en frío a las 6 h",
+      "priceRange": "36 € – 44 €",
+      "keySpecs": [
+        "Peso ultraligero de 205 gramos y diámetro estrecho de 65 mm",
+        "Cámara de vacío de 1 mm de espesor de ingeniería japonesa",
+        "Apertura en dos tiempos que evita salpicaduras de condensación"
+      ],
+      "pros": [
+        "Retención térmica muy superior a cualquier tumbler o mug convencional",
+        "Cabe en bolsillos laterales pequeños y portavasos estrechos"
+      ],
+      "cons": [
+        "El café recién hecho tarda horas en enfriarse si cierras la tapa enseguida",
+        "No apto para lavavajillas; requiere lavado manual"
+      ],
+      "analysis": "Quien prueba un Zojirushi SM-SD48 por primera vez suele sorprenderse al cogerlo en la mano: parece vacío incluso comparado con botellas de plástico grueso, y sin embargo es acero inoxidable 18/8 de doble pared. La clave está en su cámara de vacío de apenas 1 mm de espesor, lo que reduce el diámetro exterior a 65 mm manteniendo 480 ml de capacidad real. Su tapa One-Touch es un ejemplo de ingeniería práctica: al pulsar el botón frontal, la tapa se abre en dos microfases para liberar la condensación de la junta sin salpicar gotas de café sobre la camisa. Además, el cuello se desenrosca por completo y todas las juntas de silicona se extraen con los dedos para lavarlas a fondo. Frente a modelos antiguos de la marca con teflón interno, la serie SM-SD apuesta por SlickSteel: acero electropulido a nivel microscópico que repele manchas de té y café sin recubrimientos sintéticos.",
+      "queryES": "Zojirushi SM-SD48 480 ml",
+      "queryUS": "Zojirushi SM-SD48 16 oz"
+    },
+    {
+      "name": "Zojirushi SM-VA48 / SM-VA60",
+      "badge": "Variante con junta integrada o colores actuales",
+      "bestFor": "Quienes buscan disponibilidad inmediata en tonos mate o mayor capacidad (600 ml)",
+      "capacitySpec": "480 ml / 600 ml",
+      "thermalSpec": "≥ 71 °C a las 6 h (480 ml) / ≥ 73 °C (600 ml)",
+      "priceRange": "38 € – 46 €",
+      "keySpecs": [
+        "Misma plataforma de vacío ultrafino de 1 mm",
+        "Tapa de apertura rápida con bloqueo lateral seguro",
+        "Diseño sin costuras en la boquilla para beber con comodidad"
+      ],
+      "pros": [
+        "Rendimiento térmico prácticamente idéntico al SM-SD",
+        "Disponible en 600 ml para turnos largos o infusiones todo el día"
+      ],
+      "cons": [
+        "Algunas referencias específicas llevan recubrimiento antiadherente interno en lugar de acero visto",
+        "Disponibilidad de colores variable en Amazon España"
+      ],
+      "analysis": "La familia SM-VA comparte la misma arquitectura térmica de élite que el SM-SD pero introduce acabados cromáticos más recientes y, en las versiones de 600 ml, una reserva extra para jornadas de 10 horas fuera de casa. Es una compra equivalente si el color o la talla que buscas en la serie SM-SD está agotada en Amazon.",
+      "queryES": "Zojirushi SM-VA48",
+      "queryUS": "Zojirushi SM-VA48"
+    },
+    {
+      "name": "Contigo West Loop Autoseal 2.0 (470 ml)",
+      "badge": "Alternativa para beber rápido sin quemarse",
+      "bestFor": "Trayectos cortos en coche donde prefieres café bebible en 1 hora",
+      "capacitySpec": "470 ml (16 oz)",
+      "thermalSpec": "5–7 h caliente / 12 h frío",
+      "priceRange": "26 € – 32 €",
+      "keySpecs": [
+        "Cierre automático Autoseal al soltar el botón",
+        "Tapa apta para lavavajillas",
+        "Cuerpo más ancho (75 mm) con asa ergonómica curvada"
+      ],
+      "pros": [
+        "Imposible olvidar la tapa abierta tras beber",
+        "Cuesta alrededor de 10 € menos que Zojirushi"
+      ],
+      "cons": [
+        "Pesa 120 gramos más en vacío",
+        "Pierde el calor el doble de rápido"
+      ],
+      "analysis": "Frente a la precisión térmica del Zojirushi, el Contigo West Loop ofrece inmediatez de uso en coche. Si tomas el café durante los primeros 90 minutos de la mañana y valoras no tener que cerrar ninguna tapa abatible, Contigo resulta más cómodo; pero en retención de temperatura y ligereza en mochila, Zojirushi no tiene rival.",
+      "queryES": "Contigo West Loop Autoseal 470 ml",
+      "queryUS": "Contigo West Loop Autoseal 16 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ingenieria-vacio-1mm-y-peso-205g",
+      "heading": "Ingeniería japonesa: vacío de 1 mm y solo 205 gramos",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de termos comerciales de 500 ml pesan entre 310 y 380 gramos porque emplean paredes de acero más gruesas y una cámara de vacío de 3 a 4 mm. Zojirushi reduce esa separación a 1 milímetro gracias a láminas de acero inoxidable 18/8 de alta densidad y a un revestimiento interno de cobre que refleja el calor radiante hacia el líquido.",
+        "El resultado práctico es un cilindro estilizado de 65 mm de ancho que cabe en el bolsillo lateral de cualquier mochila urbana o bolso de mano, sin abultar ni añadir peso muerto."
+      ]
+    },
+    {
+      "id": "interior-slicksteel-vs-teflon",
+      "heading": "Interior SlickSteel frente al recubrimiento antiadherente antiguo",
+      "level": 2,
+      "paragraphs": [
+        "Durante años, muchos termos japoneses incluían una capa interior antiadherente fluorada para repeler los taninos del té y del café. Aunque era eficaz, algunos usuarios preferían evitar recubrimientos sintéticos en contacto con líquidos muy calientes.",
+        "En la serie SM-SD, Zojirushi sustituye ese revestimiento por SlickSteel, un acabado de acero inoxidable electropulido que alisa los poros microscópicos del metal. Así se reduce la adherencia de aceites y olores sin añadir ningún polímero sobre el acero."
+      ],
+      "bullets": [
+        "Sin recubrimiento plástico interior: contacto directo con acero 18/8 pulido.",
+        "Boquilla de plástico redondeado para que los labios no toquen el metal caliente.",
+        "Juntas de silicona de grado alimentario extraíbles para limpieza profunda."
+      ]
+    },
+    {
+      "id": "tapa-one-touch-y-bloqueo-antiderrames",
+      "heading": "Tapa One-Touch en dos tiempos y bloqueo en mochila",
+      "level": 2,
+      "paragraphs": [
+        "El mecanismo One-Touch se acciona con una sola mano: deslizas hacia la izquierda el pequeño pestillo de seguridad y pulsas el botón frontal. La tapa libera primero un milímetro de recorrido para que el vapor retenido escape hacia arriba y, acto seguido, salta hasta un ángulo de 110 grados para no rozar la nariz al beber.",
+        "Una vez cerrada con un clic, es completamente estanca. Puedes llevar el Zojirushi tumbado junto a libros, cámara o portátil con total tranquilidad."
+      ],
+      "callout": {
+        "label": "Precaución térmica importante",
+        "text": "Si llenas el Zojirushi con café recién hervido a 92–95 °C y cierras la tapa de golpe, seguirá a más de 75 °C cuatro horas después. Déjalo enfriar 3 minutos o añade un cubito de hielo si piensas beber directo de la boquilla antes de dos horas."
+      }
+    },
+    {
+      "id": "tallas-360-480-y-600-ml",
+      "heading": "Qué capacidad elegir: 360 ml, 480 ml o 600 ml",
+      "level": 2,
+      "paragraphs": [
+        "La talla de 480 ml (SM-SD48) es el punto dulce para la mayoría de usuarios: equivale a dos tazas grandes de café americano o a un té largo de mañana y media tarde, con una altura de 22 cm. Si solo tomas un cortado largo o un café doble con leche, la versión de 360 ml (17 cm de alto) reduce la cámara de aire vacía y cabe bajo casi cualquier cafetera.",
+        "La versión de 600 ml (25 cm de alto) está pensada para jornadas completas de montaña, tren o biblioteca donde necesitas hidratación caliente continua."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un Zojirushi SM-SD o SM-VA",
+    "paragraphs": [
+      "El único inconveniente real de la serie SM-SD es que no está pensada para lavavajillas: las altas temperaturas y los detergentes abrasivos acaban dañando el esmalte exterior y las juntas finas de silicona. Si estás dispuesto a enjuagarlo a mano en 30 segundos cada tarde, te durará muchos años intacto.",
+      "Comprueba también en la ficha de Amazon qué acabado interior especifica cada referencia: la serie SM-SD utiliza acero electropulido SlickSteel, mientras que algunas variantes más antiguas (como ciertos SM-SA o SM-TA) montan recubrimiento antiadherente. Si buscas acero visto sin recubrimientos, quédate con el SM-SD.",
+      "Por último, ten en cuenta que su diámetro de 65 mm es más estrecho que el hueco de algunos portavasos grandes de coche (78–82 mm); en carreteras con curvas puede balancearse ligeramente salvo que el portavasos tenga pestañas retráctiles de goma."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Zojirushi SM-SD mantiene demasiado caliente el café?",
+      "answer": "Sí, si estás acostumbrado a termos convencionales. Al conservar más de 71 °C pasadas 6 horas, conviene dejar reposar el café abierto unos minutos antes de cerrar la tapa o servirlo a unos 70–75 °C para poder beberlo cómodo durante la mañana."
+    },
+    {
+      "question": "¿Se venden juntas de silicona de repuesto para Zojirushi?",
+      "answer": "Sí, tanto la junta principal de la tapa como el tapón superior del respiradero son piezas desmontables que pueden adquirirse en Amazon o distribuidores oficiales de Zojirushi si se desgastan tras años de uso."
+    },
+    {
+      "question": "¿Puedo usarlo para agua fría con hielo o bebidas isotónicas?",
+      "answer": "Funciona excelente con agua fría y cubitos de hielo (mantiene por debajo de 8 °C más de 6 horas y frío todo el día). Para bebidas isotónicas o con gas no se recomienda, ya que la presión de los gases carbonatados puede forzar la válvula One-Touch."
+    },
+    {
+      "question": "¿Cabe el Zojirushi SM-SD48 en un portavasos de coche?",
+      "answer": "Entra sin problema por anchura (solo 65 mm de diámetro). En portavasos muy anchos sin pestañas laterales puede quedar algo holgado, por lo que una fina funda de silicona mejora el ajuste."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "por-que-cafe-cambia-sabor-acido-termo-acero",
+    "temperatura-exacta-echar-cafe-en-termo-viaje"
+  ]
+}

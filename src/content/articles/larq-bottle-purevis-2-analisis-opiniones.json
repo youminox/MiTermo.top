@@ -1,0 +1,225 @@
+{
+  "id": 87,
+  "slug": "larq-bottle-purevis-2-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "botellas-diseno-materiales-especiales",
+  "title": "LARQ Bottle PureVis 2: Análisis con Filtro, Pajita y Seguimiento",
+  "metaDescription": "Evaluación de la segunda generación LARQ PureVis 2: combina desinfección UV-C, filtro nano-zero extraíble, sensores de hidratación en app y USB-C.",
+  "primaryKeyword": "larq bottle purevis 2 analisis opiniones",
+  "secondaryKeywords": [
+    "larq purevis 2 opiniones",
+    "botella inteligente app agua",
+    "larq purevis 2 vs 1"
+  ],
+  "searchIntentSummary": "Reseña individual de la LARQ Bottle PureVis 2.",
+  "amazonBrandsModels": [
+    "LARQ Bottle PureVis 2",
+    "LARQ Bottle PureVis",
+    "HidrateSpark PRO"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "680 ml (23 oz) / 1,0 L (34 oz)",
+    "hotColdHours": "24 h frío (pensada para agua fría)",
+    "materialGrade": "Acero inoxidable 18/8 libre de BPA",
+    "lidType": "Tapón UV-C USB-C + pajita con filtro Nano Zero",
+    "cupHolderFit": "Sí en 680 ml (76 mm aprox.)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La LARQ Bottle PureVis 2 corrige las limitaciones de la primera generación integrando tres funciones en un solo cuerpo: desinfección automática UV-C cada 2 horas para eliminar olores y bacterias, filtro Nano Zero opcional en la pajita para mejorar el sabor del agua del grifo, y sensores integrados en el tapón USB-C que miden cada sorbo en la app de hidratación. Su única barrera es el precio elevado (~115–130 €) y el coste de los filtros de recambio.",
+  "comparisonTable": {
+    "caption": "LARQ Bottle PureVis 2 frente a la primera generación y HidrateSpark PRO",
+    "headers": [
+      "Modelo",
+      "Desinfección UV-C",
+      "Filtro de agua",
+      "App de hidratación",
+      "Puerto de carga",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "LARQ Bottle PureVis 2",
+        "Sí (auto cada 2 h)",
+        "Sí (Nano Zero en pajita, extraíble)",
+        "Sí (sensor integrado en tapa)",
+        "USB-C universal",
+        "115 € – 135 €"
+      ],
+      [
+        "LARQ Bottle PureVis (Gen 1)",
+        "Sí (auto cada 2 h)",
+        "No",
+        "No",
+        "Micro-USB antiguo",
+        "95 € – 110 €"
+      ],
+      [
+        "HidrateSpark PRO Steel",
+        "No",
+        "No",
+        "Sí (sensor en base + luz LED)",
+        "Cable magnético propio",
+        "65 € – 80 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "LARQ Bottle PureVis 2 (680 ml / 1 L)",
+      "badge": "Análisis principal",
+      "bestFor": "Viajeros frecuentes, oficinas con agua caliza/clorada y entusiastas de la tecnología de salud",
+      "capacitySpec": "680 ml (23 oz) / 1,0 L (34 oz)",
+      "thermalSpec": "24 h frío (doble pared al vacío)",
+      "priceRange": "115 € – 135 €",
+      "keySpecs": [
+        "Luz LED UV-C (280 nm) autolimpiante que neutraliza hasta el 99,99 % de bacterias",
+        "Sistema modular con pajita y filtro Nano Zero (eliminación de cloro y PFAS)",
+        "Sensores en tapa que registran ml bebidos sin sensor en la base",
+        "Carga rápida USB-C (batería de 2 a 3 semanas según uso) y asa blanda desmontable"
+      ],
+      "pros": [
+        "Por fin usa USB-C y añade medición automática de hidratación en la app",
+        "Puedes quitar el filtro y la pajita si prefieres beber a trago libre",
+        "Elimina por completo el olor a humedad incluso tras días sin lavar a fondo"
+      ],
+      "cons": [
+        "Precio muy superior al de cualquier botella térmica convencional",
+        "Beber a través del filtro Nano Zero requiere algo más de succión que una pajita libre",
+        "Los cartuchos filtrantes requieren reemplazo cada ~2 meses o 150 litros"
+      ],
+      "analysis": "La LARQ PureVis original triunfó por su diseño minimalista y su tapón UV-C autolimpiante, pero obligaba a elegir entre la versión UV-C o la versión filtrante sin electrónica, además de depender de un cable Micro-USB desfasado. La PureVis 2 unifica todo el catálogo de la marca en una botella mucho más madura. En el uso diario, la incorporación de la boquilla abatible con pajita y filtro Nano Zero permite rellenar agua en aeropuertos, gimnasios o grifos con mucho cloro y beberla al instante con sabor neutro, mientras el ciclo UV-C automático cada dos horas mantiene el interior libre de biofilm bacteriano. Además, el sensor óptico alojado en el propio tapón calcula cuánto has bebido al apoyar la botella en plano y lo sincroniza con la app LARQ sin necesidad de llevar una batería pesada en la base como ocurre en HidrateSpark.",
+      "queryES": "LARQ Bottle PureVis 2",
+      "queryUS": "LARQ Bottle PureVis 2"
+    },
+    {
+      "name": "LARQ Bottle PureVis (1.ª Generación)",
+      "badge": "Alternativa más sencilla",
+      "bestFor": "Quienes solo quieren desinfección UV-C sin apps, filtros ni pajitas",
+      "capacitySpec": "500 ml (17 oz) / 740 ml (25 oz)",
+      "thermalSpec": "24 h frío / 12 h calor",
+      "priceRange": "95 € – 110 €",
+      "keySpecs": [
+        "Tapón UV-C con ciclo normal (1 min) y modo aventura (3 min)",
+        "Sin pajita ni filtros internos",
+        "Apta también para bebidas calientes al no llevar pajita",
+        "Carga mediante Micro-USB"
+      ],
+      "pros": [
+        "Silueta más estilizada y sin piezas de filtro que reponer",
+        "Permite llevar té o agua caliente sin restricciones de filtro"
+      ],
+      "cons": [
+        "Sigue usando puerto Micro-USB",
+        "Sin seguimiento de hidratación ni filtración de cloro"
+      ],
+      "analysis": "La primera generación de LARQ sigue teniendo sentido para un perfil concreto: quien viaja a zonas donde quiere purificar agua dudosa en modo aventura y prefiere una botella clásica de rosca sin pajita ni consumibles de filtro. Eso sí, por apenas 20 euros de diferencia, la PureVis 2 ofrece USB-C, más capacidad y medición inteligente.",
+      "queryES": "LARQ Bottle PureVis 500ml",
+      "queryUS": "LARQ Bottle PureVis"
+    },
+    {
+      "name": "HidrateSpark PRO Steel (620 ml / 950 ml)",
+      "badge": "Alternativa centrada en app",
+      "bestFor": "Quienes solo buscan recordatorios luminosos para beber más agua en la oficina",
+      "capacitySpec": "620 ml (21 oz) / 950 ml (32 oz)",
+      "thermalSpec": "24 h frío",
+      "priceRange": "65 € – 80 €",
+      "keySpecs": [
+        "Base luminosa LED RGB que parpadea cuando te toca beber",
+        "Sincronización con Apple Health, Fitbit y Garmin",
+        "Disponible con tapa de pajita o chug cap",
+        "Acero inoxidable al vacío"
+      ],
+      "pros": [
+        "El recordatorio visual LED en la mesa es más efectivo que una notificación móvil",
+        "Cuesta casi la mitad que la LARQ PureVis 2"
+      ],
+      "cons": [
+        "No tiene luz UV-C autolimpiante ni filtro de agua",
+        "Usa cargador propietario y el puck inferior no puede mojarse en inmersión"
+      ],
+      "analysis": "Si tu único objetivo es combatir el olvido de beber agua frente al ordenador y no necesitas purificación UV-C ni filtro de cloro, la HidrateSpark PRO cumple la función de seguimiento con gran precisión y un aviso luminoso muy práctico por bastante menos dinero.",
+      "queryES": "HidrateSpark PRO botella",
+      "queryUS": "HidrateSpark PRO smart water bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-uv-y-filtro-juntos",
+      "heading": "Cómo conviven la luz UV-C y el filtro Nano Zero",
+      "level": 2,
+      "paragraphs": [
+        "La LARQ PureVis 2 combina dos barreras distintas. Por un lado, el diodo LED UV-C situado en la cara inferior del tapón emite luz ultravioleta de 280 nanómetros que destruye el ADN de bacterias y virus presentes en el agua y en las paredes de acero cada dos horas en modo automático.",
+        "Por otro lado, cuando bebes a través de la boquilla abatible, el agua asciende por la pajita pasando por el cartucho Nano Zero (carbón activo de origen vegetal y medio intercambiador), que retiene cloro, metales pesados, partículas y compuestos que dan mal sabor al agua del grifo."
+      ],
+      "callout": {
+        "label": "Solo para agua fría o templada",
+        "text": "Al incorporar electrónica en el tapón, sensores de hidratación y filtro en la pajita, la LARQ PureVis 2 está diseñada exclusivamente para agua (no la uses con café, leche ni bebidas azucaradas o con gas)."
+      }
+    },
+    {
+      "id": "sensores-app-usb-c",
+      "heading": "Seguimiento en la app y salto al puerto USB-C",
+      "level": 2,
+      "paragraphs": [
+        "El cambio más celebrado por los usuarios de la marca es la sustitución del antiguo conector Micro-USB por un puerto USB-C estándar protegido bajo una pestaña impermeable en el lateral del tapón. Con una sola carga tienes entre 2 y 3 semanas de autonomía.",
+        "Para medir tu ingesta diaria, el tapón integra un sensor que detecta el nivel de líquido tras cada cierre cuando la botella reposa verticalmente sobre la mesa, enviando los mililitros consumidos por Bluetooth a la aplicación móvil."
+      ]
+    },
+    {
+      "id": "680ml-vs-1000ml-ergonomia",
+      "heading": "Tallas de 680 ml y 1 litro: peso y portavasos",
+      "level": 2,
+      "paragraphs": [
+        "La versión de 680 ml (23 oz) es la más equilibrada para el día a día: entra en la mayoría de portavasos de coche, pesa alrededor de 440 gramos vacía y tiene una asa superior blanda desmontable muy cómoda para llevarla de la mano.",
+        "La talla de 1 litro (34 oz) está orientada a jornadas largas sin puntos de recarga o entrenamientos extensos, aunque su mayor diámetro la deja fuera de portavasos estrechos."
+      ]
+    },
+    {
+      "id": "coste-mantenimiento-filtros",
+      "heading": "Coste real de mantenimiento y cuándo quitar el filtro",
+      "level": 2,
+      "paragraphs": [
+        "Si rellenas siempre agua mineral embotellada o de ósmosis en casa, no necesitas gastar dinero en cartuchos Nano Zero: puedes desenroscar el filtro del extremo de la pajita (o quitar la pajita entera) y usar únicamente la desinfección UV-C para mantener la botella inodora.",
+        "Si en cambio bebes agua del grifo en ciudades con mucho cloro o viajas con frecuencia, cambiar el filtro cada 2 meses supone un gasto recurrente que conviene sumar al presupuesto inicial."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: ¿vale lo que cuesta la LARQ Bottle PureVis 2?",
+    "paragraphs": [
+      "La LARQ Bottle PureVis 2 es un producto de nicho premium: nadie necesita gastar 125 euros para tener agua fría durante 24 horas, porque una botella térmica clásica de 30 € logra exactamente la misma retención térmica. Donde sí justifica su precio es en la suma de comodidad higiénica (cero olores sin fregar a diario), filtración instantánea en viaje y registro automático de hidratación en un diseño impecable.",
+      "Si sueles olvidar lavar tu botella cada noche o viajas mucho rellenando en grifos desconocidos, es la botella inteligente más completa disponible hoy en Amazon."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede lavar la LARQ PureVis 2 en el lavavajillas?",
+      "answer": "El cuerpo de acero inoxidable puede lavarse a mano con agua jabonosa tibia (recomendado para cuidar la pintura exterior), mientras que el tapón electrónico con batería y sensor UV-C nunca debe meterse en el lavavajillas; basta limpiarlo con un paño húmedo."
+    },
+    {
+      "question": "¿La luz UV-C funciona también para purificar agua de río o montaña?",
+      "answer": "Sí, en agua transparente sin turbidez el ciclo UV-C neutraliza bacterias y protozoos, y el modo intenso refuerza la dosis. No obstante, si el agua tiene barro o sedimentos en suspensión, debes prefiltrarla primero porque las partículas hacen sombra a la luz UV."
+    },
+    {
+      "question": "¿Es obligatorio usar la app para que funcione la botella?",
+      "answer": "No. Los ciclos automáticos de autolimpieza UV-C cada 2 horas y el botón manual de desinfección funcionan de forma totalmente autónoma sin conectar la botella al teléfono."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-diseno-ultraligeras-uv",
+    "mejores-botellas-termicas-titanio-vidrio-ceramica",
+    "acero-inoxidable-18-8-vs-18-10-vs-316-termos",
+    "botellas-titanio-vs-acero-inoxidable-comparativa"
+  ]
+}

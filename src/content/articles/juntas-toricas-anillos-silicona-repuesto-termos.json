@@ -1,0 +1,252 @@
+{
+  "id": 280,
+  "slug": "juntas-toricas-anillos-silicona-repuesto-termos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "accesorios-repuestos-termos",
+  "title": "Juntas Tóricas y Anillos de Silicona de Repuesto para Termos",
+  "metaDescription": "Cómo medir el diámetro exterior e interior de la goma desgastada de tu tapa y qué kits de juntas alimentarias sin BPA devuelven la estanqueidad original.",
+  "primaryKeyword": "juntas toricas anillos silicona repuesto termos",
+  "secondaryKeywords": [
+    "goma repuesto tapa termo",
+    "anillo silicona botella gotea",
+    "empaque repuesto termo amazon"
+  ],
+  "searchIntentSummary": "Subcategoría técnica de juntas y sellos de repuesto.",
+  "amazonBrandsModels": [
+    "Juntas Silicona Repuesto Stanley",
+    "Anillos Silicona Contigo West Loop",
+    "Juntas Repuesto Owala FreeSip",
+    "Juntas Repuesto Hydro Flask"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Compatibles con tapas de 45 mm a 95 mm",
+    "hotColdHours": "Silicona resistente de -40 °C a 200 °C",
+    "materialGrade": "Silicona alimentaria platino libre de BPA",
+    "lidType": "Juntas planas, tóricas (O-ring) y tapones de válvula",
+    "cupHolderFit": "No aplica (repuesto de estanqueidad)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "9 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un termo de acero en buen estado empieza a gotear por la tapa o a perder calor mucho antes de tiempo, el problema casi nunca es el metal: es una junta de silicona aplanada, agrietada o con moho incrustado. En Amazon puedes comprar packs de 4 a 8 juntas de silicona alimentaria por 6–10 € específicos para tu marca (Stanley, Contigo, Owala o Hydro Flask), devolviendo la estanqueidad original en 10 segundos sin tirar el termo.",
+  "comparisonTable": {
+    "caption": "Kits de juntas de repuesto más buscados en Amazon por marca y modelo",
+    "headers": [
+      "Kit de repuesto",
+      "Modelos compatibles",
+      "Piezas por pack",
+      "Tipo de junta",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Juntas Silicona Stanley Quencher / Classic",
+        "Quencher 30/40 oz y Classic",
+        "4 – 6 unidades",
+        "Anillo perimetral de tapa",
+        "7 € – 11 €"
+      ],
+      [
+        "Anillos Contigo West Loop / Snapseal",
+        "Contigo West Loop, Byron, Huron",
+        "4 – 8 unidades",
+        "Junta tapa + tapón válvula",
+        "7 € – 10 €"
+      ],
+      [
+        "Juntas Repuesto Owala FreeSip",
+        "Owala FreeSip 16/24/32/40 oz",
+        "4 – 6 unidades",
+        "Tapón superior silicona + aro",
+        "8 € – 12 €"
+      ],
+      [
+        "Juntas Repuesto Hydro Flask Wide Mouth",
+        "Wide Mouth 18/24/32/40 oz",
+        "4 – 6 unidades",
+        "O-ring de rosca estándar",
+        "6 € – 10 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kit Juntas de Silicona para Owala FreeSip",
+      "badge": "Repuesto imprescindible Owala",
+      "bestFor": "Renovar el tapón de silicona de la cubierta abatible cuando coge olor o manchas negras",
+      "capacitySpec": "Compatible con 16, 19, 24, 32 y 40 oz",
+      "thermalSpec": "Silicona alimentaria libre de BPA",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Incluye juntas superiores moldeadas con lengüeta extractora",
+        "Silicona platino sin olor ni transferencia de sabor",
+        "Ajuste exacto para sellar la doble boquilla FreeSip"
+      ],
+      "pros": [
+        "Elimina de raíz el moho persistente en la tapa abatible",
+        "Trae 4 a 6 unidades para varios años de uso"
+      ],
+      "cons": [
+        "Específico para Owala FreeSip (no sirve para otras marcas)"
+      ],
+      "analysis": "En la Owala FreeSip, la pieza de silicona encajada dentro de la tapa abatible sella directamente sobre la boquilla húmeda. Aunque se lava fácil, tras 10–12 meses de uso diario en gimnasio suele coger un tono grisáceo o perder elasticidad. Cambiarla por un repuesto nuevo deja la tapa higiénica y 100 % estanca.",
+      "queryES": "juntas silicona repuesto owala freesip",
+      "queryUS": "owala freesip replacement gasket"
+    },
+    {
+      "name": "Kit Anillos Silicona para Contigo West Loop",
+      "badge": "Salva termos de café",
+      "bestFor": "Recuperar termos Contigo Autoseal que resumen gotas de café por la rosca",
+      "capacitySpec": "Válido para 470 ml (16 oz) y 590 ml (20 oz)",
+      "thermalSpec": "Resistente a café a 95 °C",
+      "priceRange": "7 € – 10 €",
+      "keySpecs": [
+        "Anillos tóricos calibrados para la rosca de Contigo",
+        "Silicona resistente a aceites del café y lavavajillas",
+        "Instalación rápida sin pegamentos"
+      ],
+      "pros": [
+        "Evita tirar un termo de acero de 30 € por una goma de 1 €",
+        "Devuelve el ajuste firme al enroscar la tapa"
+      ],
+      "cons": [
+        "Verifica si tu tapa es West Loop 2.0 o Byron antes de pedir"
+      ],
+      "analysis": "El Contigo West Loop es uno de los termos que más años dura en el coche, pero su junta tórica acaba absorbiendo olor a café con leche y perdiendo grosor. Sustituir el anillo de goma cada 2 años mantiene la estanqueidad intacta en la mochila.",
+      "queryES": "juntas repuesto contigo west loop",
+      "queryUS": "contigo west loop replacement gasket"
+    },
+    {
+      "name": "Kit Juntas Repuesto Hydro Flask Wide Mouth",
+      "badge": "Compatible con múltiples marcas",
+      "bestFor": "Botellas de boca ancha de 58 mm (Hydro Flask, Iron Flask, Simple Modern)",
+      "capacitySpec": "Diámetro estándar Wide Mouth",
+      "thermalSpec": "Silicona alimentaria -40 °C a 200 °C",
+      "priceRange": "6 € – 10 €",
+      "keySpecs": [
+        "Juntas O-ring de perfil redondo o plano según tapa",
+        "Apto para Flex Cap, Straw Lid y Chug Cap",
+        "Pack económico de larga duración"
+      ],
+      "pros": [
+        "Suele encajar en varias marcas de boca ancha de 58 mm",
+        "Muy barato por unidad"
+      ],
+      "cons": [
+        "Comprueba el grosor de tu junta antigua antes de instalar"
+      ],
+      "analysis": "Las juntas O-ring de boca ancha son el repuesto más universal del mercado. Si tienes varias botellas deportivas de la familia de 58 mm en casa, un solo pack de 6 gomas cubre tus necesidades durante años.",
+      "queryES": "juntas repuesto hydro flask wide mouth",
+      "queryUS": "hydro flask wide mouth replacement gasket"
+    },
+    {
+      "name": "Kit Juntas Silicona Stanley Quencher",
+      "badge": "Ajuste para tumblers 30/40 oz",
+      "bestFor": "Renovar la goma perimetral de tapas FlowState que empiezan a girar demasiado suaves",
+      "capacitySpec": "Para tapas de 30 oz y 40 oz",
+      "thermalSpec": "Silicona libre de BPA apta lavavajillas",
+      "priceRange": "7 € – 11 €",
+      "keySpecs": [
+        "Anillo ancho específico para el labio del Quencher H2.0",
+        "Fácil extracción con punta roma",
+        "Recupera la fricción correcta al roscar la tapa"
+      ],
+      "pros": [
+        "Frena las fugas laterales al caminar o frenar en el coche",
+        "Elimina olores residuales acumulados bajo el anillo"
+      ],
+      "cons": [
+        "No convierte el H2.0 en antifugas total por el hueco de la pajita"
+      ],
+      "analysis": "En el Stanley Quencher H2.0, si la junta perimetral de silicona cede, la tapa no alinea bien el asa o resume líquido por la rosca al inclinar el vaso. Cambiarla devuelve el tope firme de fábrica.",
+      "queryES": "juntas repuesto stanley quencher",
+      "queryUS": "stanley quencher replacement gasket"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-junta-termo-generico",
+      "heading": "Cómo medir tu junta antigua si tu termo es de marca genérica",
+      "level": 2,
+      "paragraphs": [
+        "Si tu termo no es de una marca comercial famosa y no encuentras un kit por nombre, puedes comprar juntas tóricas universales de silicona alimentaria (VMQ) midiendo tres cotas con una regla o pie de rey:",
+        "1) Diámetro exterior (OD) de lado a lado de la goma; 2) Diámetro interior (ID) del hueco central; y 3) Grosor o sección del cordón (habitualmente entre 2 mm y 3,5 mm). Si la goma vieja está estirada, mide mejor el diámetro del canal de plástico de la propia tapa donde encaja."
+      ],
+      "callout": {
+        "label": "Silicona alimentaria vs goma negra industrial",
+        "text": "Asegúrate siempre de que el repuesto sea de silicona alimentaria translúcida o blanca (libre de BPA). Las juntas tóricas negras de ferretería (NBR) suelen oler a caucho y no están certificadas para bebidas calientes."
+      }
+    },
+    {
+      "id": "senales-para-cambiar-junta",
+      "heading": "4 señales claras de que debes sustituir el anillo de silicona",
+      "level": 2,
+      "paragraphs": [
+        "No esperes a que el termo inunde tu mochila para cambiar una goma de un euro. Revisa el estado de la junta cada 6 meses buscando estos síntomas:"
+      ],
+      "bullets": [
+        "Aplanamiento: la goma ya no sobresale de la ranura y la tapa gira demasiado floja.",
+        "Microgrietas o tacto pegajoso al estirarla suavemente con los dedos.",
+        "Manchas negras incrustadas de moho que no desaparecen ni tras remojo en oxígeno activo.",
+        "Olor persistente a café rancio o leche que contamina el agua fresca."
+      ]
+    },
+    {
+      "id": "como-instalar-sin-pellizcar",
+      "heading": "Cómo extraer e instalar la junta nueva sin dañarla",
+      "level": 2,
+      "paragraphs": [
+        "Nunca uses la punta afilada de un cuchillo para sacar la junta vieja porque puedes rayar el asiento de plástico de la tapa y crear una vía de fuga permanente. Utiliza un palillo de madera o la punta roma de una cucharilla.",
+        "Al colocar la junta nueva, humedécela ligeramente con agua limpia y presiona todo el contorno de forma uniforme para que no quede retorcida en ningún punto."
+      ]
+    },
+    {
+      "id": "limpieza-preventiva-juntas",
+      "heading": "Cómo duplicar la vida útil de tus juntas nuevas",
+      "level": 2,
+      "paragraphs": [
+        "El peor enemigo de la silicona es quedar comprimida y húmeda durante semanas. Si guardas un termo en el armario, deja la tapa desenroscada encima sin apretar. Y una vez al mes, extrae la goma para lavarla con agua tibia y bicarbonato."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para comprar el repuesto de silicona exacto",
+    "paragraphs": [
+      "Busca primero en Amazon el nombre exacto de tu modelo y talla junto a las palabras 'junta repuesto' o 'replacement gasket'. En marcas como Stanley, Contigo, Owala, Hydro Flask o Thermos existen packs específicos de ajuste perfecto.",
+      "Si tu termo es antiguo o de marca blanca, mide el canal de la tapa en milímetros y busca juntas tóricas de silicona alimentaria (VMQ) de ese diámetro exacto. Conviene guardar siempre una junta de reserva en el cajón de la cocina."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar la junta de silicona de un termo?",
+      "answer": "Con uso diario de café o agua caliente suele durar entre 2 y 4 años. En tapas con pajita usadas con humedad constante, conviene revisar la goma cada año."
+    },
+    {
+      "question": "¿Puedo usar juntas de goma de fontanería en mi botella térmica?",
+      "answer": "No. Las juntas de fontanería están hechas de caucho industrial que no es apto para contacto alimentario a altas temperaturas y liberan olor y sabor desagradable."
+    },
+    {
+      "question": "¿Por qué sigue goteando mi termo después de poner una junta nueva?",
+      "answer": "Comprueba que la junta no haya quedado doblada al montarla, que no haya restos de café o cal en la rosca y que la tapa no tenga una fisura invisible en el plástico."
+    },
+    {
+      "question": "¿La silicona alimentaria soporta agua hirviendo a 100 °C?",
+      "answer": "Sí, la silicona platino de grado alimentario resiste sin deformarse desde -40 °C hasta más de 200 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-repuestos-stanley-owala-hydro-flask",
+    "mejores-kits-cepillos-limpiar-botellas-termicas",
+    "como-quitar-mal-olor-humedad-botella-termica",
+    "como-eliminar-moho-negro-juntas-silicona-termo"
+  ]
+}

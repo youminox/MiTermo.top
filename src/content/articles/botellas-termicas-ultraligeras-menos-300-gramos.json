@@ -1,0 +1,254 @@
+{
+  "id": 135,
+  "slug": "botellas-termicas-ultraligeras-menos-300-gramos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "botellas-diseno-materiales-especiales",
+  "title": "Botellas Térmicas Ultraligeras (< 300 g) para Viajar sin Peso",
+  "metaDescription": "Comparativa de los termos y botellas de doble pared más livianos del mercado (Zojirushi, Keith Titanium, 24Bottles Clima, Stanley AeroLight y Trail Series).",
+  "primaryKeyword": "botellas termicas ultraligeras menos 300 gramos",
+  "secondaryKeywords": [
+    "botella termica que menos pesa",
+    "termo ultraligero bolso avion",
+    "botella acero ligera"
+  ],
+  "searchIntentSummary": "Subcategoría orientada a peso pluma (< 300 g vacío).",
+  "amazonBrandsModels": [
+    "Zojirushi SM-SD48",
+    "Keith Titanium Ti3032",
+    "24Bottles Clima 500 ml",
+    "Stanley AeroLight 470 ml"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1490,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una botella térmica convencional de 500 ml suele pesar entre 320 y 400 gramos en vacío, pero la tecnología de paredes hiladas extrafinas y el titanio permiten bajar de la barrera de los 250–300 gramos sin perder el aislamiento al vacío. La Zojirushi SM-SD48 (205 g para 480 ml) es la reina absoluta en ligereza y calor, seguida por la Stanley AeroLight 470 ml (240 g), la 24Bottles Clima 500 ml (274 g) y la Keith Titanium Ti3032 para trekking ultraligero.",
+  "comparisonTable": {
+    "caption": "Comparativa de botellas térmicas al vacío por debajo de 300 gramos en vacío",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Peso vacío real",
+      "Material",
+      "Calor / Frío declarado",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Zojirushi SM-SD48",
+        "480 ml",
+        "205 g",
+        "Acero inox 18/8 pared ultrafina",
+        "6 h >71 °C / 6 h <8 °C",
+        "32 € – 42 €"
+      ],
+      [
+        "Stanley AeroLight Transit 470 ml",
+        "470 ml",
+        "240 g",
+        "Acero hilado AeroLight 18/8",
+        "6 h calor / 8 h frío",
+        "32 € – 39 €"
+      ],
+      [
+        "24Bottles Clima Bottle 500 ml",
+        "500 ml",
+        "274 g",
+        "Acero inox 18/8 doble pared",
+        "12 h calor / 24 h frío",
+        "34 € – 40 €"
+      ],
+      [
+        "Keith Titanium Ti3032 (doble pared)",
+        "450 ml",
+        "210 g",
+        "Titanio grado 1 (Ti1) al vacío",
+        "6–8 h calor / 12 h frío",
+        "58 € – 75 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zojirushi SM-SD48 Stainless Mug (480 ml)",
+      "badge": "Récord absoluto de peso-calor",
+      "bestFor": "Bolso diario, oficina, viajes en avión y café o té muy caliente todo el día",
+      "capacitySpec": "480 ml (16 oz)",
+      "thermalSpec": "6 h por encima de 71 °C / 6 h por debajo de 8 °C",
+      "priceRange": "32 € – 42 €",
+      "keySpecs": [
+        "Peso pluma de solo 205 gramos para casi medio litro de capacidad",
+        "Tapa abatible con botón de un solo toque y seguro mecánico antiderrame",
+        "Interior fácil de limpiar con boquilla desmontable"
+      ],
+      "pros": [
+        "Pesa menos que un teléfono móvil con funda y cabe en cualquier bolso pequeño",
+        "Retención térmica brutal: mantiene el café ardiendo durante toda la mañana",
+        "Cierre 100 % estanco con pestillo de seguridad para mochila o maleta"
+      ],
+      "cons": [
+        "Boca algo estrecha (40 mm) que no admite cubitos de hielo muy grandes",
+        "Requiere lavado a mano"
+      ],
+      "analysis": "La Zojirushi SM-SD48 parece vacía incluso cuando la sostienes en la mano antes de llenarla: 205 gramos para 480 ml al vacío es una cifra casi mágica que consigue laminando la pared interior de acero hasta espesores de décimas de milímetro. Lo más sorprendente es que no sacrifica rendimiento térmico: supera los 71 °C tras seis horas, por encima de muchas botellas que pesan el doble. Si viajas en avión con equipaje de mano o caminas mucho con bolso al hombro, es la número uno indiscutible.",
+      "queryES": "Zojirushi SM-SD48",
+      "queryUS": "Zojirushi SM-SD48 16 oz"
+    },
+    {
+      "name": "Stanley AeroLight Transit Mug 470 ml",
+      "badge": "Mejor equilibrio urbano y portavasos",
+      "bestFor": "Desplazamientos diarios en coche, metro o avión buscando ligereza y robustez",
+      "capacitySpec": "470 ml (16 oz)",
+      "thermalSpec": "6 h calor / 8 h frío / 30 h con hielo",
+      "priceRange": "32 € – 39 €",
+      "keySpecs": [
+        "Tecnología AeroLight de acero hilado un 33 % más ligero que los termos Stanley clásicos",
+        "Solo 240 gramos en vacío y diámetro de 69 mm compatible con cualquier portavasos",
+        "Tapa roscada con abertura abatible hermética apta para lavavajillas"
+      ],
+      "pros": [
+        "Apta para lavavajillas a diferencia de casi todas las botellas ultraligeras",
+        "Diámetro estrecho de 69 mm que entra sin esfuerzo en bolsillos pequeños y coches",
+        "Garantía de por vida Stanley"
+      ],
+      "cons": [
+        "Su retención de calor (6 h) es algo menor que la de la Zojirushi",
+        "Solo está pensada para beber directo, no lleva asa ni gancho"
+      ],
+      "analysis": "Stanley respondió a la crítica histórica del peso de sus termos lanzando la serie AeroLight: botellas de acero hilado que recortan un tercio de la masa manteniendo la estanqueidad total. Con 240 gramos para 470 ml y un perfil estilizado de 69 mm, la AeroLight Transit encaja igual en el portavasos del coche que en el bolsillo lateral de una mochila de cabina, con la ventaja añadida de poder meterla en el lavavajillas.",
+      "queryES": "Stanley AeroLight 470 ml",
+      "queryUS": "Stanley AeroLight Transit Mug 16 oz"
+    },
+    {
+      "name": "24Bottles Clima Bottle 500 ml",
+      "badge": "Mejor diseño italiano ultraligero",
+      "bestFor": "Uso urbano, gimnasio y oficina con estética minimalista y rosca simple",
+      "capacitySpec": "500 ml",
+      "thermalSpec": "12 h calor / 24 h frío",
+      "priceRange": "34 € – 40 €",
+      "keySpecs": [
+        "Solo 274 gramos en vacío con cuerpo de acero 18/8 de doble pared",
+        "Tapón de rosca simple de acero inoxidable con junta de silicona sin piezas móviles",
+        "Diámetro de 73 mm y boca de 33 mm"
+      ],
+      "pros": [
+        "Cero mecanismos complejos en el tapón: higiene total y cero piezas que se rompan",
+        "Enorme catálogo de acabados mates, satinados y texturizados",
+        "Compensa su huella de carbono en producción"
+      ],
+      "cons": [
+        "Al tener boca de 33 mm cuesta meter hielos estándar y requiere cepillo largo para limpiar",
+        "El esmalte exterior liso se marca si roza con objetos metálicos"
+      ],
+      "analysis": "La 24Bottles Clima de 500 ml es un clásico europeo para quienes quieren una botella de diseño limpio que apenas se note en el bolso (274 gramos). Su gran baza es la simplicidad mecánica: un tapón roscado de una pieza con junta de silicona que nunca acumula moho ni falla en el cierre.",
+      "queryES": "24Bottles Clima 500 ml",
+      "queryUS": "24Bottles Clima Bottle 500 ml"
+    },
+    {
+      "name": "Keith Titanium Ti3032 Doble Pared (450 ml)",
+      "badge": "Titanio biocompatible para montaña",
+      "bestFor": "Trekking ultraligero, alergia al níquel y sabor 100 % neutro sin metal",
+      "capacitySpec": "450 ml",
+      "thermalSpec": "6–8 h calor / 12 h frío",
+      "priceRange": "58 € – 75 €",
+      "keySpecs": [
+        "Fabricada íntegramente en titanio puro grado 1 (libre de níquel y cromo)",
+        "Solo 210 gramos en vacío y alta resistencia a corrosión marina o ácida",
+        "Tapón roscado con junta de silicona alimentaria"
+      ],
+      "pros": [
+        "Material biocompatible ideal para personas con sensibilidad al acero o sabor metálico",
+        "Inmune a oxidación con isotónicos, cítricos o café",
+        "Relación resistencia-peso superior al acero en mochila de montaña"
+      ],
+      "cons": [
+        "Precio casi el doble que las opciones de acero ultraligero",
+        "El titanio tiene menor retención térmica pura que las mejores cámaras japonesas con cobre"
+      ],
+      "analysis": "Para senderistas de larga distancia o usuarios que rechazan cualquier rastro metálico del acero 18/8, la Keith Titanium Ti3032 ofrece 450 ml al vacío en 210 gramos de titanio puro. No es tan eficiente térmicamente como la Zojirushi SM-SD48 ni tan barata, pero su neutralidad química y durabilidad frente a la corrosión la hacen única.",
+      "queryES": "Keith Titanium Ti3032",
+      "queryUS": "Keith Titanium Ti3032 double wall bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-logran-bajar-de-300g",
+      "heading": "Cómo consiguen pesar menos de 250 g sin perder el vacío",
+      "level": 2,
+      "paragraphs": [
+        "Reducir el peso de una botella térmica de 500 ml de 360 g a 205–240 g exige tecnología de hilado metálico de precisión. Las marcas como Zojirushi o Stanley (serie AeroLight) estiran la chapa de acero inoxidable 18/8 mediante presión rotativa hasta reducir el grosor de las paredes de 0,6 mm a apenas 0,35–0,4 mm.",
+        "La alternativa para bajar peso sin adelgazar en exceso es cambiar el metal base por titanio (densidad de 4,5 g/cm³ frente a los 7,9 g/cm³ del acero inoxidable), logrando botellas rígidas en torno a 210 g."
+      ]
+    },
+    {
+      "id": "contrapartida-fragilidad-golpes",
+      "heading": "El precio de la ligereza: menor resistencia a golpes secos",
+      "level": 2,
+      "paragraphs": [
+        "En física de materiales no hay milagros: una pared de acero de 0,35 mm es mucho más propensa a abollarse si la botella llena cae desde la mesa sobre suelo de baldosa o piedra que una botella robusta de 400 gramos como YETI o Hydro Flask estándar.",
+        "Si la caída deforma la pared exterior hasta tocar la interior, el vacío se rompe al instante y la botella deja de aislar. Por eso las botellas ultraligeras brillan en bolsos urbanos, oficinas, viajes en avión y senderismo cuidadoso, pero no son ideales para obras ni patios escolares."
+      ],
+      "callout": {
+        "label": "Consejo de protección",
+        "text": "Si compras una botella ultraligera de pared fina como la Zojirushi SM-SD48 o la 24Bottles Clima, añadir una funda fina de neopreno o un protector inferior de silicona de 20 gramos evita el 90 % de las abolladuras por apoyo brusco."
+      }
+    },
+    {
+      "id": "elegir-por-uso-viaje-ciudad-montana",
+      "heading": "Cuál elegir según viajes en avión, ciudad o trekking",
+      "level": 2,
+      "paragraphs": [
+        "Para vuelos y viajes diarios donde la botella entra vacía en el control de seguridad y se rellena después, la Zojirushi SM-SD48 (205 g) y la Stanley AeroLight (240 g) marcan la diferencia en la espalda al final del día.",
+        "Si haces rutas de montaña de varios días contando cada gramo de la mochila y quieres usar el recipiente también con bebidas ácidas o isotónicos sin sabor residual, la Keith Titanium Ti3032 justifica su sobrecoste."
+      ]
+    },
+    {
+      "id": "diametro-y-bolsillos-equipaje",
+      "heading": "Diámetro exterior y compatibilidad con portavasos y mochilas",
+      "level": 2,
+      "paragraphs": [
+        "Además de ahorrar gramos, las botellas ultraligeras de 450–500 ml suelen tener diámetros muy contenidos entre 65 y 73 mm. Eso garantiza que entren en portavasos estrechos de coches pequeños, bandejas de tren y bolsillos laterales elásticos.",
+        "Si viajas en avión, recuerda llevar la botella vacía al pasar el control de seguridad y rellenarla en las fuentes posteriores de la terminal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra en botellas de menos de 300 gramos",
+    "paragraphs": [
+      "Si buscas la máxima ligereza combinada con el mejor aislamiento térmico del mercado para café, té o agua fría en ciudad y viajes, la Zojirushi SM-SD48 (205 g) es imbatible.",
+      "Si prefieres poder meter la botella entera en el lavavajillas y encajarla en cualquier portavasos de coche, la Stanley AeroLight Transit de 470 ml (240 g) es la más práctica. Y si priorizas diseño minimalista con tapón sin piezas móviles, quédate con la 24Bottles Clima de 500 ml (274 g)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una botella térmica ultraligera conserva el frío menos horas que una pesada?",
+      "answer": "No necesariamente. La Zojirushi SM-SD48 (205 g) aísla incluso más que muchas botellas de 380 g gracias a su lámina interna reflectante de cobre y vacío de alta calidad. La diferencia no está en el aislamiento, sino en la resistencia física a abolladuras."
+    },
+    {
+      "question": "¿Las botellas Hydro Flask Trail Series pesan menos de 300 gramos?",
+      "answer": "La Hydro Flask Lightweight Trail Series de 24 oz (710 ml) pesa unos 280 gramos en vacío (espectacular para 710 ml), siendo otra excelente opción ultraligera si necesitas más de medio litro."
+    },
+    {
+      "question": "¿Puedo pasar una botella térmica vacía en el equipaje de mano del avión?",
+      "answer": "Sí, en todos los aeropuertos puedes pasar cualquier botella térmica metálica por el control de seguridad siempre que vaya completamente vacía de líquidos y hielo."
+    },
+    {
+      "question": "¿Por qué las botellas de titanio son tan caras?",
+      "answer": "El titanio requiere procesos de soldadura al vacío en atmósfera de argón mucho más complejos y lentos que el acero inoxidable 18/8, lo que multiplica el coste de fabricación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-diseno-ultraligeras-uv",
+    "mejores-botellas-termicas-titanio-vidrio-ceramica",
+    "acero-inoxidable-18-8-vs-18-10-vs-316-termos",
+    "botellas-titanio-vs-acero-inoxidable-comparativa"
+  ]
+}

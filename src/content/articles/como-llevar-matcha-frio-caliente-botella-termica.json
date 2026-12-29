@@ -1,0 +1,190 @@
+{
+  "id": 251,
+  "slug": "como-llevar-matcha-frio-caliente-botella-termica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-cafe-viaje",
+  "title": "Cómo Llevar Té Matcha Frío o Caliente en Termo sin Grumos",
+  "metaDescription": "Por qué el matcha sedimenta y se oxida a > 80 °C, cómo batirlo primero y qué cierres permiten agitar la botella antes de cada sorbo sin salpicar.",
+  "primaryKeyword": "como llevar te matcha en botella termica sin grumos",
+  "secondaryKeywords": [
+    "matcha latte en termo",
+    "temperatura matcha vaso termico",
+    "botella agitar matcha"
+  ],
+  "searchIntentSummary": "Guía práctica de preparación y transporte de té matcha en termos y botellas.",
+  "amazonBrandsModels": [
+    "Fellow Carter Move Mug",
+    "Owala FreeSip"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "350 ml – 500 ml ideales para matcha",
+    "hotColdHours": "Matcha caliente: máximo 75 °C | Frío: 12-24 h",
+    "materialGrade": "Cerámico interior (Fellow) o acero 18/8",
+    "lidType": "Tapa de rosca estanca para poder agitar antes de beber",
+    "cupHolderFit": "Estándar 75 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El té matcha no se disuelve en el agua sino que queda en suspensión, por lo que sedimenta en el fondo del termo tras 15-20 minutos de reposo. Para llevarlo sin grumos ni amargor, tamiza y bate el matcha primero en un poco de agua a 70-75 °C (nunca hirviendo, o se oxidará y sabrá a hierba amarga), pásalo a un termo con tapa de rosca 100 % estanca (como Fellow Carter o Owala) y agita suavemente antes de cada sorbo.",
+  "comparisonTable": {
+    "caption": "Matcha caliente vs Iced Matcha Latte en botella térmica",
+    "headers": [
+      "Preparación",
+      "Temperatura máxima segura",
+      "Tiempo óptimo en termo",
+      "Tipo de tapa recomendada"
+    ],
+    "rows": [
+      [
+        "Matcha solo caliente (Usucha)",
+        "70 °C – 75 °C",
+        "2 – 4 horas (se oxida si pasa el día)",
+        "Rosca estanca (Fellow Carter) para agitar"
+      ],
+      [
+        "Matcha Latte caliente (con leche/avena)",
+        "65 °C – 70 °C",
+        "Máximo 3 – 4 horas (lácteos/bebida vegetal)",
+        "Rosca desmontable fácil de limpiar"
+      ],
+      [
+        "Iced Matcha Latte (frío con hielo)",
+        "4 °C – 8 °C",
+        "8 – 12 horas fresquísimo",
+        "Tapa botón hermética (Owala) o rosca"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fellow Carter Move Mug 355 ml / 473 ml (Interior Cerámico)",
+      "badge": "Mejor para matcha caliente",
+      "bestFor": "Preservar el dulzor umami del matcha sin sabor metálico y agitar sin fugas",
+      "capacitySpec": "355 ml (12 oz) / 473 ml (16 oz)",
+      "thermalSpec": "12 h calor / 24 h frío (acero 18/8 + cerámica True Taste)",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Recubrimiento cerámico interior que no altera aromas delicados",
+        "Tapa roscada 100 % estanca que permite agitar el termo antes de beber",
+        "Protector antisalpicaduras extraíble",
+        "Diámetro de 77 mm compatible con portavasos"
+      ],
+      "pros": [
+        "El matcha mantiene su color verde vivo y sabor limpio sin notas metálicas",
+        "Fácil de limpiar: el polvo verde no se incrusta en la cerámica",
+        "Cierre seguro para agitar en cualquier momento"
+      ],
+      "cons": [
+        "Requiere usar dos manos para desenroscar",
+        "No usar estropajos duros en el interior cerámico"
+      ],
+      "analysis": "El matcha de buena calidad es muy sensible a los sabores residuales de café viejo en termos metálicos. La Fellow Carter Move Mug combina un interior cerámico completamente neutro con una tapa roscada estanca que permite darle un meneo suave al termo antes de abrirlo para volver a suspender el polvo verde.",
+      "queryES": "Fellow Carter Move Mug 355 ml",
+      "queryUS": "Fellow Carter Move Mug 12 oz"
+    },
+    {
+      "name": "Owala FreeSip 24 oz (710 ml) para Iced Matcha",
+      "badge": "Ideal para matcha frío",
+      "bestFor": "Iced Matcha Latte con hielo y bebida vegetal todo el día",
+      "capacitySpec": "710 ml (24 oz)",
+      "thermalSpec": "Triple capa al vacío (24 h frío)",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Tapa cerrada hermética apta para agitar con hielo dentro",
+        "Opción de beber por pajita interna o a trago",
+        "Boca ancha para meter cubitos grandes",
+        "Fácil de desmontar para lavar restos de bebida de avena o leche"
+      ],
+      "pros": [
+        "Agitar con hielo dentro actúa como una coctelera instantánea sin grumos",
+        "Boquilla protegida del polvo",
+        "Mantiene el hielo sin aguarse durante horas"
+      ],
+      "cons": [
+        "Hay que limpiar bien la pajita interna tras tomar leche o avena",
+        "No apta para matcha caliente"
+      ],
+      "analysis": "Para Iced Matcha Latte en verano, la Owala FreeSip funciona de maravilla: echas el matcha batido, hielo y leche fría, cierras la tapa hermética y agitas antes de beber para que el té verde nunca quede decantado en el fondo.",
+      "queryES": "Owala FreeSip 24 oz",
+      "queryUS": "Owala FreeSip 24 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-sedimenta-y-se-oxida-el-matcha",
+      "heading": "Por qué el matcha sedimenta y pierde color en el termo",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del té en hoja suelta donde solo infusionas líquido, al tomar matcha bebes la hoja entera molida en polvo ultrafino en suspensión. Al dejar el termo quieto sobre el escritorio, la gravedad deposita ese polvo en el fondo en apenas 15 minutos.",
+        "Además, si preparas el matcha con agua hirviendo a 95 °C y lo cierras en un termo al vacío, el calor sostenido oxida la clorofila y los aminoácidos: a las 3 horas el líquido verde brillante se vuelve marrón parduzco y adquiere un sabor amargo apagado."
+      ]
+    },
+    {
+      "id": "como-preparar-matcha-para-termo-sin-grumos",
+      "heading": "Método paso a paso para evitar grumos desde el minuto uno",
+      "level": 2,
+      "paragraphs": [
+        "Nunca eches polvo de matcha seco directamente dentro de un termo lleno de agua fría o caliente agitando sin más, porque formará bolitas pegajosas en las paredes. Sigue este orden:"
+      ],
+      "bullets": [
+        "1. Tamiza 2 gramos (1 cucharadita rasa) de matcha con un colador pequeño sobre un vaso o cuenco.",
+        "2. Añade 40 ml de agua templada-caliente (70-75 °C) y bate en zigzag 20 segundos con batidor de bambú (chasen) o espumador eléctrico de mano hasta formar espuma fina.",
+        "3. Vierte esa pasta homogénea en tu termo con el resto de agua a 70 °C o con hielo y leche fría."
+      ],
+      "callout": {
+        "label": "Precaución al agitar líquido caliente",
+        "text": "Si llevas matcha caliente en un termo hermético, agítalo con suavidad y abre la tapa despacio apuntando lejos de la cara: el vapor caliente acumulado puede liberar algo de presión al desenroscar."
+      }
+    },
+    {
+      "id": "que-tapa-elegir-para-agitar-sin-salpicar",
+      "heading": "Qué tipo de tapa necesitas para poder agitar el termo",
+      "level": 2,
+      "paragraphs": [
+        "Descarta vasos abiertos o tapas con ranura de pajita tipo Stanley Quencher si quieres tomar matcha sin grumos: no podrás agitarlos sin salpicar. Necesitas una tapa roscada estanca (Fellow Carter) o una tapa abatible con cierre hermético (Owala FreeSip) para volver a mezclar el sedimento en dos segundos."
+      ]
+    },
+    {
+      "id": "limpieza-rapida-tras-matcha-con-leche",
+      "heading": "Limpieza tras tomar Matcha Latte para evitar olores",
+      "level": 2,
+      "paragraphs": [
+        "La combinación de polvo vegetal y leche o bebida de avena fermenta rápido si se olvida en el termo. Enjuaga botella y tapa con agua tibia y jabón el mismo día, y desmonta la junta de silicona para que no queden restos verdes en el borde."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo preparar Iced Matcha directamente agitando en la botella con hielo sin batidor?",
+      "answer": "Sí, en frío funciona bastante bien si tamizas el polvo antes, añades solo un dedo de agua del tiempo, agitas fuerte con tapa cerrada 15 segundos y luego añades el hielo y la leche. Con agua caliente directa no se disuelve igual y hace grumos."
+    },
+    {
+      "question": "¿Por qué mi matcha se volvió marrón oscuro dentro del termo?",
+      "answer": "Por oxidación térmica: si usaste agua demasiado caliente (> 80 °C) y lo dejaste cerrado muchas horas, el calor degrada la clorofila. Usa agua a 70-75 °C y consúmelo en las primeras 3-4 horas en caliente."
+    },
+    {
+      "question": "¿El matcha mancha el interior de acero inoxidable?",
+      "answer": "Puede dejar un ligero tono verdoso en las juntas de silicona blancas, pero en el acero 18/8 o la cerámica sale fácilmente pasando un cepillo suave con jabón o una cucharadita de bicarbonato."
+    },
+    {
+      "question": "¿Es mejor llevar matcha en termo cerámico que en acero?",
+      "answer": "Sí, especialmente si lo tomas solo con agua (Usucha), ya que el recubrimiento cerámico preserva los matices dulces vegetales sin interferencias metálicas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "contigo-west-loop-autoseal-analisis-opiniones",
+    "zojirushi-sm-sd-one-touch-analisis-opiniones"
+  ]
+}

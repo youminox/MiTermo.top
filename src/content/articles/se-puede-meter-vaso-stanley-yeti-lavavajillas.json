@@ -1,0 +1,179 @@
+{
+  "id": 162,
+  "slug": "se-puede-meter-vaso-stanley-yeti-lavavajillas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vasos-termicos-tumblers",
+  "title": "¿Se Pueden Meter Stanley, YETI o Hydro Flask en el Lavavajillas?",
+  "metaDescription": "Tabla marca por marca de qué modelos toleran lavavajillas, por qué la sal y el calor dañan pinturas mate/metálicas y qué piezas lavar siempre en bandeja superior.",
+  "primaryKeyword": "se puede meter stanley yeti hydro flask lavavajillas",
+  "secondaryKeywords": [
+    "lavavajillas estropea pintura termo",
+    "stanley apto lavavajillas",
+    "hydro flask lavavajillas vacio"
+  ],
+  "searchIntentSummary": "Consulta recurrente en Google Trends sobre mantenimiento en lavavajillas.",
+  "amazonBrandsModels": [
+    "YETI Rambler Straw Mug",
+    "Stanley Quencher H2.0"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Vasos tumblers y botellas 18/8",
+    "hotColdHours": "Protección de soldadura de vacío",
+    "materialGrade": "Acero 18/8 + DuraCoat / Color Last / Powder Coat",
+    "lidType": "Tapas Tritan y juntas en bandeja superior",
+    "cupHolderFit": "Guía de temperatura ≤ 65 °C en lavavajillas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, los vasos YETI Rambler (acabado DuraCoat), Stanley Quencher H2.0 y las botellas modernas de Hydro Flask (recubrimiento Color Last) están certificados como aptos para lavavajillas. Sin embargo, los acabados metálicos brillantes, ediciones limitadas nacaradas, termos antiguos de Hydro Flask y marcas como Fellow Carter, Chilly's o Iron Flask deben lavarse a mano para evitar que el detergente alcalino y el calor deterioren la pintura o el sello de vacío.",
+  "products": [
+    {
+      "name": "YETI Rambler Straw Mug",
+      "badge": "El más tolerante al lavavajillas",
+      "bestFor": "Uso diario con café, batidos o hielo lavándolo en máquina sin preocupaciones",
+      "category": "Vaso térmico apto lavavajillas",
+      "capacitySpec": "740 ml (25 oz) / 1.035 ml (35 oz)",
+      "thermalSpec": "24 h frío / 8 h calor",
+      "priceRange": "35 € – 45 €",
+      "keySpecs": [
+        "Recubrimiento DuraCoat ultra resistente a detergentes y rayaduras",
+        "Tapa y pajita aptas para lavavajillas sin deformación",
+        "Soldadura inferior robusta que soporta ciclos térmicos de 65 °C"
+      ],
+      "pros": [
+        "La pintura DuraCoat no se descascarilla ni pierde color con lavados frecuentes",
+        "Fácil desmontaje de juntas y tapas magnéticas MagSlider"
+      ],
+      "cons": [
+        "En acabados de acero pulido o ediciones metálicas pueden quedar marcas de cal si no se seca"
+      ],
+      "analysis": "YETI fabrica sus vasos Rambler con una filosofía pensada para uso intensivo y limpieza automática en lavavajillas. Tanto el cuerpo con pintura DuraCoat como las tapas de Tritan y los deslizadores magnéticos MagSlider resisten ciclos diarios sin deformarse ni pelarse, siempre que evites programas de esterilización por encima de 70 °C y desmontes la junta de goma para que el agua circule bien.",
+      "queryES": "YETI Rambler Straw Mug",
+      "queryUS": "YETI Rambler Straw Mug"
+    },
+    {
+      "name": "Stanley Quencher H2.0",
+      "badge": "Apto lavavajillas con matices",
+      "bestFor": "Hidratación diaria en escritorio y coche con limpieza rápida",
+      "category": "Vaso tumbler con asa",
+      "capacitySpec": "887 ml (30 oz) / 1.183 ml (40 oz)",
+      "thermalSpec": "11 h frío / 48 h con hielo",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Cuerpo de acero reciclado 18/8 marcado como Dishwasher Safe",
+        "Tapa FlowState desmontable en 3 piezas para lavado superior",
+        "Acabado en polvo estándar resistente (evitar lavavajillas en ediciones gloss)"
+      ],
+      "pros": [
+        "Se desmonta el disco giratorio de la tapa para eliminar moho oculto",
+        "Soporta lavavajillas en acabados mate estándar"
+      ],
+      "cons": [
+        "Las ediciones brillantes, cromadas o con purpurina pueden opacarse en máquina",
+        "La silicona del orificio de la pajita absorbe olor si usas pastillas muy perfumadas"
+      ],
+      "analysis": "Stanley certifica el Quencher H2.0 como apto para lavavajillas, aunque la propia marca advierte que el lavado frecuente en máquina puede acelerar el desgaste estético en acabados brillantes o metálicos. Para prolongar la vida del vaso, coloca la tapa FlowState desmontada y la pajita en la bandeja superior, y usa detergente sin perfumes intensos para no impregnar la silicona.",
+      "queryES": "Stanley Quencher H2.0",
+      "queryUS": "Stanley Quencher H2.0 FlowState"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-marcas-lavavajillas",
+      "heading": "Tabla marca por marca: qué termos toleran el lavavajillas y cuáles no",
+      "level": 2,
+      "paragraphs": [
+        "No basta con mirar si el envase es de acero inoxidable 18/8. Lo que determina si una botella o vaso térmico sobrevive al lavavajillas sin perder color ni aislamiento es el tipo de pintura exterior, el sellado del punto de vacío inferior y el plástico de la tapa."
+      ],
+      "table": {
+        "caption": "Compatibilidad real con lavavajillas por marca y componente",
+        "headers": [
+          "Marca / Línea",
+          "Cuerpo metálico",
+          "Tapa y juntas",
+          "Observación crítica"
+        ],
+        "rows": [
+          ["YETI Rambler (DuraCoat)", "Sí (cualquier bandeja)", "Sí (bandeja superior)", "Desmontar juntas y MagSlider antes de lavar"],
+          ["Stanley Quencher H2.0", "Sí (acabados mate)", "Sí (bandeja superior)", "Lavar a mano ediciones cromadas o gloss"],
+          ["Hydro Flask (Color Last)", "Sí (modelos desde 2020)", "Sí (bandeja superior)", "Modelos antiguos sin Color Last pierden pintura"],
+          ["Owala FreeSip", "No recomendado (a mano)", "Sí (bandeja superior)", "La pintura mate puede marcarse con sal y calor"],
+          ["Fellow Carter Move / Everywhere", "No (solo a mano)", "No (solo a mano)", "El detergente alcalino daña la cerámica interna"],
+          ["Chilly's Original / Series 2", "No (solo a mano)", "No (solo a mano)", "Riesgo de levantamiento de laca y sello térmico"],
+          ["Iron Flask / Simple Modern", "No recomendado (a mano)", "Sí (bandeja superior)", "El fabricante exige lavado manual para garantía"]
+        ]
+      }
+    },
+    {
+      "id": "como-dana-lavavajillas-pintura-y-vacio",
+      "heading": "Por qué el lavavajillas estropea ciertas pinturas y sellos de vacío",
+      "level": 2,
+      "paragraphs": [
+        "El interior de un lavavajillas combina tres agresiones simultáneas: agua a 60–70 °C, chorros a presión con sal regeneradora y detergentes alcalinos con enzimas o blanqueantes oxigenados. En termos con pintura acrílica líquida o barnices brillantes (como Chilly's Original o ediciones especiales nacaradas), esta combinación abre microporos en la laca y provoca desconchones en pocas semanas.",
+        "Además, muchas botellas económicas sellan el orificio de vacío de la base con una resina epoxi cubierta por una chapa metálica pegada. Si el ciclo de secado supera los 70 °C de forma repetida, el adhesivo cede, entra humedad en la junta y la botella pierde el aislamiento térmico."
+      ],
+      "callout": {
+        "label": "Señal de daño en el vacío",
+        "text": "Si tras sacar tu botella del lavavajillas notas que al llenarla de agua con hielo el exterior suda o se enfría, el sello de vacío ha fallado por choque térmico o golpe."
+      }
+    },
+    {
+      "id": "reglas-para-meter-termo-sin-estropearlo",
+      "heading": "Cinco reglas para lavar Stanley o YETI en lavavajillas sin riesgos",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en marcas certificadas como YETI, Stanley o Hydro Flask Color Last, seguir unas pautas básicas evita malos olores y deformaciones en tapas y pajitas."
+      ],
+      "bullets": [
+        "Coloca tapas, pajitas y tapones siempre en la bandeja superior, lejos de la resistencia inferior.",
+        "Desmonta el disco giratorio (Stanley) y las juntas de silicona para evitar que quede leche o café atrapado.",
+        "Usa programas Eco o normales (50–55 °C) en lugar de ciclos intensivos de ollas (70 °C).",
+        "Evita pastillas con perfume cítrico intenso si lavas pajitas de silicona; la silicona absorbe el aroma.",
+        "Deja secar el vaso boca arriba una vez acabado el ciclo para que la humedad no quede encerrada."
+      ]
+    },
+    {
+      "id": "limpieza-alternativa-a-mano",
+      "heading": "Limpieza profunda a mano para termos no aptos para lavavajillas",
+      "level": 2,
+      "paragraphs": [
+        "En marcas como Fellow Carter, Chilly's o ediciones brillantes de Stanley, el lavado manual toma apenas un minuto y mantiene intacto el acabado durante años. Usa agua tibia, jabón neutro sin perfume y un cepillo suave de silicona o nylon.",
+        "Para quitar manchas oscuras de café o té en el acero sin rayar, añade una cucharadita de bicarbonato sódico o una pastilla limpiadora oxigenada con agua caliente durante 20 minutos y aclara."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se estropea la pintura de una Hydro Flask si la meto en el lavavajillas?",
+      "answer": "Los modelos actuales con recubrimiento Color Last (identificables por su textura ligeramente mate granulada fabricada desde 2020) son aptos para lavavajillas. En botellas Hydro Flask antiguas de pintura lisa, el lavavajillas sí puede pelar el esmalte."
+    },
+    {
+      "question": "¿Por qué no se puede meter el Fellow Carter en el lavavajillas?",
+      "answer": "Porque su interior lleva un revestimiento cerámico True Taste que puede microfisurarse o perder propiedades antiadherentes con los detergentes alcalinos del lavavajillas, además de deteriorar la pintura mate exterior."
+    },
+    {
+      "question": "¿Es malo lavar la pajita de silicona en el lavavajillas?",
+      "answer": "No se deforma si va en la bandeja superior, pero la silicona es porosa y absorbe el perfume de las pastillas de lavavajillas, dejando sabor a jabón al beber agua. Conviene usar detergente sin perfume o lavar la silicona a mano."
+    },
+    {
+      "question": "¿Qué hago si mi termo ya cogió sabor a pastilla de lavavajillas?",
+      "answer": "Sumerge las piezas de silicona y la tapa durante 30 minutos en agua tibia con una cucharada de ácido cítrico o vinagre blanco, aclara bien y deja secar al aire libre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vasos-termicos-asa-sorbete-tumblers",
+    "mejores-vasos-termicos-antifugas-para-coche",
+    "stanley-quencher-h20-flowstate-analisis-opiniones",
+    "stanley-quencher-protour-flip-straw-analisis"
+  ]
+}

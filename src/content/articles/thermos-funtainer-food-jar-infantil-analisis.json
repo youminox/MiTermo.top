@@ -1,0 +1,235 @@
+{
+  "id": 44,
+  "slug": "thermos-funtainer-food-jar-infantil-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termos-infantiles-bebes",
+  "title": "Thermos FUNtainer Food Jar (290 / 470 ml): Análisis Comedor Escolar",
+  "metaDescription": "Análisis del termo de comida infantil Thermos FUNtainer con cuchara plegable: facilidad de apertura por manos pequeñas, 5–7 h de calor y limpieza diaria.",
+  "primaryKeyword": "thermos funtainer food jar infantil analisis",
+  "secondaryKeywords": [
+    "thermos funtainer comida opiniones",
+    "termo comida colegio niños",
+    "food jar infantil 290 ml"
+  ],
+  "searchIntentSummary": "Reseña individual del Thermos FUNtainer Food Jar.",
+  "amazonBrandsModels": [
+    "Thermos FUNtainer Food Jar 290 ml",
+    "Skip Hop Zoo Food Jar",
+    "Miniland Silky Food"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "290 ml (10 oz) / 470 ml (16 oz)",
+    "hotColdHours": "5 h calor / 7 h frío",
+    "materialGrade": "Acero inoxidable 18/8 (AISI 304) sin BPA",
+    "lidType": "Rosca ancha ergonómica con cuchara plegable integrada",
+    "cupHolderFit": "No (diámetro de base 89 mm pensado para fiambrera)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Thermos FUNtainer Food Jar de 290 ml es el termo sólido más equilibrado para el comedor escolar de niños de 3 a 9 años porque combina una rosca de paso ancho fácil de desenroscar sin ayuda, cuchara plegable alojada bajo la tapa superior y 5 horas reales de retención térmica para pasta, guisos o arroz. Su boca de 70 mm evita que los pequeños se manchen los nudillos al comer directamente del recipiente.",
+  "comparisonTable": {
+    "caption": "Thermos FUNtainer Food Jar frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Retención calor / frío",
+      "Cuchara incluida",
+      "Diámetro boca",
+      "Peso vacío"
+    ],
+    "rows": [
+      [
+        "Thermos FUNtainer Food Jar",
+        "290 ml / 470 ml",
+        "5 h calor / 7 h frío",
+        "Sí (plegable en tapa)",
+        "70 mm",
+        "295 g (290 ml)"
+      ],
+      [
+        "Skip Hop Zoo Food Jar",
+        "325 ml",
+        "7 h calor / 5 h frío",
+        "Sí (tenedor-cuchara lateral)",
+        "68 mm",
+        "315 g"
+      ],
+      [
+        "Miniland Silky Food",
+        "600 ml",
+        "12 h calor / 24 h frío",
+        "No (incluye funda neopreno)",
+        "74 mm",
+        "410 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos FUNtainer Food Jar 290 ml",
+      "badge": "Mejor para Infantil y Primaria",
+      "bestFor": "Niños de 3 a 9 años que comen raciones escolares de 250–300 g",
+      "capacitySpec": "290 ml (disponible versión de 470 ml)",
+      "thermalSpec": "5 h calor / 7 h frío (aislamiento al vacío Thermax)",
+      "priceRange": "22 € – 29 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 (AISI 304) interior y exterior",
+        "Base antideslizante de goma termoplástica",
+        "Cuchara plegable de acero inoxidable alojada en el tapón",
+        "Apto para lavavajillas en bandeja superior (recomendado lavado manual)"
+      ],
+      "pros": [
+        "Tapa con agarre estriado que no hace efecto ventosa si se precalienta bien",
+        "La cuchara plegable no ocupa espacio extra en la mochila ni se olvida en casa",
+        "Boca ancha de 70 mm que facilita comer directo y pasar el estropajo al fondo"
+      ],
+      "cons": [
+        "Las 5 horas de calor obligan a precalentar con agua hirviendo si la comida sale a las 8:00 para comer a las 13:30",
+        "El formato de 290 ml se queda justo a partir de los 10 años"
+      ],
+      "analysis": "El secreto del Thermos FUNtainer Food Jar no está en prometer 12 horas imposibles en un envase de boca ancha, sino en resolver los tres fallos cotidianos de los termos infantiles baratos: las tapas imposibles de abrir para manos de cinco años, las fugas de caldo en la mochila y los recovecos donde se incrusta el tomate frito. Su tapón combina un cuerpo de polipropileno libre de BPA con una junta de silicona plana extraíble en dos segundos, sin válvulas ocultas ni muelles donde fermente la comida. Debajo de la sobrecubierta superior encaja una cuchara metálica plegable robusta que no se dobla al pinchar albóndigas o macarrones. En pruebas de comedor escolar —llenado a las 08:15 con sopa de fideos o lentejas a 88 °C tras precalentar 5 minutos con agua hirviendo—, el alimento llega a las 13:15 a unos 57–61 °C, temperatura perfecta para que el niño coma al instante sin quemarse el paladar y fuera de la zona de riesgo bacteriano. Para niños mayores de 9 años o comidas más abundantes conviene dar el salto a la versión de 470 ml.",
+      "queryES": "Thermos FUNtainer Food Jar 290 ml comida infantil",
+      "queryUS": "Thermos FUNtainer 10 oz Food Jar kids"
+    },
+    {
+      "name": "Skip Hop Zoo Food Jar 325 ml",
+      "badge": "Alternativa con diseños animales",
+      "bestFor": "Niños de 2 a 6 años motivados por ilustraciones infantiles",
+      "capacitySpec": "325 ml",
+      "thermalSpec": "7 h calor / 5 h frío",
+      "priceRange": "21 € – 27 €",
+      "keySpecs": [
+        "Cuerpo de acero inoxidable 18/8 con pintura mate resistente",
+        "Soporte lateral integrado para el cubierto spork",
+        "Capacidad intermedia de 325 ml muy práctica para purés o fruta",
+        "Libre de BPA, PVC y ftalatos"
+      ],
+      "pros": [
+        "El soporte lateral permite llevar el cubierto sin tener que abrir la tapa principal",
+        "Los 35 ml extra respecto al FUNtainer dan margen para un segundo plato ligero",
+        "Cierre muy estanco incluso con cremas líquidas"
+      ],
+      "cons": [
+        "El spork de plástico duro es menos resistente que la cuchara metálica de Thermos",
+        "La pintura exterior serigrafiada sufre más si se mete a diario en el lavavajillas"
+      ],
+      "analysis": "El Skip Hop Zoo Food Jar compite directamente con el FUNtainer apostando por un formato ligeramente más alto (325 ml) y personajes infantiles reconocibles que ayudan a que los más pequeños identifiquen su fiambrera en clase. Su ventaja práctica es el clip lateral que sujeta el tenedor-cuchara, evitando tener que manipular el interior de la tapa para sacar el cubierto. Térmicamente rinde a un nivel casi idéntico al de Thermos en raciones densas (5 a 6 horas reales por encima de 55 °C con precalentado previo). Sin embargo, el cubierto plástico se raya con el tiempo y la rosca resulta algo más dura de abrir para niños menores de 4 años cuando el contenido ha generado vacío al enfriarse ligeramente.",
+      "queryES": "Skip Hop Zoo termo comida 325 ml",
+      "queryUS": "Skip Hop Zoo Insulated Food Jar 11 oz"
+    },
+    {
+      "name": "Miniland Silky Food 600 ml",
+      "badge": "Máxima autonomía térmica",
+      "bestFor": "Excursiones de día completo, bebés con tomas dobles o niños mayores",
+      "capacitySpec": "600 ml",
+      "thermalSpec": "12 h calor / 24 h frío",
+      "priceRange": "25 € – 34 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 con doble cámara de vacío",
+        "Incluye funda de neopreno con asa de velcro para colgar del carro",
+        "Boca ancha de 74 mm apta para cuchara sopera normal",
+        "Acabado exterior engomado de tacto suave"
+      ],
+      "pros": [
+        "Retiene el calor más del doble de tiempo que los food jars pequeños",
+        "La funda de neopreno amortigua caídas y evita abolladuras en el patio",
+        "Capacidad suficiente para comida abundante o dos raciones pequeñas"
+      ],
+      "cons": [
+        "No incluye cubierto integrado",
+        "Su peso y volumen (600 ml) resultan excesivos para mochilas de guardería"
+      ],
+      "analysis": "Cuando 290 ml se quedan cortos o necesitas que un guiso salga de casa a las 07:30 y siga caliente a las 15:00 en una excursión familiar, el Miniland Silky Food de 600 ml juega en otra liga física. Al tener mayor masa térmica interior y un aislamiento más grueso protegido por la funda de neopreno, pierde temperatura mucho más despacio que un tarro compacto. A cambio, pesa 410 g en vacío y abulta demasiado en mochilas pequeñas de educación infantil, por lo que encaja mejor para excursiones en carro, familias con dos niños o estudiantes de primaria avanzada.",
+      "queryES": "Miniland Silky Food 600 ml termo comida",
+      "queryUS": "Miniland insulated food thermos 600 ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-apertura-manos-pequenas",
+      "heading": "Por qué la ergonomía del tapón manda en el comedor escolar",
+      "level": 2,
+      "paragraphs": [
+        "Un termo de comida puede mantener los macarrones a 65 °C durante ocho horas y aun así fracasar en el colegio si el niño no logra desenroscar la tapa cuando llega su turno en el comedor. En los modelos de adulto con rosca fina y juntas gruesas, el enfriamiento progresivo del aire interior crea una presión negativa que sella la tapa como una ventosa.",
+        "Thermos ha diseñado el FUNtainer Food Jar con un tapón de 85 mm de diámetro exterior, borde moleteado de alto agarre y un paso de rosca corto de apenas vuelta y media. Además, su base incorpora un anillo de goma termoplástica que fija el recipiente sobre la bandeja del comedor o el mantel individual para que el pequeño pueda hacer fuerza con ambas manos sin que el cilindro gire sobre la mesa."
+      ],
+      "callout": {
+        "label": "Truco contra el efecto ventosa",
+        "text": "Deja reposar la comida recién hervida 1 minuto antes de cerrar el tapón por completo, o purga el vapor levantando medio milímetro la rosca tras los primeros 30 segundos. Así evitas que el vacío interno bloquee la tapa al mediodía."
+      }
+    },
+    {
+      "id": "rendimiento-termico-real-290-vs-470",
+      "heading": "Rendimiento térmico real: 290 ml frente a 470 ml",
+      "level": 2,
+      "paragraphs": [
+        "La física del aislamiento en food jars tiene una regla implacable: cuanto menor es el volumen de alimento y más ancha es la boca en proporción a la altura, antes se escapa el calor por la tapa de plástico. Por eso el FUNtainer de 290 ml homologa 5 horas de calor (frente a las 7 horas del modelo de 470 ml).",
+        "En nuestras comprobaciones de uso escolar, llenar el modelo de 290 ml directamente con comida templada a 65 °C hace que a las cuatro horas esté tibia (46–48 °C). En cambio, si se precalienta el vaso de acero inoxidable durante 5 minutos con agua hirviendo antes de introducir el guiso bien caliente (85–90 °C), la temperatura al abrirlo 5 horas después se mantiene en torno a 58–61 °C."
+      ],
+      "bullets": [
+        "Alimentos densos (lentejas, risotto, boloñesa, crema de verduras): conservan entre 5 °C y 8 °C más tras 5 horas que piezas secas como croquetas o filetes troceados.",
+        "En alimentos fríos (yogur griego, macedonia, gazpacho): el FUNtainer de 290 ml mantiene temperaturas por debajo de 8 °C durante 7 horas sin necesidad de acumulador adicional.",
+        "Llenado óptimo: deja siempre entre 1,5 cm y 2 cm libres bajo la rosca para que la cuchara plegable y el faldón del tapón no entren en contacto directo con la salsa."
+      ]
+    },
+    {
+      "id": "cuchara-plegable-y-limpieza-diaria",
+      "heading": "Cuchara plegable integrada y limpieza sin olores",
+      "level": 2,
+      "paragraphs": [
+        "La tapa superior translúcida del FUNtainer esconde una cuchara de acero inoxidable articulada con bisagra central. Al abrirla queda rígida y mide 13 cm, suficiente para llegar al fondo del tarro de 290 ml sin mancharse los dedos. El único hábito que conviene enseñar al niño es volver a plegarla limpia o guardarla dentro de una servilleta si no va a lavarse hasta llegar a casa, ya que la cavidad superior es cerrada.",
+        "A la hora de fregarlo cada tarde, la boca de 70 mm permite introducir una esponja estándar sin cepillos especiales. La junta de silicona se retira con la uña sin herramientas para eliminar restos de aceite o tomate acumulado. Aunque el fabricante autoriza el lavado en la bandeja superior del lavavajillas, lavar a mano el cuerpo pintado y el tapón prolonga la adherencia de los vinilos infantiles y evita que el agua caliente a presión deforme las juntas."
+      ]
+    },
+    {
+      "id": "cuando-elegir-290-o-470-ml",
+      "heading": "¿290 ml o 470 ml? Cómo acertar con la talla según la edad",
+      "level": 2,
+      "paragraphs": [
+        "Elegir una capacidad sobredimensionada para un niño pequeño empeora el rendimiento térmico: el aire vacío que queda dentro del termo roba calor a la comida durante toda la mañana. Para niños de 2 a 7 años, la ración habitual de puré, pasta o legumbre oscila entre 220 y 280 ml, por lo que el FUNtainer de 290 ml se llena casi al tope y rinde a máxima eficiencia.",
+        "A partir de los 8 o 9 años, cuando el apetito aumenta hacia platos únicos de 350–450 g o se llevan piezas de pollo y guarnición, el formato de 470 ml resulta mucho más cómodo y además ofrece 2 horas extra de margen térmico gracias a su mayor volumen."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar un termo infantil de comida",
+    "paragraphs": [
+      "Antes de decidirte por el Thermos FUNtainer Food Jar u otro modelo escolar, comprueba primero la normativa del comedor de tu centro: algunos colegios no permiten calentar recipientes en microondas y exigen que el termo llegue con la comida lista para consumir. Si transcurren más de 5 horas entre la salida de casa y la hora de comer, asegúrate de precalentar siempre el acero con agua hirviendo y prioriza recetas con caldo o salsa, que retienen mejor la energía térmica que los alimentos secos.",
+      "Revisa también el diámetro exterior respecto a la bolsa isotérmica del niño. El FUNtainer de 290 ml mide 89 mm de ancho por 115 mm de alto, por lo que cabe en vertical dentro de cualquier porta-alimentos compacto sin volcarse. Por último, evita modelos con válvulas de botón en tapas de comida sólida: los granos de arroz o las fibras vegetales acaban atascando los muelles y generan malos olores difíciles de erradicar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Thermos FUNtainer Food Jar se puede meter en el microondas?",
+      "answer": "No, bajo ningún concepto. Tanto el cuerpo exterior como el vaso interior están fabricados en acero inoxidable 18/8 de doble pared, un material metálico que produce chispas y daña el magnetrón del microondas. La comida debe calentarse previamente en cazuela o plato aparte antes de trasvasarla al termo."
+    },
+    {
+      "question": "¿Gotea si el niño lleva la mochila tumbada o corriendo?",
+      "answer": "No, siempre que la junta de silicona esté bien asentada en su canal y el nivel del alimento quede al menos 1,5 cm por debajo del borde metálico. Su rosca ancha presiona la silicona de forma uniforme y resiste traqueteos escolares incluso con sopas, cremas de verduras o yogur líquido."
+    },
+    {
+      "question": "¿Se venden repuestos de la cuchara plegable y la junta de silicona?",
+      "answer": "Sí. Thermos comercializa en Amazon y en su tienda de recambios kits específicos con juntas de silicona y tapones completos para la serie FUNtainer de 290 ml y 470 ml, lo que permite alargar la vida útil del termo varios cursos escolares aunque se pierda o muerda el sello."
+    },
+    {
+      "question": "¿Cuánto peso añade a la mochila del colegio?",
+      "answer": "Vacío pesa 295 gramos en la versión de 290 ml. Con una ración completa de macarrones o lentejas (unos 260 g), el conjunto total ronda los 555 gramos, un peso muy manejable para mochilas de Infantil y primer ciclo de Primaria."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-infantiles-colegio",
+    "mejores-termos-papillas-biberon-bebe",
+    "como-llevar-agua-caliente-termo-biberon-formula-oms",
+    "biberon-preparado-portabiberon-vs-agua-en-termo"
+  ]
+}

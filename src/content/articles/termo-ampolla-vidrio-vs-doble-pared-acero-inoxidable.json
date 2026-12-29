@@ -1,0 +1,195 @@
+{
+  "id": 132,
+  "slug": "termo-ampolla-vidrio-vs-doble-pared-acero-inoxidable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Termo de Ampolla de Vidrio vs Acero Inoxidable: Pros y Contras",
+  "metaDescription": "Comparativa honesta de retención térmica, neutralidad absoluta de sabor, higiene, fragilidad ante golpes y qué formato elegir para casa vs excursiones.",
+  "primaryKeyword": "termo ampolla vidrio vs acero inoxidable cual es mejor",
+  "secondaryKeywords": [
+    "ventajas termo de cristal",
+    "que conserva mas calor vidrio o acero",
+    "termo vidrio se rompe facil"
+  ],
+  "searchIntentSummary": "Comparativa conceptual entre los dos grandes tipos constructivos.",
+  "amazonBrandsModels": [
+    "Emsa Samba Cristal",
+    "Thermos Stainless King 1.2L"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "1,0 L – 1,2 L (jarras domésticas vs termos de campo)",
+    "hotColdHours": "12–24 h calor en ambos sistemas bien construidos",
+    "materialGrade": "Vidrio borosilicato plateado al vacío vs Acero 18/8 (AISI 304)",
+    "lidType": "Tapón de presión/rosca de servicio",
+    "cupHolderFit": "No aplica (comparativa constructiva)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El termo de ampolla de vidrio al vacío ofrece neutralidad absoluta de sabor y un aislamiento térmico ligeramente superior a igualdad de precio, por lo que es imbatible sobre la mesa de casa o la oficina para café, té o mate. Sin embargo, es frágil ante caídas y cambios bruscos de temperatura. El termo de doble pared de acero inoxidable 18/8 soporta golpes, hielo directo y transporte en mochila sin romperse, convirtiéndose en la única opción viable para montaña, coche y trabajo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica directa: ampolla de vidrio plateado frente a doble pared de acero 18/8",
+    "headers": [
+      "Criterio",
+      "Termo de ampolla de vidrio",
+      "Termo de acero inoxidable 18/8",
+      "Ganador"
+    ],
+    "rows": [
+      [
+        "Neutralidad de sabor (café / té)",
+        "100 % inerte, cero regusto metálico",
+        "Muy buena, pero sensible a ácidos tras horas",
+        "Ampolla de vidrio"
+      ],
+      [
+        "Resistencia a caídas y golpes",
+        "Muy frágil (puede estallar por dentro)",
+        "Alta o muy alta (solo se abolla)",
+        "Acero inoxidable"
+      ],
+      [
+        "Retención térmica (1 litro)",
+        "12–24 h (baja conductividad del vidrio + espejo)",
+        "12–24 h (con recubrimiento interno de cobre)",
+        "Empate técnico (ligera ventaja vidrio)"
+      ],
+      [
+        "Resistencia al choque térmico",
+        "Sensible (no meter hielo sobre cristal caliente)",
+        "Inmune al choque térmico",
+        "Acero inoxidable"
+      ],
+      [
+        "Facilidad de limpieza",
+        "Vidrio liso no retiene grasa, pero frágil con cepillos",
+        "Admite cepillos duros, hielo y pastillas",
+        "Acero inoxidable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Emsa Samba Jarra Térmica 1 L (Ampolla de Vidrio)",
+      "badge": "Referencia doméstica en ampolla de vidrio",
+      "bestFor": "Sobremesa, despacho, reuniones y café o infusiones en casa durante todo el día",
+      "capacitySpec": "1,0 L",
+      "thermalSpec": "12 h caliente / 24 h frío",
+      "priceRange": "22 € – 30 €",
+      "keySpecs": [
+        "Ampolla interior de vidrio doble pared al vacío con recubrimiento plateado reflectante",
+        "Sistema Quick Press de apertura con un dedo en la tapa",
+        "Cuerpo exterior de polipropileno disponible en múltiples colores"
+      ],
+      "pros": [
+        "El café y el té mantienen su sabor original limpio durante 12 horas sin notas metálicas",
+        "Precio muy económico para una jarra de 1 litro de alta eficiencia"
+      ],
+      "cons": [
+        "No apta para llevar en mochila, coche ni excursiones por riesgo de rotura de la ampolla",
+        "No admite cubitos de hielo lanzados con fuerza contra el cristal"
+      ],
+      "analysis": "La Emsa Samba representa lo mejor del termo clásico de ampolla de vidrio: sobre la mesa de trabajo o el desayuno de fin de semana mantiene un litro de café o agua de infusión caliente durante 12 horas sin alterar ni un ápice el sabor. Su diseño con botón Quick Press permite servir con una mano sin fugas ni goteos.",
+      "queryES": "Emsa Samba jarra termica 1 litro",
+      "queryUS": "Emsa Samba vacuum carafe 1 liter"
+    },
+    {
+      "name": "Thermos Stainless King 1,2 L (Acero Inoxidable 18/8)",
+      "badge": "Referencia todoterreno en acero",
+      "bestFor": "Montaña, viajes en coche, obra, camping y transporte diario en mochila",
+      "capacitySpec": "1,2 L",
+      "thermalSpec": "24 h caliente / 24 h frío",
+      "priceRange": "36 € – 46 €",
+      "keySpecs": [
+        "Doble pared de acero inoxidable 18/8 irrompible con tecnología Thermax",
+        "Tapa roscada utilizable como taza aislante y tapón vertedor de media vuelta",
+        "Asa lateral plegable para servir con comodidad"
+      ],
+      "pros": [
+        "Soporta caídas, hielo directo y cambios bruscos de temperatura sin romperse",
+        "24 horas reales de calor o frío en cualquier entorno exterior"
+      ],
+      "cons": [
+        "Más pesado (aprox. 690 g vacío) y el café solo puede coger un ligero matiz tras 8+ horas"
+      ],
+      "analysis": "Cuando el termo sale de casa, el Thermos Stainless King de 1,2 L demuestra por qué el acero inoxidable desplazó al vidrio en exteriores. Ofrece 24 horas de calor o frío con la tranquilidad de poder apoyarlo sobre rocas, meterlo en el maletero o echarle hielo directamente sin riesgo de implosión.",
+      "queryES": "Thermos Stainless King 1.2L",
+      "queryUS": "Thermos Stainless King 40 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-ampolla-vidrio-vs-acero",
+      "heading": "Diferencia física: por qué el vidrio aísla tan bien con menos coste",
+      "level": 2,
+      "paragraphs": [
+        "Ambos sistemas utilizan el mismo principio físico: una cámara de vacío entre dos paredes que elimina la conducción y la convección del calor. La diferencia está en la conductividad del material y en la radiación.",
+        "El vidrio borosilicato conduce unas 15 veces menos calor que el acero inoxidable, y su superficie interior se recubre con una fina película plateada tipo espejo que refleja la radiación infrarroja hacia dentro. Por eso un termo económico de vidrio iguala o supera térmicamente a termos de acero que cuestan el doble. Para compensar la mayor conductividad del metal, los buenos termos de acero aplican un baño de cobre en la cara oculta del vacío."
+      ]
+    },
+    {
+      "id": "neutralidad-de-sabor-cafe-y-mate",
+      "heading": "Sabor del café, té y mate: la ventaja indiscutible del cristal",
+      "level": 2,
+      "paragraphs": [
+        "Si tomas café de especialidad sin azúcar, té verde delicado o mate durante horas, el vidrio es químicamente inerte: no reacciona con los ácidos clorogénicos del café ni libera trazas metálicas tras seis horas a 80 °C.",
+        "En cambio, el acero inoxidable 18/8 —aunque es seguro y de grado alimentario— puede aportar un ligero matiz metálico o ácido al café solo cuando permanece muchas horas muy caliente, razón por la cual han surgido termos de acero con recubrimiento cerámico interior."
+      ]
+    },
+    {
+      "id": "fragilidad-y-choque-termico",
+      "heading": "Fragilidad mecánica y choque térmico: el punto débil del vidrio",
+      "level": 2,
+      "paragraphs": [
+        "La ampolla de vidrio al vacío está sometida a una presión atmosférica constante desde el exterior y termina en una pequeña punta de sellado inferior. Un golpe seco contra la encimera o una caída desde la silla basta para que implosione en cientos de esquirlas dentro de la carcasa plástica.",
+        "Además, sufre con el choque térmico: si echas cubitos de hielo directamente contra el cristal caliente o viertes agua hirviendo sobre una ampolla helada, el vidrio puede agrietarse. En acero inoxidable puedes pasar de agua con hielo a agua hirviendo sin ninguna consecuencia."
+      ],
+      "callout": {
+        "label": "Señal de ampolla rota",
+        "text": "Si un termo de vidrio suena como un sonajero al agitarlo suavemente en vacío, la ampolla interior se ha fracturado: no bebas ni viertas líquido dentro y deséchalo de inmediato."
+      }
+    },
+    {
+      "id": "cuando-elegir-cada-formato",
+      "heading": "Cuál elegir según tu escenario de uso real",
+      "level": 2,
+      "paragraphs": [
+        "La decisión es sencilla si separas el uso estático del uso móvil. Para tener en la mesa del comedor, en la cocina, en una sala de juntas o junto al escritorio de teletrabajo, una jarra térmica de ampolla de vidrio como la Emsa Samba es más barata, conserva el sabor puro y mantiene el calor todo el día.",
+        "En cuanto el termo vaya a entrar en una mochila, una cesta de picnic, un coche, un barco o una ruta de senderismo, elige siempre doble pared de acero inoxidable 18/8. Un golpe tonto en el maletero te dejaría sin bebida y con cristales rotos si llevaras vidrio."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Conserva más horas el calor un termo de vidrio o uno de acero?",
+      "answer": "A igualdad de capacidad (1 litro), ambos buenos modelos rondan las 12–24 horas. El vidrio tiene una ligera ventaja física por su menor conductividad y su recubrimiento espejo, mientras que los mejores termos de acero la igualan usando lámina de cobre interna."
+    },
+    {
+      "question": "¿Es peligroso que se rompa la ampolla de vidrio dentro del termo?",
+      "answer": "Si la carcasa exterior está cerrada, los cristales suelen quedar contenidos dentro, pero jamás debes beber ese líquido porque puede contener microfragmentos de vidrio invisibles. Ante cualquier ruido de cristal suelto, tira el contenido."
+    },
+    {
+      "question": "¿Se puede meter hielo en un termo con ampolla de vidrio?",
+      "answer": "No se recomienda lanzar cubitos de hielo duros directamente sobre la ampolla vacía, ya que el impacto puntual puede astillar el cristal. Si quieres enfriar, echa primero líquido frío y añade hielo con cuidado."
+    },
+    {
+      "question": "¿Hay termos de vidrio portátiles que resistan caídas?",
+      "answer": "Existen botellas de vidrio borosilicato grueso con funda de silicona (no al vacío), pero no tienen la retención de 12–24 horas de una ampolla al vacío y siguen pudiendo romperse en caídas fuertes sobre piedra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "stanley-classic-legendary-bottle-analisis-opiniones",
+    "thermos-stainless-king-1-2l-analisis-opiniones"
+  ]
+}

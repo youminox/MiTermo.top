@@ -1,0 +1,187 @@
+{
+  "id": 259,
+  "slug": "por-que-tapa-pierde-75-por-ciento-calor-termo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-cafe-viaje",
+  "title": "Por Qué el 75% del Calor de tu Termo se Escapa por la Tapa",
+  "metaDescription": "Explicación de física térmica: mientras las paredes tienen vacío casi perfecto, el tapón de polímero y los conductos de beber actúan como puente térmico.",
+  "primaryKeyword": "por donde pierde calor un termo tapa plastico",
+  "secondaryKeywords": [
+    "como aisla la tapa de un termo",
+    "termo rosca vs boton retencion calor",
+    "perdida termica tapones"
+  ],
+  "searchIntentSummary": "Guía de ingeniería térmica sobre el punto débil de cualquier termo.",
+  "amazonBrandsModels": [
+    "Thermos Stainless King",
+    "Klean Kanteen TKPro"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Aplicable a termos de 350 ml a 1,2 L",
+    "hotColdHours": "Hasta +6–12 h con tapón profundo aislado",
+    "materialGrade": "Polipropileno con espuma EPS / acero con vacío",
+    "lidType": "Tapón profundo acanalado vs botón pulsador",
+    "cupHolderFit": "No aplica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Hasta el 70–75 % de la pérdida térmica de un termo de calidad ocurre a través de la tapa y el cuello superior, nunca por las paredes laterales. Mientras la doble pared de acero al vacío bloquea casi por completo la conducción y la convección, el tapón de plástico no tiene vacío, el aire caliente interior asciende hacia él por convección y la soldadura metálica del cuello actúa como puente térmico directo hacia el exterior.",
+  "comparisonTable": {
+    "caption": "Pérdida térmica relativa según el diseño de tapa y cuello del termo",
+    "headers": [
+      "Diseño de tapón / boca",
+      "Aislamiento del tapón",
+      "Puente térmico en cuello",
+      "Retención calor típica (500 ml)",
+      "Ejemplo real"
+    ],
+    "rows": [
+      [
+        "Tapón profundo relleno de espuma + cuello estrecho",
+        "Alto (4–5 cm profundidad)",
+        "Mínimo",
+        "18–24 horas",
+        "Thermos Stainless King / Klean Kanteen TKPro"
+      ],
+      [
+        "Tapón de rosca plano (boca ancha 58 mm)",
+        "Medio (2 cm)",
+        "Medio-alto",
+        "10–12 horas",
+        "Hydro Flask Wide Mouth"
+      ],
+      [
+        "Tapa de botón pulsador / Autoseal",
+        "Bajo-medio (canales internos)",
+        "Medio",
+        "5–7 horas",
+        "Contigo West Loop"
+      ],
+      [
+        "Tapa corredera abierta / MagSlider",
+        "Muy bajo (tapa fina Tritan)",
+        "Alto",
+        "3–4 horas",
+        "YETI Rambler / Stanley Quencher"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos Stainless King (470 ml / 1,2 L)",
+      "badge": "Tapón profundo acanalado + vaso",
+      "bestFor": "Maximizar horas de calor reduciendo pérdidas por la parte superior",
+      "capacitySpec": "470 ml / 1,2 L",
+      "thermalSpec": "24 h calor (1,2 L) / 18 h calor (470 ml)",
+      "priceRange": "28 € – 38 €",
+      "keySpecs": [
+        "Tapón interior profundo de 4,5 cm con núcleo aislante",
+        "Canales de vertido que permiten servir sin quitar el tapón entero",
+        "Vaso exterior de acero que añade una segunda cámara de aire sobre el tapón"
+      ],
+      "pros": [
+        "La doble barrera (tapón profundo + vaso roscado) frena la fuga por el cuello",
+        "No hay que destapar por completo para servir una taza"
+      ],
+      "cons": [
+        "No es para beber directamente con una mano conduciendo"
+      ],
+      "analysis": "El Thermos Stainless King ejemplifica cómo se diseña un termo para retener calor extremo: combina una boca relativamente estrecha, un tapón grueso relleno de material aislante que penetra profundamente en el cuello y un vaso exterior que encapsula la zona superior.",
+      "queryES": "Thermos Stainless King termo 1.2 litros",
+      "queryUS": "Thermos Stainless King Vacuum Insulated Beverage Bottle"
+    },
+    {
+      "name": "Klean Kanteen TKPro (500 ml / 750 ml / 1 L)",
+      "badge": "Tapón de acero con aislamiento propio",
+      "bestFor": "Máxima retención térmica sin nada de plástico en contacto con el líquido",
+      "capacitySpec": "500 ml / 750 ml / 1 L",
+      "thermalSpec": "20–38 h calor / 75–100 h hielo",
+      "priceRange": "38 € – 48 €",
+      "keySpecs": [
+        "Tapón TK Closure de acero inoxidable con cámara aislante interna",
+        "Rosca interna de paso ancho que mejora la retención térmica",
+        "Vaso exterior integrado de doble pared"
+      ],
+      "pros": [
+        "Reduce drásticamente la conducción térmica en el tapón",
+        "100 % libre de plástico en contacto con la bebida"
+      ],
+      "cons": [
+        "Algo más pesado que termos con tapón hueco de polipropileno"
+      ],
+      "analysis": "Klean Kanteen resolvió el punto débil clásico del cuello sustituyendo la rosca continua tradicional por su sistema TK Closure de acero con núcleo aislante y vaso de doble pared encima, logrando hasta 28 horas de calor en el modelo de 750 ml.",
+      "queryES": "Klean Kanteen TKPro 750 ml termo",
+      "queryUS": "Klean Kanteen TKPro insulated thermos"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-puente-termico-cuello-termo",
+      "heading": "El puente térmico del cuello: donde se juntan las dos paredes",
+      "level": 2,
+      "paragraphs": [
+        "Para crear una cámara de vacío entre la pared interior y la exterior de un termo, ambas láminas de acero inoxidable deben soldarse en algún punto. Ese punto de unión es siempre el borde superior de la boca. Como el acero conduce el calor mucho más rápido que el vacío (que no conduce nada), la energía térmica del café sube por la pared interior hasta la rosca metálica y escapa hacia el exterior.",
+        "Por eso, si tocas un termo lleno de agua hirviendo después de diez minutos, el cuerpo central estará completamente frío al tacto, pero el anillo metálico justo debajo del tapón se notará tibio."
+      ],
+      "callout": {
+        "label": "Por qué la boca estrecha gana en calor",
+        "text": "Un cuello de 35 mm tiene casi la mitad de perímetro de soldadura y superficie de tapón que una boca ancha de 58 mm. A igualdad de volumen, un termo de boca estrecha conserva el calor entre 4 y 6 horas más."
+      }
+    },
+    {
+      "id": "conveccion-aire-caliente-hacia-arriba",
+      "heading": "La convección interna empuja el calor directo contra el tapón",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de un líquido caliente o del aire atrapado en el termo, las moléculas más calientes son menos densas y ascienden hacia la parte superior. Esto significa que la zona más caliente del recipiente está constantemente en contacto con la cara inferior del tapón de plástico.",
+        "Si el tapón es una lámina fina de polipropileno o Tritan (como en una taza de oficina), el calor atraviesa el plástico con rapidez. Si es un tapón profundo relleno de espuma aislante (EPS) o con doble cámara, esa barrera frena la fuga."
+      ]
+    },
+    {
+      "id": "efecto-vaso-exterior-sobre-tapon",
+      "heading": "El truco de la taza exterior roscada encima",
+      "level": 2,
+      "paragraphs": [
+        "Los termos clásicos de montaña (Stanley Classic, Thermos Stainless King, Esbit) no llevan un vaso encima solo para que puedas servirte el café: ese vaso crea una cámara de aire estancada justo sobre el tapón principal, reduciendo la diferencia de temperatura y protegiendo la rosca del viento helado."
+      ]
+    },
+    {
+      "id": "como-minimizar-perdida-tapa-en-uso-diario",
+      "heading": "Tres gestos prácticos para perder menos calor por la tapa",
+      "level": 2,
+      "paragraphs": [
+        "Primero, llena el termo casi hasta arriba (dejando solo 1,5 cm bajo el tapón) para minimizar el bolsillo de aire caliente en la parte superior. Segundo, en termos de montaña con canales de vertido, gira el tapón solo una vuelta para servir en lugar de quitarlo entero. Tercero, no dejes el termo tumbado en horizontal si puedes evitarlo, ya que aumenta la superficie de líquido tocando el tapón plástico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se enfría mucho antes un termo si lo lleno solo hasta la mitad?",
+      "answer": "Al quedar medio termo lleno de aire, el líquido caliente cede parte de su energía para calentar ese aire interior y pierde temperatura más rápido cada vez que abres la tapa y renuevas el aire frío."
+    },
+    {
+      "question": "¿Los tapones de madera o bambú aíslan mejor que los de plástico?",
+      "answer": "La madera exterior es puramente decorativa (suele ser una chapa pegada sobre un núcleo de polipropileno o acero). Lo que determina el aislamiento real es la profundidad del tapón y si lleva relleno aislante interno."
+    },
+    {
+      "question": "¿Es normal que el tapón se note ligeramente tibio cuando llevo agua hirviendo?",
+      "answer": "Sí, es completamente normal notar algo de tibieza en la junta superior o en el borde del cuello porque ahí es donde se unen las paredes de acero y donde el tapón de plástico toca el vapor caliente. Lo que nunca debe calentarse es el cuerpo cilíndrico del termo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "contigo-west-loop-autoseal-analisis-opiniones",
+    "zojirushi-sm-sd-one-touch-analisis-opiniones"
+  ]
+}

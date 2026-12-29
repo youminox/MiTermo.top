@@ -1,0 +1,186 @@
+{
+  "id": 225,
+  "slug": "electrolitos-isotonicos-botella-acero-inoxidable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-termicas-deportivas",
+  "title": "¿Dañan los Electrolitos y Sales Minerales el Acero Inoxidable?",
+  "metaDescription": "Efecto real del sodio, ácido cítrico y bebidas isotónicas sobre el acero 18/8, cómo evitar corrosión por picadura y protocolo de enjuague tras entrenar.",
+  "primaryKeyword": "electrolitos bebidas isotonicas botella acero inoxidable",
+  "secondaryKeywords": [
+    "isotonico en botella de acero",
+    "sales minerales oxidan termo",
+    "limpiar electrolitos botella"
+  ],
+  "searchIntentSummary": "Guía química sobre isotónicos y electrolitos en botellas metálicas.",
+  "amazonBrandsModels": [
+    "CamelBak Podium Steel",
+    "Klean Kanteen TKWide"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Botellas deportivas de 500–950 ml",
+    "hotColdHours": "Seguro 4–12 h en uso deportivo",
+    "materialGrade": "Acero 18/8 (AISI 304) o 316",
+    "lidType": "Evitar dejar restos salinos en válvulas",
+    "cupHolderFit": "73–75 mm para portabidón / coche"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes llevar bebidas isotónicas y pastillas de electrolitos en una botella térmica de acero inoxidable 18/8 durante tus entrenamientos o rutas (4 a 12 horas) sin dañar el metal. El riesgo de corrosión por picadura aparece únicamente si dejas soluciones muy concentradas en sodio y ácido cítrico olvidadas varios días seguidos sin enjuagar, especialmente en válvulas y juntas donde el agua se evapora y concentra la sal.",
+  "comparisonTable": {
+    "caption": "Impacto sobre el acero inoxidable 18/8 según tiempo de exposición y tipo de bebida deportiva",
+    "headers": [
+      "Contenido en la botella",
+      "Tiempo de permanencia",
+      "Riesgo para acero 18/8",
+      "Acción recomendada al terminar"
+    ],
+    "rows": [
+      [
+        "Electrolitos efervescentes o isotónico estándar",
+        "Durante el entreno (2–8 h)",
+        "Prácticamente nulo",
+        "Enjuagar con agua y jabón al llegar a casa"
+      ],
+      [
+        "Sales minerales concentradas olvidadas",
+        "Más de 48–72 horas",
+        "Medio-alto (riesgo de picadura por cloruros)",
+        "Limpiar a fondo con bicarbonato y revisar fondo"
+      ],
+      [
+        "Bebida isotónica azucarada en boquilla/pajita",
+        ">12 h sin lavar",
+        "Nulo en acero, alto moho en silicona",
+        "Desmontar válvula y lavar con cepillo fino"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "CamelBak Podium Steel (530 ml / 650 ml)",
+      "badge": "Ideal ciclismo con isotónico",
+      "bestFor": "Ciclismo de carretera o MTB llevando sales minerales frías sin sabor a plástico",
+      "capacitySpec": "530 ml (18 oz) / 650 ml (22 oz)",
+      "thermalSpec": "14–18 h frío",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 con diseño específico de 74 mm para portabidón",
+        "Flujo de alto caudal sin necesidad de apretar el cuerpo metálico",
+        "Tapa desmontable con bloqueo antifugas",
+        "Sin sabor residual de bebidas deportivas"
+      ],
+      "pros": [
+        "No absorbe el sabor artificial de naranja o limón de las pastillas como los bidones blandos",
+        "Mantiene el isotónico fresco incluso bajo el sol de verano"
+      ],
+      "cons": [
+        "La boquilla de alto flujo requiere desmontaje y enjuague tras usar polvos azucarados",
+        "Cuesta más que un bidón plástico convencional"
+      ],
+      "analysis": "Quienes usan bidones de plástico blando con pastillas de electrolitos saben que al cabo de un mes el plástico huele permanentemente a limón sintético. La CamelBak Podium Steel resuelve ese problema manteniendo la compatibilidad con el portabidón de la bicicleta gracias a sus 74 mm de diámetro y su acero 18/8 no poroso, que tras un enjuague vuelve a estar neutro para agua sola.",
+      "queryES": "CamelBak Podium Steel 650ml",
+      "queryUS": "CamelBak Podium Steel 22 oz"
+    },
+    {
+      "name": "Klean Kanteen TKWide 592 ml con Chug Cap",
+      "badge": "Fácil de lavar tras sales",
+      "bestFor": "Gimnasio y trail con polvos isotónicos buscando boca ancha y cero olores",
+      "capacitySpec": "592 ml (20 oz)",
+      "thermalSpec": "59 h frío / 17 h calor",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Interior de acero 18/8 electropulido muy liso",
+        "Boca ancha de 66 mm para verter cacitos de polvo sin derramar",
+        "Tapón Chug Cap fácil de cepillar sin válvulas complejas",
+        "Acabado Klean Coat resistente"
+      ],
+      "pros": [
+        "El interior electropulido evita que se peguen restos de polvos y colorantes",
+        "Fácil acceso para limpiar el fondo a mano"
+      ],
+      "cons": [
+        "El asa superior ocupa algo más de espacio",
+        "No sirve para portabidón estándar de bici"
+      ],
+      "analysis": "La Klean Kanteen TKWide de 592 ml es ideal si mezclas electrolitos en polvo antes de ir al gimnasio: su boca ancha permite introducir el cacito medidor sin manchar los bordes y su interior electropulido se aclara en segundos sin retener aromas de cítricos.",
+      "queryES": "Klean Kanteen TKWide 592ml",
+      "queryUS": "Klean Kanteen TKWide 20 oz Chug Cap"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-cloruro-sodico-acero-304",
+      "heading": "Qué hacen el sodio y el ácido cítrico al acero 18/8",
+      "level": 2,
+      "paragraphs": [
+        "Las bebidas isotónicas y pastillas efervescentes de electrolitos combinan principalmente cloruro de sodio (sal), citrato de magnesio o potasio, ácido cítrico y pequeñas dosis de azúcares o edulcorantes.",
+        "Durante las horas de ejercicio (2 a 12 h), la capa pasiva de óxido de cromo del acero inoxidable 18/8 resiste sin inmutarse esa acidez y salinidad suave. El problema aparece solo si dejas el fondo con restos salinos durante días: al evaporarse el agua en los bordes o en la junta, los iones cloruro se concentran y pueden atacar localmente la capa pasiva produciendo micro-picaduras."
+      ],
+      "callout": {
+        "label": "Cuidado al echar pastillas efervescentes y cerrar al instante",
+        "text": "Si disuelves una pastilla efervescente de electrolitos en tu botella térmica, espera 60 segundos a que termine de burbujear antes de cerrar herméticamente la tapa. Si la cierras mientras libera CO2, acumulará presión dentro igual que un refresco."
+      }
+    },
+    {
+      "id": "problema-real-azucares-en-boquilla",
+      "heading": "El riesgo más rápido: azúcares y moho en boquillas y pajitas",
+      "level": 2,
+      "paragraphs": [
+        "Mucho antes de que la sal pueda afectar al acero, los carbohidratos y aromas de los polvos isotónicos generan hongos y pegajosidad en las válvulas de silicona, juntas y pajitas internas.",
+        "Si usas una botella con boquilla de mordida o botón para llevar bebida deportiva, es imprescindible desmontar la boquilla esa misma tarde y aclararla bajo el grifo con agua tibia y jabón."
+      ]
+    },
+    {
+      "id": "protocolo-enjuague-post-entreno",
+      "heading": "Protocolo de 30 segundos tras entrenar",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta fregar a fondo tras cada salida corta, pero sí cumplir una rutina mínima para que la botella dure años sin picaduras ni olores:",
+        "Al llegar a casa, vacía cualquier resto de bebida deportiva inmediatamente. Llena la botella con un dedo de agua tibia y una gota de jabón, agita con el tapón puesto, abre la boquilla para que pase agua jabonosa por la válvula, aclara dos veces y deja secar destapada."
+      ],
+      "bullets": [
+        "Nunca dejes bebida isotónica de un entrenamiento para el día siguiente dentro de la botella.",
+        "Una vez al mes, limpia con agua tibia y bicarbonato para eliminar el olor a saborizantes cítricos.",
+        "Si llevas sales muy concentradas para ultradistancia, elige acero 316 o lava al instante al terminar."
+      ]
+    },
+    {
+      "id": "hielo-con-electrolitos",
+      "heading": "Combinar hielo y polvos isotónicos sin grumos",
+      "level": 2,
+      "paragraphs": [
+        "Si metes primero el polvo isotónico y encima el hielo muy frío, parte del polvo se apelmaza en el fondo helado sin disolverse bien. Disuelve siempre los electrolitos en un tercio de agua del tiempo, agita 10 segundos y añade después el agua fría de nevera y los cubitos de hielo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar una botella de acero inoxidable con pastillas de electrolitos todos los días?",
+      "answer": "Sí, sin ningún problema para la salud ni para la durabilidad de la botella, siempre que vacíes y enjuagues la botella al terminar tu jornada o entrenamiento en lugar de dejar la solución salina estancada varios días."
+    },
+    {
+      "question": "¿Es mejor el acero inoxidable o el plástico Tritan para llevar isotónico?",
+      "answer": "El acero inoxidable 18/8 mantiene el isotónico frío durante horas (lo que mejora su palatabilidad y absorción en verano) y no absorbe los olores artificiales de frutas como sí ocurre con el plástico tras pocos usos."
+    },
+    {
+      "question": "¿Por qué quedaron manchas blancas en el fondo después de llevar electrolitos?",
+      "answer": "Son simples precipitados minerales de calcio, magnesio o sodio al secarse las últimas gotas. Salen al instante con un lavado con agua tibia y unas gotas de vinagre blanco o ácido cítrico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-acero-inoxidable",
+    "mejores-botellas-termicas-deportivas-gimnasio-ciclismo",
+    "owala-freesip-analisis-opiniones",
+    "yeti-rambler-chug-bottle-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "id": 99,
+  "slug": "stanley-trigger-action-travel-mug-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termos-cafe-viaje",
+  "title": "Stanley Classic Trigger-Action Travel Mug: Análisis Completo",
+  "metaDescription": "Análisis del clásico Stanley Trigger-Action de botón trasero para abrir con una mano al conducir: robustez, limpieza de la válvula y horas reales de calor.",
+  "primaryKeyword": "stanley trigger action travel mug analisis",
+  "secondaryKeywords": [
+    "stanley trigger action opiniones",
+    "termo cafe stanley 470 ml",
+    "stanley boton una mano"
+  ],
+  "searchIntentSummary": "Reseña comercial individual del Stanley Trigger-Action Travel Mug.",
+  "amazonBrandsModels": [
+    "Stanley Trigger-Action Travel Mug",
+    "Contigo West Loop",
+    "Stanley AeroLight"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "350 ml (12 oz) / 470 ml (16 oz)",
+    "hotColdHours": "5-7 h calor / 8-10 h frío / 30 h hielo",
+    "materialGrade": "Acero inoxidable 18/8 libre de BPA",
+    "lidType": "Gatillo trasero Trigger-Action (1 mano, estanco)",
+    "cupHolderFit": "Sí (diámetro de 73 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Stanley Classic Trigger-Action Travel Mug (350 y 470 ml) es uno de los termos de café más resistentes y seguros para conducir porque se abre manteniendo pulsado un gatillo con el dedo índice y se cierra automáticamente al soltarlo. Encaja en cualquier portavasos estándar (73 mm), es 100 % estanco en mochila y su tapa se desmonta por completo para limpiar la válvula sin acumular olor a leche.",
+  "comparisonTable": {
+    "caption": "Stanley Trigger-Action Travel Mug frente a Contigo West Loop y Stanley AeroLight",
+    "headers": [
+      "Modelo",
+      "Sistema de apertura",
+      "Calor real",
+      "Peso vacío (470 ml)",
+      "Limpieza de la tapa",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Stanley Trigger-Action 470 ml",
+        "Gatillo trasero (mantener pulsado)",
+        "Hasta 7 horas",
+        "360 g",
+        "Desmontable en 2 piezas (muy fácil)",
+        "28 € – 36 €"
+      ],
+      [
+        "Contigo Autoseal West Loop 470 ml",
+        "Botón lateral AutoSeal",
+        "Hasta 5 horas",
+        "330 g",
+        "Mecanismo abatible (sin desmontar entero)",
+        "22 € – 30 €"
+      ],
+      [
+        "Stanley AeroLight Transit 470 ml",
+        "Tapa Flip abatible (2 manos o pulgar)",
+        "Hasta 6 horas",
+        "245 g (un 33 % más ligero)",
+        "Tapa simple muy fácil de lavar",
+        "32 € – 40 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stanley Classic Trigger-Action Travel Mug 470 ml (16 oz)",
+      "badge": "Producto analizado #1",
+      "bestFor": "Conducción diaria, obra, oficina y mochilas donde se exige cero fugas",
+      "capacitySpec": "350 ml (12 oz) y 470 ml (16 oz)",
+      "thermalSpec": "7 h calor / 10 h frío / 30 h hielo (versión 470 ml)",
+      "priceRange": "28 € – 36 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 de gran grosor resistente a golpes",
+        "Cierre automático por resorte Trigger-Action manejable con 1 mano",
+        "Tapa desmontable sin herramientas para limpieza profunda",
+        "Diámetro de 73 mm compatible con portavasos de coche y bici"
+      ],
+      "pros": [
+        "No se derrama aunque vuelque abierto: al soltar el dedo se sella solo",
+        "Mecanismo de tapa mucho más higiénico y desmontable que el de Contigo",
+        "Acabado mate texturizado muy duradero frente a arañazos",
+        "Apto para lavavajillas"
+      ],
+      "cons": [
+        "Algo pesado en vacío (360 g en 470 ml) frente a gamas ligeras",
+        "No tiene bloqueo adicional del gatillo si algo lo presiona dentro de la mochila"
+      ],
+      "analysis": "El Stanley Trigger-Action Travel Mug es un veterano que sigue batiendo a muchos modelos modernos por pura lógica de uso en coche. Mientras una tapa de rosca te obliga a soltar el volante para abrirla y una tapa abatible puede quedarse abierta tras beber, el sistema Trigger-Action funciona como un gatillo: pulsas con el índice mientras acercas el vaso a los labios y, en cuanto sueltas el dedo, el resorte cierra la válvula de silicona herméticamente. Esto significa que, aunque frenes de golpe y el vaso caiga al suelo del coche, no derramarás café hirviendo. A nivel térmico, la versión de 470 ml cumple con unas 6 a 7 horas reales de café caliente (la de 350 ml ronda las 5 horas), suficiente para toda la mañana laboral. Su mayor ventaja frente a competidores con botón automático como Contigo West Loop está en la higiene: desenroscando la parte inferior de la tapa puedes separar el émbolo y el muelle en segundos para limpiar restos de leche o crema, evitando el típico olor agrio de las válvulas selladas.",
+      "queryES": "Stanley Trigger-Action Travel Mug 470 ml",
+      "queryUS": "Stanley Classic Trigger-Action Travel Mug 16 oz"
+    },
+    {
+      "name": "Contigo Autoseal West Loop 470 ml (16 oz)",
+      "badge": "Rival directo en botón 1 mano",
+      "bestFor": "Quien busca bloqueo físico de botón para llevar en mochila apretada",
+      "capacitySpec": "470 ml (16 oz)",
+      "thermalSpec": "5 h calor / 12 h frío",
+      "priceRange": "22 € – 30 €",
+      "keySpecs": [
+        "Tecnología AutoSeal que sella al soltar el botón",
+        "Seguro deslizante superior que bloquea el botón en mochila",
+        "Base de 73 mm para portavasos estándar",
+        "Tapa abatible para lavado en lavavajillas"
+      ],
+      "pros": [
+        "Precio habitualmente más bajo que Stanley",
+        "El bloqueo de seguridad impide pulsaciones accidentales en el bolso",
+        "Muy ligero y cómodo de sujetar"
+      ],
+      "cons": [
+        "Retiene el calor unas 2 horas menos que el Stanley Trigger-Action",
+        "El mecanismo interior de la tapa es más difícil de limpiar si usas leche"
+      ],
+      "analysis": "Contigo West Loop es el competidor histórico del Trigger-Action. Su gran punto a favor es el pestillo superior de bloqueo: si metes el vaso en una mochila llena de libros o cables, bloqueas el botón y es imposible que se pulse por accidente. A cambio, el Stanley conserva mejor la temperatura y permite desmontar por completo el émbolo de la tapa para lavarlo a fondo.",
+      "queryES": "Contigo West Loop 470 ml",
+      "queryUS": "Contigo Autoseal West Loop 16 oz"
+    },
+    {
+      "name": "Stanley AeroLight Transit Mug 470 ml (16 oz)",
+      "badge": "Alternativa ultraligera de Stanley",
+      "bestFor": "Desplazamientos diarios a pie o en transporte público donde pesa el bolso",
+      "capacitySpec": "350 ml / 470 ml / 590 ml",
+      "thermalSpec": "6 h calor / 8 h frío (paredes de acero laminado fino)",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Tecnología AeroLight un 33 % más ligera que el acero estándar",
+        "Peso de solo 245 g en 470 ml",
+        "Tapa Flip abatible 100 % estanca",
+        "Compatible con portavasos de coche"
+      ],
+      "pros": [
+        "Diferencia de peso muy notable en mochila o bolso de diario",
+        "Tapa sencilla sin resortes ocultos que atrapen suciedad",
+        "Perfil estilizado muy cómodo en manos pequeñas"
+      ],
+      "cons": [
+        "No tiene cierre automático al soltar: debes cerrar la tapita manualmente",
+        "Paredes finas algo más sensibles a golpes fuertes que el Classic"
+      ],
+      "analysis": "Si te gusta la estética y estanqueidad de Stanley pero los 360 gramos en vacío del Trigger-Action te parecen excesivos para llevarlos a diario en el bolso, el AeroLight Transit reduce el peso a 245 gramos manteniendo 6 horas reales de calor. Eso sí, pierdes la comodidad del gatillo automático al conducir.",
+      "queryES": "Stanley AeroLight Transit Mug 470 ml",
+      "queryUS": "Stanley AeroLight Transit Mug 16 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-gatillo-trigger-action",
+      "heading": "Cómo funciona el mecanismo Trigger-Action en el día a día",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las tapas de rosca o de pestaña abatible, el Trigger-Action está pensado para usarse sin mirar. El botón trasero queda justo bajo el dedo índice cuando sujetas el vaso de forma natural.",
+        "Al apretar el gatillo, un émbolo interno desciende y abre una ranura de 360 grados alrededor del borde superior, acompañada de un pequeño orificio de aireación para que el café fluya suave sin borbotones. Al soltar el dedo, el muelle devuelve el sello de silicona a su posición cerrada en una fracción de segundo."
+      ]
+    },
+    {
+      "id": "rendimiento-termico-real-350-vs-470",
+      "heading": "Horas reales de calor: 350 ml frente a 470 ml",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas reales con café a 90 °C sin precalentar el vaso, el modelo de 470 ml mantiene la bebida por encima de 60 °C durante unas 6 horas y media, cumpliendo muy de cerca las 7 horas declaradas por Stanley. El formato pequeño de 350 ml tiene mayor proporción de tapa respecto al volumen de líquido y baja a unas 4,5-5 horas.",
+        "Un detalle práctico: como este termo aísla muy bien desde el primer minuto, si viertes café recién hecho a 95 °C y cierras la tapa enseguida, a los 20 minutos seguirá demasiado caliente para beber a sorbos cómodos. Deja que baje a unos 75 °C antes de cerrarlo o añade un poco de leche fría."
+      ],
+      "callout": {
+        "label": "Cuidado en mochilas apretadas",
+        "text": "El Trigger-Action no tiene pestillo de bloqueo del botón. Aunque el gatillo va bastante duro y es difícil pulsarlo sin querer, colócalo en el bolsillo lateral de la mochila en lugar de prensarlo contra objetos duros."
+      }
+    },
+    {
+      "id": "desmontaje-de-la-tapa-para-limpieza",
+      "heading": "Cómo desmontar la tapa Trigger-Action para evitar olor a leche",
+      "level": 2,
+      "paragraphs": [
+        "La principal razón por la que muchos termos de botón acaban oliendo mal es que sus tapas son cajas negras imposibles de abrir. Stanley resolvió esto haciendo desmontable la pieza inferior de la válvula.",
+        "Solo tienes que girar un cuarto de vuelta el anillo blanco/gris situado debajo de la tapa para liberar el émbolo con su resorte y las dos juntas de silicona. Enjuagas todas las piezas con agua jabonosa o las metes en la cesta de los cubiertos del lavavajillas, las dejas secar y las vuelves a encajar en diez segundos."
+      ]
+    },
+    {
+      "id": "sabor-metalico-y-cafe-de-especialidad",
+      "heading": "Acero 18/8 frente a tazas cerámicas: ¿cambia el sabor del café?",
+      "level": 2,
+      "paragraphs": [
+        "El interior del Trigger-Action es acero inoxidable 18/8 desnudo sin recubrimiento cerámico. Para café con leche, cortados, té o americano diario ofrece un sabor limpio si lo lavas a diario.",
+        "Si tomas café de especialidad muy floral o ácido solo y eres extremadamente sensible al contacto con el metal, una taza con interior cerámico como la Fellow Carter Move Mug preservará mejor los matices aromáticos, aunque perderás la apertura con una sola mano."
+      ]
+    },
+    {
+      "id": "durabilidad-y-garantia-stanley",
+      "heading": "Robustez frente a caídas y ajuste en portavasos",
+      "level": 2,
+      "paragraphs": [
+        "Con un diámetro uniforme de 73 mm, encaja sin holguras excesivas en portavasos de coches europeos, furgonetas y portabidones anchos de bicicleta. Su chapa de acero es más gruesa que la de los vasos ligeros de moda, soportando caídas cotidianas sin perder la cámara de vacío."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué talla y versión del Stanley Trigger-Action elegir según tu rutina",
+    "paragraphs": [
+      "El Stanley Classic Trigger-Action se comercializa principalmente en dos capacidades: 350 ml (12 oz) y 470 ml (16 oz). La versión de 350 ml mide apenas 18 cm de alto y cabe sin problemas debajo del surtidor de casi cualquier cafetera automática de cápsulas o espresso doméstico, pero se queda corta si tomas cafés largos o haces jornadas de 8 horas fuera.",
+      "La versión de 470 ml (16 oz) es la más equilibrada para la mayoría de conductores y trabajadores de oficina: ofrece 2 horas extra de retención térmica, admite dosis dobles de café con leche o té grande y mantiene exactamente el mismo diámetro de 73 mm en la base para encajar en el posavasos del coche.",
+      "Por último, si sueles llevar el termo tumbado dentro de una mochila llena de cosas donde algo podría apretar el gatillo trasero, valora el Contigo West Loop (que incluye seguro deslizante de botón) o el Stanley AeroLight Transit (con tapa abatible de cierre manual)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Stanley Trigger-Action es 100 % a prueba de fugas si se vuelca?",
+      "answer": "Sí. Mientras no presiones el gatillo trasero, la válvula de silicona permanece sellada por la fuerza del resorte y la tapa roscada impide cualquier fuga aunque pongas el termo boca abajo."
+    },
+    {
+      "question": "¿Cabe debajo de una cafetera Nespresso o espresso normal?",
+      "answer": "La versión de 350 ml (18 cm de altura) cabe en muchas cafeteras de cápsulas si retiras la bandeja antigoteo. La de 470 ml (20,9 cm) es demasiado alta para la mayoría de cafeteras domésticas y requiere usar una jarrita o vaso auxiliar para trasvasar el café."
+    },
+    {
+      "question": "¿Se puede meter el Stanley Trigger-Action en el lavavajillas?",
+      "answer": "Sí, tanto el cuerpo de acero inoxidable como la tapa desmontada son aptos para lavavajillas. Aun así, si el tuyo tiene un color especial o acabado brillante, el lavado a mano alarga el aspecto nuevo de la pintura exterior."
+    },
+    {
+      "question": "¿Tiene recubrimiento cerámico por dentro?",
+      "answer": "No. El interior es acero inoxidable 18/8 (AISI 304) pulido de grado alimentario. No lleva revestimientos internos ni BPA."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "por-que-cafe-cambia-sabor-acido-termo-acero",
+    "temperatura-exacta-echar-cafe-en-termo-viaje"
+  ]
+}

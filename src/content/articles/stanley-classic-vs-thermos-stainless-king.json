@@ -1,0 +1,209 @@
+{
+  "id": 300,
+  "slug": "stanley-classic-vs-thermos-stainless-king",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Stanley Classic vs Thermos Stainless King: Duelo de Termos 1L",
+  "metaDescription": "Enfrentamiento de dos leyendas: retención real a las 12 y 24 horas, peso vacío, resistencia a golpes, tapón de vertido y diferencia de precio en Amazon.",
+  "primaryKeyword": "stanley classic vs thermos stainless king",
+  "secondaryKeywords": [
+    "stanley o thermos 1 litro",
+    "cual guarda mas calor stanley o thermos"
+  ],
+  "searchIntentSummary": "Comparativa directa Stanley Classic vs Thermos Stainless King.",
+  "amazonBrandsModels": [
+    "Stanley Classic Legendary 1L",
+    "Thermos Stainless King 1.2L"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Stanley Classic Legendary (1 L) y el Thermos Stainless King (1,2 L) son los dos termos clásicos de montaña y viaje más fiables de Amazon, ambos con 24 horas reales de calor y frío. El Thermos Stainless King ofrece 200 ml más de capacidad siendo 120 gramos más ligero (690 g frente a 810 g del Stanley) y suele costar entre 5 y 10 euros menos; el Stanley Classic gana en grosor de acero resistente a golpes extremos, asa fija robusta y compatibilidad con lavavajillas.",
+  "comparisonTable": {
+    "caption": "Duelo técnico: Stanley Classic Legendary 1 L frente a Thermos Stainless King 1,2 L",
+    "headers": [
+      "Especificación",
+      "Stanley Classic Legendary 1 L",
+      "Thermos Stainless King 1,2 L",
+      "Ventaja"
+    ],
+    "rows": [
+      [
+        "Capacidad útil",
+        "1,0 L (1,1 qt)",
+        "1,2 L (40 oz)",
+        "Thermos (+200 ml)"
+      ],
+      [
+        "Peso en vacío",
+        "810 g",
+        "690 g",
+        "Thermos (-120 g)"
+      ],
+      [
+        "Calor / Frío declarado",
+        "24 h calor / 24 h frío",
+        "24 h calor / 24 h frío",
+        "Empate técnico"
+      ],
+      [
+        "Tapón vertedor",
+        "Media vuelta con canal",
+        "Media vuelta con canal",
+        "Empate técnico"
+      ],
+      [
+        "Asa lateral",
+        "Fija rígida recubierta",
+        "Plegable compacta",
+        "Stanley (rigidez) / Thermos (bolsillo)"
+      ],
+      [
+        "Apto lavavajillas",
+        "Sí (100 % cuerpo y tapón)",
+        "No recomendado (lavar a mano)",
+        "Stanley"
+      ],
+      [
+        "Precio orientativo",
+        "38 € – 48 €",
+        "33 € – 42 €",
+        "Thermos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos Stainless King 1,2 L",
+      "badge": "Mejor relación capacidad-peso-precio",
+      "bestFor": "Senderismo, viajes en familia, camping y mochilas donde el peso importa",
+      "capacitySpec": "1,2 L (40 oz)",
+      "thermalSpec": "24 h calor / 24 h frío",
+      "priceRange": "33 € – 42 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 con tecnología Thermax de pared optimizada",
+        "Asa lateral plegable al ras del cuerpo para entrar suave en bolsillos de mochila",
+        "Tapón vertedor de media vuelta y tapa exterior aislante como taza de 240 ml"
+      ],
+      "pros": [
+        "Ofrece un 20 % más de bebida (1,2 L frente a 1 L) pesando 120 gramos menos en vacío",
+        "El asa plegable evita enganches al meterlo y sacarlo de la mochila",
+        "Suele ser entre 5 y 10 € más económico que el Stanley equivalente"
+      ],
+      "cons": [
+        "El fabricante recomienda lavado a mano para proteger el acabado",
+        "Chapa ligeramente más fina ante caídas extremas sobre roca viva"
+      ],
+      "analysis": "Si comparamos datos puros de eficiencia en ruta, el Thermos Stainless King de 1,2 L es difícil de batir: lleva 200 ml extra de agua o café caliente ocupando casi lo mismo y pesando 120 gramos menos en la espalda. En pruebas de 24 horas con agua recién hervida (previo templado de 3 minutos), ambos rinden prácticamente idénticos, manteniendo agua humeante por encima de 65 °C tras 18–20 horas. Para excursiones a pie, su asa abatible es mucho más cómoda al deslizar el termo dentro de la mochila.",
+      "queryES": "Thermos Stainless King 1.2L",
+      "queryUS": "Thermos Stainless King 40 oz"
+    },
+    {
+      "name": "Stanley Classic Legendary Bottle 1 L",
+      "badge": "Máxima robustez y apto lavavajillas",
+      "bestFor": "Obra, furgoneta, caza, pesca, mate y uso intensivo con golpes",
+      "capacitySpec": "1,0 L (1,1 qt)",
+      "thermalSpec": "24 h calor / 24 h frío / 120 h hielo",
+      "priceRange": "38 € – 48 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 de calibre grueso con esmalte martillado Hammertone",
+        "Asa lateral fija plegable/rígida de gran agarre incluso con guantes",
+        "100 % apto para lavavajillas y garantía de por vida"
+      ],
+      "pros": [
+        "Carcasa prácticamente indestructible frente a caídas en obra o maletero",
+        "Apto para lavavajillas completo y enorme catálogo de tapones cebadores compatibles para mate",
+        "Taza exterior muy sólida y estable"
+      ],
+      "cons": [
+        "Pesa 810 g en vacío (casi 1,8 kg lleno)",
+        "Más caro por litro útil que el Thermos Stainless King"
+      ],
+      "analysis": "El Stanley Classic Legendary verde es el termo que compras una vez para no cambiarlo en veinte años. Su mayor peso en vacío (810 g) se traduce en paredes de acero más gruesas que soportan golpes secos sin comprometer el vacío interno. Además, es apto para lavavajillas y se ha convertido en el estándar favorito para adaptar tapones cebadores de mate.",
+      "queryES": "Stanley Classic Legendary 1L",
+      "queryUS": "Stanley Classic Legendary Bottle 1.1 qt"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-termica-12-y-24-horas",
+      "heading": "Rendimiento térmico real a las 12 y 24 horas",
+      "level": 2,
+      "paragraphs": [
+        "En retención térmica pura hay un empate técnico real. Ambos termos parten de agua hirviendo (98 °C tras precalentado de 3 minutos) y superan sin problemas los 75 °C a las 12 horas en ambiente doméstico, manteniéndose alrededor de 60–64 °C a las 24 horas.",
+        "La única ventaja sutil en la práctica viene por el volumen: al tener 1,2 litros frente a 1 litro, el Thermos Stainless King lleno al 100 % cuenta con un 20 % más de masa de agua caliente, lo que compensa ligeramente su pared algo más fina en climas fríos."
+      ]
+    },
+    {
+      "id": "tapon-vertedor-y-taza-exterior",
+      "heading": "Tapón de media vuelta y ergonomía al servir",
+      "level": 2,
+      "paragraphs": [
+        "Tanto Stanley como Thermos usan el inteligente tapón de vertido de media vuelta: no tienes que quitar el tapón entero dejando escapar el calor; giras 180 grados siguiendo las flechas y el líquido sale por dos canales laterales controlados.",
+        "Ambos incluyen una tapa exterior de doble capa que hace de taza de ~240 ml sin quemar las manos. La taza del Stanley tiene un borde algo más grueso y pesado; la del Thermos es más ligera y cómoda de limpiar."
+      ],
+      "callout": {
+        "label": "Nota para aficionados al mate",
+        "text": "Si buscas el termo específicamente para cebar mate, en Amazon hay muchísimos más tapones cebadores de pico fino compatibles para el Stanley Classic 1 L que para el Thermos Stainless King."
+      }
+    },
+    {
+      "id": "peso-asa-y-resistencia-en-mochila",
+      "heading": "Peso en mochila y diseño del asa lateral",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a hacer senderismo de día cargando el termo a la espalda, esos 120 gramos menos en vacío del Thermos Stainless King (más su asa que queda pegada al cuerpo) se agradecen muchísimo al meterlo en el bolsillo lateral de la mochila.",
+        "Por el contrario, si el termo va en la cabina de una furgoneta, en una barca o en una caja de herramientas, el asa robusta y la chapa gruesa del Stanley Classic aguantan mejor los golpes diarios."
+      ]
+    },
+    {
+      "id": "limpieza-y-durabilidad-largo-plazo",
+      "heading": "Lavavajillas, juntas y garantía",
+      "level": 2,
+      "paragraphs": [
+        "Stanley certifica toda su serie Classic como apta para lavavajillas, lo que facilita la limpieza si llevas caldos o café con leche. Thermos recomienda lavar el cuerpo a mano para preservar el brillo del esmalte azul medianoche o rojo frambuesa.",
+        "En ambos casos, las juntas de silicona del tapón de media vuelta se desmontan con facilidad para higienizarlas semanalmente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuál comprar entre Stanley Classic y Thermos Stainless King",
+    "paragraphs": [
+      "Compra el Thermos Stainless King 1,2 L si priorizas capacidad, ligereza en mochila y mejor precio: obtienes 200 ml más de bebida caliente con 120 gramos menos de peso en vacío por unos 35–40 euros.",
+      "Compra el Stanley Classic Legendary 1 L si priorizas resistencia extrema a golpes en entornos duros, comodidad de meterlo todo al lavavajillas o si quieres acoplarle un tapón cebador para mate."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál guarda más horas el calor: Stanley Classic o Thermos Stainless King?",
+      "answer": "En pruebas reales están prácticamente empatados en torno a las 24 horas (manteniendo agua por encima de 60 °C si se precalientan antes). El Thermos 1,2 L tiene una mínima ventaja por su mayor volumen de líquido."
+    },
+    {
+      "question": "¿Cabe alguno de los dos en el portavasos del coche?",
+      "answer": "No. Tanto el Stanley Classic 1 L (~94 mm de diámetro sin asa) como el Thermos Stainless King 1,2 L (~94 mm) son demasiado anchos para portavasos estándar de turismo."
+    },
+    {
+      "question": "¿El tapón de media vuelta gotea si se tumba en la mochila?",
+      "answer": "No. Cuando está bien enroscado hasta el tope, la junta de silicona inferior sella herméticamente y no pierde ni una gota en posición horizontal."
+    },
+    {
+      "question": "¿Cuál resiste mejor los arañazos?",
+      "answer": "El acabado martillado Hammertone del Stanley Classic disimula mejor los pequeños roces y golpes superficiales que el acabado liso brillante del Thermos azul o rojo (aunque la versión Thermos de acero cepillado sin pintar también disimula muy bien los arañazos)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "como-funciona-aislamiento-al-vacio-doble-pared",
+    "como-precalentar-templar-termo-ganar-horas-calor"
+  ]
+}

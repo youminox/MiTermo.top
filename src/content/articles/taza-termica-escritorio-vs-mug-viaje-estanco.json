@@ -1,0 +1,196 @@
+{
+  "id": 178,
+  "slug": "taza-termica-escritorio-vs-mug-viaje-estanco",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vasos-termicos-tumblers",
+  "title": "Taza Térmica de Escritorio vs Mug de Viaje Estanco: Diferencias",
+  "metaDescription": "Cuándo conviene una tapa antisalpicaduras con apertura fácil en la oficina y cuándo es imprescindible un doble cierre mecánico 100% hermético para mochila.",
+  "primaryKeyword": "diferencia taza termica escritorio y termo viaje hermético",
+  "secondaryKeywords": [
+    "vaso antisalpicaduras vs antifugas",
+    "que taza elegir oficina o metro",
+    "mug termico con asa"
+  ],
+  "searchIntentSummary": "Guía de diferenciación conceptual entre dos formatos parecidos.",
+  "amazonBrandsModels": [
+    "Contigo Streeterville",
+    "Contigo West Loop Autoseal"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "thermosSpecBadge": {
+    "capacitySpec": "400 ml – 470 ml (14–16 oz)",
+    "hotColdHours": "4–5 h escritorio vs 6–8 h estanco",
+    "materialGrade": "Acero inoxidable 18/8 + tapas libres de BPA",
+    "lidType": "Tapa deslizante (splash-proof) vs Cierre mecánico (leak-proof)",
+    "cupHolderFit": "Taza con asa: no / Mug cilíndrico: sí (7,5 cm)"
+  },
+  "directAnswer": "La diferencia fundamental está en el nivel de sellado de la tapa. Una taza térmica de escritorio utiliza una tapa a presión con orificio deslizante (antisalpicaduras o splash-proof): evita que el café se derrame si tropiezas en la mesa, pero gotea si se vuelca dentro de una mochila. Un mug de viaje estanco (leak-proof) incorpora una rosca con válvula mecánica y doble junta de silicona que permite transportarlo tumbado junto al ordenador sin perder una gota.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: taza térmica de escritorio frente a mug de viaje hermético",
+    "headers": [
+      "Criterio técnico",
+      "Taza térmica de escritorio",
+      "Mug de viaje estanco (antifugas)"
+    ],
+    "rows": [
+      [
+        "Tipo de cierre",
+        "Tapa a presión con pestaña deslizante",
+        "Rosca sellada + botón o válvula mecánica"
+      ],
+      [
+        "Seguridad en mochila",
+        "No apta (gotea si se inclina > 45°)",
+        "100% hermética en cualquier posición"
+      ],
+      [
+        "Retención de calor",
+        "3 a 5 horas (pérdida por la abertura)",
+        "6 a 8 horas (cámara sellada al vacío)"
+      ],
+      [
+        "Ergonomía",
+        "Asa lateral fija tipo taza clásica",
+        "Cuerpo cilíndrico estrecho (7–7,5 cm)"
+      ],
+      [
+        "Encaje en coche",
+        "No cabe en portavasos por el asa",
+        "Sí cabe en casi todos los portavasos"
+      ],
+      [
+        "Limpieza diaria",
+        "Muy rápida (sin muelles ni válvulas)",
+        "Requiere abrir mecanismo de tapa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Contigo Streeterville Taza Térmica 414 ml (Escritorio)",
+      "badge": "Referente para Oficina y Teletrabajo",
+      "bestFor": "Mantener el café caliente 4–5 horas junto al teclado sin complicaciones",
+      "capacitySpec": "414 ml (14 oz) | Con asa lateral",
+      "thermalSpec": "Doble pared acero 18/8: 5 h caliente / 15 h frío",
+      "priceRange": "20 € – 26 €",
+      "keySpecs": [
+        "Tapa antisalpicaduras con deslizador superior desmontable",
+        "Base de goma antideslizante silenciosa para mesas de madera o cristal",
+        "Asa ancha de acero inoxidable cómoda para 3 o 4 dedos"
+      ],
+      "pros": [
+        "Sensación auténtica de taza tradicional sin regusto metálico molesto",
+        "Tapa transparente fácil de lavar en segundos bajo el grifo"
+      ],
+      "cons": [
+        "No es hermética: no puede meterse en mochila ni bolso",
+        "El asa impide colocarla en el portavasos del coche"
+      ],
+      "analysis": "La Contigo Streeterville ejemplifica exactamente para qué sirve una taza térmica de escritorio. Su cuerpo ancho de acero inoxidable con asa permite beber café de filtro o té con la comodidad de una taza cerámica, pero evitando que se enfríe a los 20 minutos mientras respondes correos. La tapa encaja por presión mediante un anillo de silicona perimetral y cuenta con un pequeño deslizador superior que frena salpicaduras accidentales si golpeas la mesa, además de incorporar una base acolchada que no raya el escritorio.",
+      "queryES": "Contigo Streeterville taza termica 414 ml",
+      "queryUS": "Contigo Streeterville stainless steel desk mug 14 oz"
+    },
+    {
+      "name": "Contigo West Loop Autoseal 470 ml (Mug de Viaje Estanco)",
+      "badge": "Estándar Antifugas para Transporte",
+      "bestFor": "Metro, autobús, mochila compartida con portátil y portavasos de coche",
+      "capacitySpec": "470 ml (16 oz) | Diámetro 7,5 cm",
+      "thermalSpec": "Aislamiento Thermalock: 5 h caliente / 12 h frío",
+      "priceRange": "25 € – 34 €",
+      "keySpecs": [
+        "Válvula Autoseal: sella automáticamente al soltar el botón",
+        "Bloqueo mecánico superior para evitar pulsaciones en la mochila",
+        "Tapa abatible en una pieza para limpieza rápida"
+      ],
+      "pros": [
+        "Estanqueidad real verificada incluso boca abajo o agitándola",
+        "Manejo completo con una sola mano mientras caminas o conduces"
+      ],
+      "cons": [
+        "Mecanismo interno de resorte algo más laborioso de desincrustar si usas leche",
+        "Sin asa lateral (diseño cilíndrico para portavasos)"
+      ],
+      "analysis": "Cuando el trayecto incluye caminar deprisa, subir al metro o guardar el café en la bolsa de trabajo, la Contigo West Loop juega en otra liga técnica. Su tapa roscada incorpora una válvula accionada por muelle que permanece cerrada por defecto; solo libera el líquido mientras mantienes pulsado el botón lateral. Un seguro deslizante en la parte superior bloquea el gatillo para que ningún libro o cargador pueda presionarlo accidentalmente dentro de la mochila.",
+      "queryES": "Contigo West Loop Autoseal 470 ml",
+      "queryUS": "Contigo West Loop Autoseal travel mug 16 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "antisalpicaduras-vs-antifugas",
+      "heading": "Antisalpicaduras (splash-proof) vs antifugas (leak-proof): la clave está en la presión",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores adquieren una taza con tapa pensando que pueden llevarla en la mochila y descubren el desastre al llegar a la oficina. La etiqueta «antisalpicaduras» significa únicamente que la tapa a presión contiene el oleaje superficial del café mientras caminas por un pasillo o apoyas la taza junto al teclado.",
+        "Al verter café a 85 °C y colocar una tapa cerrada, el aire atrapado en la parte superior se calienta y expande, generando una ligera sobrepresión interna. En una taza de escritorio, esa tapa no tiene rosca: si el vaso se tumba horizontalmente, la presión y el peso del líquido empujan la junta o escapan por la ranura del deslizador, que rara vez sella de forma estanca."
+      ],
+      "bullets": [
+        "Tapa a presión: diseñada para liberarse fácil con un pulgar y facilitar la limpieza.",
+        "Tapa roscada con válvula: diseñada para soportar presión de vapor y golpes en posición horizontal.",
+        "Orificio de ventilación: las tazas de escritorio suelen tener un microagujero de aireación que gotea si inclinas el vaso."
+      ]
+    },
+    {
+      "id": "por-que-dura-menos-el-calor",
+      "heading": "Por qué una taza de escritorio pierde calor antes que un mug estanco",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos recipientes compartan acero inoxidable 18/8 de doble pared al vacío, la geometría y la tapa marcan una diferencia de 2 a 4 horas de retención térmica. Una taza de escritorio suele tener un diámetro superior de 8,5 a 9,5 cm —mucha superficie expuesta— y una tapa de plástico delgada sin cámara aislante.",
+        "Además, los deslizadores plásticos no sellan al 100 % el vapor ascendente. Un mug de viaje estanco reduce el diámetro de la boca, añade una junta gruesa de silicona en la rosca y bloquea la salida de vapor hasta el instante exacto en que bebes, manteniendo el café por encima de 60 °C durante toda la mañana."
+      ],
+      "callout": {
+        "label": "Regla práctica de compra",
+        "text": "Si preparas el café en casa para beberlo en el trabajo dos horas después, necesitas un mug de viaje estanco. Si preparas el café en la máquina de la oficina y tardas una hora y media en acabarlo en tu mesa, una taza térmica de escritorio es más cómoda y mucho más rápida de fregar."
+      }
+    },
+    {
+      "id": "asa-y-portavasos-ergonomia",
+      "heading": "El dilema del asa y el portavasos del coche",
+      "level": 2,
+      "paragraphs": [
+        "La presencia del asa lateral define el uso real del recipiente. En escritorio o en casa, un asa permite sujetar la taza con comodidad incluso si acabas de llenarla, y ofrece una postura natural de muñeca. Sin embargo, ese mismo asa hace imposible encajar la taza en el portavasos estándar de un coche (7,5 a 8,2 cm de diámetro) o en el bolsillo lateral de malla de una mochila.",
+        "Algunos fabricantes ofrecen modelos híbridos con base estrecha y asa elevada (como ciertos tumblers de gran formato), pero siguen sin ser herméticos. Para conducir con seguridad o desplazarte en transporte público, el formato cilíndrico estrecho sin asa sigue siendo insustituible."
+      ]
+    },
+    {
+      "id": "limpieza-y-residuos-leche",
+      "heading": "Mantenimiento cuando tomas café con leche o azúcar",
+      "level": 2,
+      "paragraphs": [
+        "El café solo deja taninos que se eliminan fácilmente, pero la leche y las bebidas vegetales generan película proteica y grasa que fermenta en cuestión de horas dentro de los conductos estrechos. En una taza de escritorio, retirar la pieza deslizante de la tapa lleva dos segundos y todo queda a la vista para pasar el estropajo.",
+        "En un mug estanco con botón, el café con leche circula por canales internos y muelles metálicos. Si no abres el mecanismo abatible cada noche y lo sumerges en agua tibia con jabón neutro, aparecerán olores agrios en menos de una semana."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo llevar una taza térmica de escritorio en el coche si tiene tapa?",
+      "answer": "Solo si tiene base estrecha que encaje firme en el portavasos y no llenas el vaso hasta el borde. En frenazos bruscos o curvas cerradas, el líquido puede salir por el orificio de ventilación de la tapa deslizante, ya que no está diseñada para sellar al 100 %."
+    },
+    {
+      "question": "¿Qué temperatura mantiene caliente una taza de escritorio buena?",
+      "answer": "Con la tapa puesta, una taza de doble pared de acero inoxidable mantiene el café bebible (por encima de 55 °C) entre 3 y 5 horas. Sin tapa, el enfriamiento cae a unos 60–75 minutos, aproximadamente el triple que una taza de cerámica convencional."
+    },
+    {
+      "question": "¿Por qué algunos mugs estancos gotean tras varios meses de uso?",
+      "answer": "Casi siempre se debe a restos de cal o grasa de leche adheridos a la junta de silicona de la válvula interior, lo que impide que cierre por completo, o a que la goma perimetral de la rosca se ha pellizcado al apretar demasiado la tapa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vasos-termicos-asa-sorbete-tumblers",
+    "mejores-vasos-termicos-antifugas-para-coche",
+    "stanley-quencher-h20-flowstate-analisis-opiniones",
+    "stanley-quencher-protour-flip-straw-analisis"
+  ]
+}

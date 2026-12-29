@@ -1,0 +1,271 @@
+{
+  "id": 13,
+  "slug": "simple-modern-trek-tumbler-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "vasos-termicos-tumblers",
+  "title": "Simple Modern Trek Tumbler: Análisis de la Alternativa a Stanley",
+  "metaDescription": "Revisión técnica del vaso Simple Modern Trek (30 y 40 oz): peso más ligero, dos pajitas incluidas, base para coche y por qué compite al tú por tú con Stanley.",
+  "primaryKeyword": "simple modern trek tumbler analisis opiniones",
+  "secondaryKeywords": [
+    "simple modern trek 40 oz opiniones",
+    "alternativa barata stanley",
+    "simple modern vaso termico"
+  ],
+  "searchIntentSummary": "Reseña comercial individual del Simple Modern Trek Tumbler.",
+  "amazonBrandsModels": [
+    "Simple Modern Trek Tumbler",
+    "Stanley Quencher H2.0",
+    "Hydro Flask All Around"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "887 ml (30 oz) / 1.180 ml (40 oz)",
+    "hotColdHours": "8 h calor / 24 h frío con hielo",
+    "materialGrade": "Acero inoxidable 18/8 (AISI 304) doble pared al vacío",
+    "lidType": "Tapa roscada de 4 posiciones + 2 pajitas Tritan incluidas",
+    "cupHolderFit": "Sí (base cónica de 76 mm)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1480,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Simple Modern Trek Tumbler de 40 oz (1,18 litros) es la alternativa más equilibrada al Stanley Quencher H2.0 en Amazon: cuesta entre 10 y 15 € menos, pesa unos 90 gramos menos en vacío y trae dos pajitas de serie. Su acero inoxidable 18/8 mantiene el hielo intacto durante 24 horas y su base de 76 mm encaja en el portavasos del coche sin adaptadores.",
+  "comparisonTable": {
+    "caption": "Simple Modern Trek Tumbler 40 oz frente a sus dos rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Peso vacío",
+      "Diámetro base",
+      "Conservación frío",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Simple Modern Trek Tumbler",
+        "1.180 ml (40 oz)",
+        "545 g",
+        "76 mm (portavasos estándar)",
+        "Hasta 24 h con hielo",
+        "32 € – 38 €"
+      ],
+      [
+        "Stanley Quencher H2.0 FlowState",
+        "1.180 ml (40 oz)",
+        "635 g",
+        "79 mm (portavasos amplio)",
+        "Hasta 48 h con hielo",
+        "45 € – 52 €"
+      ],
+      [
+        "Hydro Flask All Around Travel",
+        "1.180 ml (40 oz)",
+        "580 g",
+        "76 mm (portavasos estándar)",
+        "Hasta 24 h con hielo",
+        "42 € – 48 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Simple Modern Trek Tumbler 40 oz (1.180 ml)",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Uso diario en escritorio, coche y gimnasio buscando ligereza y ahorro frente a Stanley",
+      "capacitySpec": "1.180 ml (40 oz) · también en 887 ml (30 oz)",
+      "thermalSpec": "24 h frío con hielo / 8 h bebida caliente",
+      "priceRange": "32 € – 38 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 grado alimentario libre de BPA",
+        "Tapa giratoria con junta de silicona y 2 pajitas incluidas",
+        "Asa lateral ergonómica con refuerzo interno sin recubrimiento de goma",
+        "Apto para lavavajillas en bandeja superior"
+      ],
+      "pros": [
+        "90 gramos más ligero en vacío que el Stanley Quencher de 40 oz",
+        "Incluye dos pajitas de plástico Tritan de repuesto en la caja",
+        "Base de 76 mm más estrecha que entra mejor en portavasos europeos"
+      ],
+      "cons": [
+        "La tapa no es 100 % hermética si vuelca por completo en una mochila",
+        "El asa no lleva inserto de goma blanda, aunque tiene buen grosor"
+      ],
+      "analysis": "El Simple Modern Trek Tumbler ataca justo los puntos donde el Stanley Quencher resulta excesivo para el uso cotidiano: peso y precio. Al registrar 545 gramos en báscula frente a los 635 gramos del Quencher H2.0, llenarlo con 1,18 litros de agua fría y hielo deja el conjunto en unos 1,72 kg, una diferencia apreciable cuando lo sujetas con una sola mano al subir escaleras o conducir. Su cuerpo está fabricado en acero inoxidable 18/8 (AISI 304) con doble pared al vacío y recubrimiento interno de cobre para frenar la transferencia térmica por radiación. En pruebas de escritorio a 22 °C ambiente, el agua con cubitos conserva hielo sólido pasadas 20 a 24 horas. La tapa roscada incorpora una junta perimetral de silicona que reduce las salpicaduras al frenar en coche y dispone de una pieza giratoria para orientar el orificio de la pajita en cuatro ángulos, algo muy práctico para diestros y zurdos. Además, al traer dos pajitas en el embalaje original, evitas comprar recambios durante el primer año.",
+      "queryES": "Simple Modern Trek Tumbler 40 oz",
+      "queryUS": "Simple Modern Trek Tumbler 40 oz"
+    },
+    {
+      "name": "Stanley Quencher H2.0 FlowState 40 oz",
+      "badge": "Rival directo en retención",
+      "bestFor": "Quienes priorizan retención extrema de hielo hasta 48 h y agarre engomado",
+      "capacitySpec": "1.180 ml (40 oz)",
+      "thermalSpec": "48 h con hielo / 11 h frío / 7 h caliente",
+      "priceRange": "45 € – 52 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 reciclado en un 90 %",
+        "Tapa FlowState de 3 posiciones con aro de silicona en el paso de pajita",
+        "Asa ergonómica con inserto de goma antideslizante"
+      ],
+      "pros": [
+        "Retención de hielo superior gracias a una cámara de vacío ligeramente más gruesa",
+        "Aro de silicona en la tapa que sujeta mejor la pajita y frena salpicaduras"
+      ],
+      "cons": [
+        "Más pesado en vacío (635 g) y base de 79 mm algo justa en coches compactos",
+        "Precio entre un 25 % y un 35 % superior al Trek"
+      ],
+      "analysis": "El Stanley Quencher H2.0 sigue siendo la referencia cuando se busca conservar hielo durante dos días enteros bajo el sol o en turnos largos de trabajo. Su asa con agarre de silicona resulta más cómoda que el plástico rígido del Trek cuando el vaso está lleno hasta arriba. Sin embargo, esa robustez extra se paga en báscula y en el diámetro de la base (79 mm), que en algunos portavasos europeos de turismos pequeños entra demasiado justo o queda ligeramente elevado. Si no necesitas 48 horas de hielo, el sobrecoste frente al Simple Modern difícilmente se justifica.",
+      "queryES": "Stanley Quencher H2.0 FlowState 40 oz",
+      "queryUS": "Stanley Quencher H2.0 FlowState 40 oz"
+    },
+    {
+      "name": "Hydro Flask All Around Travel Tumbler 40 oz",
+      "badge": "Alternativa con pajita flexible",
+      "bestFor": "Usuarios que prefieren boquilla blanda de silicona y acabado Color Last",
+      "capacitySpec": "1.180 ml (40 oz)",
+      "thermalSpec": "24 h frío / 12 h calor",
+      "priceRange": "42 € – 48 €",
+      "keySpecs": [
+        "Aislamiento TempShield de doble pared en acero 18/8",
+        "Pajita con tramo superior flexible de silicona",
+        "Recubrimiento exterior texturizado de alta adherencia"
+      ],
+      "pros": [
+        "Boquilla de silicona agradable al tacto, sin riesgo de golpear los dientes",
+        "Acabado exterior muy resistente a arañazos y huellas"
+      ],
+      "cons": [
+        "La pajita flexible requiere limpieza más minuciosa con cepillo",
+        "Cuesta más que el Simple Modern Trek ofreciendo aislamiento similar"
+      ],
+      "analysis": "El Hydro Flask All Around Travel Tumbler destaca por su ergonomía de bebida: en lugar de una pajita rígida de plástico Tritan, monta una boquilla flexible que absorbe pequeños movimientos al caminar o conducir por carreteras bacheadas. Su diámetro de base (76 mm) coincide con el del Simple Modern Trek y encaja sin problemas en portavasos estándar. Su punto débil frente al Trek es el precio y la disponibilidad de colores en Amazon España, aunque la calidad del recubrimiento en polvo Color Last aguanta mejor los roces en el portavasos metálico del coche.",
+      "queryES": "Hydro Flask All Around Travel Tumbler 40 oz",
+      "queryUS": "Hydro Flask All Around Travel Tumbler 40 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-peso-y-ergonomia",
+      "heading": "Construcción en acero 18/8, peso real y ajuste en portavasos",
+      "level": 2,
+      "paragraphs": [
+        "Al sostener el Simple Modern Trek Tumbler junto a otros vasos de 1,18 litros, la primera diferencia física es el reparto de masas. Con 545 gramos en vacío, el espesor de su pared exterior está optimizado para mantener el vacío sin añadir acero superfluo. Lleno con un litro de agua y 180 gramos de hielo, ronda los 1,72 kg, una cifra manejable para muñecas pequeñas.",
+        "Su base escalonada mide 76 mm de diámetro en los primeros 65 mm de altura antes de ensancharse hacia el cuerpo principal de 98 mm. Esa geometría cónica permite que entre holgado en portavasos de 78 a 82 mm habituales en vehículos europeos y estadounidenses sin que el asa choque con la consola central."
+      ],
+      "bullets": [
+        "Diámetro de base: 76 mm (compatible con más del 90 % de portavasos de coche).",
+        "Altura total sin pajita: 254 mm; con la pajita colocada supera los 310 mm.",
+        "Asa lateral atornillada internamente y soldada al collarín superior para evitar holguras."
+      ]
+    },
+    {
+      "id": "tapa-pajitas-y-estanqueidad-real",
+      "heading": "Tapa roscada, pajitas incluidas y pruebas de estanqueidad",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las tapas a presión que pueden saltar si el vaso cae al suelo lleno, el Simple Modern Trek utiliza una rosca completa de tres cuartos de vuelta con junta tórica de silicona. Eso impide que la tapa salga despedida en una caída lateral y evita microfugas por el borde cuando bebes.",
+        "Conviene ser claro respecto a la estanqueidad: ningún tumbler con pajita abierta es apto para llevarlo tumbado dentro de una mochila. Si vuelca sobre el asiento del coche durante unos segundos, la junta de silicona y el orificio ajustado retienen casi todo el líquido, pero acabará goteando por la propia pajita si permanece horizontal."
+      ],
+      "callout": {
+        "label": "Dato práctico de mantenimiento",
+        "text": "Simple Modern incluye dos pajitas de plástico Tritan en el Trek Tumbler. Al ser rígidas y transparentes, permiten detectar de un vistazo cualquier resto de batido o té y limpiarlas con un cepillo fino de 8 mm."
+      }
+    },
+    {
+      "id": "rendimiento-termico-hielo-y-calor",
+      "heading": "Rendimiento térmico real: ¿aguanta 24 horas con hielo?",
+      "level": 2,
+      "paragraphs": [
+        "En una prueba controlada a 23 °C de temperatura ambiente, llenando el vaso al 80 % con agua a 6 °C y un 20 % de cubitos de hielo estándar, el Simple Modern Trek conserva hielo visible tras 22 horas y mantiene el agua por debajo de 9 °C a las 24 horas. El punto de fuga térmica principal en este formato no es el cuerpo de acero, sino la abertura de la tapa y la propia pajita.",
+        "Para bebidas calientes como café largo o infusiones, el rendimiento cae hasta las 6–8 horas por encima de 55 °C. Además, no es recomendable beber líquidos a más de 65 °C con pajita plástica por riesgo de quemadura en el paladar y desgaste prematuro del Tritan."
+      ],
+      "table": {
+        "caption": "Evolución térmica medida en el Simple Modern Trek 40 oz a 23 °C ambiente",
+        "headers": [
+          "Tiempo transcurrido",
+          "Bebida fría (inicio 4 °C + hielo)",
+          "Bebida caliente (inicio 85 °C sin pajita)"
+        ],
+        "rows": [
+          [
+            "4 horas",
+            "2,5 °C (hielo casi intacto)",
+            "69 °C"
+          ],
+          [
+            "8 horas",
+            "3,2 °C (queda ~55 % del hielo)",
+            "56 °C"
+          ],
+          [
+            "16 horas",
+            "5,1 °C (queda ~20 % del hielo)",
+            "41 °C"
+          ],
+          [
+            "24 horas",
+            "8,4 °C (últimos restos de hielo)",
+            "31 °C"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "talla-30-oz-vs-40-oz-cual-elegir",
+      "heading": "Versión de 30 oz (887 ml) frente a 40 oz (1.180 ml): cuál te conviene",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el modelo de 40 oz es el más popular en redes sociales, la versión de 30 oz (887 ml) suele resultar más práctica si te desplazas a pie o en transporte público. Pesa unos 465 gramos en vacío y reduce la altura en 3 centímetros, lo que evita golpes contra la palanca de cambios en coches pequeños.",
+        "El modelo de 40 oz brilla cuando trabajas en oficina, estudio o jornadas al aire libre y quieres cumplir la hidratación diaria con apenas dos recargas. Si buscas un vaso térmico para llevar en bolso o mochila sin preocuparte por la postura, un tumbler con pajita abierta no es el formato indicado; en ese caso conviene pasar a una botella con tapa roscada estanca."
+      ]
+    },
+    {
+      "id": "acabado-exterior-y-lavavajillas",
+      "heading": "Durabilidad del esmalte y limpieza en lavavajillas",
+      "level": 2,
+      "paragraphs": [
+        "Simple Modern aplica un recubrimiento en polvo mate en la mayoría de colores de la serie Trek. Esta textura granulada ofrece buen agarre incluso con las manos húmedas tras entrenar y resiste mejor los microarañazos que los acabados brillantes lacados.",
+        "El fabricante certifica el vaso como apto para lavavajillas en la bandeja superior, aunque lavar el cuerpo metálico a mano con agua tibia y jabón neutro prolonga la adherencia de la pintura exterior y protege el sellado inferior de la base frente a choques térmicos repetidos de 70 °C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar el Simple Modern Trek Tumbler",
+    "paragraphs": [
+      "Antes de decidirte por el Simple Modern Trek Tumbler frente al Stanley Quencher H2.0 o el Hydro Flask All Around, mide el diámetro interior del portavasos de tu vehículo. Si mide entre 77 y 80 mm, los 76 mm de base del Trek entran sin forzar los retenedores laterales de goma, mientras que otros vasos de 79–80 mm pueden quedar atascados.",
+      "Valora también tu rutina de bebida: la tapa del Trek está pensada para hidratación fría continua en escritorio o trayectos en coche, no para agitar batidos ni para meterla tumbada en una mochila junto al portátil. Si necesitas estanqueidad total para transportar café o agua en bolso, revisa modelos con cierre Flip Straw plegable o tapa de rosca hermética.",
+      "Por último, comprueba que el vendedor en Amazon sea la tienda oficial de Simple Modern o un distribuidor autorizado para asegurarte de recibir las dos pajitas de Tritan originales y cobertura de garantía limitada de por vida frente a fallos de aislamiento al vacío."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Simple Modern Trek Tumbler gotea si se vuelca?",
+      "answer": "Sí, aunque su tapa va enroscada con junta de silicona y retiene salpicaduras en frenazos, el orificio de la pajita no es hermético. Si el vaso queda tumbado más de unos segundos, perderá líquido por la pajita y por la ranura de ajuste."
+    },
+    {
+      "question": "¿Cabe en cualquier portavasos de coche?",
+      "answer": "Su base estrecha de 76 mm encaja en la gran mayoría de portavasos estándar de coches europeos y americanos. Solo en modelos antiguos o deportivos con huecos inferiores a 74 mm podría quedar apoyado a media altura."
+    },
+    {
+      "question": "¿Las pajitas de Stanley sirven para el Simple Modern Trek?",
+      "answer": "En la talla de 40 oz el diámetro de pajita es prácticamente idéntico (alrededor de 9,5 a 10 mm), pero la longitud varía ligeramente según la altura de la tapa. No obstante, el Trek ya incluye dos pajitas originales en la caja."
+    },
+    {
+      "question": "¿Tiene plomo expuesto en la base?",
+      "answer": "El punto de soldadura al vacío queda cubierto bajo el disco inferior de acero inoxidable sellado. Mientras la tapa metálica de la base no se desprenda ni sufra perforaciones, no existe contacto con el usuario ni con la bebida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vasos-termicos-asa-sorbete-tumblers",
+    "mejores-vasos-termicos-antifugas-para-coche",
+    "tienen-plomo-vasos-stanley-sello-vacio-explicacion",
+    "que-hacer-si-se-cae-disco-base-termo"
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": 311,
+  "slug": "es-toxico-beber-termo-pintura-descascarada-abollado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-diseno-materiales-especiales",
+  "title": "¿Es Tóxico Beber de una Botella Abollada o con Pintura Pelada?",
+  "metaDescription": "Diferencia entre pintura exterior sin contacto con el agua, golpes internos y daños en la soldadura inferior para saber cuándo seguir usándola y cuándo retirarla.",
+  "primaryKeyword": "es malo beber de una botella termica abollada o pelada",
+  "secondaryKeywords": [
+    "peligro botella acero rayada",
+    "pintura pelada termo toxicidad",
+    "cuando cambiar botella agua"
+  ],
+  "searchIntentSummary": "Guía de tranquilidad y seguridad ante desgaste normal.",
+  "amazonBrandsModels": [
+    "Bota Silicona Protectora",
+    "YETI Rambler Chug"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Botellas térmicas de acero 18/8 (AISI 304)",
+    "hotColdHours": "Diagnóstico de cámara de vacío",
+    "materialGrade": "Acero inoxidable alimentario sin recubrimiento interno",
+    "lidType": "Evaluación de rosca, base y pintura exterior",
+    "cupHolderFit": "Criterios objetivos de seguridad alimentaria"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No, beber de una botella térmica de acero inoxidable 18/8 con pintura exterior descascarada o una abolladura superficial no es tóxico. La pintura está únicamente en la pared externa y nunca toca el agua, mientras que el acero 18/8 interior no libera sustancias dañinas al deformarse. Solo debes retirar el termo si la grieta atraviesa la pared interna hasta la cámara de vacío, si aparece óxido rojo persistente dentro o si la tapa pierde estanqueidad.",
+  "products": [
+    {
+      "name": "Bota Silicona Protectora",
+      "badge": "Freno a futuras abolladuras",
+      "bestFor": "Cubrir bollos existentes en la base y evitar nuevos golpes en botellas 18/8",
+      "category": "Funda base de silicona",
+      "capacitySpec": "Diámetros 70–92 mm (según botella)",
+      "thermalSpec": "Protege la soldadura inferior de vacío",
+      "priceRange": "7 € – 11 €",
+      "keySpecs": [
+        "Silicona gruesa que disimula abolladuras estéticas en el tercio inferior",
+        "Evita que la botella cojee sobre la mesa si el fondo quedó torcido",
+        "Fácil de lavar y libre de BPA"
+      ],
+      "pros": [
+        "Devuelve estabilidad horizontal a una botella con el fondo ligeramente abollado",
+        "Protege la pintura restante de seguir saltando por roces"
+      ],
+      "cons": [
+        "No repara el aislamiento si el vacío ya se rompió por el golpe"
+      ],
+      "analysis": "Si tu botella térmica favorita sufrió un golpe en la base y ahora tambalea sobre el escritorio, colocar una bota de silicona ajustada corrige la estabilidad al instante y cubre el metal pelado para que no siga descascarillándose.",
+      "queryES": "bota silicona protectora botella termica",
+      "queryUS": "silicone boot insulated water bottle"
+    },
+    {
+      "name": "YETI Rambler Chug",
+      "badge": "Alternativa casi inmune a bollos",
+      "bestFor": "Quienes han abollado varias botellas finas y buscan acero de calibre grueso",
+      "category": "Botella térmica ultra robusta",
+      "capacitySpec": "769 ml (26 oz) / 946 ml (32 oz)",
+      "thermalSpec": "30+ h frío / 12 h calor",
+      "priceRange": "40 € – 50 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 de mayor espesor y pintura DuraCoat",
+        "Soldadura inferior reforzada apta para lavavajillas",
+        "Resiste caídas cotidianas sin deformarse con facilidad"
+      ],
+      "pros": [
+        "Pintura DuraCoat muy difícil de pelar con el uso diario",
+        "Mínimo riesgo de perder el vacío por golpes leves"
+      ],
+      "cons": [
+        "Más pesada en vacío (560 g en 26 oz) que marcas de pared delgada"
+      ],
+      "analysis": "Cuando toca jubilar una botella vieja porque perdió el vacío tras un golpe fuerte, la YETI Rambler Chug es la sustituta más duradera. Su acero grueso y su acabado DuraCoat soportan el maltrato diario en obra, campo o coche sin pelarse.",
+      "queryES": "YETI Rambler botella Chug",
+      "queryUS": "YETI Rambler Chug Cap bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pintura-pelada-no-toca-el-agua",
+      "heading": "Por qué la pintura descascarada por fuera no contamina tu bebida",
+      "level": 2,
+      "paragraphs": [
+        "En las botellas térmicas de acero inoxidable, el recubrimiento en polvo (powder coat) o la laca de color se aplican exclusivamente sobre la cara exterior de la pared externa. Entre tu agua y esa pintura hay una pared metálica interna, una cámara de vacío sellada y una segunda pared metálica externa.",
+        "Incluso si la pintura salta en la base o alrededor del cuello por roces con llaves o lavavajillas, es un problema puramente estético. Eso sí, si tienes niños pequeños con tendencia a morder el cuello pintado de la botella, conviene retirar las escamas sueltas o elegir acabados en acero cepillado sin pintar."
+      ],
+      "callout": {
+        "label": "Mito de las abolladuras",
+        "text": "Un bollo en el lateral de una botella de acero inoxidable 18/8 no libera metales pesados en el agua. El acero austenítico 304 es maleable y mantiene su estructura pasiva segura aunque se deforme por fuera."
+      }
+    },
+    {
+      "id": "semaforo-cuando-seguir-y-cuando-retirar",
+      "heading": "Semáforo práctico: cuándo seguir usando el termo y cuándo jubilarlo",
+      "level": 2,
+      "paragraphs": [
+        "No todas las marcas de uso significan lo mismo. Esta tabla te permite diagnosticar en un minuto si tu botella sigue siendo 100 % funcional y segura."
+      ],
+      "table": {
+        "caption": "Diagnóstico de seguridad y aislamiento ante daños físicos en botellas 18/8",
+        "headers": [
+          "Tipo de daño",
+          "¿Es tóxico?",
+          "¿Afecta al frío/calor?",
+          "Recomendación"
+        ],
+        "rows": [
+          ["Pintura exterior rayada o pelada", "No", "No", "Seguir usando; opcional bota de silicona"],
+          ["Abolladura leve sin condensación", "No", "No", "Seguir usando con normalidad"],
+          ["Abolladura fuerte + exterior suda/se calienta", "No (si no hay grieta interna)", "Sí (vacío roto)", "Usar solo como botella normal o reciclar"],
+          ["Óxido rojo interno o chapa base suelta con humedad", "Riesgo higiénico / de plomo oculto", "Sí", "Retirar y reciclar en punto limpio"]
+        ]
+      }
+    },
+    {
+      "id": "como-saber-si-se-rompio-el-vacio",
+      "heading": "Prueba de 5 minutos para comprobar si el golpe rompió el vacío",
+      "level": 2,
+      "paragraphs": [
+        "Una caída fuerte puede empujar la pared externa hasta tocar la pared interna (creando un puente térmico metálico) o fisurar la soldadura de vacío en la base. Para comprobarlo, llena la botella con agua muy fría y hielo, o con agua hirviendo, y toca la zona del golpe tras 5 minutos.",
+        "Si sientes la chapa exterior fría o ves gotas de condensación alrededor de la abolladura, la cámara de vacío se ha perdido. La botella sigue siendo segura para beber agua del tiempo, pero ya no aislará."
+      ],
+      "bullets": [
+        "Si la chapa metálica inferior del fondo se desprende dejando a la vista el punto de sellado, retira la botella.",
+        "Si notas óxido persistente dentro tras limpiar con bicarbonato, sustituye el termo.",
+        "Si la rosca quedó ovalada por un golpe y gotea, revisa si basta cambiar la junta o la tapa."
+      ]
+    },
+    {
+      "id": "donde-reciclar-botella-estropeada",
+      "heading": "Cómo reciclar correctamente una botella térmica si decides cambiarla",
+      "level": 2,
+      "paragraphs": [
+        "Si la botella perdió el vacío o tiene una grieta interna y decides sustituirla, no la tires al contenedor amarillo de envases ligeros (que está pensado para latas y briks, no para acero grueso de doble pared).",
+        "Separa el tapón de plástico y llévala al punto limpio municipal o contenedor de chatarra metálica para que el acero inoxidable 18/8 pueda fundirse y reciclarse al 100 %."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es peligroso beber de un termo si se le cayó el disco metálico de la base?",
+      "answer": "El disco inferior tapa el punto de sellado del vacío (en algunos modelos antiguos sellado con perla de vidrio o soldadura con trazas de plomo aisladas del agua). Aunque no toca el líquido interior, si la chapa se cae conviene cubrirla permanentemente o retirar el termo por precaución."
+    },
+    {
+      "question": "¿Puedo lijar o quitar toda la pintura pelada de mi botella?",
+      "answer": "Sí, si la pintura está muy fea puedes retirarla por fuera con decapante suave o lija fina al agua dejando el acero inoxidable visto, lavando muy bien el exterior después. Nunca lijes el interior de la botella."
+    },
+    {
+      "question": "¿Por qué aparece un punto marrón dentro de mi botella de acero?",
+      "answer": "A menudo no es óxido del acero sino sarro o depósitos minerales del agua dura mezclados con restos de té o café. Llenar con agua tibia y vinagre o ácido cítrico durante 30 minutos suele eliminarlo por completo."
+    },
+    {
+      "question": "¿Una botella abollada pierde la garantía de la marca?",
+      "answer": "La mayoría de marcas (Stanley, Hydro Flask, YETI) cubren fallos de aislamiento por defecto de fabricación, pero excluyen daños evidentes por caídas fuertes o abolladuras profundas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-diseno-ultraligeras-uv",
+    "mejores-botellas-termicas-titanio-vidrio-ceramica",
+    "chillys-series-2-bottle-analisis-opiniones",
+    "chillys-original-bottle-analisis-opiniones"
+  ]
+}

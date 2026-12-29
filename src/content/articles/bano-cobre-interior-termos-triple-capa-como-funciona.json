@@ -1,0 +1,175 @@
+{
+  "id": 172,
+  "slug": "bano-cobre-interior-termos-triple-capa-como-funciona",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Qué es el Baño de Cobre Interior en Termos de Triple Capa",
+  "metaDescription": "Explicación de ingeniería térmica: cómo una fina película de cobre en la cara vacía (sin tocar el agua) refleja la radiación infrarroja mejorando el aislamiento.",
+  "primaryKeyword": "que es recubrimiento cobre interior termo triple pared",
+  "secondaryKeywords": [
+    "termo triple capa cobre",
+    "toca el agua el cobre del termo",
+    "radiacion termica termos"
+  ],
+  "searchIntentSummary": "Artículo técnico educativo sobre termos con recubrimiento de cobre.",
+  "amazonBrandsModels": [
+    "Simple Modern Summit",
+    "Miniland Thermetic"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Botellas y termos de triple aislamiento",
+    "hotColdHours": "+15 % a +20 % retención frente a doble pared simple",
+    "materialGrade": "Acero 18/8 + vacío + película de cobre",
+    "lidType": "El cobre nunca entra en contacto con la bebida",
+    "cupHolderFit": "Tecnología aplicada en pared interna oculta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El baño o capa de cobre en los termos de triple aislamiento es un recubrimiento metálico microscópico aplicado sobre la cara exterior del cilindro interno, es decir, dentro de la cámara sellada al vacío. Jamás entra en contacto con el agua ni altera el sabor. Su función física es actuar como un espejo térmico que refleja la radiación infrarroja hacia el interior, reduciendo la tercera vía de pérdida de calor y mejorando la conservación entre un 15 % y un 20 %.",
+  "products": [
+    {
+      "name": "Simple Modern Summit",
+      "badge": "Ejemplo triple pared con cobre",
+      "bestFor": "Mantener agua fría 24+ horas a precio contenido en oficina o coche",
+      "category": "Botella térmica triple aislamiento",
+      "capacitySpec": "650 ml (22 oz) / 946 ml (32 oz)",
+      "thermalSpec": "24+ h frío / 12 h calor (cobre interior)",
+      "priceRange": "20 € – 28 €",
+      "keySpecs": [
+        "Doble pared de acero 18/8 + capa de cobre en cámara de vacío",
+        "Interior en contacto con la bebida 100 % acero inoxidable 18/8",
+        "Incluye tapón con pajita y tapón Chug en muchos packs"
+      ],
+      "pros": [
+        "Excelente rendimiento térmico por debajo de 28 euros",
+        "Cero condensación exterior incluso en climas muy húmedos"
+      ],
+      "cons": [
+        "El cuerpo pintado requiere lavado a mano para preservar el acabado"
+      ],
+      "analysis": "La serie Summit de Simple Modern popularizó en Amazon el concepto de triple pared con baño de cobre a precio accesible. Gracias a la película de cobre dentro de la cámara de vacío, logra competir en retención de frío con marcas que cuestan casi el doble, manteniendo intacto el acero 18/8 en contacto con el agua.",
+      "queryES": "Simple Modern Summit botella",
+      "queryUS": "Simple Modern Summit water bottle"
+    },
+    {
+      "name": "Miniland Thermetic",
+      "badge": "Triple capa para bebés",
+      "bestFor": "Mantener purés o agua de biberón a temperatura estable fuera de casa",
+      "category": "Termo infantil triple capa con cobre",
+      "capacitySpec": "500 ml / 600 ml",
+      "thermalSpec": "Hasta 12 h calor sólido / 24 h líquido",
+      "priceRange": "24 € – 32 €",
+      "keySpecs": [
+        "Acero inoxidable 304 (18/8) con cámara de vacío y capa de cobre",
+        "Diseñado para papillas, leche caliente y agua de fórmula",
+        "Tapa de rosca hermética con tacto suave exterior"
+      ],
+      "pros": [
+        "Muy fiable para tomas nocturnas o paseos largos con bebés",
+        "Totalmente seguro al estar el cobre aislado dentro del vacío"
+      ],
+      "cons": [
+        "Boca algo justa en el modelo de líquidos para meter cucharas"
+      ],
+      "analysis": "En puericultura es frecuente ver la etiqueta 'triple capa con cobre' en termos como los de Miniland. En termos pequeños de 500 ml, donde la relación superficie-volumen hace que el calor escape rápido, la barrera reflectante de cobre ayuda a sostener el agua del biberón o el puré en temperatura óptima hasta la toma de la tarde.",
+      "queryES": "Miniland Thermetic termo",
+      "queryUS": "Miniland Thermetic baby thermos"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-pierde-calor-en-termo",
+      "heading": "Las tres vías de transferencia de calor y qué bloquea la capa de cobre",
+      "level": 2,
+      "paragraphs": [
+        "Para entender por qué existe el baño de cobre hay que recordar los tres mecanismos por los que una bebida se enfría o se calienta: conducción, convección y radiación. La cámara de vacío entre las dos paredes de acero inoxidable elimina prácticamente por completo la conducción y la convección, porque no hay moléculas de aire que transporten la energía térmica de una pared a otra.",
+        "Sin embargo, la radiación térmica infrarroja atraviesa el vacío sin necesidad de aire. Una pared de acero inoxidable normal absorbe parte de esa radiación y la reemite hacia el exterior. Al depositar una finísima lámina de cobre (o plata en los antiguos termos de cristal) sobre la cara oculta del cilindro interno, esa superficie de baja emisividad refleja los rayos infrarrojos de vuelta hacia la bebida."
+      ],
+      "table": {
+        "caption": "Cómo bloquea cada capa del termo las pérdidas de temperatura",
+        "headers": [
+          "Capa física",
+          "Mecanismo que frena",
+          "¿Toca la bebida?",
+          "Aporte real al rendimiento"
+        ],
+        "rows": [
+          ["Acero interior 18/8", "Contención higiénica sin olores", "Sí (100 % alimentario)", "Base estructural segura"],
+          ["Cámara de vacío", "Conducción y convección", "No (espacio sellado)", "80–85 % del aislamiento total"],
+          ["Baño de cobre interior", "Radiación infrarroja", "No (cara oculta al vacío)", "+15–20 % extra de horas"],
+          ["Acero exterior 18/8", "Protección mecánica", "No", "Resistencia a golpes y rosca"]
+        ]
+      }
+    },
+    {
+      "id": "toca-el-agua-el-cobre-seguridad",
+      "heading": "¿Toca el agua el cobre? Seguridad alimentaria y mitos",
+      "level": 2,
+      "paragraphs": [
+        "Una duda frecuente entre consumidores es si beber de un termo 'con recubrimiento de cobre' puede liberar exceso de cobre en el agua o provocar sabor metálico. La respuesta es rotunda: no, porque el cobre está depositado por el lado de fuera del vaso interior, sellado herméticamente dentro de la cámara de vacío entre ambos aceros.",
+        "El líquido únicamente está en contacto con la cara interna del acero inoxidable 18/8 (AISI 304). De hecho, si cortaras un termo de triple capa por la mitad con una sierra radial, verías el brillo rojizo del cobre únicamente en el hueco cerrado entre las dos chapas metálicas."
+      ],
+      "callout": {
+        "label": "Diferencia con botellas de cobre ayurvédicas",
+        "text": "No confundas un termo de acero con baño de cobre en el vacío (como Simple Modern o Miniland) con las jarras ayurvédicas de cobre macizo sin acero, donde el agua sí toca el cobre directamente y no tienen aislamiento térmico."
+      }
+    },
+    {
+      "id": "doble-capa-vs-triple-capa-marketing",
+      "heading": "Doble pared frente a triple capa: cuánto marketing hay detrás",
+      "level": 2,
+      "paragraphs": [
+        "En términos comerciales, muchas marcas llaman 'triple aislamiento' o 'triple capa' al conjunto formado por pared interna + baño de cobre + pared externa (sumando el vacío). Esto puede llevar a pensar que existen tres paredes metálicas gruesas, cuando en realidad son dos paredes de acero y un recubrimiento reflectante de micras de espesor.",
+        "Aun así, el beneficio físico es real, sobre todo en botellas de capacidad media (500–750 ml) y con líquidos muy calientes, donde la pérdida por radiación infrarroja es proporcionalmente mayor que en agua fría."
+      ],
+      "bullets": [
+        "En agua fría con hielo: aporta alrededor de 2 a 4 horas extra de conservación.",
+        "En café o puré caliente (> 80 °C): reduce la caída térmica inicial de forma apreciable.",
+        "No sustituye a un buen tapón aislado: por la tapa se pierde hasta el 40 % del calor."
+      ]
+    },
+    {
+      "id": "como-saber-si-termo-lleva-cobre",
+      "heading": "Cómo saber si un termo lleva baño de cobre y cuándo compensa",
+      "level": 2,
+      "paragraphs": [
+        "Dado que la capa de cobre es completamente invisible desde fuera y desde la boca del termo, la única forma de saberlo es revisar la ficha técnica del fabricante bajo términos como 'copper-lined vacuum', 'triple insulation' o 'triple capa con cobre'.",
+        "Compensa especialmente en termos de capacidad pequeña o media (350–600 ml) pensados para mantener bebidas calientes más de 8 horas o en biberones y papillas infantiles, donde la superficie radiante es alta respecto al volumen de líquido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El recubrimiento de cobre de un termo toca la bebida?",
+      "answer": "No. El baño de cobre se aplica en la cara externa de la pared interior, quedando encerrado dentro de la cámara sellada al vacío. Tu bebida solo toca acero inoxidable 18/8."
+    },
+    {
+      "question": "¿Es mejor un termo con baño de cobre que uno sin él?",
+      "answer": "A igualdad de grosor de acero, calidad de vacío y diseño de tapón, un termo con capa de cobre refleja mejor la radiación térmica y retiene la temperatura entre un 15 % y un 20 % más de tiempo."
+    },
+    {
+      "question": "¿Por qué no todos los termos de gama alta anuncian 'triple capa'?",
+      "answer": "Muchas marcas premium como YETI, Thermos o Zojirushi ya incorporan láminas reflectoras o recubrimientos internos de cobre en sus cámaras de vacío desde hace décadas sin usar el término comercial 'triple capa'."
+    },
+    {
+      "question": "¿Pesa más una botella por llevar baño de cobre?",
+      "answer": "No de forma perceptible. La película de cobre depositada por galvanoplastia o pulverización tiene un grosor de unas pocas micras y añade apenas un par de gramos al peso total."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "stanley-classic-legendary-bottle-analisis-opiniones",
+    "thermos-stainless-king-1-2l-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": 70,
+  "slug": "tamano-peso-botella-termica-ninos-segun-edad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-infantiles-bebes",
+  "title": "Qué Capacidad y Peso de Botella Elegir para Niños Según su Edad",
+  "metaDescription": "Tabla por tramos (Guardería 1–3 años: 300 ml; Infantil 3–5 años: 350 ml; Primaria 6–9 años: 450–500 ml; 10+ años: 600 ml) para cuidar su espalda.",
+  "primaryKeyword": "que tamaño botella agua llevar colegio segun edad",
+  "secondaryKeywords": [
+    "capacidad botella escolar infantil",
+    "peso mochila botella colegio",
+    "cuantos ml bebe niño colegio"
+  ],
+  "searchIntentSummary": "Guía práctica por edades para familias.",
+  "amazonBrandsModels": [
+    "Thermos FUNtainer 355 ml",
+    "Owala Kids FreeSip 470 ml"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "De 300 ml (guardería) a 600 ml (pre-adolescentes)",
+    "hotColdHours": "12 h agua fría en patio y aula",
+    "materialGrade": "Acero 18/8 ligero con boquilla de silicona",
+    "lidType": "Botón abatible con pajita interna",
+    "cupHolderFit": "Bolsillos laterales de mochila escolar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La capacidad ideal de la botella térmica escolar depende de la edad y el peso que pueda cargar el niño sin sobrecargar su mochila: 300 ml (10 oz) para guardería de 1 a 3 años, 355 ml (12 oz) para infantil de 3 a 5 años, 470–500 ml (16 oz) para primaria de 6 a 9 años y 600–700 ml a partir de los 10 años. Llenar de más una botella de 750 ml añade casi un kilo innecesario a la espalda.",
+  "comparisonTable": {
+    "caption": "Tabla de capacidad, peso lleno y diámetro recomendado por edad escolar",
+    "headers": [
+      "Tramo de edad",
+      "Capacidad recomendada",
+      "Peso aprox. llena",
+      "Diámetro máx. bolsillo",
+      "Tipo de cierre ideal"
+    ],
+    "rows": [
+      [
+        "Guardería (1–3 años)",
+        "250 – 300 ml",
+        "450 – 520 g",
+        "65 – 70 mm",
+        "Pajita blanda con botón fácil"
+      ],
+      [
+        "Infantil (3–5 años)",
+        "350 – 360 ml (12 oz)",
+        "580 – 650 g",
+        "68 – 72 mm",
+        "Flip Straw / FUNtainer con botón"
+      ],
+      [
+        "Primaria (6–9 años)",
+        "470 – 500 ml (16 oz)",
+        "720 – 800 g",
+        "72 – 76 mm",
+        "Botón protector (Owala Kids / Hydro Flask)"
+      ],
+      [
+        "Pre-adolescentes (10+ años)",
+        "600 – 710 ml (20–24 oz)",
+        "900 – 1.050 g",
+        "75 – 80 mm",
+        "FreeSip, rosca rápida o boquilla deportiva"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos FUNtainer Botella Térmica Infantil 355 ml (12 oz)",
+      "badge": "Referencia para 3 a 6 años",
+      "bestFor": "Educación infantil y primeros cursos de primaria por su botón fácil y peso contenido",
+      "capacitySpec": "355 ml (12 oz)",
+      "thermalSpec": "12 h agua fría",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 de doble pared al vacío (240 g en vacío)",
+        "Tapa higiénica con pulsador grande adaptado a dedos pequeños",
+        "Asa superior integrada y pajita de silicona suave reemplazable"
+      ],
+      "pros": [
+        "Peso total llena inferior a 600 gramos",
+        "Se venden packs de pajitas de repuesto baratas en Amazon"
+      ],
+      "cons": [
+        "Solo apta para bebidas frías o a temperatura ambiente",
+        "A partir de los 7 años en verano puede quedarse justa sin rellenar"
+      ],
+      "analysis": "La Thermos FUNtainer de 355 ml es el estándar en mochilas de infantil porque combina dos factores que los padres suelen pasar por alto: un botón frontal lo bastante blando para que un niño de 3 años lo abra solo, y un peso total llena de apenas 595 gramos. Su diámetro de 69 mm entra sin forzar en mochilas pequeñas de guardería.",
+      "queryES": "Thermos FUNtainer 355 ml",
+      "queryUS": "Thermos FUNtainer 12 oz"
+    },
+    {
+      "name": "Owala Kids FreeSip 470 ml (16 oz)",
+      "badge": "Ideal para Primaria (6–10 años)",
+      "bestFor": "Jornada escolar completa con patio y educación física sin derrames",
+      "capacitySpec": "470 ml (16 oz)",
+      "thermalSpec": "24 h agua fría",
+      "priceRange": "24 € – 30 €",
+      "keySpecs": [
+        "Boquilla oculta bajo tapa con botón y asa de bloqueo",
+        "Permite beber por pajita interna o inclinando la botella",
+        "Sellado al vacío libre de plomo"
+      ],
+      "pros": [
+        "Mantiene la boquilla limpia si la botella cae en el patio",
+        "470 ml cubren la mañana entera sin necesidad de fuentes escolares"
+      ],
+      "cons": [
+        "Más alta (22 cm) que una FUNtainer para mochilas diminutas",
+        "Llena ronda los 790 gramos"
+      ],
+      "analysis": "Cuando pasan a Primaria, los niños beben más durante el recreo y la clase de gimnasia. La Owala Kids FreeSip de 470 ml aporta ese margen extra manteniendo la boquilla protegida de la arena o el polvo del patio bajo su tapa abatible.",
+      "queryES": "Owala Kids FreeSip 16 oz",
+      "queryUS": "Owala Kids FreeSip 16 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "impacto-del-peso-en-la-mochila-escolar",
+      "heading": "Por qué no debes comprar una botella de 750 ml 'para que le dure más'",
+      "level": 2,
+      "paragraphs": [
+        "Los pediatras recomiendan que la mochila escolar cargada no supere el 10–15 % del peso corporal del niño. Para un alumno de 6 años que pesa 21 kg, el límite saludable total de libros, estuche, almuerzo y agua es de apenas 2,5 a 3 kg.",
+        "Una botella térmica vacía de acero de 750 ml pesa unos 380 gramos; llena de agua supera los 1.130 gramos. Es decir, casi la mitad de todo el peso recomendado se iría solo en agua que la mayoría de niños ni siquiera termina en una mañana de 5 horas."
+      ]
+    },
+    {
+      "id": "hidratacion-real-por-edades-en-colegio",
+      "heading": "Cuánta agua bebe realmente un niño durante la jornada escolar",
+      "level": 2,
+      "paragraphs": [
+        "En una mañana lectiva estándar de 9:00 a 14:00 (con un recreo de 30 minutos), el consumo medio en aula climatizada es menor del que imaginamos, salvo en días de más de 28 °C o jornadas con deporte intenso:"
+      ],
+      "bullets": [
+        "1–3 años: 200–300 ml (basta con 300 ml, fácil de sujetar con dos manos).",
+        "3–5 años: 300–350 ml (355 ml es el equilibrio exacto de peso y autonomía).",
+        "6–9 años: 400–500 ml (470–500 ml evitan colas en la fuente del patio).",
+        "10+ años: 550–700 ml (ya manejan mochilas más grandes y entrenan extraescolares)."
+      ],
+      "callout": {
+        "label": "Truco si tiene clase de Educación Física",
+        "text": "Si tu hijo tiene fuentes de agua potable en el colegio, una botella de 355–470 ml rellenable en el recreo siempre es mejor para su espalda que cargar con un litro desde las 8:30 de la mañana."
+      }
+    },
+    {
+      "id": "diametro-de-la-botella-y-bolsillos-laterales",
+      "heading": "Cuidado con el diámetro: muchas botellas no caben en mochilas infantiles",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar, mide la malla elástica lateral de su mochila. Las mochilas preescolares de 30 cm de altura suelen tener bolsillos laterales de apenas 70 mm de ancho. Una botella deportiva de 500 ml con base de 76 mm rasgará la costura de la malla en dos semanas o irá suelta dentro de la mochila junto a los cuadernos.",
+        "Comprueba también que el niño pueda abrir y cerrar el tapón solo sin ayuda del profesor: las tapas de botón con boquilla oculta como Thermos FUNtainer u Owala Kids requieren mucha menos fuerza que desenroscar una rosca apretada."
+      ]
+    },
+    {
+      "id": "limpieza-y-etiquetado-escolar",
+      "heading": "Mantenimiento diario y etiquetado para no perderla en el colegio",
+      "level": 2,
+      "paragraphs": [
+        "En aulas de infantil y primaria es muy habitual que varios compañeros lleven la misma botella térmica. Coloca una etiqueta de vinilo impermeable con el nombre en el cuerpo de acero o una banda de silicona personalizada en la base para evitar confusiones.",
+        "Vacía y seca la botella cada tarde al llegar a casa, desmontando la pajita de silicona al menos dos veces por semana para lavarla con un cepillo fino y evitar acumulación de biopelícula."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor una botella de acero inoxidable o de plástico Tritan para un niño de 4 años?",
+      "answer": "El acero inoxidable 18/8 al vacío conserva el agua fresca en verano y resiste caídas en el patio sin agrietarse, pero pesa unos 120 g más que el Tritan. En tamaños de 350 ml esa diferencia es mínima y compensa por higiene y frescura."
+    },
+    {
+      "question": "¿Puedo llenar la botella infantil con leche o zumo?",
+      "answer": "Para el colegio es mucho mejor llevar solo agua. La leche y los zumos azucarados fermentan rápido si pasan horas fuera de la nevera y dejan residuos difíciles de limpiar dentro de la pajita de silicona."
+    },
+    {
+      "question": "¿Cuánto pesa llena una botella térmica de 500 ml?",
+      "answer": "Una botella térmica estándar de acero de 500 ml pesa entre 260 y 310 gramos vacía, por lo que llena de agua alcanza entre 760 y 810 gramos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-infantiles-colegio",
+    "mejores-termos-papillas-biberon-bebe",
+    "thermos-funtainer-botella-infantil-analisis",
+    "thermos-funtainer-food-jar-infantil-analisis"
+  ]
+}

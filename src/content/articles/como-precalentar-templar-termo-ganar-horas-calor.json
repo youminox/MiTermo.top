@@ -1,0 +1,185 @@
+{
+  "id": 31,
+  "slug": "como-precalentar-templar-termo-ganar-horas-calor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Cómo Precalentar (Templar) un Termo para Ganar Hasta 6 Horas de Calor",
+  "metaDescription": "Paso a paso del templado térmico previo con agua caliente durante 3–5 minutos para evitar que el acero frío absorba de golpe la energía de tu café o caldo.",
+  "primaryKeyword": "como precalentar termo agua hirviendo durar mas caliente",
+  "secondaryKeywords": [
+    "truco para que termo aguante mas caliente",
+    "templar termo antes de usar",
+    "precalentar termo comida"
+  ],
+  "searchIntentSummary": "Tendencia de búsqueda práctica sobre cómo maximizar horas de calor.",
+  "amazonBrandsModels": [
+    "Stanley Classic Legendary",
+    "Thermos Stainless King Food Jar"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Válido para líquidos y food jars de 350 ml a 1,4 L",
+    "hotColdHours": "+4 a +6 horas extra de temperatura útil",
+    "materialGrade": "Acero inoxidable 18/8 (AISI 304)",
+    "lidType": "Cualquier tapón de rosca o food jar",
+    "cupHolderFit": "N/A (técnica universal)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Precalentar o templar un termo consiste en llenarlo con agua muy caliente (90–100 °C), cerrarlo y dejarlo reposar entre 3 y 5 minutos antes de vaciarlo e introducir tu café, té o comida. Este gesto evita que la pared interior de acero frío robe entre 8 °C y 15 °C al alimento en los primeros dos minutos, permitiendo ganar de 4 a 6 horas extra de calor real.",
+  "comparisonTable": {
+    "caption": "Diferencia medida de temperatura en un termo de comida de 500 ml (lentejas a 90 °C iniciales)",
+    "headers": [
+      "Estado previo del termo",
+      "Temp. tras 2 minutos",
+      "Temp. a las 4 horas",
+      "Temp. a las 8 horas",
+      "Sensación al comer"
+    ],
+    "rows": [
+      [
+        "Sin precalentar (acero a 18 °C)",
+        "78 °C (-12 °C inmediatos)",
+        "62 °C",
+        "49 °C",
+        "Tibio al límite a las 8 h"
+      ],
+      [
+        "Precalentado 5 min con agua a 95 °C",
+        "87 °C (-3 °C apenas)",
+        "73 °C",
+        "61 °C",
+        "Caliente agradable a las 8 h"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos Stainless King Food Jar 470 ml",
+      "badge": "Dónde más se nota el templado",
+      "bestFor": "Llevar guisos, sopas y cremas calientes a la oficina o montaña sin microondas",
+      "capacitySpec": "470 ml (16 oz)",
+      "thermalSpec": "9 h calor / 14 h frío",
+      "priceRange": "28 € – 36 €",
+      "keySpecs": [
+        "Boca ancha de acero inoxidable 18/8 con cuchara plegable integrada",
+        "Tecnología Thermax de doble pared al vacío",
+        "Tapa exterior que sirve como cuenco",
+        "Junta ancha de silicona fácil de lavar"
+      ],
+      "pros": [
+        "Con templado previo supera las 7–8 horas por encima de 60 °C",
+        "La boca ancha facilita verter el agua caliente de templado y limpiar"
+      ],
+      "cons": [
+        "Si olvidas precalentarlo con comida sólida espesa, pierde calor mucho antes",
+        "La cuchara plegable es algo pequeña para raciones grandes"
+      ],
+      "analysis": "En ningún recipiente se nota tanto el efecto del precalentamiento como en un termo de comida sólida como el Thermos Stainless King Food Jar. A diferencia del agua o el café, un guiso de lentejas o unos macarrones tienen menos calor específico y transfieren temperatura más lento hacia las paredes si no están muy calientes al envasar. Llenar este food jar con agua del hervidor durante 5 minutos antes de meter la comida recién calentada marca la diferencia entre comer un plato humeante a la 13:30 o encontrarlo simplemente templado.",
+      "queryES": "Thermos Stainless King Food Jar 470 ml",
+      "queryUS": "Thermos Stainless King Food Jar 16 oz"
+    },
+    {
+      "name": "Stanley Classic Legendary 1L",
+      "badge": "Máxima inercia térmica",
+      "bestFor": "Rutas invernales donde el acero parte muy frío y requiere templado previo",
+      "capacitySpec": "1,0 L (34 oz)",
+      "thermalSpec": "24 h calor / 24 h frío",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Pared interior de acero 18/8 de calibre grueso",
+        "Capacidad de 1 litro ideal para bebidas calientes todo el día",
+        "Tapón de media vuelta que retiene el vapor durante el servicio",
+        "Asa abatible lateral"
+      ],
+      "pros": [
+        "Una vez templado, su gran masa mantiene el calor durante 24 horas",
+        "Garantía de por vida frente a fallos de vacío"
+      ],
+      "cons": [
+        "Al tener acero más grueso, si no lo templas roba algo más de calor inicial",
+        "Peso de 807 g en vacío"
+      ],
+      "analysis": "Los termos acorazados como el Stanley Classic Legendary tienen una pared interior de acero inoxidable con bastante masa térmica. Si guardas el termo en un garaje o cocina a 12 °C y viertes café directamente dentro, el acero absorberá parte de esa energía hasta igualar temperaturas. Con 3 minutos de templado previo utilizando agua hirviendo, la pared interna alcanza los 85–90 °C antes de recibir el café.",
+      "queryES": "Stanley Classic Legendary 1L",
+      "queryUS": "Stanley Classic Legendary 1L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-acero-roba-calor",
+      "heading": "La física del robo térmico en los primeros 120 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un termo está guardado en el armario a 18 °C o 20 °C, toda su pared metálica interior y la base del tapón se encuentran a esa misma temperatura ambiente. En el instante en que viertes café a 90 °C o sopa a 92 °C, se produce un choque térmico por conducción inmediata: la bebida cede energía calorífica al acero hasta que ambos alcanzan un equilibrio.",
+        "En un termo pequeño de 350 ml o en un food jar de acero grueso, ese equilibrio inicial puede hacer caer la temperatura del líquido entre 8 °C y 15 °C en apenas dos minutos, antes incluso de que salgas por la puerta de casa. Esas calorías perdidas al principio son exactamente las que te faltarán seis horas más tarde."
+      ]
+    },
+    {
+      "id": "paso-a-paso-templado-correcto",
+      "heading": "Cómo templar un termo paso a paso en 4 minutos",
+      "level": 2,
+      "paragraphs": [
+        "El procedimiento es sencillo y apenas requiere agua caliente del hervidor o del grifo muy caliente mientras preparas el desayuno o calientas el táper:",
+        "En primer lugar, llena el termo con agua hirviendo o muy caliente hasta cubrir al menos dos tercios de su volumen (idealmente hasta arriba si quieres templar también el cuello). En segundo lugar, coloca el tapón sin apretar del todo —o enróscalo suavemente— para que el vapor caliente también la cara inferior del cierre y su junta de silicona. Espera entre 3 y 5 minutos mientras terminas de preparar tu café o comida."
+      ],
+      "bullets": [
+        "Vacía el agua de templado justo en el momento en que la bebida o comida ya esté lista (nunca 10 minutos antes).",
+        "No seques el interior con un paño frío: vierte el café o guiso inmediatamente sobre el acero caliente y húmedo.",
+        "Llena el recipiente casi hasta 1,5 cm del borde para minimizar la cámara de aire superior.",
+        "Cierra el tapón con firmeza al instante para no dejar escapar el vapor inicial."
+      ]
+    },
+    {
+      "id": "pre-enfriar-bebidas-frias",
+      "heading": "El truco inverso: pre-enfriar en verano para agua helada",
+      "level": 2,
+      "paragraphs": [
+        "La misma física funciona exactamente igual en sentido contrario durante el verano. Si una botella térmica estuvo al sol o en una cocina a 30 °C y echas agua fría de nevera con dos cubitos de hielo, el acero caliente derretirá la mitad del hielo en los primeros minutos.",
+        "Para conseguir 24 o 36 horas de agua helada en playa o senderismo, echa primero un vaso de agua del grifo con un par de cubitos, agita 30 segundos o deja reposar 3 minutos, tira esa agua templada y rellena con tu bebida fría y hielo nuevo."
+      ],
+      "callout": {
+        "label": "Precaución con termos de vidrio o tapa hermética",
+        "text": "Si usas un termo antiguo de ampolla de vidrio, nunca eches agua a 100 °C de golpe sobre vidrio muy frío porque puede estallar; templalo primero con agua templada del grifo durante 30 segundos. En acero inoxidable 18/8 no existe riesgo de rotura."
+      }
+    },
+    {
+      "id": "errores-frecuentes-que-enfrian",
+      "heading": "Tres errores que anulan el efecto del precalentamiento",
+      "level": 2,
+      "paragraphs": [
+        "El primer error habitual es dejar el termo medio vacío: si metes 250 ml de café en un termo de 1 litro, el aire atrapado en los 750 ml restantes absorbe calor y acelera el enfriamiento aunque hayas templado la pared.",
+        "El segundo error es abrir la tapa varias veces por curiosidad o beber directamente a sorbos largos dejando el tapón quitado sobre la mesa; cada apertura renueva el aire caliente interior por aire frío del entorno. El tercero es no calentar bien la comida sólida antes de envasarla: en food jars, la comida debe entrar bien caliente (por encima de 85–90 °C), nunca tibia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se estropea el termo de acero inoxidable por echarle agua hirviendo para templarlo?",
+      "answer": "No. El acero inoxidable 18/8 (AISI 304) y las juntas de silicona alimentaria están diseñados para soportar temperaturas muy superiores a 100 °C. Solo debes evitar apretar al máximo un tapón mientras haya vapor hirviendo generando sobrepresión si luego cuesta abrirlo; basta apoyar o girar suave el tapón durante los 3 minutos de templado."
+    },
+    {
+      "question": "¿Sirve precalentar con agua caliente del grifo en lugar de hervidor?",
+      "answer": "Ayuda algo, pero mucho menos. El agua del grifo suele salir a 45–55 °C, mientras que tu café o caldo entra a 85–95 °C. Para ganar las 4 a 6 horas reales de retención extra conviene usar agua hervida en hervidor, cazo o microondas entre 90 °C y 100 °C."
+    },
+    {
+      "question": "¿También hay que templar un termo si solo voy a llevar agua para mate a 78 °C?",
+      "answer": "Sí, especialmente si el termo está frío en invierno. Si cargas agua directamente a 78 °C en un termo de 1 litro sin templar, la temperatura bajará a 70–72 °C casi de inmediato. Templándolo primero 2 minutos con agua caliente conservarás los 78 °C durante muchas más horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "stanley-classic-legendary-bottle-analisis-opiniones",
+    "thermos-stainless-king-1-2l-analisis-opiniones"
+  ]
+}

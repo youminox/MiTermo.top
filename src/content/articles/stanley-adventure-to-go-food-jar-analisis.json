@@ -1,0 +1,229 @@
+{
+  "id": 117,
+  "slug": "stanley-adventure-to-go-food-jar-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "Stanley Adventure To-Go Food Jar (530 ml): Análisis Compacto",
+  "metaDescription": "Análisis del formato moderno y más ligero de Stanley para comida diaria: silueta estrecha para bolso o mochila, 6 horas de calor y cierre 100% estanco.",
+  "primaryKeyword": "stanley adventure to go food jar analisis",
+  "secondaryKeywords": [
+    "stanley adventure food jar opiniones",
+    "termo comida compacto stanley"
+  ],
+  "searchIntentSummary": "Reseña individual del Stanley Adventure To-Go Food Jar.",
+  "amazonBrandsModels": [
+    "Stanley Adventure To-Go Food Jar",
+    "Thermos Stainless King Food Jar",
+    "Mepal Ellipse"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "530 ml (18 oz)",
+    "hotColdHours": "6 h calor / 6 h frío",
+    "materialGrade": "Acero inoxidable 18/8 reciclado sin BPA",
+    "lidType": "Tapa roscada ancha 100 % estanca (usable como bol)",
+    "cupHolderFit": "Diámetro 100 mm (para bolso o mochila, no posavasos)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "9 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Stanley Adventure To-Go Food Jar de 530 ml es la alternativa más estilizada y ligera de Stanley para llevar una ración individual de guiso, crema o pasta caliente a la oficina o la universidad. Frente al modelo Classic Food Jar, reduce el peso y el grosor exterior para caber con comodidad en mochilas urbanas sin abultar, manteniendo 6 horas reales de calor y cierre 100 % hermético. Su punto débil es que no incluye cuchara plegable integrada.",
+  "comparisonTable": {
+    "caption": "Stanley Adventure To-Go Food Jar frente a Thermos Stainless King y Mepal Ellipse",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Calor real",
+      "Cuchara incluida",
+      "Peso vacío",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Stanley Adventure To-Go Food Jar",
+        "530 ml",
+        "6 h",
+        "No",
+        "360 g",
+        "32 € – 40 €"
+      ],
+      [
+        "Thermos Stainless King Food Jar",
+        "470 ml",
+        "9 h",
+        "Sí (plegable en tapa)",
+        "390 g",
+        "28 € – 36 €"
+      ],
+      [
+        "Mepal Ellipse Lunch Pot",
+        "500 ml + 200 ml",
+        "6–8 h",
+        "No",
+        "450 g",
+        "28 € – 35 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stanley Adventure To-Go Food Jar",
+      "badge": "Diseño más compacto",
+      "bestFor": "Oficina, universidad y mochila diaria con ración individual de comida caliente",
+      "capacitySpec": "530 ml (18 oz)",
+      "thermalSpec": "6 h calor / 6 h frío",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 de perfil delgado (360 g vacío)",
+        "Tapa exterior aislada de doble función (cierre + pequeño cuenco/tapa)",
+        "Boca ancha de 78 mm para comer directamente con cuchara normal",
+        "Apto para lavavajillas en bandeja superior"
+      ],
+      "pros": [
+        "Mucho más ligero y estilizado que el Stanley Classic Food Jar tradicional",
+        "Cierre 100 % estanco: soporta caldos y cremas tumbado en el bolso",
+        "Boca ancha muy cómoda para lavar a mano"
+      ],
+      "cons": [
+        "No trae cuchara integrada en la tapa (toca llevar cubierto aparte)",
+        "Retención térmica de 6 h, algo menor que Thermos Stainless King (9 h)"
+      ],
+      "analysis": "Quien ha usado alguna vez los termos de comida clásicos de Stanley sabe que son casi indestructibles, pero también pesados y voluminosos dentro de una mochila urbana. La línea Adventure To-Go corrige ese exceso de volumen manteniendo la esencia de la marca: acero 18/8 de calidad, rosca profunda con junta de silicona gruesa que no pierde ni una gota de caldo y una tapa superior limpia que puedes usar como apoyo o pequeño plato. Sus 530 ml son la medida exacta para una ración generosa de lentejas, arroz caldoso, crema de verduras o fruta fresca en verano. Si preparas la comida a las 8:00 de la mañana y comes a las 13:30–14:00 (con un precalentado previo de 3 minutos), la comida llega perfectamente caliente a la mesa sin necesidad de microondas.",
+      "queryES": "Stanley Adventure To-Go Food Jar",
+      "queryUS": "Stanley Adventure To-Go Food Jar"
+    },
+    {
+      "name": "Thermos Stainless King Food Jar 470 ml",
+      "badge": "Mayor retención y cuchara incluida",
+      "bestFor": "Quien come más de 7–8 horas después de salir de casa y quiere cuchara plegable",
+      "capacitySpec": "470 ml (16 oz)",
+      "thermalSpec": "9 h calor / 14 h frío",
+      "priceRange": "28 € – 36 €",
+      "keySpecs": [
+        "Incluye cuchara plegable de acero alojada en el tapón",
+        "Tapa exterior de acero que sirve como bol de servicio",
+        "Aislamiento Thermax de alto rendimiento"
+      ],
+      "pros": [
+        "Aguanta entre 2 y 3 horas más de calor real que el Adventure To-Go",
+        "No necesitas acordarte de coger cuchara cada mañana"
+      ],
+      "cons": [
+        "Estética más industrial y 60 ml menos de capacidad",
+        "La cuchara plegable resulta algo corta para llegar al fondo sin mancharse los nudillos"
+      ],
+      "analysis": "El Thermos Stainless King es el rival directo más duro del Stanley Adventure To-Go. Gana en horas de aislamiento (hasta 9 horas en caliente frente a 6) y en comodidad por incluir cuchara plegable bajo la tapa, aunque tiene algo menos de capacidad (470 ml) y un diseño menos minimalista.",
+      "queryES": "Thermos Stainless King Food Jar 470",
+      "queryUS": "Thermos Stainless King Food Jar 16 oz"
+    },
+    {
+      "name": "Mepal Ellipse Termo Comida",
+      "badge": "Mejor con compartimento superior",
+      "bestFor": "Yogur con granola, sopas con picatostes o platos que requieren separar ingredientes",
+      "capacitySpec": "500 ml + 200 ml superior",
+      "thermalSpec": "6–8 h calor / 12 h frío",
+      "priceRange": "28 € – 35 €",
+      "keySpecs": [
+        "Compartimento superior roscado de 200 ml independiente",
+        "Acero inoxidable 18/8 con diseño cilíndrico elegante",
+        "100 % hermético"
+      ],
+      "pros": [
+        "Permite llevar queso rallado, frutos secos o picatostes sin que se reblandezcan",
+        "Acabado muy limpio para oficina"
+      ],
+      "cons": [
+        "El recipiente superior no es térmico",
+        "Un poco más pesado al sumar dos compartimentos"
+      ],
+      "analysis": "Si sueles llevar crema de calabaza y quieres añadir semillas o picatostes crujientes justo antes de comer, el Mepal Ellipse resuelve ese detalle con su tapa superior de 200 ml. Para guisos únicos sin acompañamiento seco, el Stanley Adventure To-Go es más compacto.",
+      "queryES": "Mepal Ellipse termo comida",
+      "queryUS": "Mepal Ellipse insulated lunch pot"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-adventure-vs-classic",
+      "heading": "Adventure To-Go frente a Stanley Classic Food Jar: qué ha cambiado",
+      "level": 2,
+      "paragraphs": [
+        "El Stanley Classic Food Jar tradicional (disponible con spork lateral) utiliza una pared exterior más gruesa y un tapón más alto, lo que dispara su peso y ocupa bastante espacio en una mochila compartida con el portátil. La serie Adventure To-Go reduce el espesor exterior manteniendo acero 18/8 reciclado y simplifica las líneas.",
+        "El resultado es un termo de 530 ml con 360 g de peso vacío (frente a más de 500 g de modelos clásicos equivalentes) que entra sin forzar las cremalleras en bolsos diarios o mochilas escolares."
+      ],
+      "callout": {
+        "label": "Cómo sacar 7–8 horas de calor real",
+        "text": "Como su aislamiento estándar está calibrado para 6 horas, precalentar el interior con agua hirviendo durante 3 minutos antes de meter el guiso bien caliente (85–90 °C) te permite ganar entre 1,5 y 2 horas adicionales por encima de 60 °C."
+      }
+    },
+    {
+      "id": "boca-ancha-y-seguridad-alimentaria",
+      "heading": "Boca ancha de 78 mm y regla de temperatura en comida",
+      "level": 2,
+      "paragraphs": [
+        "Un termo de comida con boca estrecha obliga a mancharte los dedos con el borde de la rosca al intentar apurar el fondo. Los 78 mm de abertura del Adventure To-Go permiten usar una cuchara sopera normal con comodidad y limpiar las esquinas inferiores con una esponja estándar.",
+        "Por seguridad alimentaria, recuerda llenar el termo con la comida recién hervida o muy caliente (por encima de 80 °C) y no dejar alimentos perecederos (carne, pescado, arroz o lácteos) más de 5–6 horas si la temperatura interna cae por debajo de 60 °C."
+      ]
+    },
+    {
+      "id": "estanqueidad-y-limpieza",
+      "heading": "Prueba de fugas con caldos y limpieza sin olores",
+      "level": 2,
+      "paragraphs": [
+        "La junta de silicona blanca alojada en el tapón interior sella sobre un labio liso de acero, impidiendo fugas incluso con caldos líquidos o gazpacho en verano. Tras usarlo con guisos especiados o tomate, retira la junta con la punta de una cuchara para lavarla aparte y deja el termo abierto toda la noche."
+      ],
+      "bullets": [
+        "Precalienta siempre con agua caliente antes de cargar sopas o purés.",
+        "Llena hasta 1 cm por debajo de la rosca para que la comida mantenga mejor la inercia térmica.",
+        "Nunca metas el termo en el microondas para recalentar el contenido."
+      ]
+    },
+    {
+      "id": "comidas-ideales-530-ml",
+      "heading": "Qué platos rinden mejor en los 530 ml del Adventure To-Go",
+      "level": 2,
+      "paragraphs": [
+        "Los 530 ml ofrecen la capacidad justa para platos de cuchara húmedos como lentejas estofadas, crema de calabaza, fabada, curry con arroz o pasta corta con salsa. Los alimentos con caldo o salsa densa conservan mucha más energía térmica que los alimentos secos (como filetes empanados o patatas fritas), que además se reblandecen con el propio vapor atrapado.",
+        "En verano puedes aprovechar exactamente el mismo envase preenfriado durante 5 minutos con agua y hielo para llevar macedonia de fruta fresca, yogur con chía o gazpacho bien frío durante toda la jornada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir el Stanley Adventure To-Go Food Jar de 530 ml",
+    "paragraphs": [
+      "El Stanley Adventure To-Go es la opción ideal si comes fuera de casa entre 4 y 6 horas después de salir (horario típico de oficina, instituto o universidad) y buscas un termo estético, ligero y fácil de meter en cualquier bolso sin que parezca una cantimplora de acampada.",
+      "Si en cambio trabajas en turnos largos donde pasan 8 o 9 horas hasta la comida, o prefieres no llevar cubiertos aparte en la mochila, el Thermos Stainless King de 470 ml te dará mayor margen térmico y cuchara plegable integrada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Stanley Adventure To-Go Food Jar incluye cuchara o tenedor?",
+      "answer": "No, este modelo de 530 ml no trae cubierto acoplado en el lateral ni plegable en la tapa. Tendrás que llevar tu propia cuchara aparte en la bolsa."
+    },
+    {
+      "question": "¿Gotea si llevo sopa o crema de verduras tumbada en la mochila?",
+      "answer": "No. Su tapón interior roscado incorpora una junta gruesa de silicona que sella al 100 % frente a líquidos, siempre que no llenes por encima de la línea de la rosca."
+    },
+    {
+      "question": "¿Se puede meter el Stanley Adventure To-Go en el lavavajillas?",
+      "answer": "Sí, es apto para lavavajillas en la bandeja superior. Aun así, conviene extraer la junta de silicona del tapón de vez en cuando para eliminar restos de grasa o especias."
+    },
+    {
+      "question": "¿Cuánto aguanta la comida caliente realmente?",
+      "answer": "Precalentando el termo 3 minutos con agua hirviendo y cargando la comida a más de 85 °C, mantiene la comida caliente (por encima de 60 °C) durante unas 6 a 7 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "seguridad-alimentaria-horas-comida-caliente-termo",
+    "que-comidas-aguantan-mejor-termo-solidos"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": 30,
+  "slug": "como-funciona-aislamiento-al-vacio-doble-pared",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Cómo Funciona un Termo al Vacío (Vaso Dewar): Física Explicada",
+  "metaDescription": "Cómo bloquea un termo la conducción, la convección y la radiación infrarroja mediante doble pared de acero, vacío interior y capa reflectante de cobre.",
+  "primaryKeyword": "como funciona un termo aislamiento al vacio doble pared",
+  "secondaryKeywords": [
+    "fisica del termo al vacio",
+    "para que sirve baño cobre termo",
+    "vaso dewar como aisla"
+  ],
+  "searchIntentSummary": "Guía educativa pilar sobre la física del aislamiento térmico.",
+  "amazonBrandsModels": [
+    "Thermos Stainless King 1.2L",
+    "Stanley Classic Legendary"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Aplicable de 350 ml a 1,9 L",
+    "hotColdHours": "12–40 h según volumen y cuello",
+    "materialGrade": "Doble pared AISI 304 + baño de cobre interno",
+    "lidType": "Tapón aislado (principal punto de fuga térmica)",
+    "cupHolderFit": "Depende del diámetro exterior"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un termo moderno (basado en el vaso Dewar inventado en 1892) mantiene las bebidas calientes o frías bloqueando simultáneamente las tres formas de transferencia de calor: su cámara de vacío entre dos paredes de acero elimina la conducción y la convección del aire, un baño interior de cobre o plata refleja la radiación infrarroja, y un tapón aislante reduce las fugas por el cuello.",
+  "comparisonTable": {
+    "caption": "Cómo bloquea un termo moderno cada mecanismo físico de transferencia de calor",
+    "headers": [
+      "Mecanismo térmico",
+      "Cómo escapa el calor",
+      "Solución técnica del termo",
+      "Punto débil restante"
+    ],
+    "rows": [
+      [
+        "Conducción",
+        "Contacto directo entre moléculas del metal",
+        "Separación física mediante vacío (sin contacto)",
+        "Soldadura superior del cuello donde se unen ambas paredes"
+      ],
+      [
+        "Convección",
+        "Movimiento circular de aire entre paredes",
+        "Extracción del aire hasta <0,001 Pa de presión",
+        "Aire atrapado dentro de la cámara si el termo está medio vacío"
+      ],
+      [
+        "Radiación infrarroja",
+        "Ondas electromagnéticas emitidas por el líquido caliente",
+        "Recubrimiento interno de cobre o acabado espejo",
+        "Abertura superior al quitar el tapón"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos Stainless King 1,2 L",
+      "badge": "Referencia en vacío Thermax",
+      "bestFor": "Comprobar en la práctica el rendimiento del vacío de alta depresión y cuello optimizado",
+      "capacitySpec": "1,2 L (40 oz)",
+      "thermalSpec": "24 h calor / 24 h frío",
+      "priceRange": "35 € – 45 €",
+      "keySpecs": [
+        "Doble pared de acero inoxidable 18/8 con cámara sellada al vacío",
+        "Tecnología Thermax que minimiza la pérdida en el cuello soldado",
+        "Tapón Twist and Pour relleno de material aislante",
+        "Peso contenido de 680 g"
+      ],
+      "pros": [
+        "Mantiene más de 65 °C tras 24 horas sin necesidad de paredes gruesas",
+        "Excelente relación entre volumen térmico y superficie exterior"
+      ],
+      "cons": [
+        "Un golpe fuerte puede fisurar la soldadura y anular el vacío",
+        "El asa fija ocupa espacio en mochilas estrechas"
+      ],
+      "analysis": "El Thermos Stainless King de 1,2 litros ilustra con claridad que la eficacia de un termo no depende de cuánto pese la chapa exterior, sino de la calidad del vacío y del diseño del puente térmico superior. Su cámara al vacío reduce prácticamente a cero la conducción y la convección lateral, logrando superar las 24 horas con bebida caliente a pesar de pesar 127 gramos menos que otros modelos clásicos de menor capacidad.",
+      "queryES": "Thermos Stainless King 1.2L",
+      "queryUS": "Thermos Stainless King 1.2L"
+    },
+    {
+      "name": "Stanley Classic Legendary 1L",
+      "badge": "Referencia en protección mecánica",
+      "bestFor": "Proteger la cámara de vacío frente a impactos y caídas en montaña u obra",
+      "capacitySpec": "1,0 L (34 oz)",
+      "thermalSpec": "24 h calor / 24 h frío",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Pared exterior de acero 18/8 reforzada contra abolladuras",
+        "Cámara de vacío sellada sin plomo",
+        "Tapón aislante de media vuelta que evita abrir la boca completa",
+        "Taza superior de doble pared"
+      ],
+      "pros": [
+        "Resiste caídas que romperían el vacío en botellas ligeras",
+        "Garantía de por vida frente a fallos de aislamiento"
+      ],
+      "cons": [
+        "Mayor peso en vacío (807 g)",
+        "Diámetro ancho no apto para portavasos"
+      ],
+      "analysis": "El Stanley Classic Legendary demuestra por qué la robustez de la pared exterior importa tanto como la física del vacío: si una caída abolla la pared externa hasta tocar la pared interna, se crea un puente de conducción metálica directa y el termo deja de aislar al instante. Su carcasa gruesa protege esa separación crítica de apenas unos milímetros.",
+      "queryES": "Stanley Classic Legendary 1L",
+      "queryUS": "Stanley Classic Legendary 1L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-vaso-dewar",
+      "heading": "Del laboratorio de criogenia al café diario: el vaso Dewar",
+      "level": 2,
+      "paragraphs": [
+        "El termo fue inventado en 1892 por el físico escocés James Dewar para almacenar gases licuados a temperaturas cercanas a -200 °C sin que se evaporasen rápido. Su idea fue brillante por simple: construir una botella dentro de otra botella, unirlas únicamente por la boca y extraer todo el aire del espacio intermedio.",
+        "Durante décadas los termos domésticos usaron vidrio plateado porque era fácil de sellar al vacío y muy reflectante, pero se rompían con cualquier golpe. Hoy el vidrio ha sido sustituido casi por completo por acero inoxidable 18/8 soldado por láser en hornos de vacío a más de 1.000 °C."
+      ]
+    },
+    {
+      "id": "vacio-bloquea-conduccion-conveccion",
+      "heading": "Por qué el vacío bloquea la conducción y la convección",
+      "level": 2,
+      "paragraphs": [
+        "Para que el calor viaje por conducción necesita átomos chocando unos con otros; para que viaje por convección necesita un fluido (como aire o agua) que circule transportando energía. Si extraes casi todas las moléculas de aire entre la pared interior y la exterior hasta dejar un vacío técnico, el calor no tiene medio físico por el que avanzar.",
+        "Por eso una botella térmica vacía con paredes llenas de aire normal (sin vacío) aísla muchísimo peor: el aire atrapado entre las dos capas se calienta junto a la pared interna, sube por convección, toca la pared fría exterior y transfiere el calor hacia fuera en cuestión de minutos."
+      ],
+      "callout": {
+        "label": "Mito habitual del vacío",
+        "text": "Un termo de acero con la pared exterior fría al tacto está funcionando bien precisamente porque el vacío impide que el calor interno llegue a la carcasa externa, no porque el acero sea mal conductor."
+      }
+    },
+    {
+      "id": "bano-cobre-radiacion",
+      "heading": "Para qué sirve el baño de cobre dentro de la cámara oculta",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el vacío frena la conducción y la convección, no detiene la radiación electromagnética: todo objeto caliente emite radiación infrarroja que viaja incluso por el espacio vacío, igual que el calor del Sol llega a la Tierra.",
+        "Para frenar esa fuga invisible, los fabricantes de gama media y alta (como Hydro Flask, Thermos, Stanley o YETI) recubren la cara oculta de la pared interior con una lámina microscópica de cobre o la pulen a espejo. El cobre actúa como un escudo térmico que rebota la radiación infrarroja de vuelta hacia el café, añadiendo entre 3 y 6 horas extra de retención sin tocar nunca la bebida."
+      ]
+    },
+    {
+      "id": "cuello-tapon-puente-termico",
+      "heading": "El talón de Aquiles de cualquier termo: el cuello y el tapón",
+      "level": 2,
+      "paragraphs": [
+        "Existe una limitación física inevitable en todo termo: la pared interior y la exterior tienen que unirse en algún punto para cerrar el recipiente, y ese punto es el borde superior del cuello. A través de ese anillo metálico soldado sí existe conducción térmica continua.",
+        "Por este motivo, las botellas térmicas de boca estrecha (35–50 mm) conservan el calor muchas horas más que un food jar o un vaso tumbler de boca ancha (80–90 mm), cuya superficie de fuga en la tapa es mucho mayor. Además, un buen tapón relleno de espuma aislante o con doble pared reduce la pérdida por el extremo superior."
+      ],
+      "bullets": [
+        "A igualdad de tecnología, un termo de 1 litro siempre guarda el calor más horas que uno de 500 ml.",
+        "Las botellas de cuello estrecho pierden menos calor que los vasos anchos con tapa de plástico fino.",
+        "Si un golpe hunde la pared exterior hasta tocar la interior, el vacío o la separación se pierden y el termo empieza a quemar por fuera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El vacío de un termo se desgasta con los años si no recibe golpes?",
+      "answer": "En termos de acero inoxidable soldados por láser de marcas reconocidas, el vacío dura prácticamente toda la vida útil del producto. Solo se pierde si una soldadura sufre una microfisura por caída fuerte, defecto de fábrica o congelación indebida del líquido dentro."
+    },
+    {
+      "question": "¿Un termo al vacío funciona igual de bien para mantener bebidas frías con hielo?",
+      "answer": "Exactamente igual. La física funciona en ambos sentidos: el vacío y la capa reflectante impiden que el calor ambiental del verano entre hacia la bebida fría, logrando conservar hielo sólido entre 24 y 100 horas según el volumen."
+    },
+    {
+      "question": "¿Por qué algunos termos tienen un pequeño tapón o punto cubierto en la base?",
+      "answer": "En el proceso antiguo de fabricación se dejaba un pequeño tubo de cobre en la base para extraer el aire y luego sellarlo (que quedaba oculto bajo una placa base soldada). Hoy muchas fábricas realizan el sellado directamente en hornos al vacío sin tubo visible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "stanley-classic-legendary-bottle-analisis-opiniones",
+    "thermos-stainless-king-1-2l-analisis-opiniones"
+  ]
+}

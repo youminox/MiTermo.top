@@ -1,0 +1,222 @@
+{
+  "id": 220,
+  "slug": "esbit-majoris-vf1000ml-senderismo-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Esbit VF1000ML y Majoris: Análisis de Termos Alemanes de Montaña",
+  "metaDescription": "Análisis de los termos Esbit (doble tapón incluido, dos vasos integrados y pintura rugosa antideslizante): rendimiento térmico real a precio muy competitivo.",
+  "primaryKeyword": "esbit majoris vf1000ml senderismo analisis",
+  "secondaryKeywords": [
+    "termo esbit opiniones",
+    "esbit 1 litro montaña",
+    "mejor termo senderismo calidad precio"
+  ],
+  "searchIntentSummary": "Reseña individual de los termos Esbit VF1000ML y Majoris.",
+  "amazonBrandsModels": [
+    "Esbit VF1000ML",
+    "Esbit Majoris 1L",
+    "Thermos Light & Compact"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "1,0 L (34 oz)",
+    "hotColdHours": "18–24 h calor / 24 h frío",
+    "materialGrade": "Acero inoxidable 18/8 con recubrimiento powder-coat",
+    "lidType": "Doble tapón (media vuelta + pulsador) y 2 tazas",
+    "cupHolderFit": "No (85–90 mm de diámetro para mochila)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los termos alemanes Esbit VF1000ML (Classic) y Esbit Majoris de 1 litro ofrecen la mejor dotación práctica por debajo de 36 € en Amazon: incluyen dos vasos integrados para compartir en ruta y, en el caso del VF1000ML, un segundo tapón de repuesto (media vuelta + pulsador) además de pintura rugosa antideslizante. En retención pura de 24 horas quedan un par de grados por debajo del Thermos Stainless King, pero son más ligeros y estilizados para la mochila.",
+  "comparisonTable": {
+    "caption": "Esbit VF1000ML y Esbit Majoris 1L frente al Thermos Light & Compact 1L",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Accesorios incluidos",
+      "Peso vacío",
+      "Calor real (24 h)",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Esbit VF1000ML (Classic)",
+        "1,0 L",
+        "2 tazas + 2 tapones (rosca y botón)",
+        "~537 g",
+        "~60 °C (18–24 h)",
+        "26 € – 34 €"
+      ],
+      [
+        "Esbit Majoris 1L",
+        "1,0 L",
+        "2 tazas + base goma antideslizante",
+        "~610 g",
+        "~60–62 °C (18–24 h)",
+        "30 € – 36 €"
+      ],
+      [
+        "Thermos Light & Compact 1L",
+        "1,0 L",
+        "1 taza + 1 tapón pulsador",
+        "530 g",
+        "~63 °C (20–24 h)",
+        "30 € – 38 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Esbit VF1000ML (Vacuum Flask 1 L)",
+      "badge": "Análisis principal (más equipado)",
+      "bestFor": "Senderismo invernal en pareja y mochileros que quieren ligereza y recambio incluido",
+      "capacitySpec": "1,0 L",
+      "thermalSpec": "24 h calor / 24 h frío (60 °C a las 24 h)",
+      "priceRange": "26 € – 34 €",
+      "keySpecs": [
+        "Peso ligero de 537 g y diámetro estrecho de 90 mm sin asas sobresalientes",
+        "Incluye dos tazas apiladas en la parte superior (para compartir al instante)",
+        "Trae dos tapones intercambiables: uno clásico de media vuelta y otro pulsador",
+        "Pintura exterior negro mate rugosa de gran agarre con guantes"
+      ],
+      "pros": [
+        "Imbatible en equipamiento: dos vasos y dos tapones por menos de 34 €",
+        "Muy ligero para llevar en el bolsillo lateral de una mochila de trekking",
+        "Acabado rugoso que no resbala en nieve o lluvia"
+      ],
+      "cons": [
+        "La segunda taza interior pequeña no tiene doble pared aislante",
+        "El modelo VF1000ML clásico no trae base de goma protectora (sí el Majoris)"
+      ],
+      "analysis": "La marca alemana Esbit lleva décadas equipando expediciones de montaña, y su termo VF1000ML de 1 litro es un clásico de excelente relación calidad-precio en Amazon España. Su gran acierto es pensar en cómo se usa un termo en una cima ventosa: en lugar de obligar a esperar turno con una sola taza, esconde un segundo vaso encajado bajo la tapa principal para que dos personas puedan tomar caldo o café a la vez. Además, en la caja vienen dos tapones distintos: puedes usar el de botón pulsador en días fáciles y cambiar al tapón macizo de media vuelta en invierno extremo para evitar congelaciones y ganar retención térmica. Con 537 gramos de peso y sin asas laterales, cabe en cualquier mochila técnica.",
+      "queryES": "Esbit VF1000ML termo 1L",
+      "queryUS": "Esbit 1L vacuum flask VF1000ML"
+    },
+    {
+      "name": "Esbit Majoris Vacuum Flask 1L",
+      "badge": "Alternativa con base engomada",
+      "bestFor": "Quienes prefieren silueta más moderna, base antideslizante y boca algo más ancha",
+      "capacitySpec": "1,0 L",
+      "thermalSpec": "18–24 h calor / 24 h frío",
+      "priceRange": "30 € – 36 €",
+      "keySpecs": [
+        "Base de goma antideslizante integrada en el fondo",
+        "Dos vasos incluidos (280 ml y 154 ml)",
+        "Tapón clásico de media vuelta fácil de limpiar",
+        "Cuerpo estilizado de 85 mm de diámetro"
+      ],
+      "pros": [
+        "No patina sobre mesas inclinadas ni rocas húmedas gracias a la base de goma",
+        "Diámetro más estrecho (85 mm) muy cómodo para mochilas ajustadas"
+      ],
+      "cons": [
+        "Pesa ~70 g más que el VF1000ML",
+        "Normalmente incluye un solo tapón de rosca (sin segundo tapón pulsador)"
+      ],
+      "analysis": "El Esbit Majoris de 1 litro es la evolución estética del VF1000ML: estrecha el diámetro a 85 mm, añade una práctica base protectora de silicona antideslizante que amortigua golpes y simplifica el conjunto con un tapón robusto de giro parcial. Mantiene las dos tazas integradas y rinde muy parecido en temperatura.",
+      "queryES": "Esbit Majoris 1L termo",
+      "queryUS": "Esbit Majoris vacuum flask 1L"
+    },
+    {
+      "name": "Thermos Light & Compact 1L",
+      "badge": "Alternativa mayor retención pura",
+      "bestFor": "Alpinismo o rutas largas donde priorizas unos grados extra pasadas 20 horas",
+      "capacitySpec": "1,0 L",
+      "thermalSpec": "24 h calor / 24 h frío",
+      "priceRange": "30 € – 38 €",
+      "keySpecs": [
+        "530 g de peso y 82 mm de diámetro",
+        "Tecnología Thermax de vacío de alta eficiencia",
+        "Tapón pulsador desmontable en dos piezas",
+        "Acero inoxidable cepillado 18/8"
+      ],
+      "pros": [
+        "Conserva entre 2 °C y 4 °C más al cabo de 24 horas",
+        "Acero cepillado sin pintura que no sufre arañazos visibles"
+      ],
+      "cons": [
+        "Solo trae una taza y un tapón",
+        "El acero liso resbala más con guantes mojados que el acabado rugoso de Esbit"
+      ],
+      "analysis": "El Thermos Light & Compact es el competidor directo del Esbit por peso y forma cilíndrica sin asas. Gana ligeramente en aislamiento puro a 24 horas y en limpieza desmontable de su tapón pulsador, pero Esbit ofrece mejor agarre exterior, doble taza y un segundo tapón de serie en el VF1000ML.",
+      "queryES": "Thermos Light and Compact 1L",
+      "queryUS": "Thermos Light and Compact 1L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-vf1000ml-vs-majoris",
+      "heading": "Esbit VF1000ML vs Esbit Majoris 1L: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos pertenecen a la misma marca alemana y cuestan parecido, responden a pequeñas preferencias distintas. El VF1000ML clásico es algo más ligero (537 g), suele ser unos euros más barato e incluye dos tapones distintos en la caja (uno de botón y otro de media vuelta).",
+        "El Esbit Majoris (610 g) tiene un perfil más estrecho (85 mm frente a 90 mm), incorpora una base de goma antideslizante en el fondo y prescinde del tapón pulsador quedándose solo con el de rosca clásico, que es más higiénico y duradero."
+      ],
+      "callout": {
+        "label": "Valores oficiales de temperatura Esbit",
+        "text": "Esbit publica con transparencia su curva real con agua a 98 °C iniciales en ambiente a 20 °C: 85 °C a las 6 horas, 75 °C a las 12 horas y 60 °C a las 24 horas. Cifras muy honestas que coinciden con las pruebas reales."
+      }
+    },
+    {
+      "id": "doble-taza-y-doble-tapon-practico",
+      "heading": "Ventaja práctica de las dos tazas y el tapón de repuesto",
+      "level": 2,
+      "paragraphs": [
+        "Si haces senderismo en pareja o con amigos, llevar dos vasos apilados dentro de la misma tapa ahorra llevar tazas sueltas colgando de la mochila. La taza exterior tiene doble pared (acero + interior plástico) y la segunda taza encajada debajo es de plástico ligero sin BPA.",
+        "Además, en el VF1000ML poder alternar entre tapón pulsador (rápido para coche) y tapón de media vuelta (más térmico y sin piezas móviles para nieve) convierte un solo termo en dos herramientas."
+      ]
+    },
+    {
+      "id": "acabado-rugoso-agarre-guantes",
+      "heading": "Pintura rugosa antideslizante para guantes y lluvia",
+      "level": 2,
+      "paragraphs": [
+        "En montaña invernal, un termo de acero pulido liso se resbala con facilidad al sujetarlo con guantes polares o impermeables húmedos. El recubrimiento en polvo negro mate de Esbit aporta una fricción excelente al tacto, incluso sin asa lateral."
+      ]
+    },
+    {
+      "id": "cuidado-limpieza-tapon-pulsador",
+      "heading": "Limpieza y precauciones con el tapón pulsador",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas el tapón pulsador del VF1000ML para café con leche o caldo con posos, recuerda pulsar el botón bajo el grifo con agua caliente tras cada excursión y dejarlo secar en posición abierta. Si solo llevas agua caliente o té limpio, cualquiera de los dos tapones se mantiene inodoro durante años."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuándo elegir Esbit VF1000ML o Majoris 1L",
+    "paragraphs": [
+      "Los termos Esbit de 1 litro son probablemente la mejor compra calidad-precio para senderismo y montaña en Amazon España. Por unos 30 €, te llevas un termo ligero sin asas que cabe en cualquier bolsillo lateral de mochila, con agarre antideslizante y dos vasos integrados.",
+      "Elige el VF1000ML si valoras tener tapón pulsador + tapón de rosca y ahorrar 70 gramos; elige el Majoris si prefieres base engomada antideslizante y un diámetro ligeramente más estrecho."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Esbit VF1000ML aguanta caídas tan bien como el Stanley Classic?",
+      "answer": "Su pared de acero es más fina para lograr pesar 537 g en lugar de 807 g, por lo que es ideal para mochila de trekking pero menos resistente a golpes extremos en obra o caja de herramientas que un Stanley Classic."
+    },
+    {
+      "question": "¿El recubrimiento negro mate de Esbit se raya fácilmente?",
+      "answer": "Es bastante resistente frente a roces con tela de mochila y guantes, aunque los golpes contra granito o mosquetones metálicos pueden dejar marcas superficiales."
+    },
+    {
+      "question": "¿Se venden juntas o tapones de repuesto para termos Esbit?",
+      "answer": "Sí, Esbit comercializa tapones de recambio tanto de rosca como pulsadores en Amazon, aunque el VF1000ML ya incluye ambos en el paquete inicial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "como-funciona-aislamiento-al-vacio-doble-pared",
+    "como-precalentar-templar-termo-ganar-horas-calor"
+  ]
+}

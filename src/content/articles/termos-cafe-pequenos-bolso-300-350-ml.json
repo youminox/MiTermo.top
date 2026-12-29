@@ -1,0 +1,254 @@
+{
+  "id": 139,
+  "slug": "termos-cafe-pequenos-bolso-300-350-ml",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "termos-cafe-viaje",
+  "title": "Termos Pequeños para Café (250 a 360 ml) Ideales para Bolso",
+  "metaDescription": "Los mejores vasos térmicos compactos, ligeros y 100% herméticos para llevar un café solo, cortado o té en el bolso o mochila pequeña sin peso extra.",
+  "primaryKeyword": "termos cafe pequenos bolso 300 350 ml",
+  "secondaryKeywords": [
+    "termo cafe 300 ml antifugas",
+    "mini termo cafe bolso",
+    "vaso termico pequeño hermético"
+  ],
+  "searchIntentSummary": "Subcategoría de termos compactos de café.",
+  "amazonBrandsModels": [
+    "Zojirushi SM-SD36",
+    "Kambukka Etna 300 ml",
+    "Emsa Travel Mug 360 ml",
+    "Stanley AeroLight 350 ml"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tomas un café solo, un cortado o un café con leche mediano (200–280 ml), llevar un termo de medio litro añade peso, volumen y cámara de aire vacía que enfría antes la bebida. Los termos compactos de 300 a 360 ml caben en cualquier bolso de diario y son 100 % estancos: el Zojirushi SM-SD36 pesa apenas 170 gramos, el Kambukka Etna 300 ml ofrece la tapa más higiénica para café con leche, el Emsa Travel Mug 360 ml destaca por su agarre y el Stanley AeroLight 350 ml por su ligereza apta para lavavajillas.",
+  "comparisonTable": {
+    "caption": "Comparativa de termos pequeños (300 a 360 ml) 100 % antifugas para bolso",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Peso vacío",
+      "Tipo de apertura",
+      "Calor real",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Zojirushi SM-SD36",
+        "360 ml",
+        "170 g",
+        "Botón abatible + seguro mecánico",
+        "6 h >67 °C (8–10 h útiles)",
+        "30 € – 38 €"
+      ],
+      [
+        "Kambukka Etna 300 ml",
+        "300 ml",
+        "245 g",
+        "3 en 1 Snapclean desmontable",
+        "5 h calor / 11 h frío",
+        "24 € – 30 €"
+      ],
+      [
+        "Stanley AeroLight 350 ml",
+        "350 ml",
+        "200 g",
+        "Rosca + tapa abatible estanca",
+        "4–6 h calor / 6 h frío",
+        "28 € – 35 €"
+      ],
+      [
+        "Emsa Travel Mug Compact 360 ml",
+        "360 ml",
+        "330 g",
+        "Botón 360° Quick Press desmontable",
+        "4 h calor / 8 h frío",
+        "23 € – 29 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zojirushi SM-SD36 Stainless Mug (360 ml)",
+      "badge": "Más ligero y térmico del grupo",
+      "bestFor": "Bolso pequeño, metro y jornadas largas donde el café debe seguir muy caliente",
+      "capacitySpec": "360 ml (12 oz)",
+      "thermalSpec": "6 h por encima de 67 °C / 6 h por debajo de 9 °C",
+      "priceRange": "30 € – 38 €",
+      "keySpecs": [
+        "Peso increíble de 170 gramos vacío (como un smartphone)",
+        "Botón frontal de apertura a una mano con pestillo lateral de bloqueo contra aperturas en el bolso",
+        "Diámetro estilizado de 65 mm y altura de 17 cm"
+      ],
+      "pros": [
+        "Apenas notas que lo llevas en el bolso o bandolera",
+        "El pestillo de seguridad impide que las llaves pulsen el botón accidentalmente",
+        "Retención térmica líder en su tamaño: quema incluso tras 5–6 horas"
+      ],
+      "cons": [
+        "No es apto para lavavajillas (lavar a mano)",
+        "Al retener tanto el calor, si metes café recién hecho a 85 °C tarda horas en bajar a temperatura bebible"
+      ],
+      "analysis": "El Zojirushi SM-SD36 es el estándar de oro para llevar café o té en bolso sin añadir carga. Con 170 gramos en vacío y 65 mm de diámetro, entra en bolsos donde un termo estándar de 75 mm no cabe ni de pie ni tumbado. Su tapa de apertura con un dedo y pestillo de bloqueo da tranquilidad total junto a la cartera o el teléfono.",
+      "queryES": "Zojirushi SM-SD36",
+      "queryUS": "Zojirushi SM-SD36 12 oz"
+    },
+    {
+      "name": "Kambukka Etna 300 ml",
+      "badge": "Mejor limpieza para café con leche",
+      "bestFor": "Cortados, capuchinos o café con leche vegetal y compatibilidad bajo cafetera",
+      "capacitySpec": "300 ml (10 oz)",
+      "thermalSpec": "5 h calor / 11 h frío",
+      "priceRange": "24 € – 30 €",
+      "keySpecs": [
+        "Tapa Snapclean: el núcleo interior sale en un bloque apretando dos pestañas para lavarlo a fondo",
+        "Selector deslizante de 3 posiciones: pulsar para beber, abierto continuo o cerrado hermético",
+        "Altura sin tapa de 13,5 cm y base antideslizante de silicona"
+      ],
+      "pros": [
+        "Cero olores a leche agria gracias al mecanismo Snapclean desmontable en dos segundos",
+        "Cabe directamente bajo casi cualquier cafetera superautomática o Nespresso sin bandeja",
+        "Estanqueidad absoluta en posición cerrada"
+      ],
+      "cons": [
+        "Mantiene el calor unas 5 horas (suficiente para la mañana, justo para todo el día)",
+        "Pesa 245 g vacío, algo más que Zojirushi o AeroLight"
+      ],
+      "analysis": "Si tomas café con leche o bebida de avena, las tapas con muelles ocultos acaban reteniendo restos lácteos imposibles de limpiar. El Kambukka Etna de 300 ml soluciona ese punto crítico con su sistema Snapclean: tiras de dos pestañas y todo el mecanismo sale para meterlo en el lavavajillas o bajo el grifo. Además, sus 300 ml y 15,3 cm totales son comodísimos para bolsos medianos.",
+      "queryES": "Kambukka Etna 300 ml",
+      "queryUS": "Kambukka Etna 10 oz"
+    },
+    {
+      "name": "Stanley AeroLight Transit Mug 350 ml",
+      "badge": "Ultraligero apto para lavavajillas",
+      "bestFor": "Uso urbano todoterreno buscando ligereza, durabilidad y limpieza rápida en máquina",
+      "capacitySpec": "350 ml (12 oz)",
+      "thermalSpec": "4–6 h calor / 6 h frío",
+      "priceRange": "28 € – 35 €",
+      "keySpecs": [
+        "Acero hilado AeroLight de 200 gramos en vacío",
+        "Tapa roscada con lengüeta abatible 100 % estanca",
+        "Apto para lavavajillas y garantía de por vida Stanley"
+      ],
+      "pros": [
+        "Muy ligero (200 g) pero más resistente a roces que otros modelos ultrafinos",
+        "Se mete entero en el lavavajillas cada noche sin perder el acabado",
+        "Diámetro estrecho de 69 mm fácil de sujetar"
+      ],
+      "cons": [
+        "Autonomía térmica moderada (4–5 horas reales en invierno)",
+        "Requiere dos manos para abrir la lengüeta con comodidad"
+      ],
+      "analysis": "La versión pequeña de 350 ml de la serie Stanley AeroLight combina un peso mínimo de 200 gramos con la comodidad de poder ir al lavavajillas a diario. Es ideal para quienes salen de casa a las 8:00 y se toman el café a media mañana en la oficina o durante el trayecto en tren.",
+      "queryES": "Stanley AeroLight 350 ml",
+      "queryUS": "Stanley AeroLight Transit Mug 12 oz"
+    },
+    {
+      "name": "Emsa Travel Mug Compact 360 ml",
+      "badge": "Mejor agarre y bebida 360°",
+      "bestFor": "Quienes beben caminando rápido sin buscar la boquilla y valoran funda de silicona",
+      "capacitySpec": "360 ml",
+      "thermalSpec": "4 h calor / 8 h frío",
+      "priceRange": "23 € – 29 €",
+      "keySpecs": [
+        "Tapa Quick Press 360°: pulsas en el centro y puedes beber por cualquier punto del borde",
+        "Manguito exterior de silicona suave en relieve antideslizante",
+        "Tapa desmontable en dos piezas apta para lavavajillas"
+      ],
+      "pros": [
+        "Beber por cualquier lado de 360° resulta comodísimo al caminar o conducir",
+        "La banda de silicona evita que resbale incluso con guantes o manos húmedas",
+        "100 % hermético en posición cerrada"
+      ],
+      "cons": [
+        "Es el más pesado de los cuatro (330 g vacío) para llevar en bolso ligero",
+        "La retención de 4 horas es correcta para la mañana, no para jornadas de 10 h"
+      ],
+      "analysis": "El Emsa Travel Mug Compact lleva años entre los favoritos de Amazon Europa por su sencillez: pulsas el botón central, bebes por donde quieras como en una taza normal y vuelves a pulsar para sellarlo dentro del bolso. Pesa algo más que los modelos ultraligeros, pero su funda de silicona lo hace muy agradable y seguro en la mano.",
+      "queryES": "Emsa Travel Mug 360 ml",
+      "queryUS": "Emsa Travel Mug Compact 360 ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-300ml-para-cafe",
+      "heading": "Por qué un termo de 300–360 ml conserva mejor un café que uno de 500 ml medio vacío",
+      "level": 2,
+      "paragraphs": [
+        "Un café solo largo, un cortado o un café con leche estándar de casa o cafetería mide entre 150 y 250 ml. Si echas 200 ml de café en un termo de 500 ml, dejas un 60 % del recipiente lleno de aire que roba calor al líquido nada más cerrar la tapa.",
+        "En un termo pequeño de 300 a 360 ml, esa misma ración llena entre el 70 % y el 85 % del volumen útil. Resultado: el café mantiene mejor su temperatura durante la mañana y ahorras entre 150 y 250 gramos de peso y espacio en el bolso."
+      ]
+    },
+    {
+      "id": "seguridad-antifugas-en-bolso",
+      "heading": "Cómo garantizar cero fugas junto al móvil o la agenda",
+      "level": 2,
+      "paragraphs": [
+        "Llevar un termo de café dentro de un bolso junto a llaves, cartera, gafas o tablet no perdona un cierre mediocre. Descarta siempre las tazas con tapa a presión o pestaña deslizante simple: solo son antisalpicaduras en posición vertical.",
+        "Exige rosca completa con junta de silicona y, si el tapón tiene botón de apertura rápida, verifica que incluya bloqueo mecánico (como el pestillo lateral de Zojirushi) o selector físico de cierre (como Kambukka Etna) para que ningún objeto suelto del bolso pulse el botón por accidente."
+      ],
+      "callout": {
+        "label": "Prueba rápida de seguridad",
+        "text": "Antes de estrenar cualquier termo en tu bolso, llénalo de agua tibia, ciérralo en modo bloqueo, agítalo boca abajo 10 segundos sobre el fregadero y comprueba que no cae ni una gota por la junta."
+      }
+    },
+    {
+      "id": "limpieza-leche-vs-cafe-solo",
+      "heading": "Si tomas café con leche, elige tapas desmontables",
+      "level": 2,
+      "paragraphs": [
+        "El café solo deja apenas aceites aromáticos fáciles de quitar con agua caliente, pero la leche de vaca o las bebidas vegetales (avena, soja) contienen proteínas y grasas que fermentan rápido dentro de conductos estrechos.",
+        "Si tomas cortados o capuchinos diarios, prioriza tapas totalmente desmontables como Kambukka Snapclean o Emsa Quick Press frente a mecanismos cerrados con muelles internos."
+      ]
+    },
+    {
+      "id": "altura-y-encaje-en-bolso-y-cafetera",
+      "heading": "Dimensiones reales en el bolso y compatibilidad con cafeteras",
+      "level": 2,
+      "paragraphs": [
+        "Los termos de 300 a 360 ml miden entre 15 y 17 cm de altura total y entre 6,5 y 7,3 cm de diámetro. Esto significa que entran en vertical en bolsillos interiores de mochilas urbanas o tumbados sin ocupar medio bolso.",
+        "Además, los modelos más bajos como el Kambukka Etna 300 ml (13,5 cm sin tapa) caben directamente bajo el surtidor de muchas cafeteras espresso y superautomáticas, ahorrando pasos por la mañana."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál elegir para tu bolso diario",
+    "paragraphs": [
+      "Si quieres el termo más ligero y compacto posible (170 g) con máxima retención térmica para café solo o té en jornadas largas, el Zojirushi SM-SD36 es insuperable.",
+      "Si tomas café con leche y quieres la tapa más fácil de desmontar y limpiar sin olores, elige el Kambukka Etna 300 ml. Y si prefieres poder meterlo todo en el lavavajillas cada día manteniendo un peso muy bajo, quédate con el Stanley AeroLight 350 ml."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe un termo de 300–360 ml en un bolso pequeño tipo bandolera?",
+      "answer": "Sí. Modelos como el Zojirushi SM-SD36 (6,5 cm de ancho x 17 cm de alto) o el Kambukka Etna 300 ml (7,1 x 15,3 cm) ocupan poco más que una lata de refresco alta y caben en bandoleras urbanas medianas."
+    },
+    {
+      "question": "¿Por qué a veces sale un chorrito al abrir un termo pequeño de café?",
+      "answer": "Si metes café recién hecho a 85–90 °C y cierras inmediatamente, el vapor genera sobrepresión interna. Espera 30–60 segundos antes de cerrar la tapa o abre siempre con el termo en vertical lejos de la cara."
+    },
+    {
+      "question": "¿Cuánto aguanta caliente un termo de 300 ml frente a uno de 500 ml?",
+      "answer": "Por tener menor volumen de líquido, un termo de 300 ml suele mantener el calor entre 4 y 6 horas reales (frente a 8–12 h de uno de 500 ml), más que suficiente para cubrir toda la mañana laboral."
+    },
+    {
+      "question": "¿Se puede meter café con leche en estos termos?",
+      "answer": "Sí, pero procura consumirlo dentro de las primeras 3–4 horas para evitar que la leche cambie de sabor o fermente, y lava la tapa desmontable ese mismo día."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "por-que-cafe-cambia-sabor-acido-termo-acero",
+    "temperatura-exacta-echar-cafe-en-termo-viaje"
+  ]
+}

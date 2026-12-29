@@ -1,0 +1,177 @@
+{
+  "id": 201,
+  "slug": "cuanto-pesa-botella-termica-llena-mochila",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-termicas-deportivas",
+  "title": "Cuánto Pesa Llena una Botella de 500 ml, 750 ml, 1 L y 1,2 L",
+  "metaDescription": "Cálculo real del peso vacío más agua en mochilas escolares, universitarias y de trekking para evitar sobrecarga cervical sin quedarte corto de hidratación.",
+  "primaryKeyword": "cuanto pesa botella termica llena mochila",
+  "secondaryKeywords": [
+    "peso botella 1 litro llena",
+    "botella termica ligera mochila",
+    "cuanto pesa stanley 40 oz lleno"
+  ],
+  "searchIntentSummary": "Guía ergonómica de pesos reales en transporte diario.",
+  "amazonBrandsModels": [
+    "24Bottles Clima 500 ml",
+    "Hydro Flask Trail Series"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "500 ml, 750 ml, 1.000 ml y 1.200 ml",
+    "hotColdHours": "12–24 h según grosor de pared",
+    "materialGrade": "Acero 18/8 estándar vs. Trail ultraligero",
+    "lidType": "Tapón ligero PP vs. acero sólido",
+    "cupHolderFit": "Peso total llena: de 770 g a 1,92 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1272,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un litro de agua pesa exactamente 1.000 gramos, pero a esa cifra debes sumar entre 270 g y 700 g del propio envase térmico según su capacidad y espesor de acero. Así, una botella térmica estándar de 500 ml llena pesa alrededor de 810 g; una de 750 ml ronda los 1,18 kg; una de 1 litro alcanza 1,45–1,60 kg; y un termo de 1,2 litros (40 oz) llega a 1,80–1,92 kg en la mochila.",
+  "products": [
+    {
+      "name": "24Bottles Clima 500 ml",
+      "badge": "Ultracompacta para mochila diaria",
+      "bestFor": "Mochilas escolares, bolsos urbanos y trayectos diarios con poco peso",
+      "category": "Botella térmica ligera 500 ml",
+      "capacitySpec": "500 ml (17 oz)",
+      "thermalSpec": "24 h frío / 12 h calor",
+      "priceRange": "30 € – 38 €",
+      "keySpecs": [
+        "Peso en vacío de solo 274 g en acero inoxidable 18/8",
+        "Peso total completamente llena de agua: 774 g",
+        "Diámetro estrecho de 73 mm y altura de 205 mm"
+      ],
+      "pros": [
+        "Reduce casi 100 g frente a otras botellas de 500 ml más gruesas",
+        "Cabe sin deformar bolsillos laterales pequeños"
+      ],
+      "cons": [
+        "Sus paredes más finas se abollan con mayor facilidad ante caídas duras",
+        "Boca estrecha menos cómoda para introducir cubitos de hielo grandes"
+      ],
+      "analysis": "La 24Bottles Clima de 500 ml demuestra cómo la ingeniería del espesor metálico impacta en la espalda. Con 274 gramos en vacío, llena hasta el borde apenas alcanza 774 gramos, un peso perfectamente asumible incluso en mochilas escolares o bolsos de mano. A cambio de esa ligereza, requiere algo más de cuidado frente a golpes secos contra el suelo que un termo grueso tipo YETI.",
+      "queryES": "24Bottles Clima 500 ml",
+      "queryUS": "24Bottles Clima bottle 500 ml"
+    },
+    {
+      "name": "Hydro Flask Trail Series 32 oz",
+      "badge": "Mejor 1 L ultraligera",
+      "bestFor": "Senderismo, montaña y viajes donde cada gramo cuenta",
+      "category": "Botella térmica de trekking 946 ml",
+      "capacitySpec": "946 ml (32 oz)",
+      "thermalSpec": "24 h frío / 12 h calor",
+      "priceRange": "45 € – 55 €",
+      "keySpecs": [
+        "Peso en vacío de 345 g (un 22 % más ligera que la Wide Mouth estándar)",
+        "Peso llena con agua: ~1.291 g frente a ~1.400–1.550 g en modelos clásicos",
+        "Tapón perforado flexible para ahorrar peso extra"
+      ],
+      "pros": [
+        "Ahorra entre 100 y 250 gramos en vacío manteniendo 24 h de frío",
+        "Perfil más estilizado de 83 mm que entra mejor en mochilas de trekking"
+      ],
+      "cons": [
+        "Precio superior al de la gama estándar",
+        "No diseñada para golpes extremos sobre roca sin protección"
+      ],
+      "analysis": "La gama Trail Series de Hydro Flask emplea acero inoxidable 18/8 hilado mediante un proceso que adelgaza la pared en las zonas menos expuestas y aligera el asa del tapón. El resultado es una botella de casi un litro (946 ml) que pesa 345 gramos en vacío, frente a los 440 gramos de la Hydro Flask estándar o los más de 600 gramos de una YETI Rambler 32 oz. En rutas de día completo donde llevas dos litros de agua, esa diferencia supone casi medio kilo menos sobre los hombros.",
+      "queryES": "Hydro Flask Trail Series 32 oz",
+      "queryUS": "Hydro Flask Lightweight Trail Series 32 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-pesos-reales-botellas",
+      "heading": "Tabla de pesos reales: vacía vs. llena de agua en cada formato",
+      "level": 2,
+      "paragraphs": [
+        "Dado que la densidad del agua potable es de 1 kg por litro (1 g por mililitro), calcular el peso total es sencillo si conoces la tara del recipiente. Sin embargo, dos botellas de igual capacidad pueden variar hasta 250 gramos en vacío según si usan acero ligero de 0,4 mm, acero reforzado de 0,7 mm o tapas macizas."
+      ],
+      "table": {
+        "caption": "Peso real en báscula de botellas térmicas vacías y llenas de agua",
+        "headers": [
+          "Capacidad",
+          "Peso del agua",
+          "Botella ligera (ultralight)",
+          "Botella estándar 18/8",
+          "Botella reforzada (tipo YETI)"
+        ],
+        "rows": [
+          ["500 ml (17–18 oz)", "500 g", "760 – 790 g", "810 – 860 g", "900 – 950 g"],
+          ["750 ml (24–26 oz)", "750 g", "1.030 – 1.080 g", "1.120 – 1.190 g", "1.280 – 1.330 g"],
+          ["1.000 ml (32–36 oz)", "1.000 g", "1.340 – 1.390 g", "1.430 – 1.500 g", "1.600 – 1.680 g"],
+          ["1.200 ml (40 oz)", "1.200 g", "1.580 – 1.640 g", "1.700 – 1.800 g", "1.860 – 1.950 g"]
+        ]
+      }
+    },
+    {
+      "id": "mochilas-escolares-y-universitarias",
+      "heading": "El límite ergonómico en mochilas escolares y universitarias",
+      "level": 2,
+      "paragraphs": [
+        "Los fisioterapeutas recomiendan que una mochila escolar no supere el 10 % del peso corporal del estudiante (y como máximo el 15 % en adultos durante trayectos cortos). Para un niño o adolescente de 40 kg, el límite total de mochila cargada son 4 kg: si lleva una botella de 1 litro de acero grueso (1,6 kg), solo el agua y el termo consumen el 40 % del presupuesto de peso disponible antes de meter libros o estuche.",
+        "En colegios e institutos donde existen fuentes de agua potable para rellenar a media mañana, llevar una botella térmica de 500 ml ligera (~800 g llena) ahorra entre 600 y 800 gramos constantes frente a una de litro. En cambio, en campus universitarios o trabajos con ordenador portátil, colocar la botella en un bolsillo lateral suele desequilibrar un hombro si supera 1,2 kg; en ese caso es preferible equilibrar la carga o usar una talla de 710 ml."
+      ],
+      "callout": {
+        "label": "Regla de equilibrio en mochila",
+        "text": "Si tu mochila solo tiene un bolsillo lateral exterior para botella, una botella llena de 1 litro (1,5 kg) tirará lateralmente de tu columna cada vez que camines. Para cargas superiores a 1 kg, busca mochilas con doble bolsillo lateral compensado o funda interna centrada."
+      }
+    },
+    {
+      "id": "trekking-y-comparativa-con-plastico",
+      "heading": "Acero térmico frente a plástico o titanio en senderismo",
+      "level": 2,
+      "paragraphs": [
+        "En senderismo de alta exigencia o rutas de varios días, el peso muerto del envase cobra protagonismo. Una botella reutilizable de Tritan de 1 litro pesa unos 180 g en vacío (1,18 kg llena), mientras que una térmica estándar de 1 litro pesa unos 450 g (1,45 kg llena). Esos 270 gramos extra por botella equivalen a medio kilo adicional si cargas dos litros.",
+        "La solución intermedia cuando hace mucho calor y no quieres beber agua templada es optar por botellas térmicas de pared delgada como la Hydro Flask Trail Series (345 g) o bien emplear botellas de titanio de doble pared, que reducen la tara en torno a un 30 % respecto al acero 18/8 manteniendo una buena resistencia a la corrosión, aunque a un precio bastante más elevado."
+      ]
+    },
+    {
+      "id": "cuanto-pesa-stanley-40-oz",
+      "heading": "Caso particular: cuánto pesa un vaso Stanley Quencher de 40 oz lleno",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los modelos más consultados por su tamaño es el vaso térmico con asa Stanley Quencher H2.0 de 40 oz (1.183 ml). En vacío pesa alrededor de 635 gramos debido a su gran asa lateral y tapa gruesa. Al llenarlo completamente de agua hasta la marca interior alcanza aproximadamente 1,81 kg.",
+        "Por su peso cercano a los dos kilos y por su tapa con pajita no hermética ante vuelcos, no está pensado para colgarlo en una mochila de paseo: su entorno natural es el escritorio, el portavasos del coche o desplazamientos breves agarrado por el asa."
+      ],
+      "bullets": [
+        "Escolar primaria: máximo recomendado 350–500 ml (~600–800 g llena).",
+        "Oficina / Universidad con fuentes: 500–710 ml (~800–1.150 g llena).",
+        "Jornada completa sin fuentes / Coche: 946–1.183 ml (1,4–1,85 kg llena)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto pesa una botella de agua de 1 litro llena en acero inoxidable?",
+      "answer": "Una botella térmica de 1 litro de acero inoxidable 18/8 pesa entre 1,35 kg (en modelos ultraligeros como Trail Series) y 1,65 kg (en modelos de pared gruesa como YETI Rambler). El agua aporta 1.000 gramos y el envase térmico entre 350 y 650 gramos."
+    },
+    {
+      "question": "¿Cuánto pesa un Stanley Quencher de 40 oz lleno?",
+      "answer": "El vaso térmico Stanley Quencher de 40 oz (1,18 litros) pesa unos 635 gramos vacío y alcanza aproximadamente 1,81 kilogramos cuando se llena de agua hasta su capacidad útil."
+    },
+    {
+      "question": "¿Qué capacidad de botella térmica es mejor para una mochila escolar?",
+      "answer": "Para niños de primaria o secundaria que puedan rellenar en el colegio, lo ideal es una botella de 500 ml ligera (entre 750 y 850 gramos llena). Cargar botellas de 1 litro añade 1,5 kilos innecesarios a la espalda."
+    },
+    {
+      "question": "¿El hielo pesa menos que el agua líquida en la botella?",
+      "answer": "El hielo tiene menor densidad (0,92 g/cm³ frente a 1 g/cm³ del agua), por lo que un volumen idéntico de hielo pesa un 8 % menos que el agua líquida. Sin embargo, al derretirse mantiene exactamente el mismo peso total que tenía en estado sólido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-acero-inoxidable",
+    "mejores-botellas-termicas-deportivas-gimnasio-ciclismo",
+    "owala-freesip-analisis-opiniones",
+    "yeti-rambler-chug-bottle-analisis-opiniones"
+  ]
+}

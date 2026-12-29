@@ -1,0 +1,263 @@
+{
+  "id": 125,
+  "slug": "termos-para-sopa-pures-boca-ancha-cuchara",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "Termos para Sopa y Purés de Boca Ancha con Cuchara Integrada",
+  "metaDescription": "Selección de termos de comida de boca superior a 7,5 cm que permiten comer cómodamente directo del envase sin mancharse y con cuchara plegable incluida.",
+  "primaryKeyword": "termos para sopa pures boca ancha cuchara",
+  "secondaryKeywords": [
+    "termo para sopa oficina",
+    "termo boca ancha cuchara",
+    "mejor termo cremas calientes"
+  ],
+  "searchIntentSummary": "Subcategoría específica para sopas, cremas y purés.",
+  "amazonBrandsModels": [
+    "Thermos Stainless King 470 ml",
+    "Stanley Classic Food Jar",
+    "Esbit Sculptor Food Jug",
+    "Klean Kanteen Food Canister"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "470 ml – 750 ml (16–25 oz)",
+    "hotColdHours": "7–14 h calor / 14–24 h frío",
+    "materialGrade": "Acero inoxidable 18/8 libre de BPA",
+    "lidType": "Tapa roscada ancha (> 7,5 cm) + cuchara o bol integrado",
+    "cupHolderFit": "Diámetro 90–108 mm (para bolsa portaalimentos o mochila)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "10 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para tomar sopas, cremas y purés calientes fuera de casa sin mancharte los nudillos ni necesitar otro plato, el mejor termo de boca ancha con cuchara integrada es el Thermos Stainless King de 470 ml: mantiene 9 horas reales de calor, su tapa exterior sirve de cuenco y aloja una cuchara plegable de acero. Si necesitas raciones más generosas (700–750 ml) o mayor robustez en campo, el Stanley Classic Food Jar con spork lateral y el Esbit Sculptor ofrecen bocas amplias y cierre 100 % estanco.",
+  "comparisonTable": {
+    "caption": "Comparativa de los 4 mejores termos para sopa y purés de boca ancha en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Diámetro boca",
+      "Cubierto incluido",
+      "Calor real",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Thermos Stainless King Food Jar",
+        "470 ml / 710 ml",
+        "78 mm",
+        "Cuchara acero plegable en tapa",
+        "9 – 14 h",
+        "28 € – 38 €"
+      ],
+      [
+        "Stanley Classic Food Jar + Spork",
+        "400 ml / 700 ml",
+        "82 mm",
+        "Spork acero en soporte lateral",
+        "7 – 15 h",
+        "34 € – 44 €"
+      ],
+      [
+        "Esbit Sculptor Food Jug",
+        "500 ml / 750 ml",
+        "80 mm",
+        "No (tapa usable como bol + botón presión)",
+        "12+ h",
+        "26 € – 34 €"
+      ],
+      [
+        "Klean Kanteen TKCanister",
+        "473 ml / 946 ml",
+        "92 mm",
+        "No (boca extragrande)",
+        "7 – 11 h",
+        "34 € – 42 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos Stainless King 470 ml",
+      "badge": "Mejor con cuchara integrada",
+      "bestFor": "Oficina, instituto y viajes con sopas, cremas de verduras o gazpacho",
+      "capacitySpec": "470 ml (16 oz) / 710 ml (24 oz)",
+      "thermalSpec": "9 h calor / 14 h frío (470 ml)",
+      "priceRange": "28 € – 38 €",
+      "keySpecs": [
+        "Cuchara plegable de acero inoxidable alojada bajo la tapa exterior",
+        "Tapa exterior de acero que funciona como cuenco de servicio",
+        "Boca de 78 mm y base estable de goma antideslizante",
+        "Aislamiento al vacío Thermax de alto rendimiento"
+      ],
+      "pros": [
+        "Excelente retención térmica: aguanta perfectamente 8–9 horas caliente",
+        "La cuchara plegable de acero no coge olores ni se dobla con purés espesos",
+        "Cierre 100 % estanco para caldos líquidos"
+      ],
+      "cons": [
+        "La cuchara plegada mide unos 15 cm abierta, algo corta para apurar la talla de 710 ml",
+        "El acero interior requiere cepillo para esquinas tras purés densos"
+      ],
+      "analysis": "El Thermos Stainless King de 470 ml es el estándar de referencia para comer sopa o crema caliente en el escritorio. Su gran ventaja práctica es la integración: desenroscas el tapón exterior (que usas como bol si prefieres servirte poco a poco), sacas la cuchara plegable de acero encajada en la parte superior del tapón interno y tienes todo listo sin haber tenido que meter cubiertos sueltos en el bolso. Su boca de 78 mm permite introducir un cazo pequeño para llenarlo sin derramar por la rosca y su junta de silicona sella los caldos sin fugas.",
+      "queryES": "Thermos Stainless King Food Jar 470",
+      "queryUS": "Thermos Stainless King Food Jar 16 oz"
+    },
+    {
+      "name": "Stanley Classic Legendary Food Jar + Spork",
+      "badge": "Más robusto y mejor cubierto",
+      "bestFor": "Obra, montaña y raciones contundentes con spork de tamaño cómodo",
+      "capacitySpec": "400 ml / 700 ml",
+      "thermalSpec": "7 h calor (400 ml) / 15 h calor (700 ml)",
+      "priceRange": "34 € – 44 €",
+      "keySpecs": [
+        "Incluye spork (cuchara-tenedor) rígido de acero encajado en clip lateral",
+        "Boca ancha de 82 mm y tapa aislada usable como taza/cuenco",
+        "Acero 18/8 grueso con pintura martillada resistente a golpes"
+      ],
+      "pros": [
+        "El cubierto lateral no va plegado: es más largo, rígido y fácil de lavar",
+        "Construcción prácticamente indestructible frente a caídas",
+        "Boca muy amplia de 82 mm"
+      ],
+      "cons": [
+        "El clip lateral añade un poco de volumen al contorno del termo",
+        "La versión de 400 ml se queda algo justa para plato único de adulto"
+      ],
+      "analysis": "Para quienes encuentran incómodas las cucharas plegables pequeñas, el Stanley Classic Food Jar resuelve el problema fijando un spork de acero de una sola pieza en un soporte lateral integrado en el cuerpo. Su boca de 82 mm y su cuerpo grueso lo hacen ideal para jornadas al aire libre, obras o excursiones.",
+      "queryES": "Stanley Classic Food Jar Spork",
+      "queryUS": "Stanley Classic Food Jar Spork"
+    },
+    {
+      "name": "Esbit Sculptor Food Jug",
+      "badge": "Mejor con válvula de presión",
+      "bestFor": "Sopas muy calientes que a veces bloquean la tapa por vacío interior",
+      "capacitySpec": "500 ml / 750 ml / 1.000 ml",
+      "thermalSpec": "12+ h calor / 24 h frío",
+      "priceRange": "26 € – 34 €",
+      "keySpecs": [
+        "Botón superior de liberación de presión para abrir sin esfuerzo",
+        "Tapa exterior profunda que sirve como plato hondo",
+        "Pintura en polvo de alto agarre y boca de 80 mm"
+      ],
+      "pros": [
+        "Imposible que la tapa se quede pegada por vacío al enfriarse la sopa",
+        "Excelente retención térmica y precio competitivo"
+      ],
+      "cons": [
+        "No incluye cuchara integrada en la tapa"
+      ],
+      "analysis": "Cualquiera que haya llevado sopa hirviendo en un termo sabe que, al pasar 6 horas y bajar unos grados la temperatura interna, se crea una succión que deja el tapón duro como una piedra. El Esbit Sculptor soluciona ese incordio con un botón central en el tapón interior: lo pulsas medio segundo, igualas la presión y desenroscas con dos dedos.",
+      "queryES": "Esbit Sculptor Food Jug",
+      "queryUS": "Esbit Sculptor Food Jug"
+    },
+    {
+      "name": "Klean Kanteen TKCanister",
+      "badge": "Boca más ancha (92 mm)",
+      "bestFor": "Comer directo del recipiente sin tocar bordes y lavar con esponja normal",
+      "capacitySpec": "473 ml (16 oz) / 946 ml (32 oz)",
+      "thermalSpec": "7 h calor / 25 h frío (Climate Lock)",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Boca extragrande de 92 mm de diámetro",
+        "Acero 18/8 reciclado al 90 % con rosca interna TK Closure",
+        "Tapa plana compacta con asa metálica abatible"
+      ],
+      "pros": [
+        "La boca de 92 mm convierte el termo en un cuenco real muy cómodo",
+        "Se lava y seca en segundos como una taza ancha"
+      ],
+      "cons": [
+        "No incluye cuchara ni cuenco exterior",
+        "Al tener boca más ancha, pierde calor algo más rápido que Esbit o Thermos"
+      ],
+      "analysis": "Si tu prioridad absoluta es comer directamente dentro del termo como si fuera un bol hondo sin rozar los bordes con la cuchara, los 92 mm de boca de la Klean Kanteen TKCanister ofrecen la mejor ergonomía de su clase, aunque requiere llevar cubierto aparte.",
+      "queryES": "Klean Kanteen TKCanister",
+      "queryUS": "Klean Kanteen TKCanister"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-diametro-75-mm",
+      "heading": "Por qué la boca debe medir al menos 7,5 cm en termos de sopa",
+      "level": 2,
+      "paragraphs": [
+        "Un termo de comida con boca estrecha (50–60 mm) obliga a inclinar la cuchara en vertical y acaba manchando la muñeca o el borde de la rosca al llegar a la mitad inferior del puré. A partir de 75–82 mm de diámetro libre, una cuchara sopera normal entra en ángulo natural hasta el fondo.",
+        "Además, la boca ancha facilita verter sopas con tropezones, fideos o legumbres directamente desde el cazo sin salpicar las juntas de silicona."
+      ],
+      "callout": {
+        "label": "Truco contra tapas atascadas por vacío",
+        "text": "Si tu termo de sopa no tiene botón de descompresión (como el Esbit), no lo cierres inmediatamente tras hervir el caldo a 100 °C. Espera 2 minutos o usa agua de precalentado, carga la crema a unos 85–90 °C y deja 1 cm libre bajo la rosca."
+      }
+    },
+    {
+      "id": "cuchara-plegable-vs-spork-lateral",
+      "heading": "Cuchara plegable bajo la tapa frente a cubierto lateral",
+      "level": 2,
+      "paragraphs": [
+        "Las cucharas plegables guardadas bajo la tapa (como en el Thermos Stainless King) son muy limpias porque quedan aisladas del polvo exterior dentro del tapón. Su única pega es que la articulación puede acumular restos de crema si no la lavas abierta.",
+        "Los cubiertos rígidos externos (spork lateral de Stanley) ofrecen mejor rigidez y longitud para termos de 700 ml, pero quedan expuestos al roce dentro de la mochila si no guardas el termo en una funda."
+      ]
+    },
+    {
+      "id": "preparar-termo-sopas-pures",
+      "heading": "Cómo preparar el termo para que el puré llegue a 70 °C al mediodía",
+      "level": 2,
+      "paragraphs": [
+        "Los purés espesos y cremas de calabaza o lentejas conservan el calor mucho mejor que los caldos claros porque tienen menos corrientes de convección internas. Si además precalientas el termo con agua hirviendo durante 3–5 minutos mientras calientas la crema en el cazo, ganarás hasta 2 horas extra por encima de la zona segura de 60 °C."
+      ],
+      "bullets": [
+        "Lleva el caldo o puré casi hasta la marca inferior de la rosca; cuanto menos aire quede, mejor conserva el calor.",
+        "No añadas picatostes ni queso rallado dentro del termo si quieres evitar que se reblandezcan.",
+        "Limpia la junta de silicona del tapón tras cada uso para evitar olor a ajo o especias."
+      ]
+    },
+    {
+      "id": "seguridad-alimentaria-caldos-y-cremas",
+      "heading": "Seguridad alimentaria: cuántas horas pueden estar las cremas en el termo",
+      "level": 2,
+      "paragraphs": [
+        "Las cremas con nata, huevo o caldo de pollo son medios sensibles si caen a la franja templada de entre 5 °C y 60 °C durante muchas horas. Por eso es fundamental hervir bien la sopa justo antes de envasarla y precalentar el termo para mantenerla por encima de 60 °C hasta la hora de comer.",
+        "Si preparas la comida el día anterior, guárdala en la nevera por la noche, llévala a ebullición por la mañana antes de salir y consúmela en un máximo de 6 a 8 horas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el mejor termo para sopas y purés según tu rutina",
+    "paragraphs": [
+      "Para comidas diarias en oficina o universidad entre 4 y 7 horas después de salir de casa, el Thermos Stainless King de 470 ml es el paquete más redondo: tamaño contenido, tapa-cuenco, cuchara plegable de acero y 9 horas de calor real.",
+      "Si sueles llevar raciones grandes para jornadas de 10 horas en carretera o montaña, sube al Esbit Sculptor de 750 ml (por su botón de liberación de presión y gran aislamiento) o al Stanley Classic de 700 ml con spork rígido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo aguanta caliente una sopa o puré en un termo de comida?",
+      "answer": "Precalentando el termo 3 minutos y cargando la sopa recién hervida, un modelo de calidad (Thermos, Esbit o Stanley) la mantiene por encima de 60 °C entre 7 y 12 horas según la capacidad."
+    },
+    {
+      "question": "¿Por qué a veces cuesta muchísimo abrir el termo de sopa al mediodía?",
+      "answer": "Al enfriarse ligeramente el vapor caliente del interior, se contrae y genera un vacío parcial que succiona la tapa hacia abajo. Termos como el Esbit Sculptor incluyen un botón de purga para abrir sin esfuerzo."
+    },
+    {
+      "question": "¿Se puede usar un termo de comida con sopas para gazpacho o fruta fría en verano?",
+      "answer": "Sí, exactamente igual a la inversa. Preenfría el termo 5 minutos con agua y hielo y conservará el gazpacho o la macedonia bien fríos durante 12 a 18 horas."
+    },
+    {
+      "question": "¿Se puede meter el termo de sopa en el microondas para recalentar?",
+      "answer": "No, jamás. El cuerpo es de acero inoxidable y provocaría chispas y daños en el microondas. Si necesitas recalentar, pasa la sopa a un cuenco cerámico o usa el termo precalentado para no necesitar microondas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "seguridad-alimentaria-horas-comida-caliente-termo",
+    "que-comidas-aguantan-mejor-termo-solidos"
+  ]
+}

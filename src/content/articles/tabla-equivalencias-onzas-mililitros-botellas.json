@@ -1,0 +1,182 @@
+{
+  "id": 6,
+  "slug": "tabla-equivalencias-onzas-mililitros-botellas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-termicas-deportivas",
+  "title": "Equivalencias de Onzas (oz) a Mililitros en Botellas Térmicas",
+  "metaDescription": "Tabla exacta de conversión de 12, 16, 18, 20, 24, 30, 32, 36, 40 y 64 oz a ml y litros, con peso real lleno y altura aproximada para elegir talla.",
+  "primaryKeyword": "tabla equivalencias onzas mililitros botellas termicas",
+  "secondaryKeywords": [
+    "cuanto es 32 oz en ml",
+    "40 oz cuantos litros son",
+    "24 oz en mililitros botella"
+  ],
+  "searchIntentSummary": "Guía técnica de conversión de capacidades estadounidenses a métricas.",
+  "amazonBrandsModels": [
+    "Owala FreeSip 32 oz",
+    "Hydro Flask Wide Mouth 32 oz"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "12 oz (355 ml) a 64 oz (1.893 ml)",
+    "hotColdHours": "Conversión estándar: 1 fl oz US = 29,57 ml",
+    "materialGrade": "Aplicable a acero 18/8, titanio y Tritan",
+    "lidType": "Capacidades comerciales habituales en Amazon",
+    "cupHolderFit": "Hasta 24 oz (710 ml) en base estándar ≤ 78 mm"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1282,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En botellas térmicas y termos vendidos en Amazon, 1 onza líquida estadounidense (fl oz) equivale exactamente a 29,5735 mililitros. Así, las tallas más populares corresponden a 532 ml (18 oz), 710 ml (24 oz), 946 ml (32 oz —casi 1 litro—) y 1.183 ml (40 oz —casi 1,2 litros—). Conocer la cifra exacta en mililitros y el peso lleno evita comprar un termo demasiado grande para tu mochila o portavasos.",
+  "products": [
+    {
+      "name": "Owala FreeSip 32 oz",
+      "badge": "Referencia 32 oz (946 ml)",
+      "bestFor": "Jornadas largas sin recargar cuando no necesitas usar portavasos estándar",
+      "category": "Botella térmica 32 oz",
+      "capacitySpec": "32 fl oz (946 ml reales)",
+      "thermalSpec": "24 horas de agua fría",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Capacidad real de 946 ml (0,95 litros)",
+        "Peso en vacío de 465 g; peso llena con agua ~1,41 kg",
+        "Diámetro de base de 87 mm y altura de 271 mm"
+      ],
+      "pros": [
+        "Sustituye prácticamente a una botella de 1 litro con mejor agarre lateral",
+        "Boquilla FreeSip cubierta para beber a sorbos o a chorro"
+      ],
+      "cons": [
+        "No entra en portavasos de coche estándar sin adaptador",
+        "Supera 1,4 kg de peso total al llevarla completamente llena"
+      ],
+      "analysis": "La Owala FreeSip de 32 oz ejemplifica perfectamente por qué conviene revisar los mililitros y milímetros antes de pulsar comprar. Aunque en pantalla parece similar a su hermana de 24 oz (710 ml), pasar de 24 a 32 oz suma 236 ml extra de agua y aumenta el diámetro de 79 mm a 87 mm, dejándola fuera de la mayoría de portavasos de coche. Es la talla idónea para escritorio, entrenamiento largo o excursiones de medio día.",
+      "queryES": "Owala FreeSip 32 oz",
+      "queryUS": "Owala FreeSip 32 oz"
+    },
+    {
+      "name": "Hydro Flask Wide Mouth 32 oz",
+      "badge": "Estándar 946 ml boca ancha",
+      "bestFor": "Comparar volumen real de 32 oz con hielo añadido",
+      "category": "Botella térmica 32 oz boca ancha",
+      "capacitySpec": "32 fl oz (946 ml reales)",
+      "thermalSpec": "24 h frío / 12 h calor",
+      "priceRange": "38 € – 48 €",
+      "keySpecs": [
+        "Volumen útil de 946 ml medido hasta el inicio del cuello",
+        "Diámetro de 91 mm y altura de 239 mm con Flex Cap",
+        "Peso en vacío de 440 g; llena con agua ~1,39 kg"
+      ],
+      "pros": [
+        "Más corta que la Owala (239 mm) aunque ligeramente más ancha",
+        "Boca de 58 mm para añadir hielo sin perder demasiada capacidad útil"
+      ],
+      "cons": [
+        "Base de 91 mm incompatible con portavasos y portabidones convencionales"
+      ],
+      "analysis": "Al comparar la Hydro Flask de 32 oz con la Owala de 32 oz se aprecia cómo dos botellas con idéntica capacidad en onzas tienen proporciones distintas. Hydro Flask opta por un cilindro más bajo y ancho (91 mm × 239 mm), mientras que otros fabricantes alargan el cuerpo para estrechar la base. Si añades 10 cubitos de hielo grandes, el volumen efectivo de agua desciende de 946 ml a unos 750 ml reales.",
+      "queryES": "Hydro Flask Wide Mouth 32 oz",
+      "queryUS": "Hydro Flask Wide Mouth 32 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-completa-onzas-mililitros",
+      "heading": "Tabla completa de equivalencias de onzas (fl oz) a mililitros y litros",
+      "level": 2,
+      "paragraphs": [
+        "Marcas estadounidenses como Stanley, YETI, Hydro Flask, Owala, Simple Modern o Iron Flask etiquetan sus envases en onzas líquidas estadounidenses (US fl oz). Cada onza líquida equivale a 29,5735 ml (redondeado habitualmente a 29,6 ml). A continuación tienes la tabla exacta con las diez capacidades más habituales en Amazon, incluyendo el peso aproximado que suman en una mochila cuando van llenas de agua."
+      ],
+      "table": {
+        "caption": "Conversión exacta de onzas líquidas US a mililitros, litros y peso total lleno",
+        "headers": [
+          "Onzas (fl oz)",
+          "Mililitros exactos",
+          "Litros",
+          "Peso aprox. llena (acero 18/8)",
+          "Uso típico recomendado"
+        ],
+        "rows": [
+          ["12 oz", "355 ml", "0,35 L", "600 – 650 g", "Café de especialidad, vaso térmico corto, niños"],
+          ["16 oz", "473 ml", "0,47 L", "760 – 830 g", "Café grande (grande/venti), botella urbana ligera"],
+          ["18 oz", "532 ml", "0,53 L", "840 – 900 g", "Sustituto exacto de botella de 500 ml, coche y bolso"],
+          ["20 oz", "591 ml", "0,59 L", "920 – 990 g", "Vaso tumbler de escritorio y portavasos"],
+          ["24 oz", "710 ml", "0,71 L", "1,08 – 1,15 kg", "Punto dulce diario: oficina, gimnasio y coche"],
+          ["30 oz", "887 ml", "0,89 L", "1,35 – 1,45 kg", "Vasos tumbler grandes tipo Stanley / YETI con asa"],
+          ["32 oz", "946 ml", "0,95 L", "1,38 – 1,50 kg", "Estándar de casi 1 litro para jornadas completas"],
+          ["36 oz", "1.065 ml", "1,07 L", "1,55 – 1,70 kg", "Botella de 1 litro real con margen para hielo"],
+          ["40 oz", "1.183 ml", "1,18 L", "1,72 – 1,88 kg", "Quencher 40 oz, oficina sin recargas y ruta larga"],
+          ["64 oz", "1.893 ml", "1,89 L", "2,65 – 2,90 kg", "Medio galón (casi 2 litros) para camping o coche"]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-onza-liquida-onza-peso",
+      "heading": "No confundas onza líquida (fl oz) con onza de peso (oz)",
+      "level": 2,
+      "paragraphs": [
+        "En las fichas técnicas de Amazon es frecuente ver dos cifras distintas expresadas en onzas. La capacidad del recipiente se mide en fluid ounces (fl oz), una unidad de volumen equivalente a 29,57 ml. En cambio, el peso de la botella vacía suele aparecer en avoirdupois ounces (oz), donde 1 oz equivale a 28,35 gramos.",
+        "Además, ten en cuenta que la onza líquida imperial del Reino Unido mide 28,41 ml en lugar de 29,57 ml. Sin embargo, prácticamente el 100 % de las marcas térmicas internacionales (incluidas las europeas que exportan a EE. UU. como Chilly's o 24Bottles cuando listan en onzas) utilizan el estándar estadounidense de 29,57 ml por onza."
+      ],
+      "callout": {
+        "label": "Fórmula mental rápida",
+        "text": "Para calcular mililitros al instante sin calculadora, multiplica las onzas por 30 y resta un pequeño margen: 24 × 30 = 720 (real: 710 ml); 32 × 30 = 960 (real: 946 ml); 40 × 30 = 1.200 (real: 1.183 ml)."
+      }
+    },
+    {
+      "id": "impacto-del-hielo-en-capacidad",
+      "heading": "Cuánta capacidad real pierdes cuando llenas la botella con hielo",
+      "level": 2,
+      "paragraphs": [
+        "Las cifras de 710 ml o 946 ml corresponden al volumen máximo hasta el cuello interno antes de cerrar el tapón. Si utilizas la botella para mantener agua muy fría durante 24 horas en verano añadiendo hielo, conviene elegir una talla superior a tu consumo de agua puro.",
+        "Por regla práctica, llenar un tercio del cilindro con cubitos domésticos ocupa entre 200 y 300 ml de volumen útil hasta que se derriten. Así, una botella de 24 oz (710 ml) cargada de hielo admite alrededor de 480 ml de agua inicial, mientras que una de 32 oz (946 ml) te permite verter unos 650–700 ml de agua fría desde el primer momento."
+      ]
+    },
+    {
+      "id": "equivalencia-portavasos-y-mochila",
+      "heading": "Relación entre onzas, diámetro exterior y portavasos",
+      "level": 2,
+      "paragraphs": [
+        "El volumen en onzas no solo determina cuántos mililitros bebes, sino también si la botella cabrá en el bolsillo lateral de tu mochila o en el coche. Salvo los vasos cónicos tipo Stanley Quencher de 30 o 40 oz (cuya base se estrecha a 75–79 mm mientras la parte superior ensancha hasta 100 mm), las botellas cilíndricas rectas crecen en diámetro al pasar de 24 oz a 32 oz.",
+        "Hasta 24 oz (710 ml), muchas marcas consiguen mantener el diámetro por debajo de 79 mm. A partir de 32 oz (946 ml), el diámetro salta a 87–95 mm, lo que exige bolsillos laterales elásticos amplios o un adaptador expansible para el portavasos del coche."
+      ],
+      "bullets": [
+        "Para café espresso largo o cortado doble: 8 a 12 oz (237–355 ml).",
+        "Para botella de bolso diario o coche sin adaptador: 18 a 24 oz (532–710 ml).",
+        "Para hidratación continua en escritorio o gimnasio: 32 a 40 oz (946–1.183 ml)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto es 32 oz en mililitros exactamente?",
+      "answer": "32 onzas líquidas estadounidenses equivalen exactamente a 946,35 mililitros, es decir, 0,946 litros. En la práctica se considera el equivalente estadounidense más cercano a la botella de 1 litro europea."
+    },
+    {
+      "question": "¿Cuántos litros son 40 oz en un vaso Stanley o termo?",
+      "answer": "40 onzas líquidas corresponden exactamente a 1.182,9 mililitros, aproximadamente 1,18 litros. Es la capacidad estándar de modelos populares como el Stanley Quencher H2.0 40 oz o la Hydro Flask 40 oz."
+    },
+    {
+      "question": "¿24 oz equivale a medio litro o a tres cuartos de litro?",
+      "answer": "24 oz equivale a 710 mililitros (0,71 litros), prácticamente tres cuartos de litro. Si buscas el equivalente más próximo a la clásica botella de 500 ml, debes elegir 16 oz (473 ml) o 18 oz (532 ml)."
+    },
+    {
+      "question": "¿Por qué algunas marcas indican 500 ml y 17 oz a la vez?",
+      "answer": "Porque 500 ml divididos entre 29,5735 ml/oz dan exactamente 16,91 onzas líquidas, cifra que los fabricantes redondean comercialmente a 17 oz en sus etiquetas bilingües."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-acero-inoxidable",
+    "mejores-botellas-termicas-deportivas-gimnasio-ciclismo",
+    "owala-freesip-analisis-opiniones",
+    "yeti-rambler-chug-bottle-analisis-opiniones"
+  ]
+}

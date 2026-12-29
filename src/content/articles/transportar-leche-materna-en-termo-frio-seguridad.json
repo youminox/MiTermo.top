@@ -1,0 +1,206 @@
+{
+  "id": 110,
+  "slug": "transportar-leche-materna-en-termo-frio-seguridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-infantiles-bebes",
+  "title": "Cómo Transportar Leche Materna Extraída en Termo Frío (≤ 4 °C)",
+  "metaDescription": "Protocolo seguro de cadena de frío con bolsas de gel o hielo en termos de boca ancha para llevar leche materna del trabajo a casa o en viajes largos.",
+  "primaryKeyword": "como transportar leche materna en termo frio temperatura",
+  "secondaryKeywords": [
+    "conservar leche materna termo",
+    "cadena frio leche materna trabajo",
+    "termo frio lactancia"
+  ],
+  "searchIntentSummary": "Guía de seguridad sanitaria sobre cadena de frío para leche materna en termos.",
+  "amazonBrandsModels": [
+    "Hydro Flask Food Jar",
+    "Thermos Stainless King"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Termos de boca ancha (600 ml – 1,2 L) o específicos",
+    "hotColdHours": "Mantiene ≤ 4 °C hasta 12-24 h con hielo/gel",
+    "materialGrade": "Acero inoxidable 18/8 libre de BPA",
+    "lidType": "Rosca hermética de boca ancha",
+    "cupHolderFit": "No aplica (protocolo de lactancia)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para transportar leche materna extraída de forma segura en un termo de acero inoxidable debes mantenerla por debajo de 4 °C en todo momento. No viertas la leche directamente en el termo sin enfriar: guárdala en bolsas o biberones estériles e introdúcelos dentro de un termo amplio de boca ancha rodeados de placas de gel congelado o hielo picado (así aguanta hasta 24 horas). Si solo llevas leche preenfriada a 4 °C en un termo preenfriado sin hielo, el margen seguro es de 6 a 8 horas.",
+  "comparisonTable": {
+    "caption": "Tiempos seguros de conservación de leche materna en termo de acero según método",
+    "headers": [
+      "Método de transporte en termo",
+      "Temperatura objetivo",
+      "Duración segura estimada",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "Bolsas de leche + hielo/gel dentro de termo ancho",
+        "0 °C – 4 °C",
+        "Hasta 24 horas",
+        "Máxima seguridad en viajes largos y trabajo"
+      ],
+      [
+        "Leche refrigerada (4 °C) directa en termo preenfriado",
+        "≤ 4 °C (sube gradualmente)",
+        "6 – 8 horas máximo",
+        "Ocupa poco espacio (requiere higiene extrema)"
+      ],
+      [
+        "Leche recién extraída (37 °C) en termo sin hielo",
+        "Ambiente / tibia",
+        "Máximo 4 horas (sin refrigerar)",
+        "No requiere frío si se consume enseguida"
+      ],
+      [
+        "Leche congelada rodeada de hielo seco/gel",
+        "< 0 °C (si hay cristales)",
+        "12 – 24 horas",
+        "Si conserva cristales de hielo puede recongelarse"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hydro Flask Insulated Food Jar 591 ml / 828 ml (Boca Ancha)",
+      "badge": "Ideal para bolsas con gel frío",
+      "bestFor": "Introducir bolsas de almacenamiento de leche rodeadas de acumuladores de gel",
+      "capacitySpec": "591 ml (20 oz) y 828 ml (28 oz)",
+      "thermalSpec": "TempShield al vacío (24 h frío con gel/hielo)",
+      "priceRange": "38 € – 48 €",
+      "keySpecs": [
+        "Boca extra ancha de 95 mm para meter bolsas o botes sin aplastarlos",
+        "Acero inoxidable 18/8 libre de BPA",
+        "Tapa roscada hermética fácil de abrir",
+        "Cero condensación exterior dentro del bolso"
+      ],
+      "pros": [
+        "Diámetro amplio que admite bolsas de lactancia y geles flexibles",
+        "Mantiene la temperatura estable durante toda la jornada laboral",
+        "Reutilizable después como termo de comida infantil"
+      ],
+      "cons": [
+        "El formato de 828 ml es ancho para bolsos pequeños",
+        "No incluye bolsas de gel ni biberones interiores"
+      ],
+      "analysis": "A diferencia de una botella de boca estrecha, un termo de boca ancha de 95 mm como el Hydro Flask Food Jar de 28 oz permite introducir dos o tres bolsas selladas de leche materna junto con una bolsita flexible de gel congelado. Así evitas verter la leche directamente en el termo y mantienes la cadena de frío a ≤ 4 °C sin gotas de sudor en el bolso.",
+      "queryES": "Hydro Flask Food Jar 28 oz",
+      "queryUS": "Hydro Flask Insulated Food Jar 28 oz"
+    },
+    {
+      "name": "Thermos Stainless King 1.2 L (Para Biberones o Hielo)",
+      "badge": "Máxima retención 24 h",
+      "bestFor": "Viajes largos en coche o avión llevando leche refrigerada en frascos",
+      "capacitySpec": "1,2 litros (boca de 70 mm aprox.)",
+      "thermalSpec": "Tecnología Thermax 24 h frío reales",
+      "priceRange": "34 € – 44 €",
+      "keySpecs": [
+        "Cámara de vacío de altísima eficiencia térmica",
+        "Acero 18/8 fácil de esterilizar si se usa directamente",
+        "Tapón roscado muy hermético",
+        "Asa lateral robusta para transporte"
+      ],
+      "pros": [
+        "Aislamiento térmico superior en desplazamientos de día completo",
+        "Precio competitivo para 1,2 L de capacidad",
+        "Muy resistente a golpes en maletas o coche"
+      ],
+      "cons": [
+        "Su boca (70 mm) es más estrecha que un Food Jar para meter biberones anchos",
+        "Pesado cuando va lleno"
+      ],
+      "analysis": "Para madres que viajan o pasan muchas horas fuera y quieren almacenar varias tomas ya enfriadas en un único recipiente térmico estéril (o bolsas enrolladas estrechas con hielo picado), el Thermos Stainless King ofrece el mejor aislamiento de 24 horas del mercado.",
+      "queryES": "Thermos Stainless King 1.2 L",
+      "queryUS": "Thermos Stainless King 40 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-temperatura-leche-materna",
+      "heading": "La temperatura segura: por qué el límite son 4 °C (y qué pasa si sube)",
+      "level": 2,
+      "paragraphs": [
+        "Las guías pediátricas y de bancos de leche (como la AEP y los CDC) establecen que la leche materna refrigerada debe mantenerse a 4 °C o menos para frenar el crecimiento bacteriano y conservar intactos sus nutrientes e inmunoglobulinas.",
+        "A temperatura ambiente (20-25 °C), la leche recién extraída aguanta un máximo de 4 horas. En una nevera portátil o termo aislado con hielo/gel a ≤ 4 °C, puede transportarse de forma segura hasta 24 horas antes de pasarla al frigorífico o congelador de casa."
+      ]
+    },
+    {
+      "id": "metodo-indirecto-bolsas-vs-directo",
+      "heading": "Por qué es mejor meter bolsas selladas con hielo que verter la leche directa",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el acero inoxidable 18/8 es seguro e inerte, verter leche materna directamente en un termo tiene dos inconvenientes: primero, si el termo estaba a temperatura ambiente (22 °C), robará frío a la leche al instante; segundo, tendrías que esterilizar el termo y su junta de silicona en cada extracción.",
+        "El protocolo más higiénico y fiable consiste en guardar la leche en bolsas estériles de lactancia o botellitas de polipropileno, enfriarlas previamente si es posible, y meterlas dentro de un termo amplio de boca ancha junto con una bolsa de gel congelado o cubitos de hielo."
+      ],
+      "callout": {
+        "label": "Nunca mezcles leche tibia con fría",
+        "text": "Si haces varias extracciones en el trabajo, enfría primero la leche recién extraída en el termo o nevera antes de juntarla con leche de una extracción anterior que ya esté a 4 °C."
+      }
+    },
+    {
+      "id": "como-preenfriar-termo-si-llevas-leche-directa",
+      "heading": "Cómo preenfriar el termo si vas a verter leche directamente",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un termo tipo 'chiller' específico para lactancia o viertes leche fría directamente en un termo de acero preesterilizado, sigue estos pasos:"
+      ],
+      "bullets": [
+        "1. Esteriliza el interior de acero (agua hirviendo 5 minutos y secado al aire; nunca hiervas el exterior pintado si el fabricante lo prohíbe o no metas el termo cerrado al microondas).",
+        "2. Preenfría el termo llenándolo 10 minutos con agua y hielo, o dejándolo abierto en la nevera (nunca en el congelador si tiene doble pared al vacío).",
+        "3. Vacía el agua, introduce la leche ya enfriada a 4 °C y cierra bien."
+      ]
+    },
+    {
+      "id": "viajes-en-avion-con-leche-y-hielo",
+      "heading": "Consejos para pasar controles de aeropuerto con termo de leche materna",
+      "level": 2,
+      "paragraphs": [
+        "En los controles de seguridad de aeropuertos, la leche materna y los acumuladores de gel congelado necesarios para mantenerla fría están exentos del límite general de 100 ml cuando viajas con bebé o justificas lactancia.",
+        "Decláralo antes de pasar el escáner y lleva la leche en bolsas transparentes dentro del termo de acero para que la inspección visual sea rápida sin romper la cadena de frío."
+      ]
+    },
+    {
+      "id": "limpieza-tras-transporte-lactancia",
+      "heading": "Higiene posterior del termo tras transportar lácteos",
+      "level": 2,
+      "paragraphs": [
+        "Si transportas la leche dentro de bolsas cerradas, el termo apenas se ensucia y basta con lavarlo con agua y jabón suave. Si la leche tocó el acero o la tapa, desmonta la junta de silicona de inmediato tras vaciarlo, lava con agua caliente y jabón neutro para eliminar grasas lácteas y deja secar boca abajo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo meter el termo de acero inoxidable con la leche dentro del congelador?",
+      "answer": "No. Nunca metas un termo térmico de doble pared al vacío en el congelador: el vacío impide que el frío entre rápido hacia la leche y la expansión del líquido congelado puede deformar o romper el acero."
+    },
+    {
+      "question": "¿Cuántas horas aguanta la leche materna en un termo sin hielo?",
+      "answer": "Si introduces leche ya refrigerada a 4 °C en un termo preenfriado sin hielo adicional, aguanta unas 6 a 8 horas por debajo de 4-6 °C. Con bolsas de gel congelado o hielo dentro de un termo ancho, la seguridad sube hasta 24 horas."
+    },
+    {
+      "question": "¿Se puede congelar la leche que estuvo transportada en termo frío?",
+      "answer": "Sí, siempre que se haya mantenido refrigerada a ≤ 4 °C de forma continua desde la extracción y la congeles dentro de las primeras 24-48 horas. Si la leche ya estaba congelada y se descongeló por completo perdiendo todos los cristales de hielo, debe usarse en 24 horas y no volver a congelarse."
+    },
+    {
+      "question": "¿Es seguro el acero inoxidable 18/8 para el contacto directo con leche materna?",
+      "answer": "Sí, el acero inoxidable 18/8 (AISI 304) es libre de BPA, no reacciona con la leche y resulta muy higiénico si se lava y esteriliza bien la junta de silicona de la tapa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-infantiles-colegio",
+    "mejores-termos-papillas-biberon-bebe",
+    "thermos-funtainer-botella-infantil-analisis",
+    "thermos-funtainer-food-jar-infantil-analisis"
+  ]
+}

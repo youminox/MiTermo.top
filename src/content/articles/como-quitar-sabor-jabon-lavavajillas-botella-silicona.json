@@ -1,0 +1,173 @@
+{
+  "id": 168,
+  "slug": "como-quitar-sabor-jabon-lavavajillas-botella-silicona",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-repuestos-termos",
+  "title": "Por Qué tu Botella o Pajita Sabe a Jabón de Lavavajillas y Solución",
+  "metaDescription": "Por qué las pastillas perfumadas de lavavajillas se fijan a la silicona porosa de juntas y boquillas, y baño de ácido cítrico/vinagre para neutralizar el regusto.",
+  "primaryKeyword": "por que mi botella termica sabe a jabon lavavajillas",
+  "secondaryKeywords": [
+    "silicona sabe a detergente",
+    "quitar sabor jabon pajita",
+    "lavar botellas sin perfume"
+  ],
+  "searchIntentSummary": "Solución a un problema cotidiano muy consultado.",
+  "amazonBrandsModels": [
+    "Juntas Silicona Repuesto",
+    "Jabon Neutro Sin Perfume"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Juntas tóricas, válvulas y pajitas de silicona",
+    "hotColdHours": "Recuperación en 30–60 min de inmersión",
+    "materialGrade": "Silicona platino / elastómero de grado alimentario",
+    "lidType": "Tapas de Stanley, Owala, Hydro Flask y Contigo",
+    "cupHolderFit": "Tratamiento seguro sin lejía ni abrasivos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las boquillas, pajitas y juntas de silicona absorben el aroma de las pastillas de lavavajillas porque la silicona es un polímero permeable a compuestos lipofílicos como los perfumes sintéticos de limón o pino, especialmente a 60 °C. Para quitar ese sabor a jabón sin estropear la pieza, sumerge las piezas de silicona durante 45 minutos en agua tibia con una cucharada de ácido cítrico o vinagre blanco, aclara y hornea la silicona sola a 110 °C durante 20 minutos si el regusto persiste.",
+  "products": [
+    {
+      "name": "Juntas Silicona Repuesto",
+      "badge": "Solución definitiva si está saturada",
+      "bestFor": "Tapas de Hydro Flask, Owala, Stanley o Contigo con sabor irreversible",
+      "category": "Repuestos de estanqueidad",
+      "capacitySpec": "Packs de 4 a 8 juntas universales o por modelo",
+      "thermalSpec": "Silicona platino libre de BPA (-40 °C a +200 °C)",
+      "priceRange": "7 € – 12 €",
+      "keySpecs": [
+        "Silicona alimentaria nueva sin perfumes absorbidos",
+        "Compatibilidad específica por marca (Owala FreeSip, Hydro Flask, Stanley)",
+        "Incluye pinza o gancho para extraer la junta vieja sin dañar la tapa"
+      ],
+      "pros": [
+        "Elimina al 100 % el problema por menos de 10 euros cuando la silicona vieja está saturada",
+        "Renueva también la estanqueidad si la junta original estaba cedida"
+      ],
+      "cons": [
+        "Hay que verificar el diámetro exacto de tu modelo antes de pedir"
+      ],
+      "analysis": "Cuando una junta tórica o boquilla de silicona ha pasado decenas de ciclos en lavavajillas con pastillas muy perfumadas, las moléculas aromáticas penetran en el interior de la matriz de silicona. Si el baño ácido y el horneado no eliminan del todo el regusto, sustituir la junta por un recambio nuevo de silicona platino cuesta menos de 10 euros y devuelve la botella a su sabor neutro original.",
+      "queryES": "juntas silicona repuesto botella termica",
+      "queryUS": "silicone gasket replacement insulated bottle"
+    },
+    {
+      "name": "Jabón Neutro Sin Perfume",
+      "badge": "Prevención diaria",
+      "bestFor": "Lavar tapas, boquillas y pajitas de silicona a mano sin dejar regusto",
+      "category": "Detergente lavavajillas neutro",
+      "capacitySpec": "500 ml – 1 L",
+      "thermalSpec": "Sin fragancias ni aceites esenciales añadidos",
+      "priceRange": "4 € – 9 €",
+      "keySpecs": [
+        "Fórmula hipoalergénica sin perfume cítrico ni colorantes",
+        "Apto para biberones, tetinas y piezas de silicona alimentaria",
+        "Aclarado rápido sin película residual sobre plásticos"
+      ],
+      "pros": [
+        "Evita desde el primer día el sabor a detergente en el agua fría",
+        "Ideal también para lavar chupetes o tuppers de plástico"
+      ],
+      "cons": [
+        "No quita manchas oscuras de café por sí solo (requiere bicarbonato ocasional)"
+      ],
+      "analysis": "Cambiar a un jabón líquido neutro sin perfume (como los formulados para biberones o pieles sensibles) exclusivamente para lavar las tapas y boquillas de tus termos resuelve el problema de raíz. Al carecer de terpenos aromáticos como el limoneno, no deja película perfumada sobre la silicona ni el polipropileno.",
+      "queryES": "jabon lavavajillas sin perfume biberones",
+      "queryUS": "fragrance free dish soap baby bottles"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-por-que-silicona-sabe-jabon",
+      "heading": "Por qué el acero no coge sabor a jabón y la silicona sí",
+      "level": 2,
+      "paragraphs": [
+        "El acero inoxidable 18/8 es un metal no poroso: tras un aclarado con agua limpia, cualquier resto de detergente desaparece de su superficie. Sin embargo, todas las botellas térmicas llevan juntas tóricas, válvulas o boquillas de silicona, y muchas tapas están hechas de polipropileno.",
+        "Las pastillas de lavavajillas todo-en-uno contienen tensioactivos concentrados y fragancias sintéticas lipofílicas (afines a las grasas) diseñadas para dejar olor a limpio en platos. A 60 °C, los poros microscópicos de la silicona se dilatan y absorben esas moléculas aromáticas; al enfriarse quedan atrapadas y se liberan poco a poco cada vez que bebes agua fría."
+      ],
+      "callout": {
+        "label": "Regla de oro de limpieza",
+        "text": "Nunca metas boquillas o pajitas de silicona en el lavavajillas si usas pastillas perfumadas con olor a limón, manzana o frescor marino. Lávalas siempre a mano con jabón neutro sin perfume."
+      }
+    },
+    {
+      "id": "protocolo-quitar-sabor-jabon",
+      "heading": "Cómo quitar el sabor a detergente paso a paso según la gravedad",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo de cuánto tiempo lleve impregnada la silicona, aplica uno de estos tres métodos en orden de menor a mayor intensidad."
+      ],
+      "table": {
+        "caption": "Métodos para eliminar el sabor a jabón en piezas de silicona",
+        "headers": [
+          "Nivel de problema",
+          "Tratamiento recomendado",
+          "Tiempo",
+          "Piezas compatibles"
+        ],
+        "rows": [
+          ["Reciente (1–2 lavados)", "Baño en agua tibia + 1 cda. de bicarbonato", "30 minutos", "Silicona, plástico de tapa y acero"],
+          ["Moderado (sabor persistente)", "Baño en agua tibia + 1 cda. de ácido cítrico o vinagre", "45–60 minutos", "Silicona y acero (aclarar bien después)"],
+          ["Crónico (meses en lavavajillas)", "Horneado seco de silicona pura a 110 °C", "20–30 minutos", "SOLO juntas/boquillas 100 % silicona (sin plásticos)"]
+        ]
+      }
+    },
+    {
+      "id": "horneado-silicona-como-hacerlo",
+      "heading": "El truco del horneado suave para silicona saturada",
+      "level": 2,
+      "paragraphs": [
+        "Si el vinagre y el bicarbonato ya no consiguen quitar el olor a pastilla de una boquilla Owala o una junta Stanley, queda un último recurso físico muy eficaz: la desgasificación térmica. La silicona platino alimentaria soporta sin problemas hasta 200 °C, mientras que los perfumes atrapados se volatilizan por encima de 100 °C.",
+        "Desmonta únicamente la pieza de silicona pura (asegúrate de que no tenga partes pegadas de plástico rígido ni muelles), colócala sobre papel de horno en el horno precalentado a 110 °C durante 20 a 30 minutos con ventilación suave, deja enfriar y lava con agua limpia. Si el olor sobrevive a este paso, conviene comprar un pack de juntas de repuesto."
+      ],
+      "bullets": [
+        "No hiervas tapas completas de plástico rígido: el polipropileno puede deformarse.",
+        "No uses lejía sobre silicona ni acero: daña el elastómero y deja olor químico peor.",
+        "Deja secar siempre las piezas desmontadas al aire libre antes de cerrar la botella."
+      ]
+    },
+    {
+      "id": "cuando-reemplazar-junta-silicona",
+      "heading": "Cuándo conviene cambiar directamente la junta o pajita de silicona",
+      "level": 2,
+      "paragraphs": [
+        "Si una junta tórica presenta grietas superficiales, está pegajosa al tacto o mantiene el olor a perfume tras haber aplicado baño de ácido cítrico y horneado a 110 °C, el elastómero ha degradado su superficie.",
+        "En ese punto la solución más higiénica y rápida es sustituirla por un juego de repuesto específico de silicona platino (7–10 € en Amazon) y lavar siempre la pieza nueva a mano con jabón neutro sin fragancia."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi botella térmica sabe a jabón aunque la aclaro mucho?",
+      "answer": "Porque el sabor no está en la superficie del acero sino absorbido dentro de la silicona de la junta o la boquilla, o bien en la película grasa invisible que dejan las pastillas de lavavajillas sobre las tapas de plástico."
+    },
+    {
+      "question": "¿Es mejor usar bicarbonato o vinagre para quitar el sabor a detergente?",
+      "answer": "El ácido cítrico o el vinagre blanco son más eficaces para neutralizar los residuos alcalinos de las pastillas de lavavajillas, mientras que el bicarbonato ayuda a absorber olores orgánicos. Puedes aplicar primero un baño ácido y luego aclarar con agua tibia."
+    },
+    {
+      "question": "¿Se puede meter al horno una pajita de plástico Tritan o polipropileno?",
+      "answer": "No. El horneado a 110 °C es válido exclusivamente para piezas 100 % de silicona flexible (juntas tóricas, boquillas blandas). Las pajitas rígidas de Tritan o polipropileno se derretirían o deformarían en el horno."
+    },
+    {
+      "question": "¿Qué pastillas de lavavajillas no dejan sabor en termos?",
+      "answer": "Las pastillas ecológicas sin fragancias ni abrillantadores añadidos (marcadas como 0 % perfume) reducen drásticamente el problema, aunque el lavado manual de la silicona con jabón neutro sigue siendo la opción más segura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-repuestos-stanley-owala-hydro-flask",
+    "mejores-kits-cepillos-limpiar-botellas-termicas",
+    "oxo-good-grips-set-limpieza-botellas-analisis",
+    "bottle-bright-pastillas-limpiadoras-termos-analisis"
+  ]
+}

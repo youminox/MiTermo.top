@@ -1,0 +1,184 @@
+{
+  "id": 233,
+  "slug": "boca-ancha-vs-boca-estrecha-botellas-termicas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-termicas-deportivas",
+  "title": "Boca Ancha vs Boca Estrecha: Impacto en Frío, Hielo y Limpieza",
+  "metaDescription": "Comparativa física de intercambio térmico, comodidad al beber caminando, entrada de hielo y acceso de cepillos entre cuellos de 3,5 cm y 5,8 cm.",
+  "primaryKeyword": "boca ancha vs boca estrecha botella termica",
+  "secondaryKeywords": [
+    "ventajas boca ancha botella",
+    "termo cuello estrecho conserva mas",
+    "que boca elegir botella"
+  ],
+  "searchIntentSummary": "Comparación técnica conceptual entre diseños de boca.",
+  "amazonBrandsModels": [
+    "Hydro Flask Wide Mouth",
+    "Hydro Flask Standard Mouth"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Boca estrecha: 33–45 mm · Boca ancha: 55–63 mm",
+    "hotColdHours": "Cuello estrecho pierde ~15–20 % menos calor por tapa",
+    "materialGrade": "Acero 18/8 de doble pared al vacío",
+    "lidType": "Rosca directa vs Chug Cap / Pajita",
+    "cupHolderFit": "Estrecha suele coincidir con bases más finas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las botellas de boca estrecha (33–45 mm) conservan entre un 15 % y un 20 % más de calor/frío al minimizar la superficie de la tapa y permiten beber caminando sin salpicarse. Las de boca ancha (55–63 mm) admiten cubitos de hielo grandes, se limpian mucho más fácil sin cepillos especiales y permiten acoplar filtros de montaña o tapas con pajita de alto caudal.",
+  "comparisonTable": {
+    "caption": "Diferencias físicas entre boca estrecha (Standard) y boca ancha (Wide Mouth)",
+    "headers": [
+      "Criterio técnico",
+      "Boca estrecha (33–45 mm)",
+      "Boca ancha (55–63 mm)"
+    ],
+    "rows": [
+      [
+        "Retención térmica por tapa",
+        "Superior (~15–20 % menos fuga)",
+        "Algo menor (mayor área plástica arriba)"
+      ],
+      [
+        "Entrada de cubitos de hielo",
+        "Solo hielo picado o cubitos finos",
+        "Cualquier cubito estándar o grande"
+      ],
+      [
+        "Comodidad al beber directo",
+        "Muy cómoda en movimiento / coche",
+        "Fácil salpicarse sin tapón Chug o pajita"
+      ],
+      [
+        "Limpieza interior",
+        "Exige cepillo largo de cuello fino",
+        "Admite cepillo ancho o mano/esponja"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hydro Flask Wide Mouth 946 ml (32 oz) con Chug / Flex Cap",
+      "badge": "Estándar de boca ancha versátil",
+      "bestFor": "Hielo abundante, batidos, senderismo y limpieza rápida",
+      "capacitySpec": "946 ml (boca de 58 mm)",
+      "thermalSpec": "24 h frío / 12 h calor",
+      "priceRange": "38 € – 46 €",
+      "keySpecs": [
+        "Abertura de 58 mm compatible con filtros de agua de travesía",
+        "Admite tapas intercambiables (rosca, pajita Flex Straw o Chug)",
+        "Acero 18/8 libre de plomo"
+      ],
+      "pros": [
+        "Entran cubitos de hielo grandes y cucharadas de proteína sin atascos",
+        "Fácil de inspeccionar y fregar hasta el fondo"
+      ],
+      "cons": [
+        "Beber directamente sin tapón reductor es incómodo caminando",
+        "Cuerpo más ancho (91 mm) que no entra en portavasos estándar"
+      ],
+      "analysis": "La Hydro Flask Wide Mouth demuestra por qué la boca ancha domina en deporte y montaña: puedes llenar la botella con hielo en segundos, añadir polvos isotónicos sin embudo y cambiar la tapa según la actividad. Si te molesta beber de una boca de 58 mm en marcha, basta añadir un tapón Chug o Flex Straw.",
+      "queryES": "Hydro Flask Wide Mouth 32 oz",
+      "queryUS": "Hydro Flask Wide Mouth 32 oz"
+    },
+    {
+      "name": "Hydro Flask Standard Mouth 621 ml (21 oz)",
+      "badge": "Mejor boca estrecha para coche y bolso",
+      "bestFor": "Oficina, coche y caminatas donde bebes directo sin accesorios",
+      "capacitySpec": "621 ml (boca de 48 mm / cuello 73 mm)",
+      "thermalSpec": "24 h frío / 12 h calor",
+      "priceRange": "32 € – 38 €",
+      "keySpecs": [
+        "Boca media-estrecha cómoda para beber directo sin salpicar",
+        "Diámetro exterior de 73 mm compatible con portavasos y portabidones",
+        "Tapón Flex Cap aislado"
+      ],
+      "pros": [
+        "Cabe en portavasos de coche y bolsillos laterales pequeños",
+        "Menor pérdida de temperatura por la parte superior"
+      ],
+      "cons": [
+        "Los cubitos de hielo grandes de cubitera no pasan por el cuello",
+        "Requiere cepillo de botellas para limpiar las esquinas del fondo"
+      ],
+      "analysis": "La versión Standard Mouth es mucho más estilizada en mano y entra en cualquier portavasos de coche. Es la elección lógica si bebes agua del grifo o nevera sin necesidad de meter cubitos gigantes ni mezclar polvos.",
+      "queryES": "Hydro Flask Standard Mouth 21 oz",
+      "queryUS": "Hydro Flask Standard Mouth 21 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-intercambio-termico-en-la-tapa",
+      "heading": "Por qué la boca estrecha conserva más horas el calor y el frío",
+      "level": 2,
+      "paragraphs": [
+        "En cualquier termo al vacío, las paredes laterales de acero aíslan casi por completo; el punto débil térmico siempre es la tapa superior de plástico, donde no hay cámara de vacío metálica continua.",
+        "Por pura geometría, una boca ancha de 58 mm tiene casi el triple de superficie de tapa (26,4 cm²) que una boca estrecha de 35 mm (9,6 cm²). Además, cada vez que abres la botella para beber, una boca ancha intercambia mucho más aire caliente o frío con el exterior."
+      ]
+    },
+    {
+      "id": "comodidad-al-beber-y-solucion-chug-cap",
+      "heading": "Comodidad al beber en movimiento y el truco de la tapa Chug",
+      "level": 2,
+      "paragraphs": [
+        "Intentar beber de una botella de boca ancha de 60 mm dentro de un coche en marcha o caminando por la acera suele acabar con agua en la camisa, porque la abertura supera el ancho de la boca humana.",
+        "Marcas como YETI, Hydro Flask y Takeya resolvieron este dilema con las tapas 'Chug Cap' de dos piezas: mantienen el cuello ancho de la botella para meter hielo y lavar con esponja, pero enroscan encima una boquilla estrecha de 30 mm para beber limpio sin salpicaduras."
+      ],
+      "callout": {
+        "label": "La combinación ganadora",
+        "text": "Una botella de boca ancha con tapón Chug de dos piezas te da lo mejor de ambos mundos: limpieza fácil y cubitos grandes por abajo, y comodidad de bebida estrecha por arriba."
+      }
+    },
+    {
+      "id": "hielo-batidos-y-limpieza-diaria",
+      "heading": "Cubitos de hielo, suplementos y limpieza en el día a día",
+      "level": 2,
+      "paragraphs": [
+        "Si tomas batidos de proteínas, té con hojas sueltas o agua con hielo de gasolinera en verano, una boca estrecha de 33 mm (como la de Chilly's Original o S'well) resulta frustrante: los cubitos normales se quedan atascados en el cuello y el fondo acumula restos donde no llega la esponja.",
+        "En cambio, si solo llevas agua fría filtrada o café solo, la boca estrecha es más ligera, elegante y cómoda."
+      ],
+      "bullets": [
+        "Elige boca estrecha (33–45 mm) si: bebes solo agua, buscas máximo calor en termos de café/té o necesitas que quepa en portavasos estrechos.",
+        "Elige boca ancha (55–63 mm) si: usas cubitos grandes, preparas isotónicos/batidos, haces montaña o quieres fregar rápido sin cepillos finos."
+      ]
+    },
+    {
+      "id": "impacto-en-el-peso-y-diametro-exterior",
+      "heading": "Cómo afecta el ancho de boca al diámetro total de la botella",
+      "level": 2,
+      "paragraphs": [
+        "Por lo general, las botellas de boca estrecha tienen hombros curvados y cuerpos de 70 a 74 mm que caben en mochilas pequeñas y portabidones. Las de boca ancha de 750–950 ml suelen superar los 85–91 mm de ancho, quedándose fuera de consolas de coche estándar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto más dura el frío en una botella de boca estrecha frente a una ancha?",
+      "answer": "En condiciones idénticas y sin abrir, la diferencia ronda entre un 10 % y un 20 % a favor de la boca estrecha. Si la abres muchas veces al día en verano, la diferencia es aún mayor a favor del cuello estrecho."
+    },
+    {
+      "question": "¿Caben los cubitos de hielo normales en una botella de boca estrecha (33 mm)?",
+      "answer": "Los cubitos grandes de cubitera estándar cuadrada (3,5–4 cm) no caben. Necesitarás cubiteras alargadas estrechas tipo 'stick' para botellas o hielo picado."
+    },
+    {
+      "question": "¿Qué boca es mejor para termos de montaña en invierno?",
+      "answer": "La boca estrecha (o un tapón intermedio con abertura pequeña) conserva mejor los 80 °C del agua o el caldo durante 24 horas bajo cero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-acero-inoxidable",
+    "mejores-botellas-termicas-deportivas-gimnasio-ciclismo",
+    "owala-freesip-analisis-opiniones",
+    "yeti-rambler-chug-bottle-analisis-opiniones"
+  ]
+}

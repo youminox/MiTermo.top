@@ -1,0 +1,186 @@
+{
+  "id": 261,
+  "slug": "cocinar-o-hidratar-avena-cuscus-en-termo-boca-ancha",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "Cómo Preparar Avena, Cuscús o Fideos Directamente en un Termo",
+  "metaDescription": "Aprovecha la retención del vacío (cocción pasiva en termo) para desayunar porridge caliente o comer cuscús hidratado en excursiones o universidad.",
+  "primaryKeyword": "hacer avena cuscus sopa instantanea en termo comida",
+  "secondaryKeywords": [
+    "coccion pasiva en termo",
+    "avena caliente en termo",
+    "cuscus en termo senderismo"
+  ],
+  "searchIntentSummary": "Guía de técnica de cocción pasiva en termos de boca ancha.",
+  "amazonBrandsModels": [
+    "Hydro Flask Food Jar",
+    "Thermos Stainless King 470 ml"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "470 ml – 600 ml (boca ancha ≥ 70 mm)",
+    "hotColdHours": "Mantiene ≥ 75 °C durante 2–3 horas",
+    "materialGrade": "Acero inoxidable 18/8 libre de BPA",
+    "lidType": "Rosca ancha hermética",
+    "cupHolderFit": "No"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes cocinar o hidratar avena en copos, cuscús, fideos de arroz o sémola fina directamente dentro de un termo de comida de boca ancha sin usar fuego ni microondas. El truco consiste en precalentar el termo con agua hirviendo durante 3 minutos, verter los ingredientes secos con agua o leche recién hervida (a 95–100 °C), cerrar herméticamente y dejar que el calor retenido por el vacío cocine el grano de forma pasiva entre 15 minutos y 2 horas.",
+  "comparisonTable": {
+    "caption": "Proporciones y tiempos reales de cocción pasiva en termo de comida",
+    "headers": [
+      "Alimento seco",
+      "Proporción líquido / sólido",
+      "Tiempo mínimo en termo",
+      "Temperatura inicial líquido",
+      "Resultado"
+    ],
+    "rows": [
+      [
+        "Cuscús precocido",
+        "1 parte cuscús : 1,1 partes agua/caldo",
+        "15–20 minutos",
+        "95–100 °C (hirviendo)",
+        "Suelto y tierno"
+      ],
+      [
+        "Copos de avena finos (porridge)",
+        "1 parte avena : 2,5 partes agua/leche",
+        "20–30 minutos (o toda la noche)",
+        "95 °C",
+        "Cremoso y caliente"
+      ],
+      [
+        "Fideos finos de arroz / ramen",
+        "Cubrir por completo + 2 cm",
+        "10–15 minutos",
+        "95–100 °C",
+        "Al dente sin pasarse"
+      ],
+      [
+        "Avena cortada (Steel-cut oats)",
+        "1 parte avena : 3 partes agua",
+        "4–6 horas (de noche)",
+        "100 °C + precalentado",
+        "Tierna para desayunar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos Stainless King Food Jar (470 ml)",
+      "badge": "Mejor retención para cocción pasiva",
+      "bestFor": "Hidratar avena nocturna caliente, cuscús en montaña o sopas de fideos",
+      "capacitySpec": "470 ml (16 oz)",
+      "thermalSpec": "9 h calor / 14 h frío",
+      "priceRange": "26 € – 34 €",
+      "keySpecs": [
+        "Cuchara metálica plegable alojada en el tapón",
+        "Doble pared de acero 18/8 con excelente sellado superior",
+        "Tapa exterior convertible en cuenco"
+      ],
+      "pros": [
+        "Mantiene el agua por encima de 80 °C durante las dos primeras horas, clave para hidratar grano",
+        "Boca de 70 mm fácil de remover y limpiar"
+      ],
+      "cons": [
+        "Si lo llenas hasta arriba con leche hirviendo, deja 2,5 cm de margen para que no rebose al cerrar"
+      ],
+      "analysis": "Para que la cocción pasiva funcione sin quedar cruda en el centro, el termo no debe perder temperatura en los primeros 30 minutos. El Thermos Stainless King de 470 ml sella con mucha firmeza y conserva la energía necesaria para cocinar hasta avena cortada durante la noche.",
+      "queryES": "Thermos Stainless King Food Jar 470 ml",
+      "queryUS": "Thermos Stainless King 16 oz Food Jar"
+    },
+    {
+      "name": "Hydro Flask Insulated Food Jar (591 ml / 20 oz)",
+      "badge": "Boca extra ancha para mezclar cómodo",
+      "bestFor": "Preparar bowls de cuscús con verduras o fideos con toppings",
+      "capacitySpec": "591 ml (20 oz)",
+      "thermalSpec": "TempShield doble pared al vacío",
+      "priceRange": "36 € – 44 €",
+      "keySpecs": [
+        "Boca muy ancha de 85 mm que permite comer como en un bol",
+        "Acero inoxidable 18/8 con pintura en polvo antideslizante",
+        "Tapón de agarre suave fácil de abrir"
+      ],
+      "pros": [
+        "Su abertura ancha facilita añadir especias, aceite y verduras sobre el cuscús ya hidratado",
+        "Capacidad generosa de casi 600 ml para comidas completas"
+      ],
+      "cons": [
+        "No incluye cuchara integrada"
+      ],
+      "analysis": "La boca de 85 mm del Hydro Flask Food Jar convierte el termo en un verdadero cuenco de viaje. Si te gusta llevar cuscús seco con pasas, especias y verduras picadas para añadir agua caliente de la cafetera en el trabajo o en ruta, es el formato más cómodo para mezclar sin derramar nada.",
+      "queryES": "Hydro Flask Food Jar 591 ml",
+      "queryUS": "Hydro Flask 20 oz Insulated Food Jar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-funciona-coccion-pasiva-termo",
+      "heading": "La ciencia de la cocción pasiva: hidratación sin hervir continuo",
+      "level": 2,
+      "paragraphs": [
+        "Para cocer granos precocidos o copos de cereal no hace falta mantener una llama encendida bajo la olla: el almidón de la avena, el cuscús o los fideos de arroz gelatiniza y se ablanda a partir de los 75–85 °C. El único motivo por el que en casa hervimos en cazo es para compensar el calor que se escapa al aire de la cocina.",
+        "Un termo de acero inoxidable al vacío elimina esa pérdida lateral. Si introduces agua a 98 °C en un food jar precalentado, la mezcla permanece por encima de 80 °C durante más de dos horas, tiempo sobrado para hidratar por completo el alimento."
+      ],
+      "callout": {
+        "label": "Paso previo obligatorio: precalentar",
+        "text": "Si metes avena fría y agua hirviendo directamente en un termo frío a 20 °C, el acero absorberá 12–15 °C al instante. Llena siempre el termo con agua hirviendo 3 minutos y vacíala antes de empezar."
+      }
+    },
+    {
+      "id": "receta-porridge-avena-caliente-manana",
+      "heading": "Cómo dejar el porridge de avena listo por la noche para desayunar",
+      "level": 2,
+      "paragraphs": [
+        "Si madrugas para ir a trabajar o viajar, puedes dejar el desayuno haciéndose mientras duermes: precalienta el termo de 470 ml, añade 60 g de copos de avena (finos o gruesos), una pizca de sal, canela y 200 ml de agua o bebida vegetal recién hervida. Cierra la tapa y a la mañana siguiente tendrás un porridge caliente y cremoso listo para añadir fruta fresca."
+      ]
+    },
+    {
+      "id": "alimentos-que-NO-debes-cocinar-en-termo",
+      "heading": "Qué alimentos NO funcionan en cocción pasiva de termo",
+      "level": 2,
+      "paragraphs": [
+        "No intentes cocer legumbres crudas (garbanzos, alubias), arroz integral crudo ni carne cruda dentro de un termo. Esos alimentos requieren ebullición sostenida por encima de 95 °C durante largo tiempo o cocción completa previa por seguridad alimentaria; en un termo quedarían duros y entrarían en zona de riesgo bacteriano si bajan de 60 °C."
+      ]
+    },
+    {
+      "id": "limpieza-almidon-avena-termo",
+      "heading": "Cómo evitar que el almidón de avena o fideos se pegue al fondo",
+      "level": 2,
+      "paragraphs": [
+        "Remueve bien con una cuchara nada más echar el agua caliente para que no queden grumos secos en las esquinas del fondo. Al terminar de comer, aclara el termo enseguida con agua tibia antes de que el almidón se seque como un pegamento sobre el acero."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer pasta italiana normal en un termo?",
+      "answer": "La pasta de sémola de trigo dura necesita ebullición activa para no quedar gomosa por fuera y cruda por dentro. En termo solo quedan bien los fideos muy finos (cabello de ángel), fideos de arroz asiáticos, cuscús y copos de avena."
+    },
+    {
+      "question": "¿Puedo usar leche de vaca hirviendo para hacer la avena en el termo toda la noche?",
+      "answer": "Es más seguro usar agua hirviendo para hidratar la avena durante 6–8 horas (y añadir un chorrito de leche fría por la mañana), porque la leche calentada prolongadamente durante toda la noche en un termo puede cortarse o coger sabor cocido."
+    },
+    {
+      "question": "¿Cuánto espacio debo dejar libre al cerrar el termo?",
+      "answer": "Deja al menos 2 cm libres hasta la rosca. Los cereales secos como el cuscús y la avena se hinchan al absorber el agua y podrían presionar la junta de silicona si llenas hasta el borde."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "thermos-stainless-king-food-jar-analisis-opiniones",
+    "stanley-classic-food-jar-spork-analisis"
+  ]
+}

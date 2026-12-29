@@ -1,0 +1,211 @@
+{
+  "id": 243,
+  "slug": "como-infusionar-te-hoja-suelta-termo-sin-amargar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-cafe-viaje",
+  "title": "Cómo Hacer Té en un Termo de Viaje sin que Amargue por Exceso",
+  "metaDescription": "Temperaturas exactas por tipo de té (verde 75 °C, oolong 85 °C, negro 95 °C), por qué retirar las hojas antes de cerrar el termo y uso de infusores extraíbles.",
+  "primaryKeyword": "como hacer te en termo sin que amargue sobreextraccion",
+  "secondaryKeywords": [
+    "te verde amargo en termo",
+    "temperatura agua te en termo",
+    "infusionar hierbas botella termica"
+  ],
+  "searchIntentSummary": "Guía técnica de infusión de té en termo evitando amargor y astringencia.",
+  "amazonBrandsModels": [
+    "Laken Thermo Infusor",
+    "Zojirushi SM-SD"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Termos de 350 ml a 750 ml",
+    "hotColdHours": "El calor mantenido prolonga la extracción si quedan hojas",
+    "materialGrade": "Acero 18/8 o interior cerámico / antiadherente",
+    "lidType": "Cesta infusora extraíble o filtro superior",
+    "cupHolderFit": "Estándar 70-75 mm"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El té en un termo se vuelve amargo y astringente porque la cámara de vacío mantiene el agua cerca de la temperatura de infusión durante horas, provocando una sobreextracción masiva de taninos y catequinas si dejas las hojas o la bolsita dentro. Para evitarlo, respeta la temperatura según la variedad (75 °C té verde, 85 °C oolong, 95 °C negro), infusiona solo 2 a 4 minutos y retira siempre el infusor antes de cerrar el termo.",
+  "comparisonTable": {
+    "caption": "Temperaturas y tiempos exactos de infusión según variedad antes de cerrar el termo",
+    "headers": [
+      "Tipo de té / infusión",
+      "Temperatura ideal del agua",
+      "Tiempo máximo con hojas dentro",
+      "Riesgo si dejas las hojas en termo"
+    ],
+    "rows": [
+      [
+        "Té blanco",
+        "70 °C – 75 °C",
+        "2 – 3 minutos",
+        "Pierde dulzor y queda plano"
+      ],
+      [
+        "Té verde (Sencha, Gunpowder)",
+        "75 °C – 80 °C",
+        "1,5 – 2,5 minutos",
+        "Amargor extremo y astringencia seca"
+      ],
+      [
+        "Té Oolong",
+        "85 °C – 90 °C",
+        "3 – 4 minutos",
+        "Taninos excesivos y sabor leñoso"
+      ],
+      [
+        "Té negro / Pu-erh",
+        "90 °C – 95 °C",
+        "3 – 5 minutos",
+        "Sabor áspero y oscurece el acero"
+      ],
+      [
+        "Rooibos e infusiones de hierbas",
+        "95 °C – 100 °C",
+        "5 – 7 minutos",
+        "No amarga (sin taninos de Camellia sinensis)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Laken Thermo Infusor Acero Inoxidable 500 ml",
+      "badge": "Con filtro extraíble",
+      "bestFor": "Preparar té en hoja suelta directamente en la botella y retirar la cesta",
+      "capacitySpec": "500 ml",
+      "thermalSpec": "12 h calor / 24 h frío (acero 18/8)",
+      "priceRange": "24 € – 32 €",
+      "keySpecs": [
+        "Cesta infusora de acero inoxidable microperforada extraíble",
+        "Boca ancha fácil de limpiar tras infusionar",
+        "Tapón de rosca 100 % hermético libre de BPA",
+        "Fabricado por marca española con repuestos fáciles"
+      ],
+      "pros": [
+        "Permite infusionar en la propia botella y sacar el filtro en 2 minutos",
+        "Malla fina que retiene incluso hebras pequeñas de rooibos",
+        "No deja posos en el fondo"
+      ],
+      "cons": [
+        "Si olvidas sacar el filtro antes de salir de casa, el té se pasará",
+        "Requiere dejar enfriar un poco el té verde antes de beber"
+      ],
+      "analysis": "Un termo con cesta infusora extraíble como el de Laken simplifica mucho la rutina matutina: echas el agua a la temperatura adecuada, colocas la cesta superior con hojas sueltas 3 minutos y la retiras antes de enroscar el tapón definitivo. Así evitas ensuciar una tetera aparte sin sacrificar el punto exacto de infusión.",
+      "queryES": "Laken termo infusor te",
+      "queryUS": "Laken insulated bottle tea infuser"
+    },
+    {
+      "name": "Zojirushi SM-SD48 (480 ml) con Filtro Integrado / Antiadherente",
+      "badge": "Cero manchas de taninos",
+      "bestFor": "Llevar té ya infusionado durante 8-12 h con mínima adherencia de sabor",
+      "capacitySpec": "480 ml (16 oz)",
+      "thermalSpec": "12 h calor / 24 h frío (retención récord en 480 ml)",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Interior SlickSteel / antiadherente que repele manchas de té negro",
+        "Tapa One-Touch con bloqueo de seguridad",
+        "Peso ultraligero de solo 205 g",
+        "Diámetro compacto de 65 mm"
+      ],
+      "pros": [
+        "El interior liso apenas retiene pigmentos ni olor de tés intensos",
+        "Conserva el calor durante horas con pérdida mínima",
+        "Apertura cómoda con una mano en oficina o tren"
+      ],
+      "cons": [
+        "No incluye cesta infusora profunda (pensado para echar el té ya hecho)",
+        "Si echas té verde a 75 °C seguirá a ~65 °C durante muchas horas"
+      ],
+      "analysis": "Zojirushi es la marca favorita en Japón para llevar té caliente todo el día. Su acabado interior pulido evita que los taninos oscuros del té negro o pu-erh formen esa pátina marrón difícil de quitar, siempre que hagas la infusión fuera y viertas solo el líquido limpio.",
+      "queryES": "Zojirushi SM-SD48",
+      "queryUS": "Zojirushi SM-SD48 Stainless Mug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-termo-multiplica-el-amargor",
+      "heading": "La ciencia del amargor: qué ocurre cuando cierras la bolsita dentro",
+      "level": 2,
+      "paragraphs": [
+        "En una taza abierta de porcelana, aunque olvides la bolsita dentro, el agua se enfría rápido por debajo de 60 °C y la extracción química se frena. En un termo de acero inoxidable al vacío sucede lo contrario.",
+        "La cámara de vacío mantiene el agua entre 75 °C y 88 °C durante horas. A esa temperatura constante, las hojas de Camellia sinensis liberan primero los aminoácidos dulces (L-teanina) y los aromas florales en los primeros 2 minutos, pero a partir del minuto 4 empiezan a soltar masivamente catequinas y taninos amargos que dejan una sensación áspera en la lengua."
+      ]
+    },
+    {
+      "id": "regla-oro-infusionar-fuera-o-sacar-cesta",
+      "heading": "El método correcto en 3 minutos para que el té sepa de cafetería",
+      "level": 2,
+      "paragraphs": [
+        "Para disfrutar de un té limpio durante toda la mañana, sigue este orden sencillo:"
+      ],
+      "bullets": [
+        "1. Ajusta la temperatura antes de verter: si hierves agua a 100 °C para un té verde, espera 4-5 minutos o añade un chorro de agua fría para bajar a ~75-80 °C; si quemas la hoja verde, amargará desde el segundo 10.",
+        "2. Infusiona entre 2 y 4 minutos con el termo abierto usando un colador o cesta extraíble.",
+        "3. Retira el colador o la bolsita por completo antes de cerrar la tapa. El líquido limpio ya no cambiará de sabor aunque pasen 8 horas."
+      ],
+      "callout": {
+        "label": "Excepción: rooibos y manzanilla",
+        "text": "Las infusiones que no proceden de la planta del té (rooibos, manzanilla, menta, hibisco o jengibre) no contienen taninos astringentes. Puedes dejar la bolsita dentro sin que amarguen, aunque sí intensificarán su color."
+      }
+    },
+    {
+      "id": "cuidado-con-filtros-de-tapa-permanentes",
+      "heading": "El problema de los termos con filtro fijo en la boquilla",
+      "level": 2,
+      "paragraphs": [
+        "Algunas botellas térmicas llevan simplemente una rejilla plana arriba para echar las hojas sueltas al fondo del termo y beber sin tragarlas. Ese sistema solo funciona bien con infusiones de frutas o rooibos, o con té frío (cold brew).",
+        "Si metes hojas de té verde o negro sueltas en el fondo con agua caliente y cierras el termo, seguirán infusionando durante horas y al tercer sorbo será imbebible."
+      ]
+    },
+    {
+      "id": "como-quitar-manchas-oscuras-de-te-en-acero",
+      "heading": "Cómo eliminar las manchas marrones de té en el interior del termo",
+      "level": 2,
+      "paragraphs": [
+        "El té negro y el té rojo dejan una película de taninos mucho más adherente que el café. Para mantener el acero 18/8 brillante, enjuaga el termo al terminar y haz cada 15 días un lavado con agua tibia y 1 cucharada de bicarbonato o una pastilla de oxígeno activo (Bottle Bright) durante 20 minutos."
+      ]
+    },
+    {
+      "id": "te-frio-en-termo-cold-brew",
+      "heading": "Alternativa de verano: té frío (Cold Brew) directo en botella térmica",
+      "level": 2,
+      "paragraphs": [
+        "Si preparas té frío con agua del tiempo o de nevera (10 gramos de hoja suelta por litro durante 6-8 horas en frigorífico y luego cuelas a tu termo con hielo), la baja temperatura extrae casi cero taninos amargos y conserva un sabor dulce y refrescante durante 24 horas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo echar agua hirviendo directamente sobre el té verde en el termo?",
+      "answer": "No es recomendable. El agua a 95-100 °C quema las hojas tiernas de té verde y extrae amargor inmediato. Déjala reposar unos minutos hasta unos 75-80 °C antes de infusionar."
+    },
+    {
+      "question": "¿Por qué mi té negro en termo sabe metálico tras 6 horas?",
+      "answer": "Suele ocurrir por sobreextracción de taninos (si dejaste la bolsita dentro) o por restos viejos de aceites acumulados en el tapón. Retira la bolsita a los 4 minutos y limpia el interior con bicarbonato o pastillas de oxígeno activo."
+    },
+    {
+      "question": "¿Es mejor un termo con interior cerámico como Fellow Carter para el té?",
+      "answer": "Sí, especialmente para tés blancos, verdes o oolong delicados, ya que la cerámica no altera los matices florales y evita que el aroma de un té de hierbas se quede pegado para el día siguiente."
+    },
+    {
+      "question": "¿Cuánto tiempo aguanta un té caliente seguro en el termo?",
+      "answer": "Un té solo (sin leche ni azúcar) en un termo limpio se conserva seguro para beber durante todo el día (12 horas) sin problema. Si añades leche, consúmelo en un plazo de 4 a 6 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "contigo-west-loop-autoseal-analisis-opiniones",
+    "zojirushi-sm-sd-one-touch-analisis-opiniones"
+  ]
+}

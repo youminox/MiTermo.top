@@ -1,0 +1,185 @@
+{
+  "id": 223,
+  "slug": "se-oxidan-termos-acero-inoxidable-por-dentro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-diseno-materiales-especiales",
+  "title": "¿Se Oxidan los Termos de Acero por Dentro? Óxido vs Hierro del Agua",
+  "metaDescription": "Diferencia entre corrosión real por cloro/lejía y depósitos rojizos de hierro del agua del grifo, más cómo eliminar manchas superficiales de forma segura.",
+  "primaryKeyword": "manchas oxido dentro termo acero inoxidable solucion",
+  "secondaryKeywords": [
+    "puntos oxido fondo botella acero",
+    "es toxico oxido en termo",
+    "quitar oxido acero 304"
+  ],
+  "searchIntentSummary": "Diagnóstico y solución ante manchas rojizas en botellas de acero.",
+  "amazonBrandsModels": [
+    "Bottle Bright Pastillas",
+    "Acido Citrico Alimentario"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Apto para cualquier termo de acero 18/8 o 316",
+    "hotColdHours": "N/A (diagnóstico y recuperación)",
+    "materialGrade": "Acero AISI 304 (18/8) / AISI 316",
+    "lidType": "Limpieza profunda sin cloro ni estropajos",
+    "cupHolderFit": "N/A"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El acero inoxidable 18/8 (AISI 304) de un termo de calidad casi nunca se oxida por sí solo: en el 90 % de los casos, los puntos rojizos o marrones del fondo son depósitos minerales de hierro del agua del grifo o restos oxidados de café y té. La corrosión real del acero solo aparece si usaste lejía (cloro), estropajos metálicos que contaminan el metal o dejaste líquidos muy salados días enteros. Casi todas las manchas superficiales salen con ácido cítrico o pastillas limpiadoras.",
+  "comparisonTable": {
+    "caption": "Cómo distinguir manchas minerales inofensivas de corrosión real por picadura en el acero",
+    "headers": [
+      "Aspecto en el fondo del termo",
+      "Causa más probable",
+      "¿Sale al limpiar con ácido cítrico?",
+      "¿Es seguro seguir usándolo?"
+    ],
+    "rows": [
+      [
+        "Película rojiza o puntos planos que desaparecen al frotar",
+        "Hierro del agua del grifo / taninos de té o café",
+        "Sí, desaparece por completo en 20 min",
+        "Sí, 100 % seguro tras limpiar"
+      ],
+      [
+        "Manchas arcoíris (azul/morado) en el acero",
+        "Minerales del agua + calor (sin daño)",
+        "Sí, sale con vinagre blanco o ácido cítrico",
+        "Sí, puramente estético"
+      ],
+      [
+        "Cráteres oscuros rugosos o poros profundos",
+        "Picadura por lejía, sal prolongada o acero falso",
+        "No (el metal está picado físicamente)",
+        "Mejor reemplazar el termo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bottle Bright Pastillas Limpiadoras Naturales (Pack 12–36 uds)",
+      "badge": "Solución más cómoda",
+      "bestFor": "Eliminar manchas rojizas de hierro, taninos de café y olor rancio sin frotar el fondo",
+      "capacitySpec": "1 pastilla por cada 500–1.000 ml",
+      "thermalSpec": "Acción efervescente en 15–30 min",
+      "priceRange": "10 € – 18 €",
+      "keySpecs": [
+        "Fórmula biodegradable libre de cloro y lejía",
+        "Oxígeno activo seguro para acero inoxidable 18/8 y silicona",
+        "Llega al fondo de botellas estrechas donde no entra la mano",
+        "Deja el interior brillante sin sabor residual"
+      ],
+      "pros": [
+        "Limpia sin rayar la capa pasiva del acero",
+        "Excelente en manchas de té negro, café y depósitos minerales"
+      ],
+      "cons": [
+        "Coste por lavado superior al ácido cítrico a granel",
+        "No debe cerrarse el tapón durante la efervescencia"
+      ],
+      "analysis": "Las pastillas Bottle Bright están formuladas específicamente para botellas térmicas de acero inoxidable y vejigas de hidratación, evitando el cloro agresivo que sí contienen otras pastillas de limpieza genéricas. Al disolverse en agua tibia, liberan burbujas de oxígeno activo que despegan tanto los depósitos rojizos de hierro del agua como las manchas oscuras de café o té sin necesidad de raspar con cepillos duros.",
+      "queryES": "Bottle Bright pastillas limpiadoras",
+      "queryUS": "Bottle Bright cleaning tablets"
+    },
+    {
+      "name": "Ácido Cítrico Alimentario en Polvo (1 kg)",
+      "badge": "Solución económica multiusos",
+      "bestFor": "Quitar manchas de óxido mineral, cal blanca y arcoíris en acero 304 por céntimos",
+      "capacitySpec": "1 cucharada por litro de agua caliente",
+      "thermalSpec": "Actúa en 20–30 minutos",
+      "priceRange": "7 € – 12 €",
+      "keySpecs": [
+        "Polvo 100 % alimentario sin perfumes ni tensioactivos",
+        "Disuelve óxidos de hierro superficiales y carbonato cálcico (sarro)",
+        "Seguro para acero inoxidable 18/8 (ayuda a repasar la capa pasiva)",
+        "Sirve también para descalcificar hervidores y cafeteras"
+      ],
+      "pros": [
+        "Cuesta menos de 10 céntimos por limpieza",
+        "No deja olor a vinagre dentro de las juntas de silicona"
+      ],
+      "cons": [
+        "Requiere medir una cucharada y disolver en agua caliente",
+        "En manchas muy antiguas puede necesitar un segundo remojo"
+      ],
+      "analysis": "El ácido cítrico alimentario es el aliado más eficaz y barato contra los puntos rojizos y la cal en termos de acero inoxidable. A diferencia de la lejía (que destruye el acero), los ácidos orgánicos suaves como el cítrico disuelven el óxido férrico depositado por el agua y ayudan al cromo del acero a regenerar su película protectora invisible.",
+      "queryES": "acido citrico alimentario 1 kg",
+      "queryUS": "food grade citric acid powder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparecen-puntos-oxido",
+      "heading": "Por qué salen puntos rojizos si el acero inoxidable 'no se oxida'",
+      "level": 2,
+      "paragraphs": [
+        "El acero inoxidable 18/8 contiene un 18 % de cromo que forma una película microscópica de óxido de cromo en contacto con el oxígeno, protegiendo el hierro interno. Sin embargo, muchas tuberías antiguas o aguas de pozo arrastran trazas de hierro disuelto que precipitan en el fondo del termo formando puntitos anaranjados o rojizos.",
+        "También ocurre con frecuencia por contaminación externa: si usaste un estropajo de nanas o cepillo con alambre de acero común para limpiar el fondo, quedan partículas de hierro normal incrustadas que se oxidan en contacto con el agua."
+      ],
+      "callout": {
+        "label": "Prohibido usar lejía en termos de acero",
+        "text": "El error número uno que realmente oxida un termo bueno es desinfectarlo con lejía (hipoclorito sódico). El cloro ataca la capa pasiva del acero 304 y provoca corrosión por picadura irreversible en pocas horas."
+      }
+    },
+    {
+      "id": "como-eliminar-manchas-paso-a-paso",
+      "heading": "Cómo quitar las manchas rojizas en 25 minutos paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Para comprobar si es un depósito mineral superficial o corrosión real, prepara una solución de limpieza suave:",
+        "Disuelve una cucharada sopera de ácido cítrico alimentario (o dos cucharadas de vinagre blanco) en agua caliente a unos 60–70 °C dentro del termo. Deja reposar destapado entre 20 y 30 minutos. Después frota suavemente el fondo con un cepillo de cerdas de nailon (nunca metálico), aclara con agua abundante y seca boca abajo."
+      ],
+      "bullets": [
+        "Si la mancha desaparece y el acero queda brillante y liso, era hierro del agua o residuo orgánico.",
+        "También funciona hacer una pasta espesa de bicarbonato con agua y frotar con una esponja blanda.",
+        "Deja secar el termo completamente abierto durante la noche para que la capa pasiva de óxido de cromo se regenere al aire."
+      ]
+    },
+    {
+      "id": "es-peligroso-para-la-salud",
+      "heading": "¿Es tóxico beber agua de un termo con pequeñas manchas de óxido?",
+      "level": 2,
+      "paragraphs": [
+        "Los depósitos superficiales de óxido de hierro procedentes del agua potable no son tóxicos en las cantidades mínimas que aparecen en una botella, aunque aportan un sabor metálico desagradable. Lo que sí conviene descartar es un termo barato de acero no certificado (como aceros serie 200 de baja calidad) que presente rugosidad y desconchados reales en la soldadura del fondo."
+      ]
+    },
+    {
+      "id": "acero-316-para-casos-extremos",
+      "heading": "Cuándo merece la pena buscar acero 316 frente al 18/8 (304)",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en zonas costeras con agua ligeramente salobre o preparas a diario bebidas muy ácidas y saladas (caldos salados, electrolitos concentrados), los termos con interior de acero quirúrgico 316 (que añade un 2–3 % de molibdeno) resisten aún mejor la picadura por cloruros que el acero 18/8 estándar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué salieron manchas de colores arcoíris en el fondo de mi termo nuevo?",
+      "answer": "Ese tono iridiscente azulado o violáceo se llama 'tinte térmico' o película mineral provocada por minerales del agua combinados con agua muy caliente. Es completamente inofensivo y desaparece al instante limpiando con un poco de vinagre blanco o ácido cítrico."
+    },
+    {
+      "question": "¿Sirve la Coca-Cola o el bicarbonato para quitar el óxido del fondo del termo?",
+      "answer": "El bicarbonato funciona bien como abrasivo suave para frotar manchas recientes, y el ácido fosfórico de los refrescos o el ácido cítrico disuelven el óxido superficial. El ácido cítrico alimentario es mucho más limpio, eficaz y sin azúcares."
+    },
+    {
+      "question": "¿Puedo usar pastillas limpiadoras de prótesis dentales para quitar manchas de óxido?",
+      "answer": "Son excelentes para quitar manchas de café, té y olores orgánicos gracias al oxígeno activo, pero no disuelven tan bien los depósitos minerales de hierro o cal como el ácido cítrico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-diseno-ultraligeras-uv",
+    "mejores-botellas-termicas-titanio-vidrio-ceramica",
+    "chillys-series-2-bottle-analisis-opiniones",
+    "chillys-original-bottle-analisis-opiniones"
+  ]
+}

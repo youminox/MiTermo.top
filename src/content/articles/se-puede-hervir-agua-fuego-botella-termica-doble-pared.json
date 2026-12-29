@@ -1,0 +1,183 @@
+{
+  "id": 124,
+  "slug": "se-puede-hervir-agua-fuego-botella-termica-doble-pared",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "¿Se Puede Hervir Agua al Fuego en una Botella Térmica? Peligro Real",
+  "metaDescription": "Por qué calentar una botella de doble pared al vacío sobre hornillo o fogata puede hacerla estallar por sobrepresión, frente a cantimploras monocapa.",
+  "primaryKeyword": "se puede poner botella termica al fuego camping",
+  "secondaryKeywords": [
+    "botella acero al fuego camping",
+    "explosion termo doble pared",
+    "cantimplora monocapa fuego"
+  ],
+  "searchIntentSummary": "Guía de seguridad crítica para montaña y bushcraft.",
+  "amazonBrandsModels": [
+    "Klean Kanteen Classic Single Wall",
+    "Esbit Majoris"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Seguridad térmica en camping y bushcraft",
+    "hotColdHours": "Solo botellas monocapa (sin vacío) aptas para fuego",
+    "materialGrade": "Acero inoxidable 18/8 monocapa vs doble pared",
+    "lidType": "Retirar SIEMPRE la tapa de plástico antes de calentar",
+    "cupHolderFit": "No aplica (guía de seguridad)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 950,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No, jamás debes poner una botella térmica de doble pared al vacío sobre un hornillo, fogata o vitrocerámica. El vacío impide que el calor pase de forma uniforme al agua: la pared exterior se sobrecalienta a cientos de grados mientras el aire residual o la humedad atrapada en la cámara sellada se expande violentamente, pudiendo reventar o proyectar el fondo metálico como un proyectil. Para hervir agua directamente al fuego necesitas una cantimplora de acero inoxidable monocapa (pared simple) sin pintar y sin tapón puesto.",
+  "comparisonTable": {
+    "caption": "Botella térmica de doble pared frente a cantimplora monocapa en camping",
+    "headers": [
+      "Característica",
+      "Botella térmica doble pared (vacío)",
+      "Cantimplora acero monocapa (pared simple)"
+    ],
+    "rows": [
+      [
+        "¿Apta para fuego o hornillo?",
+        "NO (peligro de explosión / rotura)",
+        "Sí (sin pintura ni tapón)"
+      ],
+      [
+        "¿Conserva agua fría o caliente?",
+        "Sí (12–24 h)",
+        "No (se iguala con el ambiente en 1 h)"
+      ],
+      [
+        "Peso vacío (750–800 ml)",
+        "350 – 500 g",
+        "170 – 220 g"
+      ],
+      [
+        "Uso recomendado en ruta",
+        "Transportar agua ya hervida o fría",
+        "Hervir agua en emergencia o cocinar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Klean Kanteen Classic Single Wall (Sin pintar)",
+      "badge": "Apta para fuego y hornillo",
+      "bestFor": "Bushcraft, vivac y acampada donde necesitas hervir agua directamente en el recipiente",
+      "capacitySpec": "800 ml (27 oz) / 1.182 ml (40 oz)",
+      "thermalSpec": "Pared simple de acero 18/8 (NO aislada al vacío)",
+      "priceRange": "20 € – 28 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 monocapa sin recubrimiento exterior (Brushed Stainless)",
+        "Apta para colocar sobre brasas u hornillo de gas (siempre sin tapa)",
+        "Peso muy ligero (~212 g en 800 ml)"
+      ],
+      "pros": [
+        "Segura al fuego directo en versión acero cepillado sin pintura",
+        "Sirve como recipiente de emergencia para potabilizar agua por ebullición"
+      ],
+      "cons": [
+        "No mantiene el calor ni el frío; quema al tacto cuando tiene agua hirviendo"
+      ],
+      "analysis": "Si practicas bushcraft o trekking de varios días y quieres poder hervir agua en el mismo recipiente donde la transportas, la Klean Kanteen Classic de pared simple en acabado acero cepillado (sin pintura) es el estándar mundial. Al tener una única lámina de acero, el calor de la llama pasa directo al agua sin cámaras selladas.",
+      "queryES": "Klean Kanteen Classic 800ml acero",
+      "queryUS": "Klean Kanteen Classic 27 oz brushed stainless"
+    },
+    {
+      "name": "Esbit Majoris Botella Acero Monocapa",
+      "badge": "Alternativa ligera de acampada",
+      "bestFor": "Mochileros que buscan cantimplora de acero simple con boca estándar",
+      "capacitySpec": "680 ml / 1.000 ml",
+      "thermalSpec": "Pared simple (no térmica)",
+      "priceRange": "18 € – 25 €",
+      "keySpecs": [
+        "Acero 18/8 monocapa ligero",
+        "Tapón con asa de transporte (retirar antes de calentar)",
+        "Boca amplia para rellenar en ríos"
+      ],
+      "pros": [
+        "Muy ligera y resistente a golpes en montaña",
+        "Precio accesible"
+      ],
+      "cons": [
+        "No aísla térmicamente"
+      ],
+      "analysis": "La Esbit Majoris monocapa cumple la misma función en acampada que la Klean Kanteen: te permite calentar agua en el hornillo (en versión sin pintar y quitando el tapón) para luego trasvasarla a un termo aislado.",
+      "queryES": "Esbit Majoris botella acero",
+      "queryUS": "Esbit Majoris single wall bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-explosion-doble-pared",
+      "heading": "Por qué estalla o se deforma una botella térmica sobre el fuego",
+      "level": 2,
+      "paragraphs": [
+        "El mismo vacío que impide que el café se enfríe funciona exactamente al revés cuando aplicas fuego por fuera: bloquea el paso del calor hacia el agua del interior. Como el agua no absorbe esa energía, la lámina exterior de acero alcanza rápidamente más de 400–600 °C mientras el interior sigue templado.",
+        "Ese diferencial térmico extremo dilata el metal de forma desigual y vaporiza cualquier mínima traza de humedad o gas residual atrapada en la cámara sellada (o en el tapón inferior soldado). El resultado puede ir desde la pérdida instantánea del vacío con deformación del fondo hasta la rotura violenta de la soldadura inferior proyectando la botella."
+      ],
+      "callout": {
+        "label": "Regla básica en montaña",
+        "text": "Hierve el agua siempre en un cazo metálico o cantimplora monocapa sin pintar y sin tapón, y solo después viértela dentro de tu termo de doble pared."
+      }
+    },
+    {
+      "id": "requisitos-botella-para-fuego",
+      "heading": "3 requisitos obligatorios si vas a hervir agua en una botella",
+      "level": 2,
+      "paragraphs": [
+        "Incluso usando una cantimplora de pared simple, debes respetar tres normas de seguridad para evitar accidentes o intoxicaciones:"
+      ],
+      "bullets": [
+        "1. Acero sin pintar: evita botellas pintadas o lacadas sobre el fuego, ya que el recubrimiento se quema liberando humos tóxicos.",
+        "2. Sin tapón puesto: retira siempre la tapa de plástico o silicona antes de acercarla al hornillo; hervir con el tapón cerrado convierte cualquier botella en una olla a presión sin válvula.",
+        "3. Manipulación con pinzas o guante: el cuello metálico estará a más de 100 °C al retirarlo de las brasas."
+      ]
+    },
+    {
+      "id": "metodos-seguros-calentar-agua-acampada",
+      "heading": "Cómo llevar y calentar agua en ruta sin arruinar tu termo",
+      "level": 2,
+      "paragraphs": [
+        "La combinación más eficiente en senderismo invernal o vivac consiste en llevar un cazo ultraligero de aluminio o titanio (donde cabe el hornillo de gas dentro) junto a tu termo clásico de doble pared. Hierves el agua en el cazo en 3 minutos y la trasvasas inmediatamente al termo precalentado.",
+        "De ese modo dispones de agua a 85–90 °C durante las siguientes 12–18 horas para preparar café soluble, sopas de sobre o comida liofilizada sin tener que encender el hornillo en cada parada."
+      ]
+    },
+    {
+      "id": "acero-vs-titanio-monocapa-fuego",
+      "heading": "Acero monocapa frente a titanio monocapa sobre brasas",
+      "level": 2,
+      "paragraphs": [
+        "Si eliges una cantimplora de pared simple para fuego directo, tanto el acero inoxidable 18/8 sin pintar como el titanio soportan perfectamente las llamas de una fogata. El titanio ahorra unos 70–90 g de peso en mochila y se enfría más rápido al apartarlo, pero conduce el calor de forma más puntual (creando puntos calientes en la base).",
+        "El acero 18/8 reparte algo mejor la temperatura, es mucho más económico y resiste golpes contra rocas con total fiabilidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo calentar una botella térmica al baño María en una olla?",
+      "answer": "No tiene sentido físico hacerlo: el vacío exterior bloqueará el calor del agua de la olla, así que el líquido interior apenas se templará y solo arruinarás la pintura exterior."
+    },
+    {
+      "question": "¿Qué pasa si meto una botella térmica de acero en el microondas?",
+      "answer": "Nunca lo hagas. El metal refleja las microondas provocando arcos eléctricos, chispas peligrosas y posibles averías graves en el magnetrón del microondas."
+    },
+    {
+      "question": "¿Cómo sé si mi botella de acero es monocapa o de doble pared?",
+      "answer": "Las botellas de doble pared suelen indicarlo en la base ('Vacuum Insulated') y al llenarlas con agua muy fría o muy caliente no transmiten la temperatura a tu mano por fuera. Una monocapa se calienta o enfría al instante al tacto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "stanley-classic-legendary-bottle-analisis-opiniones",
+    "thermos-stainless-king-1-2l-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": 287,
+  "slug": "bambu-exterior-en-termos-cuidados-grietas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-diseno-materiales-especiales",
+  "title": "Termos con Bambú Exterior o Tapa de Madera: Cómo Evitar Grietas",
+  "metaDescription": "Por qué nunca debes remojar ni meter al lavavajillas tapas o cuerpos de bambú, cómo hidratar la madera con aceite mineral alimentario y prevenir moho.",
+  "primaryKeyword": "cuidar termo con bambu exterior madera tapa grietas",
+  "secondaryKeywords": [
+    "tapa bambu termo moho",
+    "se agrieta madera botella",
+    "limpiar termo bambu"
+  ],
+  "searchIntentSummary": "Guía de mantenimiento para diseños con madera y bambú.",
+  "amazonBrandsModels": [
+    "Laken Botella Tapa Bambu",
+    "Klean Kanteen Bamboo Cap"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Botellas y tapas de bambú de 350 ml a 1 L",
+    "hotColdHours": "El bambú es estético; el vacío es acero 18/8",
+    "materialGrade": "Bambú natural + acero 18/8 interior",
+    "lidType": "Tapa roscada de bambú con base de acero",
+    "cupHolderFit": "Compatible según diámetro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los termos recubiertos de bambú natural o con tapa de madera nunca deben sumergirse en agua ni meterse en el lavavajillas: la fibra vegetal absorbe humedad, se hincha y al secarse se contrae generando grietas verticales y manchas oscuras de moho. Para mantenerlos impecables durante años, límpialos por fuera con un paño húmedo y sécalos al instante; por dentro lávalos normalmente con cepillo, e hidrata la madera cada 2–3 meses con unas gotas de aceite mineral alimentario o cera de abeja.",
+  "comparisonTable": {
+    "caption": "Cuidados correctos frente a errores que agrietan el bambú en termos",
+    "headers": [
+      "Acción",
+      "¿Es segura para el bambú?",
+      "Consecuencia a medio plazo"
+    ],
+    "rows": [
+      [
+        "Limpiar exterior con paño húmedo y secar al momento",
+        "Sí (recomendado)",
+        "Conserva veta natural sin deformaciones"
+      ],
+      [
+        "Hidratar con aceite mineral alimentario cada 3 meses",
+        "Sí (mantenimiento clave)",
+        "Repele el agua y evita grietas por sequedad"
+      ],
+      [
+        "Dejar en remojo en el fregadero o meter al lavavajillas",
+        "NO (prohibido)",
+        "Hinchazón, grietas abiertas y despegado"
+      ],
+      [
+        "Guardar la tapa de bambú húmeda en un armario",
+        "NO",
+        "Aparición de puntos negros de moho en el poro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Klean Kanteen Bamboo Cap (Tapa Acero + Bambú)",
+      "badge": "Mejor diseño sin plástico en bebida",
+      "bestFor": "Quien busca una tapa de bambú sostenible donde solo el acero toca el agua",
+      "capacitySpec": "Compatible con gama Klean Kanteen Classic",
+      "thermalSpec": "Junta de silicona alimentaria sin BPA",
+      "priceRange": "14 € – 18 €",
+      "keySpecs": [
+        "Base interior de acero inoxidable 18/8 (cero plástico en contacto con el agua)",
+        "Parte superior de bambú recolectado de forma sostenible",
+        "Asa metálica abatible integrada"
+      ],
+      "pros": [
+        "Solo el acero y la silicona tocan tu bebida",
+        "Estética natural muy duradera si no se remoja"
+      ],
+      "cons": [
+        "Requiere lavado a mano exclusivo"
+      ],
+      "analysis": "La Klean Kanteen Bamboo Cap demuestra cómo integrar bambú con criterio técnico: toda la zona roscada inferior que entra en contacto con el líquido es acero inoxidable, dejando el bambú únicamente en la corona exterior decorativa.",
+      "queryES": "Klean Kanteen tapa bambu",
+      "queryUS": "Klean Kanteen bamboo cap"
+    },
+    {
+      "name": "Laken Botella Térmica Acero con Tapón Bambú",
+      "badge": "Opción urbana de calidad",
+      "bestFor": "Oficina y uso diario con acero 18/8 y detalle cálido de madera",
+      "capacitySpec": "500 ml / 750 ml",
+      "thermalSpec": "12 h calor / 24 h frío",
+      "priceRange": "22 € – 28 €",
+      "keySpecs": [
+        "Tapón de acero y bambú con asa de transporte",
+        "Acero 18/8 libre de BPA",
+        "Boca ancha o estrecha según modelo"
+      ],
+      "pros": [
+        "Muy ligera y estética para escritorio",
+        "Excelente aislamiento al vacío"
+      ],
+      "cons": [
+        "No apta para lavavajillas"
+      ],
+      "analysis": "Laken combina su fiable cuerpo térmico de acero inoxidable con un tapón coronado en bambú natural, ideal para oficina siempre que se lave a mano y se seque tras el enjuague.",
+      "queryES": "Laken botella termica tapón bambu",
+      "queryUS": "Laken stainless steel bottle bamboo cap"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-agrieta-el-bambu",
+      "heading": "Por qué se agrieta la madera o el bambú de una botella térmica",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el bambú es una gramínea muy resistente a la compresión, sigue siendo un material higroscópico poroso. Cuando metes una tapa de bambú en el lavavajillas a 65 °C o la dejas sumergida media hora en el fregadero, las fibras absorben agua y se expanden.",
+        "Al secarse después en el escurridor o junto a un radiador, la capa exterior pierde humedad más rápido que el núcleo interior, generando tensiones mecánicas que abren grietas longitudinales y despegan el bambú de la base metálica."
+      ],
+      "callout": {
+        "label": "Regla de oro para tapas de bambú",
+        "text": "Lava el interior de la botella como siempre, pero limpia la tapa de bambú en 10 segundos bajo el grifo sin sumergirla y sécala inmediatamente con un paño de cocina."
+      }
+    },
+    {
+      "id": "como-hidratar-con-aceite-mineral",
+      "heading": "Cómo hidratar el bambú cada 3 meses con aceite mineral alimentario",
+      "level": 2,
+      "paragraphs": [
+        "Igual que ocurre con las tablas de cortar de madera, el bambú pierde sus aceites naturales con los lavados y se vuelve áspero y pálido. Para nutrirlo y crear una barrera hidrófoba:"
+      ],
+      "bullets": [
+        "1. Asegúrate de que la madera esté limpia y completamente seca.",
+        "2. Pon 3 o 4 gotas de aceite mineral de grado alimentario (nunca aceite de oliva o girasol, que se enrancian y huelen mal) en un paño limpio.",
+        "3. Frota siguiendo la veta del bambú, deja absorber 20 minutos y retira el sobrante con papel absorbente."
+      ]
+    },
+    {
+      "id": "eliminar-moho-superficial-madera",
+      "heading": "Qué hacer si ya han salido manchas oscuras de humedad",
+      "level": 2,
+      "paragraphs": [
+        "Si dejaste la tapa húmeda y han aparecido puntos grises o negros superficiales en el bambú, pasa un algodón humedecido en vinagre blanco o agua oxigenada al 3 % sin empapar la madera, deja secar al sol suave o en lugar ventilado durante unas horas y aplica aceite mineral después."
+      ]
+    },
+    {
+      "id": "cuidado-fundas-bambu-cuerpo",
+      "heading": "Precauciones extra en botellas con cuerpo completo de bambú",
+      "level": 2,
+      "paragraphs": [
+        "En los termos revestidos de bambú por todo el cilindro exterior (frecuentes para té con infusor), evita además que el agua resbale por el borde al llenarlos y nunca los guardes dentro de fundas húmedas o mochilas mojadas tras una lluvia. Si notas que el barniz mate original se ha desgastado por el roce diario en el bolso, una fina capa de cera de abeja alimentaria devuelve la protección hidrófoba y evita que la humedad penetre en las juntas entre láminas de bambú, alargando la estética natural de la botella durante muchos años sin perder su tacto cálido ni despegarse del cuerpo metálico aunque la lleves a diario a la oficina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo meter una tapa de bambú en el lavavajillas aunque el cuerpo sea de acero?",
+      "answer": "No. El calor intenso, el vapor prolongado y los detergentes del lavavajillas hinchan el bambú, lo agrietan en pocos lavados y pueden despegar el pegamento que lo une al acero."
+    },
+    {
+      "question": "¿Qué aceite uso para hidratar la madera del termo?",
+      "answer": "Usa aceite mineral de grado alimentario (el mismo de las tablas de cocina) o cera de abeja alimentaria. Evita aceites vegetales de cocina como oliva o girasol porque se oxidan, quedan pegajosos y cogen olor rancio."
+    },
+    {
+      "question": "¿Es seguro que el agua caliente toque una tapa de bambú?",
+      "answer": "En modelos de calidad (como Klean Kanteen o Laken), el bambú es solo un embellecedor exterior; la parte inferior que toca el agua y el vapor es acero inoxidable o polipropileno alimentario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-diseno-ultraligeras-uv",
+    "mejores-botellas-termicas-titanio-vidrio-ceramica",
+    "chillys-series-2-bottle-analisis-opiniones",
+    "chillys-original-bottle-analisis-opiniones"
+  ]
+}

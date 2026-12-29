@@ -1,0 +1,227 @@
+{
+  "id": 53,
+  "slug": "chillys-series-2-coffee-cup-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "botellas-diseno-materiales-especiales",
+  "title": "Chilly's Series 2 Coffee Cup (340 / 450 ml): Análisis Urbano",
+  "metaDescription": "Prueba de la taza térmica Chilly's Series 2 con mecanismo giratorio de bloqueo y base silenciosa: estética cuidada, 4 h de calor y si es realmente hermética.",
+  "primaryKeyword": "chillys series 2 coffee cup analisis",
+  "secondaryKeywords": [
+    "chillys coffee cup opiniones",
+    "taza cafe chillys gotea",
+    "chillys 340 ml cafe"
+  ],
+  "searchIntentSummary": "Reseña individual de la Chilly's Series 2 Coffee Cup.",
+  "amazonBrandsModels": [
+    "Chilly's Series 2 Coffee Cup",
+    "Kambukka Etna",
+    "Fellow Carter Move"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "340 ml (12 oz) / 450 ml (16 oz)",
+    "hotColdHours": "4 h calor (taza de sorbo directo)",
+    "materialGrade": "Acero 18/8 + boquilla antimicrobiana BioCote",
+    "lidType": "Mecanismo giratorio de bloqueo (twist-to-open)",
+    "cupHolderFit": "Sí (76 mm de diámetro)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Chilly's Series 2 Coffee Cup es una taza térmica urbana muy cómoda para beber en la oficina, el coche o caminando gracias a su mecanismo giratorio de apertura con una mano, su boquilla antimicrobiana y su base de goma silenciosa. Mantiene el café caliente unas 4 horas, pero conviene aclarar que su tapa es resistente a salpicaduras (no 100 % hermética para llevar tumbada en una mochila junto al portátil).",
+  "comparisonTable": {
+    "caption": "Chilly's Series 2 Coffee Cup frente a Kambukka Etna y Fellow Carter Move",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Retención calor",
+      "Estanqueidad en mochila",
+      "Sistema de apertura",
+      "Interior"
+    ],
+    "rows": [
+      [
+        "Chilly's Series 2 Coffee Cup",
+        "340 ml / 450 ml",
+        "4 horas",
+        "No (solo antisalpicaduras)",
+        "Giratorio (twist)",
+        "Acero 18/8"
+      ],
+      [
+        "Kambukka Etna",
+        "300 ml / 500 ml",
+        "5–9 horas",
+        "Sí (100 % hermética)",
+        "Tapa 3 en 1 (Snapclean)",
+        "Acero 18/8"
+      ],
+      [
+        "Fellow Carter Move Mug",
+        "355 ml / 473 ml",
+        "12 horas",
+        "Sí (rosca completa)",
+        "Rosca + rejilla interna",
+        "Cerámica True Taste"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chilly's Series 2 Coffee Cup (340 ml)",
+      "badge": "Mejor estética para escritorio y coche",
+      "bestFor": "Café para llevar caminando, trayectos en coche y mesa de oficina",
+      "capacitySpec": "340 ml (también versión 450 ml)",
+      "thermalSpec": "4 h calor (aislamiento de doble pared)",
+      "priceRange": "28 € – 36 €",
+      "keySpecs": [
+        "Tapa giratoria con bloqueo de apertura para beber en movimiento",
+        "Superficie de bebida con aditivo antimicrobiano BioCote",
+        "Base de silicona integrada silenciosa y antideslizante",
+        "Diámetro de 76 mm compatible con portavasos de coche y cafeteras"
+      ],
+      "pros": [
+        "Diseño minimalista a juego con las botellas Chilly's Series 2",
+        "Se abre y cierra girando la parte superior sin quitar la tapa",
+        "Encaja bajo el grupo de la mayoría de máquinas de espresso domésticas y de cafetería"
+      ],
+      "cons": [
+        "No es hermética si se vuelca boca abajo dentro de una mochila",
+        "Sus 4 horas de calor quedan por detrás de tazas con tapa de rosca cerrada"
+      ],
+      "analysis": "La Chilly's Series 2 Coffee Cup traslada el lenguaje estético de la botella Series 2 al mundo del café diario. Su punto fuerte es la comodidad inmediata: en lugar de desenroscar una tapa cada vez que quieres dar un sorbo en el coche o frente al ordenador, basta con girar un cuarto de vuelta el anillo superior para abrir el canal de bebida y volver a girarlo para cerrarlo. La boquilla cuenta con tratamiento antimicrobiano BioCote y la base de goma evita que la taza resbale o haga ruido en la mesa. Sin embargo, es fundamental entender su límite físico: el mecanismo giratorio tiene un pequeño orificio de compensación de presión y no sella al 100 % si la taza queda tumbada o boca abajo en una mochila. Funciona de maravilla en la mano, en el portavasos del coche o en posición vertical, conservando el café agradable unas 4 horas.",
+      "queryES": "Chillys Series 2 Coffee Cup 340 ml",
+      "queryUS": "Chillys Series 2 Coffee Cup 340ml"
+    },
+    {
+      "name": "Kambukka Etna (300 ml / 500 ml)",
+      "badge": "Alternativa 100 % antifugas",
+      "bestFor": "Quienes necesitan meter la taza tumbada en la mochila con el portátil",
+      "capacitySpec": "300 ml / 500 ml",
+      "thermalSpec": "5 h calor (300 ml) / 9 h calor (500 ml)",
+      "priceRange": "24 € – 32 €",
+      "keySpecs": [
+        "Tapa 3 en 1: posición siempre abierta, pulsar para beber y bloqueo hermético",
+        "Mecanismo Snapclean extraíble con un clic para lavar sin restos de leche",
+        "Cierre 100 % estanco garantizado en mochila"
+      ],
+      "pros": [
+        "No gotea ni una gota aunque vaya tumbada en el bolso",
+        "El bloque interior se desmonta en dos segundos para eliminar leche cuajada",
+        "Mayor retención térmica que la Chilly's Coffee Cup"
+      ],
+      "cons": [
+        "Estética más deportiva y menos minimalista que Chilly's",
+        "No tiene base de goma silenciosa en todos sus modelos"
+      ],
+      "analysis": "Si tu prioridad es meter el café dentro de la mochila y olvidarte de si la taza va recta o tumbada, la Kambukka Etna es la alternativa directa más segura. Su tapa 3 en 1 bloquea el paso del líquido con estanqueidad real y su sistema Snapclean se desmonta por completo para lavarlo en profundidad.",
+      "queryES": "Kambukka Etna 300 ml taza termica",
+      "queryUS": "Kambukka Etna insulated coffee mug"
+    },
+    {
+      "name": "Fellow Carter Move Mug (355 ml)",
+      "badge": "Máximo sabor y 12 h de calor",
+      "bestFor": "Puristas del café de especialidad que priorizan sabor puro y calor prolongado",
+      "capacitySpec": "355 ml (12 oz) / 473 ml (16 oz)",
+      "thermalSpec": "12 h calor / 24 h frío",
+      "priceRange": "34 € – 40 €",
+      "keySpecs": [
+        "Interior cerámico True Taste sin sabor metálico",
+        "Tapa de rosca 100 % estanca + protector antisalpicaduras",
+        "Base de 77 mm apta para portavasos"
+      ],
+      "pros": [
+        "Triplica la retención térmica de la Chilly's (12 h frente a 4 h)",
+        "Cero regusto a acero en café solo o té verde",
+        "Completamente hermética para llevar en mochila"
+      ],
+      "cons": [
+        "Requiere desenroscar la tapa entera con dos manos cada vez que bebes"
+      ],
+      "analysis": "La Fellow Carter Move gana en pureza de sabor gracias a su interior cerámico y en autonomía térmica (12 horas), además de ser hermética en mochila. A cambio, pierde la rapidez de apertura con una mano que ofrece el mecanismo giratorio de la Chilly's Coffee Cup.",
+      "queryES": "Fellow Carter Move 355 ml",
+      "queryUS": "Fellow Carter Move Mug 12 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-giratorio-es-hermetico",
+      "heading": "La pregunta clave: ¿la Chilly's Series 2 Coffee Cup gotea en la mochila?",
+      "level": 2,
+      "paragraphs": [
+        "Conviene ser completamente transparente con este punto porque es el motivo principal de devoluciones cuando se compra sin saberlo: la Chilly's Series 2 Coffee Cup es resistente a salpicaduras, no hermética para transporte horizontal. El sistema giratorio cierra la boquilla principal para que no salga café si caminas rápido o frenas con el coche, pero si la taza se tumba dentro de una mochila y sufre presión, puede filtrar líquido por la junta giratoria o el respiradero de aire.",
+        "Por tanto, es una taza diseñada para llevar en la mano, en el portavasos del coche o en un bolsillo lateral vertical ajustado, no suelta dentro del bolso junto a documentos o un ordenador."
+      ],
+      "callout": {
+        "label": "Regla de transporte seguro",
+        "text": "Si necesitas meter la taza tumbada dentro de una mochila, elige una taza con cierre hermético real (como Kambukka Etna o Fellow Carter Move). Usa la Chilly's Coffee Cup para escritorio, coche y trayectos en mano."
+      }
+    },
+    {
+      "id": "por-que-dura-4-horas-calor",
+      "heading": "Por qué homologa 4 horas de calor frente a las 12 h de una botella",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el cuerpo de la Coffee Cup utiliza exactamente el mismo acero inoxidable 18/8 de doble pared al vacío que las botellas Chilly's, toda taza con tapa de sorbo directo pierde energía por la parte superior. La tapa giratoria tiene un diámetro amplio de 76 mm y canales internos finos de polipropileno, un material que aísla menos que una cámara de vacío.",
+        "En la práctica, un café con leche servido a 75 °C en la talla de 340 ml se mantiene caliente (por encima de 55 °C) entre 3,5 y 4 horas, tiempo más que suficiente para disfrutarlo durante toda la mañana en la oficina sin que se enfríe en veinte minutos como ocurre en una taza de cerámica abierta."
+      ]
+    },
+    {
+      "id": "limpieza-tapa-giratoria-con-leche",
+      "heading": "Cómo desmontar y limpiar la tapa giratoria tras tomar café con leche",
+      "level": 2,
+      "paragraphs": [
+        "El café con leche y el cappuccino dejan restos grasos y proteínas lácteas dentro de los mecanismos giratorios si solo se aclaran bajo el grifo. Para evitar olores agrios, la tapa de la Series 2 Coffee Cup permite separar la junta de silicona inferior y abrir la válvula en posición intermedia para cepillar el canal de paso con agua caliente y jabón neutro.",
+        "Al igual que el resto de la gama Series 2, Chilly's recomienda lavar el cuerpo a mano para proteger la pintura en polvo mate y la base de goma silenciosa."
+      ]
+    },
+    {
+      "id": "compatibilidad-portavasos-y-cafeteras",
+      "heading": "Encaje en portavasos de coche y cafeteras espresso",
+      "level": 2,
+      "paragraphs": [
+        "Con 76 mm de diámetro exterior uniforme desde la base hasta la tapa, la Coffee Cup entra sin holguras ni bloqueos en casi todos los portavasos de coche actuales y en los soportes laterales de cochecitos de paseo.",
+        "Al pedir café para llevar en cafeterías de especialidad, su boca ancha permite verter directamente el espresso o hacer latte art sin derrames sobre la barra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre 340 ml y 450 ml en la Chilly's Coffee Cup",
+    "paragraphs": [
+      "La versión de 340 ml (12 oz) mide 14,2 cm de altura y es la medida estándar de un café con leche grande, un flat white doble o un cappuccino de cafetería de especialidad; además cabe cómodamente debajo del portafiltros de casi cualquier cafetera espresso doméstica. Si solo tomas café por la mañana en la oficina o en el coche, 340 ml es el tamaño más proporcionado.",
+      "El formato de 450 ml (16 oz, 18 cm de altura) encaja mejor si preparas tés largos, café americano con hielo o bebidas vegetales abundantes para aguantar toda la jornada frente al ordenador. En ambos casos, el diámetro de 76 mm garantiza compatibilidad con portavasos de coche estándar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Chilly's Series 2 Coffee Cup es 100 % estanca?",
+      "answer": "No. Su tapa giratoria bloquea salpicaduras al caminar o conducir, pero no está diseñada para ir tumbada o boca abajo dentro de una mochila o bolso. Debe transportarse en posición vertical o en el portavasos."
+    },
+    {
+      "question": "¿Cabe debajo de una cafetera Nespresso o espresso normal?",
+      "answer": "El modelo de 340 ml mide 14,2 cm de alto sin tapa (unos 12,5 cm el vaso), por lo que cabe bajo la mayoría de cafeteras espresso y superautomáticas retirando la bandeja inferior si es baja. La talla de 450 ml requiere más altura libre."
+    },
+    {
+      "question": "¿Sirve también para bebidas frías como café con hielo?",
+      "answer": "Sí. La doble pared al vacío de acero 18/8 evita la condensación exterior y mantiene el café con hielo frío durante más de 6–8 horas sin mojar los papeles del escritorio."
+    },
+    {
+      "question": "¿Tiene sabor a plástico al beber por la boquilla giratoria?",
+      "answer": "No. La tapa está fabricada en polipropileno libre de BPA con tratamiento antimicrobiano BioCote, un material inodoro que no altera el sabor del café ni del té."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-diseno-ultraligeras-uv",
+    "mejores-botellas-termicas-titanio-vidrio-ceramica",
+    "acero-inoxidable-18-8-vs-18-10-vs-316-termos",
+    "botellas-titanio-vs-acero-inoxidable-comparativa"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": 100,
+  "slug": "prueba-casera-termometro-comprobar-termo-nuevo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Cómo Probar un Termo Nuevo en Casa con Termómetro en 6 Horas",
+  "metaDescription": "Protocolo objetivo inspirado en normas EN 12546 para comprobar si tu termo recién comprado en Amazon cumple las horas prometidas o debes devolverlo.",
+  "primaryKeyword": "como probar si un termo nuevo funciona bien termometro",
+  "secondaryKeywords": [
+    "test comprobar termo nuevo",
+    "norma en 12546 termos",
+    "cuantos grados debe perder termo"
+  ],
+  "searchIntentSummary": "Protocolo práctico de 6 horas para verificar la cámara de vacío de un termo nuevo.",
+  "amazonBrandsModels": [
+    "Thermos Stainless King 1.2L",
+    "Stanley Classic Legendary"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Válido para termos de 500 ml a 1,5 L",
+    "hotColdHours": "Referencia de prueba: 6 horas a 20-22 °C ambiente",
+    "materialGrade": "Comprueba integridad de la cámara de vacío",
+    "lidType": "Test con tapa principal cerrada",
+    "cupHolderFit": "No aplica (protocolo de control)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprobar si un termo nuevo tiene el vacío intacto antes de que expire el plazo de devolución, llénalo al 95 % con agua hirviendo (95-98 °C) tras precalentarlo 3 minutos, ciérralo bien y déjalo 6 horas a temperatura ambiente (20-22 °C). Un termo de 1 litro de calidad debe mantenerse por encima de 78-82 °C a las 6 horas; si baja de 65 °C o notas calor en la pared exterior, el vacío está roto.",
+  "comparisonTable": {
+    "caption": "Temperaturas esperadas a las 6 horas partiendo de agua a 95 °C (ambiente 21 °C)",
+    "headers": [
+      "Capacidad y tipo de termo",
+      "Temperatura mínima aceptable (6 h)",
+      "Rendimiento excelente (6 h)",
+      "Señal de defecto / devolución"
+    ],
+    "rows": [
+      [
+        "Termo clásico 1 L – 1,2 L (tapón rosca)",
+        "76 °C",
+        "82 °C – 86 °C",
+        "< 68 °C o pared exterior tibia"
+      ],
+      [
+        "Botella térmica 500 ml (boca estrecha)",
+        "70 °C",
+        "76 °C – 80 °C",
+        "< 60 °C o condensación/calor fuera"
+      ],
+      [
+        "Taza térmica café 350-470 ml (tapa Flip)",
+        "58 °C",
+        "65 °C – 72 °C",
+        "< 50 °C (o fugas en la junta)"
+      ],
+      [
+        "Food jar sólidos 500 ml (boca ancha)",
+        "64 °C",
+        "70 °C – 75 °C",
+        "< 55 °C a las 6 horas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos Stainless King 1.2 L (Referencia Térmica)",
+      "badge": "Cumple norma EN 12546 con creces",
+      "bestFor": "Máxima retención de calor y frío en montaña, viajes y trabajo",
+      "capacitySpec": "1,2 litros (40 oz)",
+      "thermalSpec": "24 h calor / 24 h frío reales (tecnología Thermax)",
+      "priceRange": "34 € – 44 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 con cámara de vacío de alta eficiencia",
+        "Tapón cebador giratorio que evita abrir del todo para servir",
+        "Taza-tapa aislada de acero inoxidable",
+        "Asa lateral plegable muy cómoda para verter"
+      ],
+      "pros": [
+        "Supera los 82 °C tras 6 horas en pruebas domésticas",
+        "Tapón sencillo sin resortes frágiles",
+        "Excelente relación capacidad-retención térmica"
+      ],
+      "cons": [
+        "Voluminoso para mochilas pequeñas urbanas",
+        "No cabe en portavasos de coche"
+      ],
+      "analysis": "En pruebas comparativas siguiendo el estándar europeo EN 12546-1, el Thermos Stainless King de 1,2 litros marca consistentemente temperaturas por encima de los 82 °C a las 6 horas y supera los 60 °C pasadas 24 horas. Es la referencia clara cuando un usuario busca un termo que cumpla sin adornos lo que promete la caja.",
+      "queryES": "Thermos Stainless King 1.2 L",
+      "queryUS": "Thermos Stainless King 40 oz"
+    },
+    {
+      "name": "Stanley Classic Legendary Bottle 1.0 L",
+      "badge": "Resistencia extrema al vacío",
+      "bestFor": "Uso rudo donde el termo va a sufrir golpes sin perder aislamiento",
+      "capacitySpec": "1,0 litro (34 oz)",
+      "thermalSpec": "24 h calor / 24 h frío / 120 h hielo",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Paredes de acero 18/8 más gruesas que la media",
+        "Tapón pasante de rosca con canales de vertido",
+        "Asa lateral fija de agarre firme",
+        "Garantía de por vida del fabricante"
+      ],
+      "pros": [
+        "Soporta caídas y golpes que arruinarían el vacío de termos ligeros",
+        "Mantiene agua por encima de 80 °C tras 6 horas",
+        "Tapón fácil de limpiar sin piezas pequeñas"
+      ],
+      "cons": [
+        "Peso en vacío superior a 800 gramos",
+        "El tapón requiere girar media vuelta para servir"
+      ],
+      "analysis": "El Stanley Classic Legendary sacrifica ligereza para blindar la cámara de vacío con acero grueso. Si realizas el test de las 6 horas nada más recibirlo y lo repites años después tras varias excursiones, verás que apenas varía medio grado.",
+      "queryES": "Stanley Classic Legendary 1 L",
+      "queryUS": "Stanley Classic Legendary Vacuum Bottle 1.0L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-probar-termo-nada-mas-llegar",
+      "heading": "Por qué debes hacer esta prueba en las primeras 48 horas",
+      "level": 2,
+      "paragraphs": [
+        "Un termo con un micro-poro en la soldadura del vacío parece idéntico por fuera a uno perfecto. Si solo lo usas para agua fría en la oficina, puedes tardar semanas en darte cuenta de que el hielo se derrite antes de tiempo.",
+        "Hacer una prueba controlada con termómetro de cocina el mismo día que llega de Amazon te permite detectar defectos de fábrica dentro del plazo de devolución gratuita sin complicaciones."
+      ]
+    },
+    {
+      "id": "test-rapido-de-la-pared-exterior",
+      "heading": "Paso 1: la prueba del tacto en 5 minutos (descarta fallos graves)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de esperar seis horas, llena el termo con agua recién hervida y espera 5 minutos con la tapa abierta o puesta. Pasa la palma de la mano por todo el cuerpo cilíndrico y por la base inferior.",
+        "La pared exterior debe permanecer completamente a temperatura ambiente. Es normal notar un ligero calor en el anillo metálico superior de la rosca (donde se unen la pared interna y la externa), pero si el lateral o el fondo se ponen tibios o calientes, el vacío se ha perdido y el termo está defectuoso."
+      ]
+    },
+    {
+      "id": "protocolo-completo-6-horas",
+      "heading": "Paso 2: protocolo completo de 6 horas inspirado en la norma EN 12546",
+      "level": 2,
+      "paragraphs": [
+        "La norma europea EN 12546-1 evalúa la pérdida térmica de recipientes isotérmicos tras 6 horas a 20 °C ± 2 °C. Puedes replicarla en casa con un termómetro digital de cocina:"
+      ],
+      "bullets": [
+        "1. Precalentamiento: llena el termo con agua hirviendo, déjalo 3 minutos y vacía esa agua (esto evita que el acero frío inicial robe 4-5 °C a la medición).",
+        "2. Llenado real: vuelve a llenar el termo al 95 % de su capacidad con agua hirviendo y mide la temperatura exacta (debe marcar entre 94 °C y 98 °C).",
+        "3. Reposo controlado: cierra el tapón con firmeza y deja el termo en una habitación a unos 20-22 °C, lejos de radiadores y corrientes de aire, durante exactamente 6 horas sin abrirlo.",
+        "4. Lectura final: abre el tapón, remueve el agua un segundo con la sonda del termómetro y anota la temperatura."
+      ],
+      "callout": {
+        "label": "Por qué influye el tamaño del termo",
+        "text": "Un termo de 1 litro siempre conserva más grados que una botella de 350 ml porque tiene mucha más masa térmica de agua caliente respecto a la superficie de pérdida del tapón."
+      }
+    },
+    {
+      "id": "como-interpretar-los-resultados",
+      "heading": "Cómo interpretar la temperatura final según tu modelo",
+      "level": 2,
+      "paragraphs": [
+        "En termos clásicos de 1 litro a 1,2 litros con tapón ciego de rosca, un buen resultado a las 6 horas se sitúa entre 80 °C y 86 °C (pérdida de apenas 10 a 15 °C). Si marca por debajo de 68 °C, la cámara de vacío es deficiente.",
+        "En tazas de café de 350-470 ml con tapas Flip o de botón (donde el plástico de la tapa ocupa mucha superficie), es normal perder más calor y situarse entre 62 °C y 72 °C a las 6 horas."
+      ]
+    },
+    {
+      "id": "que-hacer-si-no-cumple",
+      "heading": "Qué hacer si el resultado está muy por debajo de lo prometido",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tramitar la devolución, verifica que la junta de silicona del tapón esté bien asentada y que hayas llenado el termo hasta casi arriba (dejar un termo medio vacío acelera la caída térmica). Si el llenado fue correcto y la temperatura cae en picado o la pared exterior se calienta, solicita el reemplazo inmediato."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer la prueba con hielo en lugar de agua hirviendo?",
+      "answer": "La prueba con agua hirviendo es mucho más rápida y reveladora: en apenas 5 minutos notas con la mano si hay fuga de calor en la pared exterior, y en 6 horas obtienes un dato exacto con termómetro. Con hielo tendrías que esperar 24 horas."
+    },
+    {
+      "question": "¿Es normal que se caliente la boca o el tapón del termo durante la prueba?",
+      "answer": "Sí. La zona superior del cuello es el puente térmico donde se sueldan la pared interior y exterior, y el tapón de plástico conduce algo de calor. Lo que nunca debe calentarse es el cuerpo lateral ni la base."
+    },
+    {
+      "question": "¿Afecta la pintura exterior al resultado de la prueba térmica?",
+      "answer": "No. La pintura en polvo o laca exterior es puramente estética y protectora frente a arañazos; el aislamiento depende en más de un 95 % del vacío interior y del tapón."
+    },
+    {
+      "question": "¿Por qué mi termo aguanta menos calor si solo lo lleno hasta la mitad?",
+      "answer": "Cuanto menor es la cantidad de líquido caliente y mayor la cámara de aire superior, más rápido cede calor el agua hacia el aire y hacia el tapón. Para máxima retención térmica, llena siempre el termo por encima del 85 % de su capacidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "stanley-classic-legendary-bottle-analisis-opiniones",
+    "thermos-stainless-king-1-2l-analisis-opiniones"
+  ]
+}

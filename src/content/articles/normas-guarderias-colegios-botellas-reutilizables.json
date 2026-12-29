@@ -1,0 +1,183 @@
+{
+  "id": 118,
+  "slug": "normas-guarderias-colegios-botellas-reutilizables",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-infantiles-bebes",
+  "title": "Qué Suelen Pedir Guarderías y Colegios en la Botella de Agua",
+  "metaDescription": "Checklist de normas habituales: prohibición de cristal, apertura autónoma sin ayuda adulta, cierre antigoteo, ausencia de piezas pequeñas sueltas y marcado.",
+  "primaryKeyword": "requisitos botellas agua guarderia colegio infantil",
+  "secondaryKeywords": [
+    "botella permitida escuela infantil",
+    "lista material colegio botella agua",
+    "botella acero guarderia"
+  ],
+  "searchIntentSummary": "Guía práctica orientada a padres en inicio de curso.",
+  "amazonBrandsModels": [
+    "Skip Hop Zoo Acero",
+    "Thermos FUNtainer 355 ml"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "350 ml – 400 ml (ideal 1 a 6 años)",
+    "hotColdHours": "10–12 h agua fresca sin condensación",
+    "materialGrade": "Acero inoxidable 18/8 (prohibido vidrio)",
+    "lidType": "Botón pulsador con pajita blanda de silicona",
+    "cupHolderFit": "Diámetro ≤ 70 mm para mochilas infantiles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las guarderías y colegios infantiles exigen cinco requisitos básicos en la botella de agua: material irrompible (acero inoxidable o Tritan, nunca cristal), apertura autónoma con una mano o botón para que el niño beba sin ayuda, cierre antigoteo real que no empape la mochila ni los cuadernos, boquilla blanda sin piezas pequeñas desmontables por riesgo de atragantamiento (en 1–3 años) y nombre visible con etiqueta resistente al agua.",
+  "comparisonTable": {
+    "caption": "Requisitos habituales de centros infantiles y qué características evitar",
+    "headers": [
+      "Criterio escolar",
+      "Qué piden los centros",
+      "Qué evitar al comprar"
+    ],
+    "rows": [
+      [
+        "Material del cuerpo",
+        "Acero inoxidable 18/8 o plástico sin BPA",
+        "Botellas de vidrio (aunque lleven funda de silicona)"
+      ],
+      [
+        "Sistema de apertura",
+        "Botón pulsador o boquilla abatible fácil",
+        "Tapones de rosca duros que requieren fuerza adulta"
+      ],
+      [
+        "Seguridad de piezas",
+        "Boquilla integrada o fija sin piezas diminutas",
+        "Tapones con válvulas sueltas en aulas de 1–3 años"
+      ],
+      [
+        "Capacidad recomendada",
+        "350 ml a 400 ml (peso ligero llena)",
+        "Botellas de 750 ml o 1 L demasiado pesadas para niños"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos FUNtainer 355 ml",
+      "badge": "Estándar escolar",
+      "bestFor": "Niños de 2 a 8 años en guardería, colegio y campamentos de verano",
+      "capacitySpec": "355 ml (12 oz)",
+      "thermalSpec": "12 h frío (acero doble pared al vacío)",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Botón frontal grande muy fácil de accionar desde los 2–3 años",
+        "Pajita de silicona blanda protegida bajo tapa higiénica",
+        "Asa integrada abatible y base ligera de 355 ml"
+      ],
+      "pros": [
+        "Cumple todos los requisitos escolares de autonomía e higiene",
+        "Aguanta caídas diarias en el patio sin abollarse fácilmente"
+      ],
+      "cons": [
+        "No apta para líquidos calientes ni con gas"
+      ],
+      "analysis": "La Thermos FUNtainer de 355 ml es la botella más recomendada por maestras de infantil porque el niño aprende a abrirla y cerrarla en dos días sin pedir ayuda, la boquilla queda tapada cuando cae al suelo del patio y no suda dentro de la mochila.",
+      "queryES": "Thermos FUNtainer 355 ml",
+      "queryUS": "Thermos FUNtainer 12 oz"
+    },
+    {
+      "name": "Skip Hop Zoo Botella Acero",
+      "badge": "Ideal para 1–3 años",
+      "bestFor": "Primer ciclo de escuela infantil con correa de agarre y diseños reconocibles",
+      "capacitySpec": "350 ml",
+      "thermalSpec": "Pared simple o funda de silicona (no térmica al vacío)",
+      "priceRange": "16 € – 22 €",
+      "keySpecs": [
+        "Cuerpo ligero de acero inoxidable con funda de silicona antideslizante",
+        "Tapa deslizante con pajita flexible de silicona",
+        "Correa con velcro para colgar en mochila o carrito"
+      ],
+      "pros": [
+        "Muy ligera para manos pequeñas de 18–36 meses",
+        "Los dibujos de animales ayudan al niño a identificar su botella sin saber leer"
+      ],
+      "cons": [
+        "Al no tener doble pared al vacío, no mantiene el agua fría 12 h en verano"
+      ],
+      "analysis": "En aulas de 1 a 2 años, el peso llena de una botella térmica de doble pared puede resultar excesivo. La Skip Hop Zoo de acero con funda de silicona pesa menos en vacío y facilita el agarre, aunque en meses muy calurosos conviene pasar a una térmica al vacío como la FUNtainer.",
+      "queryES": "Skip Hop Zoo botella acero",
+      "queryUS": "Skip Hop Zoo stainless steel bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "autonomia-y-cierre-antigoteo",
+      "heading": "Autonomía sin ayuda adulta y cierre antigoteo en la mochila",
+      "level": 2,
+      "paragraphs": [
+        "En un aula con 18 o 25 niños, los docentes no pueden abrir y cerrar 20 tapones de rosca cada vez que alguien tiene sed. Por eso casi todas las circulares de septiembre piden explícitamente botellas con apertura fácil: botón pulsador con tapa abatible o boquilla flip que el propio niño pueda accionar con el pulgar.",
+        "Al mismo tiempo, las mochilas infantiles se tiran al suelo, se cuelgan de lado y comparten espacio con la agenda o la muda de repuesto. Una botella con pajita que no cierra herméticamente (o un vaso sin válvula) acabará mojando toda la bolsa en la primera semana."
+      ],
+      "callout": {
+        "label": "Prueba antes del primer día de clase",
+        "text": "Llena la botella en casa, ciérrala y dásela a tu hijo durante un fin de semana antes de empezar el colegio para comprobar que tiene fuerza suficiente para abrirla y cerrarla hasta el clic."
+      }
+    },
+    {
+      "id": "seguridad-materiales-piezas",
+      "heading": "Por qué se prohíbe el vidrio y qué revisar en boquillas infantiles",
+      "level": 2,
+      "paragraphs": [
+        "El cristal está vetado en prácticamente todos los centros escolares, incluso cuando lleva funda exterior de silicona, por el riesgo de rotura en patios de cemento. El acero inoxidable 18/8 libre de BPA es el material preferido por durabilidad, higiene y ausencia de olores.",
+        "En escuelas infantiles de 0 a 3 años, revisa además que la boquilla de silicona no pueda soltarse tirando con los dientes en piezas diminutas. Modelos como Thermos FUNtainer sujetan la silicona desde abajo con un anclaje ancho imposible de tragar."
+      ]
+    },
+    {
+      "id": "marcado-y-capacidad-ideal",
+      "heading": "Capacidad adecuada por edad y cómo marcarla sin que se borre",
+      "level": 2,
+      "paragraphs": [
+        "Una botella de 350 ml pesa alrededor de 550–600 g llena, un peso manejable para un niño de 3 años. Subir a 500 ml o 750 ml en edades tempranas hace que la botella resbale de sus manos al beber. En cuanto al marcado, las pegatinas de papel se despegan en tres lavados: utiliza etiquetas de vinilo impermeables o rotulador permanente sobre la base o etiqueta de silicona."
+      ],
+      "bullets": [
+        "1 a 3 años: 300–355 ml con pajita de silicona blanda y asas o funda antideslizante.",
+        "4 a 7 años: 355–450 ml térmica al vacío con botón higiénico cubierto.",
+        "8 años en adelante: 500–600 ml con boquilla rápida o rosca ligera."
+      ]
+    },
+    {
+      "id": "higiene-diaria-evitar-moho-escolar",
+      "heading": "Rutina de lavado diario para evitar moho en las boquillas escolares",
+      "level": 2,
+      "paragraphs": [
+        "En los colegios es frecuente que la botella pase 6 o 7 horas dentro de una mochila cerrada en aulas con calefacción. Aunque solo haya contenido agua, el contacto continuo con la saliva del niño en la boquilla de silicona genera biofilm si no se lava a diario.",
+        "Vacía siempre el agua sobrante al llegar a casa, lava la pajita y la boquilla con agua tibia y jabón neutro usando un cepillo fino, y deja la tapa abierta toda la noche sobre el escurridor para que se seque por completo antes del día siguiente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor botella térmica de acero o de plástico Tritan para la guardería?",
+      "answer": "El acero inoxidable 18/8 térmico es más higiénico (no se raya ni coge olor a plástico) y mantiene el agua fresca en el patio en primavera y verano. El Tritan solo tiene ventaja si buscas el mínimo peso posible para bebés de 12–18 meses."
+    },
+    {
+      "question": "¿Qué capacidad piden normalmente en infantil y primaria?",
+      "answer": "Para infantil (3 a 5 años) la medida estándar es 350–400 ml. En primaria (6 a 12 años) suele subirse a 450–550 ml porque pasan más horas seguidas con actividad física en el patio."
+    },
+    {
+      "question": "¿Cómo marco la botella térmica para que no se borre el nombre al lavarla?",
+      "answer": "Usa etiquetas adhesivas de vinilo laminado aptas para lavavajillas o pulseras identificativas de silicona grabadas que rodean el cuerpo de la botella y se pueden pasar de un termo a otro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-infantiles-colegio",
+    "mejores-termos-papillas-biberon-bebe",
+    "thermos-funtainer-botella-infantil-analisis",
+    "thermos-funtainer-food-jar-infantil-analisis"
+  ]
+}

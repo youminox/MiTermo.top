@@ -1,0 +1,230 @@
+{
+  "id": 71,
+  "slug": "24bottles-clima-bottle-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "botellas-diseno-materiales-especiales",
+  "title": "24Bottles Clima Bottle (500 / 850 ml): Análisis Ultraligera",
+  "metaDescription": "Análisis de la botella italiana 24Bottles Clima de solo 274 g en vacío: diseño carbono neutro, boca ideal para hielo, estética minimalista y comparativa con Chilly's.",
+  "primaryKeyword": "24bottles clima bottle analisis opiniones",
+  "secondaryKeywords": [
+    "24bottles clima opiniones",
+    "botella italiana 24bottles",
+    "botella termica ligera 500 ml"
+  ],
+  "searchIntentSummary": "Reseña individual de la 24Bottles Clima Bottle.",
+  "amazonBrandsModels": [
+    "24Bottles Clima Bottle",
+    "Chilly's Series 2",
+    "S'well Original"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "330 ml / 500 ml / 850 ml",
+    "hotColdHours": "12 h calor / 24 h frío",
+    "materialGrade": "Acero inoxidable 18/8 grado alimentario libre de BPA",
+    "lidType": "Tapón de rosca estanco de acero con junta de silicona",
+    "cupHolderFit": "Sí en 330 y 500 ml (diámetro de 73 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La 24Bottles Clima Bottle de 500 ml es una de las botellas térmicas de diseño italiano más equilibradas en peso y ergonomía: marca solo 274 gramos en báscula, conserva el frío 24 horas y el calor 12 horas, y su boca de 33 mm deja pasar cubitos estrechos sin incomodar al beber. Frente a Chilly's Series 2 o S'well, destaca por su ligereza en bolso y certificación Carbon Neutral.",
+  "comparisonTable": {
+    "caption": "24Bottles Clima 500 ml frente a Chilly's Series 2 y S'well Original",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Peso vacío",
+      "Diámetro",
+      "Térmica declarada",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "24Bottles Clima Bottle",
+        "500 ml",
+        "274 g",
+        "73 mm",
+        "12 h calor / 24 h frío",
+        "32 € – 38 €"
+      ],
+      [
+        "Chilly's Series 2",
+        "500 ml",
+        "355 g",
+        "75 mm",
+        "12 h calor / 24 h frío",
+        "34 € – 40 €"
+      ],
+      [
+        "S'well Original",
+        "500 ml",
+        "310 g",
+        "71 mm",
+        "18 h calor / 36 h frío",
+        "36 € – 42 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "24Bottles Clima Bottle 500 ml",
+      "badge": "Más ligera en formato diseño",
+      "bestFor": "Oficina, universidad y bolso diario buscando mínimo peso y estética cuidada",
+      "capacitySpec": "500 ml (disponible en 330 ml y 850 ml)",
+      "thermalSpec": "12 h caliente / 24 h frío",
+      "priceRange": "32 € – 38 €",
+      "keySpecs": [
+        "Peso contenido de 274 gramos en vacío (80 g menos que Chilly's Series 2)",
+        "Acero inoxidable 18/8 libre de BPA, ftalatos y toxinas",
+        "Tapón de acero con junta de silicona hermética y apertura de una sola vuelta"
+      ],
+      "pros": [
+        "Sensiblemente más ligera en bolso o mochila que la competencia directa",
+        "Diámetro de 73 mm compatible con portavasos de coche y portabidones amplios"
+      ],
+      "cons": [
+        "Los acabados lacados brillantes o especiales se marcan si rozan con llaves",
+        "No incluye base de silicona antideslizante integrada"
+      ],
+      "analysis": "La marca boloñesa 24Bottles nació enfocada en reducir el peso muerto que cargamos a diario, y la Clima Bottle de 500 ml demuestra ese planteamiento: con 274 gramos en vacío (casi 80 gramos menos que una Chilly's Series 2), ofrece doble pared al vacío de acero 18/8 con las mismas 24 horas de frío y 12 horas de calor. Su cuello tiene una rosca interior limpia y un diámetro de 33 mm que permite beber directo sin derramar por las comisuras y meter cubitos de hielo estándar de cubitera doméstica. Además, el tapón de rosca cierra con apenas una vuelta firme gracias a su junta de silicona de grado alimentario, y existen tapones deportivos intercambiables (Sport Lid) si quieres usarla en el gimnasio.",
+      "queryES": "24Bottles Clima Bottle 500 ml",
+      "queryUS": "24Bottles Clima Bottle 17 oz"
+    },
+    {
+      "name": "Chilly's Series 2 Botella Térmica 500 ml",
+      "badge": "Rival con base de silicona y asa",
+      "bestFor": "Quienes prefieren apoyo silencioso, asa integrada y collarín antimicrobiano",
+      "capacitySpec": "500 ml",
+      "thermalSpec": "12 h caliente / 24 h frío",
+      "priceRange": "34 € – 40 €",
+      "keySpecs": [
+        "Base de silicona antideslizante integrada en el fondo",
+        "Asa de transporte de tela/silicona en el tapón",
+        "Superficie de bebida con aditivo antimicrobiano"
+      ],
+      "pros": [
+        "No suena ni resbala al apoyarla sobre mesas de cristal o madera",
+        "El asa del tapón facilita sacarla de la mochila"
+      ],
+      "cons": [
+        "Pesa 355 gramos en vacío (81 g más que la Clima)",
+        "El tapón ancho resulta más voluminoso en bolsillos estrechos"
+      ],
+      "analysis": "La Chilly's Series 2 mejora el diseño clásico de cuello estrecho añadiendo una base de goma silenciosa y un asa de transporte. A cambio de esa comodidad extra en escritorio, sube hasta 355 gramos en vacío. Si valoras el silencio al apoyar y el agarre del asa, Chilly's es superior; si priorizas ligereza en el bolso y silueta estilizada, la 24Bottles Clima gana.",
+      "queryES": "Chilly's Series 2 500 ml",
+      "queryUS": "Chilly's Series 2 500 ml"
+    },
+    {
+      "name": "S'well Original Botella Térmica 500 ml (17 oz)",
+      "badge": "Alternativa con triple capa térmica",
+      "bestFor": "Quienes buscan máxima retención de frío (hasta 36 h) en formato clásico",
+      "capacitySpec": "500 ml (17 oz)",
+      "thermalSpec": "18 h caliente / 36 h frío",
+      "priceRange": "36 € – 42 €",
+      "keySpecs": [
+        "Construcción Therma-S'well de triple capa con revestimiento de cobre",
+        "Acero inoxidable 18/8 libre de condensación",
+        "Silueta tipo botella de vino muy estilizada"
+      ],
+      "pros": [
+        "Retención térmica ligeramente superior gracias a la capa de cobre",
+        "Base estrecha de 71 mm que entra en cualquier portavasos"
+      ],
+      "cons": [
+        "Boca algo más estrecha para introducir cubitos de hielo grandes",
+        "Precio habitualmente más elevado y menor oferta de tapones deportivos"
+      ],
+      "analysis": "S'well fue la pionera del formato botella de diseño y mantiene una ventaja térmica ligera con su triple capa y lámina de cobre interna. Sin embargo, su boca es más cerrada que la de 24Bottles, lo que dificulta limpiarla con estropajo y meter hielo grande, y pesa unos 36 gramos más.",
+      "queryES": "S'well Original 500 ml",
+      "queryUS": "S'well Original 17 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-urban-vs-clima-24bottles",
+      "heading": "No confundas la 24Bottles Urban (no térmica) con la Clima Bottle",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al comprar 24Bottles en Amazon es elegir la serie Urban pensando que aísla el calor o el frío. La Urban Bottle es de pared única (pesa apenas 117 g), por lo que suda con agua fría y quema por fuera si echas té caliente.",
+        "La Clima Bottle es la versión térmica de doble pared al vacío. Fíjate siempre en el nombre del título o en el peso indicado: 274 gramos corresponde a la Clima de 500 ml; si marca poco más de 100 gramos, es la Urban sin aislamiento."
+      ],
+      "callout": {
+        "label": "Regla rápida antes de añadir al carrito",
+        "text": "Clima Bottle = doble pared térmica (12 h calor / 24 h frío). Urban Bottle = pared simple ultraligera sin aislamiento térmico."
+      }
+    },
+    {
+      "id": "peso-274g-y-acabados-tactiles",
+      "heading": "Ligereza de 274 g y durabilidad de sus acabados mate vs brillantes",
+      "level": 2,
+      "paragraphs": [
+        "24Bottles consigue bajar a 274 gramos en 500 ml optimizando el calibre del acero 18/8 sin perder rigidez estructural. En el día a día dentro de un bolso de trabajo o mochila universitaria, ahorrar casi 100 gramos frente a botellas convencionales se nota.",
+        "Respecto a los acabados, las versiones Stone (textura rugosa mineral) y Tuxedo/Matte aguantan mucho mejor los roces con llaves y monedas que los modelos brillantes lacados o estampados con transferencia térmica."
+      ]
+    },
+    {
+      "id": "boca-hielo-portavasos-y-accesorios",
+      "heading": "Boca de 33 mm, compatibilidad con coche y tapón deportivo opcional",
+      "level": 2,
+      "paragraphs": [
+        "La abertura de 33 mm ofrece un buen compromiso: es lo bastante estrecha para beber caminando sin salpicarte la barbilla y lo bastante ancha para meter cubitos de hielo estándar de silicona.",
+        "Con 73 mm de diámetro exterior, la versión de 500 ml encaja en prácticamente cualquier portavasos de coche europeo y en portabidones de bicicleta urbanos (aunque conviene poner una fina cinta protectora si el portabidón es de aluminio para no rayar la pintura). Además, puedes acoplar el Sport Lid con pajita abatible oficial de la marca."
+      ],
+      "bullets": [
+        "330 ml: ideal para bolsos pequeños o niños de 8–12 años.",
+        "500 ml: equilibrio perfecto para oficina, coche y universidad (274 g).",
+        "850 ml: pensada para gimnasio o excursiones de día completo (360 g)."
+      ]
+    },
+    {
+      "id": "limpieza-y-mantenimiento",
+      "heading": "Limpieza recomendada y cuidado de la junta de silicona",
+      "level": 2,
+      "paragraphs": [
+        "Al tener cuello de 33 mm, la Clima Bottle no admite esponjas anchas de cocina; necesitarás un cepillo estrecho de botellas para llegar al fondo tras usarla con té o bebidas isotónicas.",
+        "24Bottles recomienda lavar el cuerpo a mano con agua tibia y jabón neutro para preservar los recubrimientos exteriores y mantener la certificación libre de olores en la junta blanca del tapón."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de elegir tu 24Bottles Clima",
+    "paragraphs": [
+      "Primero confirma que estás comprando la línea Clima (térmica) y no la Urban (monopared). Segundo, elige la talla según tu rutina: 500 ml es la más versátil porque cabe en portavasos de coche (73 mm) y pesa 274 g, mientras que la de 850 ml (84 mm de diámetro) ya no entra en consolas centrales estrechas.",
+      "Tercero, si vas a llevar la botella suelta dentro de una mochila junto a llaves o cargadores metálicos, prioriza los acabados Stone o polvo mate sobre los acabados brillantes o metálicos espejo, que muestran antes las marcas de uso.",
+      "Por último, si la quieres para gimnasio o ciclismo suave, añade en el mismo pedido el tapón Sport Lid compatible para beber con una mano sin desenroscar el tapón de acero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La 24Bottles Clima Bottle cabe en el portavasos del coche?",
+      "answer": "Las versiones de 330 ml y 500 ml miden 73 mm de diámetro y encajan sin problemas en casi todos los portavasos estándar de coche. La de 850 ml mide 84 mm y no cabe en huecos estándar."
+    },
+    {
+      "question": "¿Se puede meter en el lavavajillas?",
+      "answer": "El fabricante recomienda lavarla a mano con agua tibia y cepillo suave, ya que el calor y los detergentes del lavavajillas pueden deteriorar la pintura decorativa exterior con el tiempo."
+    },
+    {
+      "question": "¿Mantiene el café caliente 12 horas de verdad?",
+      "answer": "Sí, si la llenas casi por completo con café muy caliente. Pasadas 6–8 horas sigue a temperatura alta de consumo, y a las 12 horas se mantiene templado-caliente."
+    },
+    {
+      "question": "¿Sirve para bebidas con gas?",
+      "answer": "El acero 18/8 y la rosca soportan agua con gas moderado, pero no debes llenarla hasta el borde ni agitarla para evitar sobrepresión al desenroscar el tapón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-diseno-ultraligeras-uv",
+    "mejores-botellas-termicas-titanio-vidrio-ceramica",
+    "acero-inoxidable-18-8-vs-18-10-vs-316-termos",
+    "botellas-titanio-vs-acero-inoxidable-comparativa"
+  ]
+}

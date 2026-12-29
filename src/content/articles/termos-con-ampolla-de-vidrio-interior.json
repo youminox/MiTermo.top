@@ -1,0 +1,263 @@
+{
+  "id": 276,
+  "slug": "termos-con-ampolla-de-vidrio-interior",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Termos con Ampolla de Vidrio Interior: Máxima Higiene en Casa",
+  "metaDescription": "Comparativa de jarras térmicas y termos clásicos con interior de cristal al vacío para sobremesa, oficina y café sin ningún contacto metálico.",
+  "primaryKeyword": "termos con ampolla de vidrio interior",
+  "secondaryKeywords": [
+    "termo interior cristal",
+    "jarra termica cafe mesa",
+    "termo vidrio vs acero"
+  ],
+  "searchIntentSummary": "Subcategoría comercial de termos y jarras con ampolla de vidrio.",
+  "amazonBrandsModels": [
+    "Emsa Samba Jarra Termica",
+    "Alfi Gusto Cristal",
+    "Thermos Mondial Vidrio",
+    "Lumilagro Cristal"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "1.000 ml (1 L) estándar sobremesa",
+    "hotColdHours": "12 h calor / 24 h frío (ampolla vidrio al vacío)",
+    "materialGrade": "Ampolla interior de vidrio borosilicato plateado al vacío",
+    "lidType": "Pulsador Quick Press o tapón cebador roscado",
+    "cupHolderFit": "Diseño de sobremesa / hogar (no portavasos coche)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "10 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los termos y jarras con ampolla de vidrio interior siguen siendo imbatibles para casa, sobremesa y oficina porque el cristal al vacío es 100 % inerte (cero sabor metálico en café o té tras horas) y muy fácil de limpiar. Para servir café o infusiones en la mesa con una sola mano, la Emsa Samba (económica, 1 L) y la Alfi Gusto (acabado lacado premium con ampolla reemplazable) son las mejores opciones en Amazon. Para llevar mate o agua caliente en coche sin golpes bruscos, el Lumilagro Cristal es el clásico más económico.",
+  "comparisonTable": {
+    "caption": "Comparativa de los 4 mejores termos y jarras con ampolla de vidrio en Amazon",
+    "headers": [
+      "Modelo",
+      "Formato",
+      "Capacidad",
+      "Calor / Frío",
+      "Ampolla recambiable",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Emsa Samba Jarra Térmica",
+        "Jarra con asa y botón",
+        "1.000 ml",
+        "12 h calor / 24 h frío",
+        "No (sellada)",
+        "24 € – 32 €"
+      ],
+      [
+        "Alfi Gusto Cristal",
+        "Jarra clásica alemana",
+        "1.000 ml",
+        "12 h calor / 24 h frío",
+        "Sí (repuesto AlfiDur)",
+        "45 € – 60 €"
+      ],
+      [
+        "Thermos Mondial Vidrio",
+        "Termo con vaso/asa",
+        "1.000 ml / 1.800 ml",
+        "12 h calor / 24 h frío",
+        "Sí",
+        "20 € – 28 €"
+      ],
+      [
+        "Lumilagro Cristal",
+        "Termo cebador mate",
+        "1.000 ml",
+        "10–12 h calor",
+        "Sí (muy económica)",
+        "22 € – 30 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Emsa Samba Jarra Térmica 1 L",
+      "badge": "Mejor jarra calidad-precio",
+      "bestFor": "Desayunos familiares, sobremesa, salas de reuniones y oficina",
+      "capacitySpec": "1.000 ml (1 L)",
+      "thermalSpec": "12 h calor / 24 h frío (ampolla vidrio al vacío)",
+      "priceRange": "24 € – 32 €",
+      "keySpecs": [
+        "Cierre Quick Press: pulsas con el pulgar para servir y vuelves a pulsar para cerrar",
+        "Ampolla interior de vidrio aislada al vacío de alta pureza",
+        "Cuerpo exterior de polipropileno disponible en más de 15 colores",
+        "100 % hermética cuando el botón está cerrado"
+      ],
+      "pros": [
+        "Servir café con una mano sin desenroscar nada es comodísimo",
+        "El vidrio conserva intacto el sabor del café filtrado horas después",
+        "Precio muy contenido por debajo de 30 €"
+      ],
+      "cons": [
+        "Si cae al suelo duro, la ampolla interna se rompe y no es reemplazable",
+        "No apta para lavavajillas"
+      ],
+      "analysis": "La Emsa Samba lleva años liderando las ventas en Amazon Europa para quienes preparan una cafetera de filtro o una tetera por la mañana y quieren mantenerla caliente hasta media tarde sobre la mesa. Al tener interior de vidrio plateado al vacío, el café nunca adquiere ese regusto metálico amargo que aparece a partir de la tercera hora en jarras de acero sin recubrimiento. Su botón Quick Press permite verter con precisión sin goteos en el pico y sella la tapa para conservar el aroma. Solo requiere un cuidado evidente: tratarla como cristal y no meter cubitos de hielo golpeando el fondo.",
+      "queryES": "Emsa Samba jarra termica 1L",
+      "queryUS": "Emsa Samba thermal carafe 1L"
+    },
+    {
+      "name": "Alfi Gusto Cristal 1 L",
+      "badge": "Mejor jarra premium duradera",
+      "bestFor": "Quien busca una jarra elegante de metal lacado con repuesto de ampolla si se rompe",
+      "capacitySpec": "1.000 ml (1 L)",
+      "thermalSpec": "12 h calor / 24 h frío (ampolla AlfiDur)",
+      "priceRange": "45 € – 60 €",
+      "keySpecs": [
+        "Cuerpo exterior de aluminio o acero lacado de alta calidad",
+        "Ampolla interior de vidrio duro AlfiDur reemplazable por el usuario",
+        "Sistema de vertido ergonómico a una mano con bisagra metálica"
+      ],
+      "pros": [
+        "Si se rompe el cristal tras un golpe, puedes comprar la ampolla AlfiDur suelta",
+        "Acabado de sobremesa muy elegante",
+        "Mantiene el café por encima de 65 °C durante muchas horas"
+      ],
+      "cons": [
+        "Cuesta casi el doble que la Emsa Samba",
+        "Requiere lavado a mano cuidadoso"
+      ],
+      "analysis": "La marca alemana Alfi es la referencia histórica en jarras térmicas de hostelería y hogar. La Alfi Gusto combina un exterior metálico lacado mucho más sólido que el plástico de la Emsa Samba con una ampolla de vidrio sustituible: desenroscando la base inferior puedes cambiar el cristal en dos minutos si alguna vez sufre un accidente.",
+      "queryES": "Alfi Gusto jarra termica 1L",
+      "queryUS": "Alfi Gusto thermal carafe 1L"
+    },
+    {
+      "name": "Thermos Mondial Vidrio 1 L",
+      "badge": "Mejor termo portátil económico",
+      "bestFor": "Viajes tranquilos en coche, camping de parcela y hogar con presupuesto mínimo",
+      "capacitySpec": "1.000 ml / 1.800 ml",
+      "thermalSpec": "12 h calor / 24 h frío",
+      "priceRange": "20 € – 28 €",
+      "keySpecs": [
+        "Tapón cebador de media vuelta + vaso integrado en la tapa",
+        "Asa lateral amplia integrada en la carcasa",
+        "Ampolla de cristal estándar reemplazable"
+      ],
+      "pros": [
+        "Muy ligero en vacío frente a un termo de acero de 1 litro",
+        "Precio económico y repuestos sencillos"
+      ],
+      "cons": [
+        "Frágil ante caídas o golpes en mochila de montaña",
+        "Carcasa plástica de estética básica"
+      ],
+      "analysis": "El Thermos Mondial recupera el formato clásico de termo de vidrio con asa y vaso-tapa que tantas familias han usado durante décadas. Pesa poco en vacío y mantiene el agua caliente para infusiones o leche sin alterar el sabor, aunque está pensado para coche o casa, nunca para senderismo rocoso.",
+      "queryES": "Thermos Mondial 1L vidrio",
+      "queryUS": "Thermos Mondial glass carafe"
+    },
+    {
+      "name": "Lumilagro Cristal 1 L",
+      "badge": "Clásico para mate en casa",
+      "bestFor": "Mate tradicional en hogar u oficina donde prima la pureza del sabor del agua",
+      "capacitySpec": "1.000 ml (1 L)",
+      "thermalSpec": "10–12 h calor",
+      "priceRange": "22 € – 30 €",
+      "keySpecs": [
+        "Pico cebador de precisión específico para cebar mate sin inundar la yerba",
+        "Ampolla de vidrio plateado al vacío intercambiable",
+        "Cuerpo ligero con asa cómoda"
+      ],
+      "pros": [
+        "El pico cebador controla el chorro fino mejor que cualquier termo genérico",
+        "Agua a 75–80 °C sin ningún matiz metálico"
+      ],
+      "cons": [
+        "Requiere cuidado extremo con golpes y cambios bruscos de temperatura",
+        "Menor retención que un Stanley de acero en exteriores fríos"
+      ],
+      "analysis": "En el mundo matero, muchos puristas siguen prefiriendo la ampolla de vidrio al acero inoxidable porque el agua caliente no coge ni un ápice de gusto metálico. El Lumilagro Cristal es el clásico argentino por excelencia para cebar en casa.",
+      "queryES": "Lumilagro termo vidrio 1L",
+      "queryUS": "Lumilagro glass thermos 1L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "vidrio-plateado-vs-acero-inoxidable",
+      "heading": "Ampolla de vidrio plateado vs acero inoxidable: ventajas y riesgos",
+      "level": 2,
+      "paragraphs": [
+        "Una ampolla de vidrio borosilicato al vacío tiene dos paredes finas de cristal con vacío entre ellas y un recubrimiento reflectante plateado que frena la radiación térmica. Al ser vidrio puro, no reacciona químicamente con ácidos del café, taninos del té ni cítricos.",
+        "Su única debilidad es obvia: la fragilidad mecánica. Un golpe seco contra la encimera o meter cubitos de hielo macizos dejándolos caer desde arriba puede estallar la ampolla interior en mil pedazos."
+      ],
+      "callout": {
+        "label": "Cómo echar hielo en un termo de vidrio sin romperlo",
+        "text": "Nunca dejes caer cubos de hielo en un termo de vidrio vacío. Llena primero un tercio con agua fría y luego desliza los cubitos suavemente inclinando el termo para que el agua amortigüe el impacto."
+      }
+    },
+    {
+      "id": "choque-termico-y-precalentado",
+      "heading": "Evitar el choque térmico al pasar de agua fría a hirviendo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el vidrio de buena calidad tolera altas temperaturas, pasar directamente de estar enjuagado con agua helada a recibir agua a 100 °C puede generar tensión térmica en el cuello. Enjuaga siempre primero con agua tibia del grifo durante 15 segundos antes de verter café o agua hirviendo."
+      ]
+    },
+    {
+      "id": "como-limpiar-ampolla-cristal",
+      "heading": "Limpieza sin rayaduras para mantener el brillo del cristal",
+      "level": 2,
+      "paragraphs": [
+        "El vidrio liso se limpia en segundos con agua caliente y una cucharadita de bicarbonato sódico o una pastilla limpiadora efervescente. Jamás introduzcas cubiertos metálicos ni cepillos con alambre expuesto en el fondo: un simple arañazo interno debilita la ampolla y puede provocar una implosión."
+      ],
+      "bullets": [
+        "Usa solo cepillos de esponja blanda o silicona sin metal descubierto.",
+        "No sumerjas la jarra entera en el fregadero para que no entre agua entre el plástico exterior y el cristal.",
+        "Si notas ruido a cristales sueltos al agitarlo en vacío, deséchalo de inmediato sin beber."
+      ]
+    },
+    {
+      "id": "cuando-sustituir-ampolla-cristal",
+      "heading": "Cómo sustituir una ampolla de vidrio rota en modelos recambiable",
+      "level": 2,
+      "paragraphs": [
+        "En jarras como la Alfi Gusto o termos clásicos como Thermos Mondial y Lumilagro, desenroscar la base inferior te permite extraer los restos de la ampolla rota con guantes gruesos, limpiar la carcasa interior y colocar el recambio nuevo sobre su anillo de goma amortiguador.",
+        "Aprieta la base inferior solo hasta que la ampolla quede firme sin holgura ni presión excesiva contra la junta superior del cuello."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre jarra térmica y termo portátil de vidrio",
+    "paragraphs": [
+      "Si el termo no va a salir de la cocina, el comedor o la sala de reuniones de la oficina, elige una jarra térmica con pulsador a una mano: la Emsa Samba ofrece una relación calidad-precio excelente, mientras que la Alfi Gusto es la inversión duradera con repuestos oficiales.",
+      "Si lo quieres para llevar agua caliente en el coche o cebar mate en casa con pico preciso, el Lumilagro Cristal o el Thermos Mondial te darán ligereza y sabor puro. En cambio, si vas a meter el termo en una mochila de senderismo o viajar en avión, descarta el vidrio y elige acero inoxidable 18/8."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mantiene mejor el sabor del café un termo de vidrio que uno de acero?",
+      "answer": "Porque el vidrio es un material totalmente vitrificado e inerte que no interactúa con los aceites ni ácidos del café, evitando la oxidación y el ligero matiz metálico que aparece en el acero tras varias horas."
+    },
+    {
+      "question": "¿Se puede reparar o cambiar la ampolla de cristal si se rompe?",
+      "answer": "Depende del modelo. En jarras con base roscada como Alfi Gusto o termos clásicos como Thermos Mondial y Lumilagro sí puedes comprar la ampolla de repuesto. En la Emsa Samba la carcasa viene sellada."
+    },
+    {
+      "question": "¿Se puede meter un termo con ampolla de vidrio en el lavavajillas?",
+      "answer": "No se recomienda en la mayoría de modelos porque el agua caliente a presión puede colarse en el espacio entre la ampolla y la carcasa exterior plástica, generando humedad y mal olor difíciles de secar."
+    },
+    {
+      "question": "¿Puedo llevar un termo de vidrio en la mochila de montaña?",
+      "answer": "No es aconsejable. Cualquier caída de la mochila sobre una piedra romperá la ampolla interior. Para montaña o mochila diaria es imprescindible usar termos de acero inoxidable 18/8."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "como-funciona-aislamiento-al-vacio-doble-pared",
+    "como-precalentar-templar-termo-ganar-horas-calor"
+  ]
+}

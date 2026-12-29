@@ -1,0 +1,224 @@
+{
+  "id": 236,
+  "slug": "laken-classic-futura-inox-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Laken Classic y Futura Inox: Análisis de Termos Españoles",
+  "metaDescription": "Evaluación de los termos y botellas de acero 18/8 de la marca española Laken (500 ml, 750 ml y 1 L): ligereza, compatibilidad de fundas y precio en Amazon España.",
+  "primaryKeyword": "laken classic futura inox analisis",
+  "secondaryKeywords": [
+    "termo laken opiniones",
+    "botella laken acero inoxidable",
+    "laken futura 750 ml"
+  ],
+  "searchIntentSummary": "Reseña individual de los termos Laken Classic y Futura.",
+  "amazonBrandsModels": [
+    "Laken Classic Inox",
+    "Laken Futura Thermo",
+    "Chilly's Original"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "350 ml / 500 ml / 750 ml / 1.000 ml",
+    "hotColdHours": "12 h calor / 24 h frío",
+    "materialGrade": "Acero inoxidable 18/8 (AISI 304) libre de BPA",
+    "lidType": "Tapón Classic de aro o Futura estrecho / Summit pajita",
+    "cupHolderFit": "Sí en 500 ml y 750 ml (diámetro de 73–76 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las botellas térmicas Laken Classic y Futura de acero inoxidable 18/8 (marca española con sede en Murcia) ofrecen una de las mejores relaciones calidad-precio de Amazon España. Por entre 18 y 26 €, igualan las 12 horas de calor y 24 horas de frío de marcas mucho más caras como Chilly's, permiten intercambiar tapones (rosca o boquilla Summit con pajita) y disponen de fundas de neopreno a medida.",
+  "comparisonTable": {
+    "caption": "Laken Classic / Futura Thermo frente a Chilly's Original y Klean Kanteen",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Térmica declarada",
+      "Tapones intercambiables",
+      "Funda neopreno oficial",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Laken Classic / Futura Thermo",
+        "500 / 750 ml",
+        "12 h calor / 24 h frío",
+        "Sí (Classic, Futura, Summit)",
+        "Sí (con correa)",
+        "19 € – 26 €"
+      ],
+      [
+        "Chilly's Original",
+        "500 / 750 ml",
+        "12 h calor / 24 h frío",
+        "Limitados (rosca o sport)",
+        "No oficial",
+        "28 € – 36 €"
+      ],
+      [
+        "Klean Kanteen Classic Insulated",
+        "592 ml",
+        "24 h calor / 63 h frío (hielo)",
+        "Sí (Loop, Sport, Bamboo)",
+        "No",
+        "34 € – 42 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Laken Classic / Futura Botella Térmica Inox 500 ml / 750 ml",
+      "badge": "Mejor compra nacional calidad-precio",
+      "bestFor": "Senderismo, colegio, gimnasio y oficina buscando fiabilidad sin pagar sobrecoste de marca",
+      "capacitySpec": "500 ml / 750 ml (también 350 ml y 1 L)",
+      "thermalSpec": "12 h caliente / 24 h frío",
+      "priceRange": "19 € – 26 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 grado alimentario libre de BPA, ftalatos y plomo",
+        "Aislamiento de doble pared al vacío sin condensación exterior",
+        "Compatible con tapones Classic (boca ancha 54 mm), Futura (boca estrecha) y Summit"
+      ],
+      "pros": [
+        "Precio muy competitivo en Amazon España con disponibilidad de repuestos",
+        "Funda térmica de neopreno opcional que protege frente a abolladuras en montaña"
+      ],
+      "cons": [
+        "El tapón Futura estrecho no admite cubitos grandes de hielo",
+        "No apta para lavavajillas en versiones con pintura exterior decorada"
+      ],
+      "analysis": "Laken lleva fabricando cantimploras en España desde 1912 y sus líneas térmicas de acero inoxidable 18/8 compiten con solvencia frente a marcas británicas o estadounidenses que cuestan un 40 % más. La diferencia principal entre la serie Classic y la Futura está en la geometría del cuello y el tapón: la Classic monta una boca más ancha (54 mm) ideal para cubitos de hielo y fácil de limpiar, con un tapón de aro muy práctico para colgar de un mosquetón en la mochila; la Futura estiliza el hombro hacia un cuello estrecho tipo botella tradicional, más cómodo para beber directo mientras caminas. Ambas mantienen agua helada durante 24 horas y líquidos calientes 12 horas sin transferir sabores metálicos, y cuentan con repuestos económicos de juntas y tapones en Amazon.",
+      "queryES": "Laken botella termica acero inoxidable 750 ml",
+      "queryUS": "Laken stainless steel thermo bottle"
+    },
+    {
+      "name": "Chilly's Original 500 ml / 750 ml",
+      "badge": "Rival directo en diseño",
+      "bestFor": "Quienes priorizan variedad de estampados de moda y silueta minimalista",
+      "capacitySpec": "500 ml / 750 ml",
+      "thermalSpec": "12 h caliente / 24 h frío",
+      "priceRange": "28 € – 36 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 de doble pared",
+        "Tapón roscado de acero estanco",
+        "Gran catálogo de colores y ediciones limitadas"
+      ],
+      "pros": [
+        "Estética muy cuidada para regalo u oficina",
+        "Rendimiento térmico equivalente al de Laken"
+      ],
+      "cons": [
+        "Cuesta entre 8 y 12 € más que la Laken equivalente",
+        "No tiene fundas de neopreno oficiales para protegerla en montaña"
+      ],
+      "analysis": "En rendimiento térmico puro (12 h calor / 24 h frío), la Chilly's Original y la Laken Futura están prácticamente empatadas. Chilly's gana en estética de diseño y variedad cromática, mientras que Laken ofrece un precio más contenido y accesorios prácticos de senderismo como fundas de neopreno y tapones deportivos.",
+      "queryES": "Chilly's Original 500 ml",
+      "queryUS": "Chilly's Original 500 ml"
+    },
+    {
+      "name": "Klean Kanteen Classic Insulated 592 ml (20 oz)",
+      "badge": "Alternativa de gama alta ecológica",
+      "bestFor": "Quienes buscan recubrimiento Klean Coat ultra resistente y garantía de por vida",
+      "capacitySpec": "592 ml (20 oz)",
+      "thermalSpec": "24 h caliente / 63 h con hielo",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Aislamiento Climate Lock de alto rendimiento",
+        "Pintura Klean Coat resistente a desconchados",
+        "Acero 18/8 reciclado certificado"
+      ],
+      "pros": [
+        "Retención térmica superior en hielo y calor frente a Laken",
+        "Acabado exterior muy resistente a golpes en roca"
+      ],
+      "cons": [
+        "Casi el doble de precio que una Laken Classic",
+        "Más pesada en vacío"
+      ],
+      "analysis": "Si buscas llevar hielo durante más de dos días en excursiones de verano o quieres una pintura exterior casi indestructible, Klean Kanteen está un peldaño por encima en aislamiento. Para el día a día urbano y rutas de un día, Laken ofrece mejor relación calidad-precio.",
+      "queryES": "Klean Kanteen Classic Insulated 592 ml",
+      "queryUS": "Klean Kanteen Classic Insulated 20 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-laken-classic-vs-futura-vs-jannu",
+      "heading": "Classic vs Futura vs Jannu: cómo distinguir las gamas de Laken",
+      "level": 2,
+      "paragraphs": [
+        "El catálogo de Laken en Amazon puede resultar algo confuso al principio porque varias botellas comparten el mismo cuerpo de acero inoxidable 18/8. La diferencia real está en el cuello y el tapón:",
+        "La línea Classic tiene boca ancha (54 mm) y tapón de rosca con asa; la Futura tiene cuello estrecho tipo botella de agua; y la Jannu (muy popular en niños y deporte) usa el mismo cuerpo ancho de la Classic pero con tapón abatible de pajita y boquilla para beber en vertical sin inclinar."
+      ]
+    },
+    {
+      "id": "fundas-de-neopreno-y-portabilidad-montana",
+      "heading": "Ventaja de las fundas de neopreno Laken para montaña y colegio",
+      "level": 2,
+      "paragraphs": [
+        "Una característica poco común en botellas térmicas modernas es que Laken fabrica fundas de neopreno ajustadas con cremallera y bandolera para sus tallas de 350 ml, 500 ml, 750 ml y 1 L.",
+        "Aunque la botella ya es térmica por sí sola, añadir la funda de neopreno protege el acero frente a abolladuras por caída sobre rocas, evita arañazos en la pintura y añade una capa extra de aislamiento en invierno."
+      ],
+      "callout": {
+        "label": "Tip para el tapón Summit / Jannu",
+        "text": "Si compras el tapón con boquilla abatible Jannu o Summit para beber con una mano, recuerda que solo debe usarse con agua fría o del tiempo, nunca con café o té caliente."
+      }
+    },
+    {
+      "id": "rendimiento-termico-real-y-cuidado",
+      "heading": "Rendimiento térmico real y lavado recomendado",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas de uso diario, la Laken Classic de 750 ml conserva agua fría con cubitos por encima de las 24 horas y mantiene té o caldo caliente unas 10–12 horas reales. Al ser acero 18/8 sin recubrimiento plástico interior, no retiene sabores si se lava con agua tibia y jabón tras cada salida.",
+        "Laken recomienda lavar a mano las botellas pintadas y no meterlas en el congelador ni en el microondas."
+      ]
+    },
+    {
+      "id": "tallas-500-750-y-1-litro",
+      "heading": "Qué capacidad elegir: 500 ml, 750 ml o 1 litro",
+      "level": 2,
+      "paragraphs": [
+        "La talla de 500 ml (73 mm de diámetro) entra en portavasos de coche y mochilas pequeñas; la de 750 ml sigue siendo estilizada (76–79 mm) y es la más equilibrada para excursiones de medio día; la de 1 litro está pensada para jornadas completas de senderismo o camping."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar una botella térmica Laken",
+    "paragraphs": [
+      "Fíjate primero en si el modelo que ves en Amazon lleva la palabra 'Thermo' o 'Doble Pared': Laken también vende botellas de aluminio ultraligeras y botellas de acero de una sola pared (no térmicas) mucho más baratas. Si buscas aislamiento de 12 h calor / 24 h frío, confirma en la ficha que sea doble pared al vacío.",
+      "Elige cuello ancho (Classic) si te gusta meter cubitos de hielo grandes o usar tapón de pajita deportiva, y cuello estrecho (Futura) si prefieres beber directo caminando con comodidad.",
+      "Por último, aprovecha la disponibilidad de tapones y juntas de repuesto oficiales de Laken si ya tienes otro modelo de la marca en casa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los tapones de Laken Classic sirven para Laken Jannu?",
+      "answer": "Sí, los cuerpos de boca ancha de 54 mm (Classic, Thermo y Jannu) comparten la misma rosca, por lo que puedes intercambiar el tapón de rosca ciega por el tapón con boquilla y pajita."
+    },
+    {
+      "question": "¿Cabe la Laken de 750 ml en el portabidón de la bicicleta?",
+      "answer": "La versión de 500 ml (73 mm) entra en la mayoría de portabidones estándar, aunque conviene usar uno flexible o con goma para no rayar la pintura. La de 750 ml suele quedar demasiado justa."
+    },
+    {
+      "question": "¿Se puede meter la Laken Thermo en el lavavajillas?",
+      "answer": "La marca recomienda lavado a mano para preservar la pintura exterior y el sellado del tapón; el tapón de pajita sí puede aclararse con cepillo fino en agua caliente."
+    },
+    {
+      "question": "¿Tienen BPA o recubrimiento epoxi interior las Laken de acero?",
+      "answer": "No. Las botellas térmicas Laken de acero inoxidable 18/8 no llevan barniz ni recubrimiento epoxi interior; el líquido toca directamente el acero alimentario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "como-funciona-aislamiento-al-vacio-doble-pared",
+    "como-precalentar-templar-termo-ganar-horas-calor"
+  ]
+}

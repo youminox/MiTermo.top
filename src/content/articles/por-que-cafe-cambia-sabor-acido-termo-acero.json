@@ -1,0 +1,186 @@
+{
+  "id": 22,
+  "slug": "por-que-cafe-cambia-sabor-acido-termo-acero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-cafe-viaje",
+  "title": "Por Qué el Café se Vuelve Ácido o Amargo en un Termo de Acero",
+  "metaDescription": "Química real de los ácidos clorogénicos, oxidación por calor sostenido y aceites rancios atrapados en el metal, más 5 trucos para conservar el aroma.",
+  "primaryKeyword": "por que el cafe cambia de sabor en un termo",
+  "secondaryKeywords": [
+    "cafe sabe raro en termo",
+    "evitar sabor metalico cafe",
+    "oxidacion cafe caliente termo"
+  ],
+  "searchIntentSummary": "Guía química y sensorial sobre conservación del café.",
+  "amazonBrandsModels": [
+    "Fellow Carter Move Mug",
+    "Zojirushi SM-SD"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Aplica a termos de 300 a 500 ml",
+    "hotColdHours": "Rango crítico de oxidación: > 75 °C durante > 2 h",
+    "materialGrade": "Acero 18/8 estándar vs SlickSteel / Cerámico",
+    "lidType": "Tapas con juntas de silicona",
+    "cupHolderFit": "No aplica"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El café cambia de sabor en un termo de acero por tres procesos químicos simultáneos: la hidrólisis de los ácidos clorogénicos al mantenerse por encima de 75 °C durante horas (que dispara la acidez y el amargor), la micro-reacción de esos ácidos con los iones del acero inoxidable desnudo y la contaminación con aceites rancios acumulados en la junta de silicona de la tapa.",
+  "comparisonTable": {
+    "caption": "Cómo afecta cada material interior al sabor del café tras 4 horas en termo",
+    "headers": [
+      "Superficie interior",
+      "Sabor metálico",
+      "Retención de aceites",
+      "Fidelidad aromática"
+    ],
+    "rows": [
+      [
+        "Acero 18/8 cepillado estándar",
+        "Perceptible en cafés solos",
+        "Media (poros microscópicos)",
+        "Correcta hasta 2 horas"
+      ],
+      [
+        "Acero electropulido (SlickSteel)",
+        "Muy bajo",
+        "Baja (superficie lisa)",
+        "Buena hasta 4–5 horas"
+      ],
+      [
+        "Revestimiento cerámico (True Taste)",
+        "Nulo (inerte)",
+        "Muy baja",
+        "Excelente (igual que taza)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fellow Carter Move Mug (473 ml)",
+      "badge": "Solución definitiva contra sabor metálico",
+      "bestFor": "Café de especialidad o espresso solo bebido varias horas después",
+      "capacitySpec": "355 ml / 473 ml",
+      "thermalSpec": "12 h caliente / 24 h frío",
+      "priceRange": "34 € – 40 €",
+      "keySpecs": [
+        "Revestimiento cerámico interior True Taste totalmente inerte",
+        "Protector antisalpicaduras Snap-In",
+        "Rosca 100 % estanca para mochila"
+      ],
+      "pros": [
+        "Elimina por completo la interacción química entre ácido y metal",
+        "Borde fino de 1,5 mm que mejora la percepción en labios"
+      ],
+      "cons": [
+        "Requiere lavado manual con esponja suave",
+        "Precio superior al de un termo de acero básico"
+      ],
+      "analysis": "Cambiar a una taza térmica con interior cerámico como la Fellow Carter Move Mug elimina de raíz el regusto metálico. Al interponer un esmalte cerámico entre el café y la pared de acero inoxidable 18/8, los ácidos orgánicos del tueste no reaccionan con el metal y el café conserva su dulzor natural durante toda la mañana.",
+      "queryES": "Fellow Carter Move Mug",
+      "queryUS": "Fellow Carter Move Mug"
+    },
+    {
+      "name": "Zojirushi SM-SD48 One-Touch (480 ml)",
+      "badge": "Mejor acero electropulido",
+      "bestFor": "Máxima retención térmica con menor adherencia de aceites",
+      "capacitySpec": "480 ml",
+      "thermalSpec": "12 h caliente / 24 h frío",
+      "priceRange": "36 € – 44 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 con tratamiento interior SlickSteel",
+        "Juntas desmontables para evitar olores rancios",
+        "Peso ultraligero de 205 gramos"
+      ],
+      "pros": [
+        "El electropulido reduce la adherencia de restos de café",
+        "Fácil limpieza completa de todas las gomas"
+      ],
+      "cons": [
+        "Mantiene el café muy caliente, lo que acelera su cocción interna si se llena a 95 °C",
+        "No tiene recubrimiento cerámico"
+      ],
+      "analysis": "Si prefieres la durabilidad indestructible del acero sin esmaltes cerámicos, el acabado SlickSteel de Zojirushi pule el metal a nivel microscópico para que los aceites del café no queden atrapados en la pared. Además, al poder desmontar cada goma de la tapa, evitas el foco principal de sabor agrio.",
+      "queryES": "Zojirushi SM-SD48",
+      "queryUS": "Zojirushi SM-SD48"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hidrolisis-acidos-clorogenicos-por-calor",
+      "heading": "1. La 'cocción' química: ácidos clorogénicos y ácido quínico",
+      "level": 2,
+      "paragraphs": [
+        "El café recién hecho no es una bebida estática; contiene cientos de compuestos volátiles y lactonas de ácido clorogénico. Cuando introduces el café a 90 °C en un termo de alto rendimiento que lo mantiene por encima de 75 °C durante tres o cuatro horas, esas moléculas siguen reaccionando.",
+        "Con el calor sostenido, los ácidos clorogénicos se hidrolizan y se descomponen en ácido cafeico y ácido quínico. Esa transformación es la responsable directa de que un café equilibrado por la mañana sepa punzante, agrio y amargo al mediodía, incluso en una jarra de cristal."
+      ]
+    },
+    {
+      "id": "interaccion-con-el-acero-inoxidable",
+      "heading": "2. Por qué el metal desnudo acentúa el gusto metálico",
+      "level": 2,
+      "paragraphs": [
+        "El acero inoxidable 18/8 (AISI 304) resiste la corrosión gracias a una fina capa de óxido de cromo en su superficie. Sin embargo, el café tiene un pH ácido (entre 4,8 y 5,2) y, en termos de gama económica con pulido interior rugoso, se produce un ligero intercambio iónico que nuestro paladar percibe como sabor a moneda o hierro.",
+        "Este efecto se multiplica si usas termos fabricados con acero 201 de baja calidad o si has lavado el interior con estropajos abrasivos que rayaron la capa protectora."
+      ]
+    },
+    {
+      "id": "aceites-rancios-en-la-tapa-y-juntas",
+      "heading": "3. El culpable silencioso: aceites oxidados en la junta de silicona",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando el cuerpo metálico está limpio, la silicona de la tapa y el plástico del mecanismo de apertura absorben los lípidos del café. Esos aceites se oxidan en contacto con el aire en cuestión de horas y adquieren un olor rancio muy persistente.",
+        "Cada vez que bebes, el café caliente pasa sobre esa junta impregnada y arrastra el sabor del café de ayer y de la semana pasada hacia la taza nueva."
+      ],
+      "callout": {
+        "label": "Prueba rápida de diagnóstico",
+        "text": "Desenrosca la tapa de tu termo vacío y huele directamente la junta de silicona, no el vaso de acero. En 9 de cada 10 casos el mal olor procede exclusivamente de la tapa."
+      }
+    },
+    {
+      "id": "cinco-trucos-para-conservar-sabor-puro",
+      "heading": "5 hábitos prácticos para que el café sepa recién hecho",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas renunciar a llevar café al trabajo para evitar la oxidación. Ajustando la temperatura de llenado y la limpieza semanal puedes mantener el perfil aromático mucho más estable:"
+      ],
+      "bullets": [
+        "Deja bajar el café a unos 70–74 °C durante 3 minutos antes de cerrar el termo para frenar la hidrólisis.",
+        "No añadas leche dentro del termo si vas a tardar más de 3 horas en beberlo; llévala aparte o añade café solo.",
+        "Ajusta la capacidad al volumen real: dejar medio termo lleno de aire acelera la oxidación de los aromas.",
+        "Limpia las juntas cada 10 días sumergiéndolas 15 minutos en agua tibia con una cucharadita de percarbonato sódico.",
+        "Si tomas café de especialidad sin azúcar ni leche, pasa a un vaso con revestimiento cerámico interior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El bicarbonato quita el sabor agrio acumulado en un termo de acero?",
+      "answer": "Sí, mezclar una cucharada de bicarbonato con agua caliente y dejarlo actuar 30 minutos neutraliza olores y restos ácidos. Para manchas oscuras incrustadas en la tapa, el percarbonato sódico o una pastilla limpiadora de dentaduras funciona aún mejor."
+    },
+    {
+      "question": "¿Por qué el café con leche se estropea antes en el termo que el café solo?",
+      "answer": "Las proteínas y grasas de la leche se degradan rápido por encima de 55 °C, generando notas sulfurosas y cortando la textura. Además, dejan película orgánica en la válvula de la tapa."
+    },
+    {
+      "question": "¿Es malo para la salud beber café que ha cambiado de sabor en un termo 18/8?",
+      "answer": "En un termo certificado de acero 18/8 (AISI 304) el cambio de acidez es un defecto sensorial, no tóxico. Solo debes preocuparte si el termo es muy antiguo, está oxidado por dentro o es de acero 201 sin certificación alimentaria."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "contigo-west-loop-autoseal-analisis-opiniones",
+    "zojirushi-sm-sd-one-touch-analisis-opiniones"
+  ]
+}

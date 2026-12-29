@@ -1,0 +1,190 @@
+{
+  "id": 301,
+  "slug": "termo-acero-comida-se-puede-meter-microondas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "¿Se Puede Meter un Termo de Comida o sus Tuppers al Microondas?",
+  "metaDescription": "Regla estricta sobre acero inoxidable en microondas (arcos eléctricos), y qué recipientes interiores de polipropileno (#5) o PBT sí son aptos retirando la tapa.",
+  "primaryKeyword": "se puede meter termo comida acero en microondas",
+  "secondaryKeywords": [
+    "tuppers interiores termo microondas",
+    "peligro acero microondas",
+    "calentar comida termo"
+  ],
+  "searchIntentSummary": "Guía de seguridad de electrodomésticos y materiales.",
+  "amazonBrandsModels": [
+    "Zojirushi Mr. Bento",
+    "Laken Thermo Food Container"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Cuerpo acero: PROHIBIDO / Cuencos internos PP #5 o PBT: SÍ",
+    "hotColdHours": "Retirar siempre las tapas antes de calentar",
+    "materialGrade": "Acero 18/8 (reflecta microondas) vs PP #5 / PBT",
+    "lidType": "Tapas de plástico y silicona (no calentar cerradas)",
+    "cupHolderFit": "No aplica (guía de seguridad en cocina)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Jamás debes meter un termo de comida de acero inoxidable dentro del microondas: el metal refleja las ondas electromagnéticas provocando chispas, arcos eléctricos que pueden incendiar o averiar el magnetrón del microondas y, aunque no saltaran chispas, la comida interior no se calentaría. Únicamente son aptos para microondas los tápers interiores extraíbles de polipropileno (#5) o PBT incluidos en modelos bento (como Zojirushi Mr. Bento o Laken Thermo Food), siempre sacándolos del cilindro metálico y retirando sus tapas.",
+  "comparisonTable": {
+    "caption": "Qué piezas de un termo o fiambrera térmica pueden entrar en el microondas",
+    "headers": [
+      "Componente",
+      "Material habitual",
+      "¿Apto para microondas?",
+      "Condición obligatoria"
+    ],
+    "rows": [
+      [
+        "Cuerpo exterior del termo",
+        "Acero inoxidable 18/8",
+        "NO (nunca)",
+        "Peligro de chispas y avería del microondas"
+      ],
+      [
+        "Tapa exterior de acero / aluminio",
+        "Acero + polipropileno",
+        "NO (nunca)",
+        "Contiene metal en el aro exterior"
+      ],
+      [
+        "Cuencos internos bento (Zojirushi / Laken)",
+        "Polipropileno (PP #5)",
+        "SÍ (solo el cuenco)",
+        "Sacar del termo y quitar la tapa antes"
+      ],
+      [
+        "Contenedores de bolsa térmica (Valira)",
+        "Cerámica técnica PBT",
+        "SÍ (hasta 200 °C)",
+        "Abrir válvula de vapor o retirar tapa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zojirushi Mr. Bento (SL-JAE14)",
+      "badge": "4 cuencos internos aptos para microondas",
+      "bestFor": "Alternar días sin microondas y días con microondas en la oficina",
+      "capacitySpec": "1,23 L repartidos en 4 boles interiores",
+      "thermalSpec": "6 h >67 °C al vacío / boles aptos microondas",
+      "priceRange": "68 € – 85 €",
+      "keySpecs": [
+        "Cilindro exterior de acero al vacío (no microondas)",
+        "4 cuencos internos de polipropileno #5 libres de BPA marcados como 'Microwave Safe'",
+        "Tapa de sopa hermética (retirar antes de calentar)"
+      ],
+      "pros": [
+        "Si un día la comida se enfrió o prefieres recalentar un plato, sacas el bol y lo calientas en 2 minutos",
+        "Mantiene el calor 6 horas sin necesidad de enchufe"
+      ],
+      "cons": [
+        "Precio y tamaño superiores a un food jar simple"
+      ],
+      "analysis": "El Zojirushi Mr. Bento ofrece lo mejor de ambos mundos: si comes en ruta, su cámara de vacío mantiene los platos calientes sin microondas; si ese día llegas a una oficina con microondas y quieres darle un golpe extra de calor al guiso, simplemente sacas los cuencos interiores de polipropileno y los calientas sin tapa.",
+      "queryES": "Zojirushi Mr. Bento",
+      "queryUS": "Zojirushi Mr. Bento"
+    },
+    {
+      "name": "Laken Thermo Food con Recipientes Interiores (1 L / 1,5 L)",
+      "badge": "Alternativa económica con tápers calentables",
+      "bestFor": "Comer en obra o en oficina teniendo la opción de recalentar los botes",
+      "capacitySpec": "1 L (2 botes) / 1,5 L (3 botes)",
+      "thermalSpec": "Hasta 10 h nominales / botes aptos microondas",
+      "priceRange": "32 € – 48 €",
+      "keySpecs": [
+        "Termo exterior de acero inoxidable 18/8 con funda de neopreno",
+        "Recipientes internos de polipropileno aptos para microondas, congelador y lavavajillas"
+      ],
+      "pros": [
+        "Puedes calentar cada táper por separado en el microondas de la oficina",
+        "Muy versátil al poder usar el termo con o sin los botes"
+      ],
+      "cons": [
+        "No calientes nunca los botes con la tapa puesta ni metas el termo de acero"
+      ],
+      "analysis": "Al igual que los bento japoneses, los termos Laken con recipientes internos permiten sacar los tápers de polipropileno para recalentarlos cómodamente en el microondas, evitando tener que volcar la comida en otro plato.",
+      "queryES": "Laken termo comida 2 recipientes",
+      "queryUS": "Laken thermo food container"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-explota-o-chispea-el-acero-en-microondas",
+      "heading": "Qué ocurre físicamente si metes un termo de acero en el microondas",
+      "level": 2,
+      "paragraphs": [
+        "El horno microondas genera ondas electromagnéticas de alta frecuencia (2,45 GHz) diseñadas para penetrar en los alimentos y hacer vibrar las moléculas de agua. El acero inoxidable actúa como una jaula reflectante: las ondas no pueden atravesarlo y rebotan en su superficie generando corrientes eléctricas en el metal.",
+        "Cuando esa corriente acumulada salta hacia las paredes interiores del microondas o entre los bordes de la rosca del termo, se producen arcos eléctricos (chispas intensas) que pueden perforar la guía de ondas o quemar el magnetrón del aparato. Además, si el termo estuviera cerrado, la presión interna haría estallar la tapa."
+      ],
+      "callout": {
+        "label": "Regla sin excepciones",
+        "text": "Ni siquiera 20 segundos 'para templar un poco': ningún termo de acero inoxidable —ni con recubrimiento cerámico por dentro, porque su carcasa sigue siendo metal— puede entrar jamás en un microondas."
+      }
+    },
+    {
+      "id": "como-calentar-tuppers-interiores-de-forma-segura",
+      "heading": "Cómo usar los tápers interiores de polipropileno (#5) o PBT sin deformarlos",
+      "level": 2,
+      "paragraphs": [
+        "Si tu termo incluye contenedores internos de plástico técnico (como Zojirushi Mr. Bento, Laken Thermo Food o Miniland Thermetic), revisa el triángulo de reciclaje en la base: debe poner el número 5 (PP, polipropileno) o PBT y el símbolo de ondas de microondas.",
+        "Para calentarlos sin que se deformen ni liberen olores: sácalos del cilindro metálico, retira por completo la tapa (si la dejas cerrada puede reventar por vapor o crear vacío al enfriarse), calienta a potencia media (600–700 W) en tandas de 60 segundos y remueve entre medias."
+      ],
+      "bullets": [
+        "Evita calentar salsas con mucho tomate o aceite a máxima potencia en PP #5 durante más de 3 minutos seguidos (pueden picar el plástico).",
+        "Si usas un food jar directo sin tápers (Thermos Stainless King o Stanley Classic), vuelca la comida en un plato o bol de cerámica de la oficina antes de calentar."
+      ]
+    },
+    {
+      "id": "por-que-calentar-en-horno-o-fuego-tampoco-vale",
+      "heading": "Tampoco sirve poner el termo al baño María ni sobre el fuego",
+      "level": 2,
+      "paragraphs": [
+        "Otro mito peligroso es intentar calentar un termo de doble pared al vacío colocándolo sobre un hornillo de camping o dentro de una olla con agua hirviendo al baño María. Por el mismo principio del vacío, el calor exterior no pasa hacia la comida de dentro, pero sí puede recalentar la cámara de aire o derretir el disco plástico inferior y dañar la soldadura del vacío."
+      ]
+    },
+    {
+      "id": "como-mantener-comida-caliente-sin-microondas",
+      "heading": "Cómo lograr que la comida llegue caliente y no necesite microondas",
+      "level": 2,
+      "paragraphs": [
+        "Si comes fuera de casa y no quieres depender de microondas ni de botes plásticos, el secreto está en precalentar el termo de acero durante tres minutos con agua hirviendo mientras llevas el guiso a ebullición en el fuego.",
+        "Llena el bote al 90 % de su capacidad con platos húmedos y densos (lentejas, cremas, estofados) y cierra al instante: conservarás entre 62 °C y 68 °C seis horas después sin necesidad de enchufes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Y si mi termo tiene interior cerámico como el Fellow Carter, tampoco entra al microondas?",
+      "answer": "Tampoco. Aunque por dentro lleve una fina capa cerámica, la estructura de doble pared sigue siendo acero inoxidable 18/8 y provocará arcos eléctricos en el microondas."
+    },
+    {
+      "question": "¿Se puede meter la tapa de plástico de un termo en el microondas?",
+      "answer": "No tiene sentido meterla y muchas tapas de termos contienen arillos metálicos ocultos, muelles de acero o plásticos no formulados para microondas que se deforman perdiendo la estanqueidad."
+    },
+    {
+      "question": "¿Qué hago si necesito calentar la comida que llevo en un Thermos Stainless King?",
+      "answer": "La única forma segura es volcar el contenido en una taza o plato apto para microondas, o bien usar la técnica correcta por la mañana (precalentado 3 min + comida hirviendo) para que a mediodía siga a 65 °C y no necesite microondas."
+    },
+    {
+      "question": "¿Los herméticos de plástico del Miniland Thermetic de bebé entran en el microondas?",
+      "answer": "Sí, los dos botes interiores de polipropileno del Miniland Thermetic son aptos para microondas siempre que retires las tapas antes de calentar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "thermos-stainless-king-food-jar-analisis-opiniones",
+    "stanley-classic-food-jar-spork-analisis"
+  ]
+}

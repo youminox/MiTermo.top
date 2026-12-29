@@ -1,0 +1,231 @@
+{
+  "id": 115,
+  "slug": "yeti-rambler-hotshot-cap-bottle-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termos-cafe-viaje",
+  "title": "YETI Rambler 12 / 18 oz con HotShot Cap: Análisis Café 360°",
+  "metaDescription": "Evaluación de la botella compacta YETI Rambler con tapón HotShot 360°: 100% estanca en mochila, acero indestructible y limpieza sencilla en dos piezas.",
+  "primaryKeyword": "yeti rambler hotshot cap bottle analisis",
+  "secondaryKeywords": [
+    "yeti hotshot cap opiniones",
+    "botella yeti cafe 12 oz 18 oz",
+    "yeti 360 antifugas"
+  ],
+  "searchIntentSummary": "Análisis individual de la YETI Rambler con tapón HotShot.",
+  "amazonBrandsModels": [
+    "YETI Rambler HotShot Bottle",
+    "Fellow Carter Move",
+    "Zojirushi SM-SD"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "355 ml (12 oz) / 532 ml (18 oz)",
+    "hotColdHours": "8–10 h calor / 24 h frío",
+    "materialGrade": "Acero inoxidable 18/8 ultragrueso + DuraCoat",
+    "lidType": "Tapón HotShot 360° con media vuelta (100 % estanco)",
+    "cupHolderFit": "Sí (76 mm de diámetro en 12 y 18 oz)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "9 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La YETI Rambler de 12 o 18 oz con tapón HotShot Cap es el termo de café más resistente y fácil de limpiar para llevar dentro de una mochila sin miedo a fugas. Su tapón se desmonta en dos piezas en segundos, permite beber desde cualquier ángulo (360°) con solo media vuelta y su cuerpo de 76 mm entra en cualquier portavasos. Frente al Fellow Carter Move, sacrifica el interior cerámico (por lo que es más sensible a matices finos del café solo) a cambio de una durabilidad mecánica muy superior.",
+  "comparisonTable": {
+    "caption": "YETI Rambler HotShot frente a Fellow Carter Move y Zojirushi SM-SD",
+    "headers": [
+      "Modelo",
+      "Interior",
+      "Sistema de bebida",
+      "Diámetro base",
+      "Calor real",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "YETI Rambler HotShot (12 / 18 oz)",
+        "Acero inoxidable 18/8",
+        "Tapón 360° media vuelta",
+        "76 mm",
+        "8 – 10 h",
+        "32 € – 40 €"
+      ],
+      [
+        "Fellow Carter Move (12 / 16 oz)",
+        "Cerámico True Taste",
+        "Rosca estanca + rejilla",
+        "77 mm",
+        "12 h",
+        "32 € – 40 €"
+      ],
+      [
+        "Zojirushi SM-SD (480 ml)",
+        "Acero con recubrimiento SlickSteel",
+        "Botón abatible con bloqueo",
+        "65 mm",
+        "12+ h",
+        "34 € – 44 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "YETI Rambler HotShot Bottle",
+      "badge": "Más robusta y fácil de lavar",
+      "bestFor": "Café diario en mochila, coche, obra o montaña con limpieza rápida en lavavajillas",
+      "capacitySpec": "355 ml (12 oz) / 532 ml (18 oz)",
+      "thermalSpec": "8–10 h calor / 24 h frío",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Tapón HotShot 360°: giras media vuelta para abrir una ranura perimetral continua",
+        "Se desmonta en dos piezas rígidas sin muelles ni palancas ocultas",
+        "Acero 18/8 grueso con acabado DuraCoat apto para lavavajillas",
+        "Diámetro estándar de 76 mm compatible con portavasos de coche"
+      ],
+      "pros": [
+        "100 % estanca en mochila incluso boca abajo junto al portátil",
+        "Limpieza comodísima: no tiene gomas diminutas ni resortes donde se pudra la leche",
+        "Prácticamente indestructible frente a caídas"
+      ],
+      "cons": [
+        "Necesitas dos manos para abrir y cerrar (sujetar cuerpo y girar tapón)",
+        "Sin recubrimiento cerámico: si dejas café solo muchas horas puede coger un punto metálico"
+      ],
+      "analysis": "El tapón HotShot Cap convierte a la pequeña YETI Rambler de 12 oz (355 ml) o 18 oz (532 ml) en una de las tazas térmicas de viaje más fiables de Amazon. Su secreto está en la simplicidad mecánica: giras la pieza central media vuelta (180 grados) hasta notar un clic suave y el café sale por todo el perímetro de 360°, sin tener que buscar dónde está el agujero al conducir. Cuando terminas, vuelves a girar media vuelta y queda sellada con una junta gruesa de silicona. Al llegar a casa, desenroscas todo el conjunto y separas las dos mitades de plástico para meterlas al lavavajillas: cero recovecos donde queden restos de leche fermentada. El único compromiso frente a un Fellow Carter Move es que el interior es acero pulido estándar, y frente a un Contigo Autoseal requiere ambas manos para girar la tapa.",
+      "queryES": "YETI Rambler HotShot",
+      "queryUS": "YETI Rambler HotShot"
+    },
+    {
+      "name": "Fellow Carter Move Mug",
+      "badge": "Mejor sabor para café solo",
+      "bestFor": "Amantes del café de especialidad que priorizan cero regusto metálico",
+      "capacitySpec": "355 ml (12 oz) / 473 ml (16 oz)",
+      "thermalSpec": "12 h calor / 24 h frío",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Revestimiento interior cerámico True Taste",
+        "Protector antisalpicaduras Snap-In extraíble",
+        "Diámetro de 77 mm para portavasos"
+      ],
+      "pros": [
+        "Preserva intactos los aromas florales y ácidos del café",
+        "Mantiene el calor algo más de tiempo (hasta 12 h)"
+      ],
+      "cons": [
+        "Menos resistente a caídas duras que la YETI",
+        "No se recomienda lavavajillas para proteger el esmalte"
+      ],
+      "analysis": "Si tomas espresso largo, V60 o café de filtro sin leche y notas enseguida el gusto metálico del acero inoxidable, el Fellow Carter Move es superior en sabor gracias a su interior cerámico. A cambio, la YETI gana en resistencia física y en facilidad de lavado diario en lavavajillas.",
+      "queryES": "Fellow Carter Move Mug",
+      "queryUS": "Fellow Carter Move Mug"
+    },
+    {
+      "name": "Zojirushi SM-SD48",
+      "badge": "Máxima retención térmica y ligereza",
+      "bestFor": "Quien necesita café muy caliente tras 10–12 horas y apertura con una sola mano",
+      "capacitySpec": "480 ml (16 oz)",
+      "thermalSpec": "12+ h calor (hasta 71 °C a las 6 h)",
+      "priceRange": "34 € – 44 €",
+      "keySpecs": [
+        "Peso pluma de solo 205 g en vacío",
+        "Botón abatible a una mano con pestillo de seguridad",
+        "Interior pulido SlickSteel antiadherente"
+      ],
+      "pros": [
+        "Pesa menos de la mitad que la YETI de 18 oz",
+        "Se abre con un dedo conduciendo"
+      ],
+      "cons": [
+        "Mantiene el café demasiado caliente las primeras 2 horas si bebes directo",
+        "Tapa con más piezas pequeñas para lavar"
+      ],
+      "analysis": "La Zojirushi SM-SD juega en otra liga de ligereza (apenas 205 g frente a casi 450 g de la YETI) y retención de calor extremo. Es mejor para jornadas muy largas y apertura a una mano, pero más delicada ante golpes que la YETI Rambler.",
+      "queryES": "Zojirushi SM-SD48",
+      "queryUS": "Zojirushi SM-SD48"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-hotshot-360",
+      "heading": "Cómo funciona el tapón HotShot 360° y por qué no tiene resortes",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de termos de café con botón superior esconden muelles metálicos y válvulas complejas donde el café con leche acaba dejando olor agrio. El tapón HotShot de YETI prescinde de botones y utiliza un émbolo central roscado: al girar media vuelta en sentido antihorario, el disco interno baja unos milímetros y abre un canal circular alrededor de todo el borde.",
+        "Esto permite beber por cualquier punto de los 360° de la tapa, igual que en una taza normal, y sentir el aroma del café al acercar la nariz. Cuando cierras con media vuelta en sentido horario, la junta tórica superior presiona contra el anillo exterior y sella herméticamente."
+      ],
+      "callout": {
+        "label": "Truco para no quemarte al beber",
+        "text": "El canal perimetral del HotShot libera un flujo continuo bastante rápido. Si acabas de echar café a 90 °C, deja reposar el termo 3 minutos destapado antes de cerrar o da sorbos cortos al principio."
+      }
+    },
+    {
+      "id": "talla-12-oz-vs-18-oz",
+      "heading": "Qué tamaño elegir: 12 oz (355 ml) frente a 18 oz (532 ml)",
+      "level": 2,
+      "paragraphs": [
+        "Ambas botellas comparten exactamente el mismo diámetro de 76 mm, por lo que entran igual de bien en portavasos de coche y bolsillos laterales de mochila. La diferencia está en la altura y la dosis de café.",
+        "La de 12 oz (355 ml) equivale a un café largo doble o un latte grande de cafetería y mide apenas 20,5 cm de alto. La de 18 oz (532 ml) sube a 25,8 cm y es perfecta si te preparas medio litro de café americano o infusión para toda la mañana, o si quieres reutilizar el cuerpo en verano con el tapón Chug Cap para agua fría."
+      ]
+    },
+    {
+      "id": "limpieza-dos-piezas",
+      "heading": "Desmontaje en dos piezas y lavado diario en 20 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Para limpiar a fondo el tapón HotShot basta con sujetar el anillo exterior negro y girar la pieza central interna hasta desenroscarla del todo. Quedan dos piezas lisas de plástico resistente y dos juntas de goma accesibles.",
+        "Todo el conjunto —tanto el cuerpo de acero con pintura DuraCoat como las dos piezas del tapón— puede ir directamente al lavavajillas tras cada jornada sin riesgo de dañar sellos ni acabados."
+      ],
+      "bullets": [
+        "Aprieta la tapa completa al cuerpo antes de girar solo el disco central de media vuelta.",
+        "Comprueba que las dos juntas de goma queden bien asentadas tras lavar en lavavajillas.",
+        "Compatible con todos los tapones de boca ancha YETI (Chug Cap, Straw Cap)."
+      ]
+    },
+    {
+      "id": "comparativa-peso-y-durabilidad-diaria",
+      "heading": "Peso en vacío y resistencia al maltrato diario en mochila",
+      "level": 2,
+      "paragraphs": [
+        "La YETI Rambler de 12 oz (355 ml) pesa alrededor de 410 g en vacío con el tapón HotShot montado, mientras que la versión de 18 oz (532 ml) ronda los 485 g. Es notablemente más pesada que un vaso Fellow Carter Move (~275 g) o una Zojirushi ultraligera (~205 g), pero esa masa extra proviene de una pared exterior de acero 18/8 mucho más gruesa.",
+        "Si sueles llevar el termo junto a llaves, herramientas o cargadores metálicos en la mochila, la pintura DuraCoat y el calibre del acero evitan abolladuras y arañazos profundos que en otros termos terminan afectando la estética o el vacío tras pocas semanas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: para quién es la YETI Rambler HotShot Bottle",
+    "paragraphs": [
+      "La YETI Rambler con HotShot Cap es la compra perfecta si buscas un termo de café compacto que puedas tirar dentro de una mochila de trabajo o una bolsa de viaje sin preocuparte por fugas ni golpes, y odias pasar cinco minutos desmontando tapones llenos de muelles para lavarlos.",
+      "Su compatibilidad con toda la gama de tapones YETI añade un extra de valor: en invierno la usas con café con el HotShot Cap y en verano le pones un Chug Cap o Straw Cap para agua fría. Solo elige otra opción si eres muy purista con el sabor del café de especialidad (Fellow Carter Move) o si necesitas abrir el termo con una sola mano mientras conduces (Contigo West Loop o Zojirushi)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El tapón HotShot Cap de YETI gotea en la mochila?",
+      "answer": "No. Con el disco central girado hasta el tope cerrado y la tapa bien roscada al cuerpo, es 100 % hermético incluso boca abajo o tumbado."
+    },
+    {
+      "question": "¿Se puede abrir la YETI HotShot con una sola mano conduciendo?",
+      "answer": "No cómodamente, porque requiere sujetar el cuerpo o el anillo exterior mientras giras el disco central media vuelta. Si buscas apertura instantánea con un dedo al volante, es mejor un Contigo West Loop o una Zojirushi."
+    },
+    {
+      "question": "¿Cuánto tiempo mantiene el café caliente la YETI Rambler de 12 oz?",
+      "answer": "En condiciones normales de oficina o coche mantiene el café muy caliente durante 6 a 8 horas y bebible hasta las 10 horas, especialmente si precalientas el acero un minuto antes."
+    },
+    {
+      "question": "¿Sirve el tapón HotShot para cualquier botella YETI Rambler?",
+      "answer": "Sí, encaja en todas las botellas YETI Rambler de boca estándar (12, 18, 26, 36 y 46 oz), aunque por tamaño resulta especialmente cómodo en las de 12 y 18 oz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "por-que-cafe-cambia-sabor-acido-termo-acero",
+    "temperatura-exacta-echar-cafe-en-termo-viaje"
+  ]
+}

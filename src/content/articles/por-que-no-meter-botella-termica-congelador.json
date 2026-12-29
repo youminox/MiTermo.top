@@ -1,0 +1,183 @@
+{
+  "id": 241,
+  "slug": "por-que-no-meter-botella-termica-congelador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-termicas-deportivas",
+  "title": "Por Qué Nunca Debes Meter una Botella Térmica en el Congelador",
+  "metaDescription": "Qué ocurre físicamente con el vacío y la expansión del agua al congelarse en doble pared de acero y por qué enfría menos que añadir hielo.",
+  "primaryKeyword": "se puede meter botella termica congelador",
+  "secondaryKeywords": [
+    "termo en el congelador se rompe",
+    "enfriar botella acero freezer",
+    "expansion hielo acero inoxidable"
+  ],
+  "searchIntentSummary": "Guía preventiva sobre congelador y microondas en termos.",
+  "amazonBrandsModels": [
+    "Iron Flask Sports",
+    "Stanley IceFlow"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Aplica a todas las botellas al vacío (350 ml a 2 L)",
+    "hotColdHours": "El vacío impide enfriar el agua desde fuera",
+    "materialGrade": "Acero 18/8 de doble pared soldada",
+    "lidType": "Tapas roscadas y de pajita",
+    "cupHolderFit": "No aplica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca metas una botella térmica al vacío en el congelador por dos razones físicas: primera, el mismo aislamiento que mantiene el frío dentro impide que el frío del congelador entre al agua (tardarás horas sin lograr enfriarla bien); segunda, si el agua se congela, se expande un 9 % de volumen y ejerce una presión enorme que abomba el fondo, rompe las soldaduras y destruye el vacío de forma irreversible.",
+  "comparisonTable": {
+    "caption": "Congelador vs Nevera vs Preenfriado con cubitos de hielo",
+    "headers": [
+      "Método de enfriado",
+      "Tiempo necesario",
+      "Riesgo para el termo",
+      "Eficacia real"
+    ],
+    "rows": [
+      [
+        "Meter termo lleno en el congelador (-18 °C)",
+        "6–10 horas",
+        "Alto (rotura de vacío, base abombada y junta rígida)",
+        "Mala y peligrosa"
+      ],
+      [
+        "Meter termo destapado en nevera (+4 °C)",
+        "2–4 horas",
+        "Nulo (seguro)",
+        "Media (baja el metal a 4 °C)"
+      ],
+      [
+        "Preenfriar con cubitos de hielo + agua",
+        "5–10 minutos",
+        "Nulo (seguro)",
+        "Excelente (24–48 h de frío real)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Iron Flask Botella Térmica Deportiva Boca Ancha 946 ml (32 oz)",
+      "badge": "Fácil de llenar con cubitos grandes",
+      "bestFor": "Conseguir agua helada 24 horas en segundos usando cubitos de hielo sin congelador",
+      "capacitySpec": "946 ml (32 oz) · incluye 3 tapas distintas",
+      "thermalSpec": "24 h frío / 12 h calor",
+      "priceRange": "24 € – 30 €",
+      "keySpecs": [
+        "Boca ancha ideal para introducir cubitos grandes o barras de hielo",
+        "Acero inoxidable 18/8 de doble pared al vacío",
+        "Incluye 3 tapas: pajita, tapa abatible y tapa de acero"
+      ],
+      "pros": [
+        "No necesitas enfriar la botella en nevera; basta echar 6 cubitos y agua",
+        "Excelente relación calidad-precio con tres tapas incluidas"
+      ],
+      "cons": [
+        "La talla de 32 oz no cabe en portavasos estándar de coche",
+        "Lavado a mano recomendado para conservar el esmalte"
+      ],
+      "analysis": "La forma correcta de lograr agua helada durante todo el día es elegir una botella de boca ancha como la Iron Flask de 946 ml y añadir cubitos de hielo directamente dentro antes de verter el agua. Así consigues una bebida a 2 °C al instante sin someter las soldaduras de acero a temperaturas de -18 °C.",
+      "queryES": "Iron Flask 32 oz",
+      "queryUS": "Iron Flask 32 oz"
+    },
+    {
+      "name": "Stanley IceFlow Flip Straw Bottle 650 ml / 900 ml",
+      "badge": "48 h con hielo sin congelador",
+      "bestFor": "Deporte, coche y excursiones de verano con máxima retención de hielo",
+      "capacitySpec": "650 ml / 900 ml",
+      "thermalSpec": "12 h frío / 48 h con hielo",
+      "priceRange": "35 € – 44 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 reciclado al vacío",
+        "Boquilla abatible Flip Straw hermética",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "Conserva cubitos intactos hasta 48 horas sin meter jamás la botella al freezer",
+        "100 % estanca en mochila cuando la boquilla está plegada"
+      ],
+      "cons": [
+        "Solo apta para bebidas frías",
+        "Peso algo superior a botellas finas"
+      ],
+      "analysis": "Con una retención de hasta 48 horas con hielo, la Stanley IceFlow demuestra que un buen vacío hace completamente innecesario meter la botella en el congelador.",
+      "queryES": "Stanley IceFlow Flip Straw 650 ml",
+      "queryUS": "Stanley IceFlow Flip Straw 22 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paradoja-termica-del-vacio-en-el-congelador",
+      "heading": "La paradoja física: por qué el congelador apenas enfría un termo",
+      "level": 2,
+      "paragraphs": [
+        "La gente mete su botella térmica en el congelador pensando que funciona igual que una botella de plástico o cristal. Sin embargo, el aire frío a -18 °C del congelador necesita atravesar la cámara de vacío para enfriar el agua interior, y el vacío es precisamente el mejor aislante térmico que existe.",
+        "El único punto por donde entra frío es la tapa superior de plástico, de modo que puedes dejar la botella cuatro horas en el congelador y sacarla con el agua aún tibia en el centro."
+      ]
+    },
+    {
+      "id": "expansion-del-hielo-y-rotura-del-vacio",
+      "heading": "Expansión del 9 % al congelarse: el fin de las soldaduras y la base",
+      "level": 2,
+      "paragraphs": [
+        "Si olvidas la botella llena dentro del congelador toda la noche y el agua finalmente se transforma en hielo, el agua al congelarse aumenta su volumen aproximadamente un 9 %. Como el cilindro exterior de acero es rígido y la tapa está cerrada, esa expansión empuja hacia fuera las paredes internas y el disco inferior.",
+        "El resultado suele ser un fondo abombado que ya no apoya plano sobre la mesa, grietas microscópicas en la soldadura del cuello y la pérdida definitiva del vacío térmico (que además queda excluida de la garantía del fabricante)."
+      ],
+      "callout": {
+        "label": "Daño adicional en tapas y juntas",
+        "text": "El frío extremo a -18 °C endurece las juntas de silicona y vuelve frágiles los plásticos de las tapas con botón o pajita, provocando grietas al golpearlas o abrirlas."
+      }
+    },
+    {
+      "id": "como-enfriar-la-botella-en-5-minutos-de-forma-segura",
+      "heading": "Cómo conseguir agua helada en 5 minutos sin dañar tu termo",
+      "level": 2,
+      "paragraphs": [
+        "Para disfrutar de agua a 2–4 °C durante 24 o 48 horas con total seguridad, sigue este método en lugar de usar el congelador:"
+      ],
+      "bullets": [
+        "1. Llena la botella vacía con un vaso de agua fría y 4–5 cubitos de hielo durante 5 minutos mientras te preparas para salir (esto enfría la pared interna de acero sin riesgo).",
+        "2. Tira esa agua inicial o añade directamente hielo fresco nuevo hasta un cuarto de la botella y rellena con agua fría de la nevera.",
+        "3. Si no tienes hielo a mano, deja la botella DESTAPADA y vacía en la nevera normal (+4 °C) durante la noche, o llena otra jarra en la nevera para trasvasar por la mañana."
+      ]
+    },
+    {
+      "id": "tampoco-microondas-ni-horno",
+      "heading": "Otros dos electrodomésticos prohibidos para termos al vacío",
+      "level": 2,
+      "paragraphs": [
+        "Igual que el congelador daña las soldaduras por expansión, nunca metas el cuerpo metálico de un termo en el microondas (genera chispas y puede dañar el magnetrón) ni en el horno convencional, donde la presión residual y el calor extremo deforman los sellos de vacío."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo meter una botella térmica en la nevera (frigorífico) normal?",
+      "answer": "Sí, meterla en la nevera a +4 °C (especialmente destapada y vacía antes de llenarla) es totalmente seguro porque el agua no se congela ni se expande, aunque enfría más lento que preenfriar con un par de cubitos de hielo."
+    },
+    {
+      "question": "¿Qué pasa si meto la botella sin agua en el congelador 15 minutos para enfriar el acero?",
+      "answer": "Aunque sin agua no hay expansión de hielo, las marcas desaconsejan igualmente el congelador porque los cambios bruscos de -18 °C a +25 °C estresan las juntas de silicona y la pintura exterior. Preenfriar con hielo dentro es más rápido y seguro."
+    },
+    {
+      "question": "¿Cubre la garantía si el fondo del termo se abomba por congelarlo?",
+      "answer": "No. Las garantías de por vida de Stanley, Hydro Flask o YETI excluyen expresamente los daños causados por congelar líquidos dentro del termo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-acero-inoxidable",
+    "mejores-botellas-termicas-deportivas-gimnasio-ciclismo",
+    "owala-freesip-analisis-opiniones",
+    "yeti-rambler-chug-bottle-analisis-opiniones"
+  ]
+}

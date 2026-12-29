@@ -1,0 +1,224 @@
+{
+  "id": 212,
+  "slug": "klean-kanteen-tkpro-sin-plastico-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Klean Kanteen TKPro: Análisis del Termo 100% Libre de Plástico",
+  "metaDescription": "Prueba del termo Klean Kanteen TKPro (500 ml, 750 ml y 1 L): tapón vertedor 360° íntegramente en acero inoxidable y silicona sin una gota de plástico en contacto.",
+  "primaryKeyword": "klean kanteen tkpro sin plastico analisis",
+  "secondaryKeywords": [
+    "termo 100 por ciento sin plastico",
+    "klean kanteen tkpro opiniones",
+    "termo ecologico acero puro"
+  ],
+  "searchIntentSummary": "Reseña individual del Klean Kanteen TKPro.",
+  "amazonBrandsModels": [
+    "Klean Kanteen TKPro",
+    "Stanley Classic Legendary",
+    "Thermos Stainless King"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "500 ml / 750 ml / 1,0 L",
+    "hotColdHours": "20–38 h calor / 75–100 h frío (según talla)",
+    "materialGrade": "100 % acero inoxidable 18/8 + silicona alimentaria",
+    "lidType": "Tapón acero rosca interna TK Closure (vertido 360°)",
+    "cupHolderFit": "Sí en 500 ml y 750 ml (75–80 mm aprox.)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1370,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Klean Kanteen TKPro es la referencia absoluta si buscas un termo clásico de alta retención térmica completamente libre de plástico: tanto el cuerpo como la taza exterior de doble pared y el núcleo del tapón vertedor 360° están fabricados en acero inoxidable 18/8 (con solo una junta de silicona alimentaria). Rinde hasta 38 horas de calor en su versión de 1 L, aunque pesa algo más y cuesta más que un Thermos Stainless King.",
+  "comparisonTable": {
+    "caption": "Klean Kanteen TKPro (1 L) frente a Stanley Classic Legendary y Thermos Stainless King",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Material en contacto con el agua",
+      "Calor declarado",
+      "Peso vacío",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Klean Kanteen TKPro 1 L",
+        "1,0 L",
+        "100 % acero 18/8 + silicona (0 % plástico)",
+        "38 h calor / 100 h frío",
+        "736 g",
+        "45 € – 55 €"
+      ],
+      [
+        "Stanley Classic Legendary 1 L",
+        "1,0 L",
+        "Acero 18/8 + tapón PP sin BPA",
+        "24 h calor / 24 h frío",
+        "807 g",
+        "42 € – 52 €"
+      ],
+      [
+        "Thermos Stainless King 1,2 L",
+        "1,2 L",
+        "Acero 18/8 + tapón PP sin BPA",
+        "24 h calor / 24 h frío",
+        "680 g",
+        "35 € – 45 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Klean Kanteen TKPro (500 ml / 750 ml / 1 L)",
+      "badge": "Análisis principal",
+      "bestFor": "Quienes rechazan que el agua hirviendo toque tapones de plástico incluso libres de BPA",
+      "capacitySpec": "500 ml (16 oz) / 750 ml (25 oz) / 1,0 L (32 oz)",
+      "thermalSpec": "20–38 h calor / 75–100 h frío",
+      "priceRange": "45 € – 55 €",
+      "keySpecs": [
+        "Construcción 100 % libre de plásticos (solo acero inoxidable 18/8 y silicona)",
+        "Sistema de rosca interna discontinua TK Closure con vertido de 360°",
+        "Taza superior de acero inoxidable de doble pared aislante (216–305 ml)",
+        "Interior electropulido resistente a olores y fácil de limpiar"
+      ],
+      "pros": [
+        "Cero plásticos en la tapa, en la taza y en el recorrido del líquido",
+        "Retención térmica extraordinaria gracias a su tapón aislado de acero",
+        "Silueta cilíndrica limpia que entra en bolsillos laterales de mochila"
+      ],
+      "cons": [
+        "Sin asa lateral para sujetar con guantes gruesos",
+        "El tapón metálico pesa más y cuesta algo más que modelos con tapón PP"
+      ],
+      "analysis": "Casi todos los termos clásicos 'de acero inoxidable' esconden un detalle: aunque el cuerpo sea metálico, la base del tapón vertedor que está en contacto directo con el vapor a 95 °C es de polipropileno. Klean Kanteen diseñó el TKPro para eliminar por completo esa pieza plástica. Todo el tapón es un bloque hueco de acero inoxidable 18/8 sellado con una única junta de silicona alimentaria. Además, utiliza la rosca interna discontinua TK Closure: en lugar de una rosca continua en espiral, tiene tres muescas espaciadas que permiten desenroscar media vuelta y servir por cualquier ángulo de 360 grados con un flujo fluido y sin goteo. Su taza exterior también es de doble pared de acero, por lo que no quema las manos al sostenerla llena de café caliente.",
+      "queryES": "Klean Kanteen TKPro 1L",
+      "queryUS": "Klean Kanteen TKPro 32 oz"
+    },
+    {
+      "name": "Stanley Classic Legendary 1L",
+      "badge": "Alternativa con asa acorazada",
+      "bestFor": "Trabajo duro en obra o campamento donde prima el asa abatible y la pintura martillada",
+      "capacitySpec": "1,0 L (34 oz)",
+      "thermalSpec": "24 h calor / 24 h frío",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Acero 18/8 de gran calibre con acabado Hammertone",
+        "Asa lateral abatible cómoda con guantes",
+        "Tapón de media vuelta de polipropileno sin BPA",
+        "Garantía de por vida"
+      ],
+      "pros": [
+        "Más cómodo de agarrar y servir con manos grandes o guantes",
+        "Resistencia legendaria a abolladuras"
+      ],
+      "cons": [
+        "Pesa 807 g y lleva tapón plástico",
+        "No cabe en bolsillos laterales estrechos por el asa"
+      ],
+      "analysis": "El Stanley Classic Legendary es más robusto frente a impactos fuertes y más cómodo para servir gracias a su asa lateral, pero utiliza un tapón clásico de plástico relleno de espuma y resulta más aparatoso para meter en una mochila de trekking.",
+      "queryES": "Stanley Classic Legendary 1L",
+      "queryUS": "Stanley Classic Legendary 1L"
+    },
+    {
+      "name": "Thermos Stainless King 1,2 L",
+      "badge": "Alternativa mayor capacidad-precio",
+      "bestFor": "Maximizar litros de agua caliente por cada euro gastado",
+      "capacitySpec": "1,2 L (40 oz)",
+      "thermalSpec": "24 h calor / 24 h frío",
+      "priceRange": "35 € – 45 €",
+      "keySpecs": [
+        "Capacidad extra de 1,2 L pesando solo 680 g",
+        "Tecnología Thermax al vacío",
+        "Tapón Twist and Pour antigoteo",
+        "Taza de acero con interior plástico"
+      ],
+      "pros": [
+        "Cuesta alrededor de 10–15 € menos que el TKPro de 1 L",
+        "200 ml extra pesando menos en la báscula"
+      ],
+      "cons": [
+        "Lleva plástico tanto en el tapón como en el interior de la taza",
+        "Asa lateral rígida"
+      ],
+      "analysis": "Si no te importa que el tapón y el revestimiento interior de la taza sean de polipropileno libre de BPA, el Thermos Stainless King ofrece un 20 % más de capacidad por menos dinero y menor peso que el TKPro.",
+      "queryES": "Thermos Stainless King 1.2L",
+      "queryUS": "Thermos Stainless King 1.2L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rosca-tk-closure-y-vertido-360",
+      "heading": "Cómo funciona la rosca interna TK Closure de 360°",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de termos tienen la rosca en la parte exterior o interior en forma de espiral continua. El Klean Kanteen TKPro utiliza un sistema patentado de rosca interna segmentada (TK Closure) con canales suaves.",
+        "Esto aporta dos ventajas reales: primero, al girar media vuelta el tapón de acero, el líquido puede salir por cualquier punto de los 360 grados sin tener que buscar flechas ni canales alineados; segundo, el tapón de acero se aloja más abajo dentro del cuello, mejorando el aislamiento térmico en la zona más vulnerable del termo."
+      ],
+      "callout": {
+        "label": "Precaución al verter rápido",
+        "text": "Como el flujo de 360° es muy abierto, basta girar apenas media vuelta el tapón para servir de forma controlada. Si lo aflojas una vuelta entera, el chorro saldrá demasiado rápido."
+      }
+    },
+    {
+      "id": "por-que-elegir-cero-plastico",
+      "heading": "Por qué importa evitar plástico en contacto con líquidos a 95 °C",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los tapones modernos de marcas serias están libres de BPA y BPS, algunos consumidores prefieren evitar cualquier polímero en contacto con vapor hirviendo para eliminar la posible migración de microplásticos o sabores a plástico nuevo.",
+        "En el TKPro, tanto la pared interior electropulida como la base del tapón y la taza de beber son íntegramente acero inoxidable 18/8. El único material no metálico es la junta tórica de silicona alimentaria que garantiza la estanqueidad."
+      ]
+    },
+    {
+      "id": "tallas-500-750-1000ml",
+      "heading": "Qué talla elegir: 500 ml, 750 ml o 1 litro",
+      "level": 2,
+      "paragraphs": [
+        "La talla de 500 ml (520 g vacía) declara 20 horas de calor y cabe en portavasos estándar; es ideal para café o infusiones individuales. La de 750 ml (620 g, 28 h de calor) es el formato más equilibrado para excursiones de un día en pareja.",
+        "El modelo de 1 litro (736 g, hasta 38 h de calor) está pensado para alta montaña, viajes largos en invierno o acampadas donde necesitas agua muy caliente de un día para otro."
+      ]
+    },
+    {
+      "id": "acabado-klean-coat-limpieza",
+      "heading": "Acabado Klean Coat, electropulido interior y limpieza",
+      "level": 2,
+      "paragraphs": [
+        "Las versiones pintadas (negro mate o verde) llevan el recubrimiento Klean Coat resistente a astillados, aunque el modelo de acero cepillado sin pintura (Brushed Stainless) es el más sufrido si el termo va a rozar constantemente contra rocas o mosquetones.",
+        "Su interior electropulido reduce la adherencia de taninos de té o aceites de café, y la junta de silicona del tapón se extrae con los dedos para lavarla por separado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuándo elegir el Klean Kanteen TKPro",
+    "paragraphs": [
+      "El Klean Kanteen TKPro es el termo definitivo para quienes buscan materiales 100 % libres de plástico sin sacrificar rendimiento térmico ni comodidad de vertido. Sus cifras de 28 a 38 horas de calor en 750 ml y 1 L están en lo más alto del mercado.",
+      "Solo deberías descartarlo si necesitas un asa lateral grande para servir con guantes de nieve (donde gana el Stanley Classic) o si buscas gastar menos de 40 € priorizando capacidad bruta (donde el Thermos Stainless King 1,2 L es imbatible)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El tapón de acero del Klean Kanteen TKPro quema al tocarlo por arriba?",
+      "answer": "No. El tapón está construido también en doble pared aislante de acero inoxidable, y además queda cubierto por la taza exterior de doble pared cuando el termo está cerrado."
+    },
+    {
+      "question": "¿Sirve el Klean Kanteen TKPro para cebar mate?",
+      "answer": "Permite cebar con cuidado girando apenas un cuarto de vuelta el tapón para limitar el caudal, aunque al ser de vertido abierto de 360° no ofrece un chorro tan fino y dirigido como un pico cebador matero dedicado."
+    },
+    {
+      "question": "¿Se puede meter la taza o el cuerpo del TKPro en el lavavajillas?",
+      "answer": "La versión en acero cepillado sin pintura tolera el lavavajillas sin problemas estéticos, aunque Klean Kanteen recomienda lavar el cuerpo a mano con agua jabonosa tibia para preservar al máximo los acabados pintados Klean Coat."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "como-funciona-aislamiento-al-vacio-doble-pared",
+    "como-precalentar-templar-termo-ganar-horas-calor"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": 104,
+  "slug": "cada-cuanto-lavar-botella-agua-reutilizable-biofilm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "accesorios-repuestos-termos",
+  "title": "Cada Cuánto Tiempo Lavar tu Botella de Agua Según Microbiología",
+  "metaDescription": "Cuántas UFC bacterianas se acumulan en boquillas tras 24, 48 y 72 horas sin lavar con jabón, rutina diaria de 30 segundos y lavado profundo semanal.",
+  "primaryKeyword": "cada cuanto tiempo lavar botella de agua reutilizable",
+  "secondaryKeywords": [
+    "bacterias en botellas reutilizables",
+    "frecuencia lavado termo agua",
+    "biofilm botella deportiva"
+  ],
+  "searchIntentSummary": "Guía microbiológica práctica sobre frecuencia de lavado de botellas reutilizables.",
+  "amazonBrandsModels": [
+    "OXO Good Grips Set Limpieza",
+    "Escurridor Vertical Botellas"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Aplicable a acero, vidrio y Tritan",
+    "hotColdHours": "El agua tibia acelera el crecimiento bacteriano",
+    "materialGrade": "Formación de biofilm en silicona, plástico y roscas",
+    "lidType": "Boquillas Flip, pajitas y roscas",
+    "cupHolderFit": "No aplica (guía de higiene)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes lavar tu botella de agua reutilizable con agua caliente y jabón lavavajillas cada día (cada 24 horas) si solo bebes agua, y de inmediato tras cada uso si contiene café con leche, batidos o bebidas isotónicas. Sin lavado diario, el contacto con la saliva forma un biofilm microbiano en la boquilla y la rosca capaz de multiplicar los recuentos bacterianos hasta cientos de miles de UFC por centímetro cuadrado en 48-72 horas.",
+  "comparisonTable": {
+    "caption": "Frecuencia recomendada de limpieza según bebida y tipo de tapa",
+    "headers": [
+      "Contenido habitual",
+      "Lavado diario con jabón",
+      "Desmontaje de juntas y pajita",
+      "Desinfección profunda (bicarbonato/pastilla)"
+    ],
+    "rows": [
+      [
+        "Solo agua filtrada o mineral",
+        "Cada 24 horas (obligatorio en boquilla)",
+        "Cada 5 – 7 días",
+        "Cada 15 – 30 días"
+      ],
+      [
+        "Café solo o té sin azúcar",
+        "Cada 24 horas",
+        "Cada 3 – 4 días",
+        "Cada 7 – 10 días (quita taninos)"
+      ],
+      [
+        "Bebida isotónica / electrolitos",
+        "Inmediato al terminar",
+        "Cada 2 días",
+        "Cada 7 días"
+      ],
+      [
+        "Café con leche, batidos o zumos",
+        "Inmediato (máximo 4 h sin lavar)",
+        "En cada lavado diario",
+        "Cada 5 – 7 días"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OXO Good Grips Water Bottle Cleaning Set (3 Piezas)",
+      "badge": "Rutina diaria en 30 segundos",
+      "bestFor": "Romper el biofilm diario en cuerpo, rosca, junta y pajita",
+      "capacitySpec": "Cepillo 32 cm + limpiador de pajitas + limpiador de detalles",
+      "thermalSpec": "Cerdas de nailon suaves aptas para lavavajillas",
+      "priceRange": "14 € – 19 €",
+      "keySpecs": [
+        "Alcanza el fondo de termos altos de 1 litro",
+        "Incluye escobilla angular para el surco de la junta",
+        "Cepillo fino para limpiar el biofilm dentro de pajitas",
+        "Anilla organizadora para colgar junto al fregadero"
+      ],
+      "pros": [
+        "Convierte el lavado diario en un gesto rápido de 30 segundos",
+        "Limpia los puntos exactos donde se concentran las bacterias",
+        "Dura años sin deformarse"
+      ],
+      "cons": [
+        "El cabezal grande no entra en bocas muy estrechas (< 32 mm)",
+        "Hay que aclarar bien el cepillo tras usarlo con leche"
+      ],
+      "analysis": "Enjuagar la botella solo con agua del grifo no elimina el biofilm porque las bacterias segregan una matriz pegajosa resistente al flujo de agua. Pasar un cepillo suave con una gota de jabón neutro cada noche rompe esa película en 30 segundos antes de que se consolide.",
+      "queryES": "OXO Good Grips Water Bottle Cleaning Set",
+      "queryUS": "OXO Good Grips Water Bottle Cleaning Set"
+    },
+    {
+      "name": "Escurridor Vertical para Botellas Térmicas y Tapas",
+      "badge": "Evita la proliferación nocturna",
+      "bestFor": "Secar botella y tapa boca abajo con ventilación cruzada",
+      "capacitySpec": "Soporte para 2-4 botellas + bandeja de tapas",
+      "thermalSpec": "Acero o ABS con puntas de silicona",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Mantiene la boca elevada para que circule el aire",
+        "Clavijas independientes para tapones y juntas desmontadas",
+        "Bandeja inferior extraíble para vaciar gotas",
+        "Base estable antideslizante"
+      ],
+      "pros": [
+        "Impide que el agua estancada nocturna genere olor y bacterias",
+        "Seca la botella completa durante la noche",
+        "Ordena tapas y pajitas en la encimera"
+      ],
+      "cons": [
+        "Requiere un pequeño hueco fijo junto al fregadero",
+        "Conviene limpiar la bandeja recogegotas semanalmente"
+      ],
+      "analysis": "Lavar la botella de noche y volver a enroscar la tapa húmeda anula gran parte del beneficio higiénico. Un escurridor vertical permite que el interior de acero quede completamente seco al amanecer, frenando cualquier crecimiento bacteriano por falta de humedad.",
+      "queryES": "escurridor vertical botellas termicas",
+      "queryUS": "water bottle drying rack stainless steel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-pasa-a-las-24-48-72-horas-sin-lavar",
+      "heading": "Qué ocurre en tu botella tras 24, 48 y 72 horas sin jabón",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que apoyas los labios en la boquilla de tu botella, transfieres flora oral (Streptococcus, Staphylococcus ambientales y levaduras) y pequeños restos orgánicos al borde y al agua.",
+        "Durante las primeras 24 horas en agua fría, el recuento bacteriano es moderado. A partir de las 48 horas sin lavar con detergente —y especialmente si la botella queda templada en el coche o en la mesa de la oficina—, las bacterias se adhieren a las microimperfecciones del plástico y la silicona formando un biofilm viscoso que supera con facilidad las decenas de miles de UFC/cm².",
+        "A las 72 horas, ese biofilm ya es resistente al simple enjuague con agua y empieza a generar olor a humedad o agua estancada."
+      ]
+    },
+    {
+      "id": "donde-viven-mas-bacterias-boquilla-vs-cuerpo",
+      "heading": "Boquilla, pajita y rosca: las zonas con más bacterias que el cuerpo metálico",
+      "level": 2,
+      "paragraphs": [
+        "El interior de acero inoxidable 18/8 liso alberga muchas menos bacterias que la tapa. Los análisis microbiológicos sobre botellas reutilizables muestran sistemáticamente que más del 80 % de la carga microbiana se concentra en la boquilla de silicona, el interior de la pajita y la junta tórica.",
+        "Las tapas con botón deslizante o pajita abatible (Flip Straw, FreeSip) acumulan más residuos que un tapón ciego liso de rosca porque tienen recovecos húmedos difíciles de airear."
+      ]
+    },
+    {
+      "id": "rutina-diaria-de-30-segundos",
+      "heading": "La rutina diaria de 30 segundos que resuelve el 95 % del problema",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas hervir ni desinfectar la botella todos los días. Basta con incorporar un gesto rápido al llegar a casa por la noche:"
+      ],
+      "bullets": [
+        "1. Vacía el agua sobrante (no rellenes encima del agua del día anterior sin lavar).",
+        "2. Añade 1 gota de lavavajillas neutro y agua tibia, pasa el cepillo por el cuerpo y frota especialmente la rosca del cuello y la boquilla.",
+        "3. Aclara bien con agua limpia y deja la botella y la tapa separadas secándose boca abajo sobre un escurridor aireado."
+      ],
+      "callout": {
+        "label": "Error muy común",
+        "text": "Rellenar la botella durante cinco días seguidos sin lavarla con jabón porque «solo lleva agua» es el hábito número uno detrás del mal olor y la película resbaladiza en las tapas."
+      }
+    },
+    {
+      "id": "lavado-profundo-semanal",
+      "heading": "Lavado profundo semanal (5 minutos cada domingo)",
+      "level": 2,
+      "paragraphs": [
+        "Una vez a la semana, dedica cinco minutos a desmontar por completo la junta de silicona de la tapa y la pajita interna. Cepilla el surco plástico con un limpiador de detalles y remoja las gomas 20 minutos en agua tibia con bicarbonato o en una pastilla de oxígeno activo cada 2-3 semanas."
+      ]
+    },
+    {
+      "id": "peligro-real-de-no-lavarla",
+      "heading": "¿Te puedes poner enfermo por no lavar la botella de agua?",
+      "level": 2,
+      "paragraphs": [
+        "Si la botella es exclusivamente de uso personal y solo contiene agua, la mayoría de bacterias presentes provienen de tu propia boca y manos, por lo que en personas sanas el riesgo de infección grave es bajo.",
+        "El problema surge cuando la botella se comparte, cuando se toca la boquilla con manos sucias en el gimnasio o cuando el biofilm permite crecer hongos y bacterias ambientales en bebidas con azúcar o leche, provocando molestias gastrointestinales y faringitis."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Basta con meter la botella al lavavajillas cada noche en lugar de lavarla a mano?",
+      "answer": "Si el fabricante indica que es apta para lavavajillas, el cuerpo y la tapa desmontada quedan bien desinfectados por el calor. Aun así, en tapas con pajita larga o ranuras estrechas, el chorro del lavavajillas no siempre limpia el interior del tubo y conviene pasar el cepillo fino."
+    },
+    {
+      "question": "¿Es malo beber el agua que quedó en el termo de un día para otro?",
+      "answer": "Si el termo es de acero limpio y estuvo bien cerrado con agua fría, beberla a la mañana siguiente es seguro, pero no conviene ir rellenando agua nueva sobre restos de varios días sin lavar antes la boquilla con jabón."
+    },
+    {
+      "question": "¿Las botellas con luz UV como LARQ eliminan la necesidad de lavarlas?",
+      "answer": "La luz UV-C inactiva bacterias y virus en suspensión en el agua y en la pared iluminada, reduciendo mucho el mal olor. Sin embargo, no elimina restos físicos de cal, grasa labial ni suciedad oculta bajo la junta de silicona, por lo que sigue haciendo falta lavado mecánico periódico."
+    },
+    {
+      "question": "¿Por qué la rosca de mi botella huele raro aunque lave el interior?",
+      "answer": "Porque la junta de silicona oculta bajo la tapa retiene humedad y restos de saliva. Hasta que no saques la goma con un palillo romo y laves el surco con jabón, el olor volverá en cuestión de horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-accesorios-repuestos-stanley-owala-hydro-flask",
+    "mejores-kits-cepillos-limpiar-botellas-termicas",
+    "oxo-good-grips-set-limpieza-botellas-analisis",
+    "bottle-bright-pastillas-limpiadoras-termos-analisis"
+  ]
+}

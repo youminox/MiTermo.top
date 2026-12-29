@@ -1,0 +1,186 @@
+{
+  "id": 146,
+  "slug": "como-limpiar-tapas-magneticas-correderas-biofilm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vasos-termicos-tumblers",
+  "title": "Cómo Limpiar Tapas Magnéticas y Correderas sin Acumular Moho",
+  "metaDescription": "Tutorial de desmontaje completo de tapas MagSlider (YETI), FlowState (Stanley) y deslizadores de café para eliminar biofilm oculto bajo los imanes.",
+  "primaryKeyword": "como limpiar tapa magnetica magslider flowstate biofilm",
+  "secondaryKeywords": [
+    "limpiar tapa magslider yeti",
+    "desmontar tapa stanley quencher",
+    "suciedad bajo iman vaso termico"
+  ],
+  "searchIntentSummary": "Tutorial específico de higiene de tapas deslizantes y magnéticas.",
+  "amazonBrandsModels": [
+    "OXO Good Grips Cepillo Ranuras",
+    "YETI MagSlider Lid"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Compatible con tumblers de 10 oz a 40 oz",
+    "hotColdHours": "Mantiene sellado sin olores",
+    "materialGrade": "Tritan / PP5 + imanes encapsulados + silicona",
+    "lidType": "Corredera magnética o giratoria desmontable",
+    "cupHolderFit": "Universal en vasos térmicos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las tapas magnéticas (como la YETI MagSlider) y las giratorias (como la Stanley FlowState) acumulan biofilm y moho negro bajo la pieza deslizante porque la leche, el azúcar o la saliva quedan atrapados por capilaridad. Para limpiarlas bien, debes extraer el deslizador tirando hacia arriba o presionando desde abajo, retirar la junta de silicona perimetral y fregar las guías con un cepillo fino de ranuras y agua caliente con jabón cada 2 o 3 días.",
+  "comparisonTable": {
+    "caption": "Guía de desmontaje rápido según el tipo de tapa de vaso térmico",
+    "headers": [
+      "Sistema de tapa",
+      "Cómo se desmonta el deslizador",
+      "Punto crítico de biofilm",
+      "Frecuencia recomendada",
+      "Apta lavavajillas"
+    ],
+    "rows": [
+      [
+        "YETI MagSlider (magnética)",
+        "Tirar hacia arriba con la uña o deslizar fuera de la pista",
+        "Cara inferior del imán y riel plástico",
+        "Cada 1–2 días con café/leche",
+        "Sí (desmontada)"
+      ],
+      [
+        "Stanley FlowState (giratoria 3 posiciones)",
+        "Apretar pestañas inferiores y empujar hacia arriba",
+        "Eje central y junta de silicona del sorbete",
+        "Cada 2–3 días",
+        "Sí (bandeja superior)"
+      ],
+      [
+        "Corredera clásica a presión (sin imán)",
+        "Empujar desde la cara interna con el pulgar",
+        "Carriles laterales estrechos",
+        "Diaria si lleva lácteos",
+        "Depende del modelo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "OXO Good Grips Cepillo de Detalle y Ranuras",
+      "badge": "Herramienta ideal para guías",
+      "bestFor": "Limpiar carriles estrechos, juntas de silicona y roscas de vasos térmicos",
+      "capacitySpec": "Set de limpieza de precisión (2 cepillos + púa para juntas)",
+      "thermalSpec": "Cerdas de nylon resistentes a agua caliente",
+      "priceRange": "9 € – 14 €",
+      "keySpecs": [
+        "Cerdas anguladas finas que entran en carriles de 2 mm",
+        "Punta extractora integrada para retirar juntas tóricas sin dañarlas",
+        "Mango antideslizante incluso con manos enjabonadas"
+      ],
+      "pros": [
+        "Alcanza rincones donde no entra ningún estropajo doméstico",
+        "La púa roma evita usar cuchillos que cortan la silicona"
+      ],
+      "cons": [
+        "Requiere aclarado y secado al aire tras cada uso"
+      ],
+      "analysis": "Un estropajo de cocina jamás entra en las guías de una tapa corredera ni en el canal de la junta de goma. El set de detalle de OXO Good Grips incluye un cepillo fino en ángulo y un gancho romo pensado precisamente para levantar la silicona sin pincharla y barrer el biofilm incrustado en segundos.",
+      "queryES": "OXO Good Grips cepillo limpieza ranuras",
+      "queryUS": "OXO Good Grips Deep Clean Brush Set"
+    },
+    {
+      "name": "YETI MagSlider Lid (Tapa de repuesto)",
+      "badge": "Diseño más higiénico del mercado",
+      "bestFor": "Sustituir tapas viejas de corredera fija por un sistema magnético desmontable",
+      "capacitySpec": "Disponible para 10 / 20 / 30 oz",
+      "thermalSpec": "Tritan transparente libre de BPA",
+      "priceRange": "12 € – 16 €",
+      "keySpecs": [
+        "Deslizador magnético extraíble en un segundo sin herramientas",
+        "Junta perimetral fácil de retirar",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "Al no tener ejes ni clips ocultos, se limpia por completo en 10 segundos",
+        "Permite comprar solo la pieza magnética si se pierde"
+      ],
+      "cons": [
+        "No es hermética si el vaso vuelca boca abajo"
+      ],
+      "analysis": "Precisamente para combatir la suciedad oculta de las tapas tradicionales, YETI diseñó su MagSlider con un imán encapsulado que se separa de la tapa al instante. Si tu vaso actual tiene una corredera remachada que ya huele mal, cambiar a una tapa magnética desmontable resuelve el problema.",
+      "queryES": "YETI MagSlider Lid tapa repuesto",
+      "queryUS": "YETI MagSlider Lid replacement"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparece-biofilm-bajo-deslizadores",
+      "heading": "Por qué se forma biofilm negro debajo del deslizador",
+      "level": 2,
+      "paragraphs": [
+        "Aunque aclares tu vaso térmico bajo el grifo después de cada café, entre la pieza deslizante y la tapa principal queda un hueco microscópico de menos de medio milímetro. Por fenómeno de capilaridad, el café con leche, el té o los restos de saliva se cuelan en ese espacio y quedan protegidos de la corriente de agua.",
+        "En 48 horas de humedad constante, las bacterias y esporas ambientales forman una película pegajosa llamada biofilm. Si nunca levantas la pieza corredera ni sacas la junta perimetral, esa capa oscura sigue en contacto con tu bebida cada vez que inclinas el vaso."
+      ],
+      "callout": {
+        "label": "No confíes solo en el lavavajillas",
+        "text": "Meter la tapa montada en el lavavajillas no limpia debajo de los imanes ni bajo la junta de silicona. El chorro de agua no atraviesa juntas comprimidas; debes desmontar las piezas antes."
+      }
+    },
+    {
+      "id": "paso-a-paso-yeti-magslider-y-stanley-flowstate",
+      "heading": "Cómo desmontar paso a paso la YETI MagSlider y la Stanley FlowState",
+      "level": 2,
+      "paragraphs": [
+        "Cada marca utiliza un anclaje distinto, pero ambos sistemas están pensados para separarse sin fuerza bruta:",
+        "En la YETI MagSlider, basta con apoyar el pulgar en un lateral de la pieza negra magnética y levantarla hacia arriba: se suelta al instante gracias a que no lleva pestañas mecánicas. En la Stanley Quencher FlowState (tapa giratoria de tres posiciones), coloca el disco giratorio en posición intermedia, gira la tapa boca abajo y presiona las dos pestañas blancas centrales hacia dentro mientras empujas hacia arriba para liberar el spinner completo."
+      ],
+      "bullets": [
+        "Retira también la junta tórica de silicona que rodea el perímetro exterior de la tapa usando una cucharilla o uña, nunca un cuchillo afilado.",
+        "Frota las guías, el orificio del sorbete y la cara oculta del imán o spinner con agua caliente, jabón lavavajillas y un cepillo fino de ranuras.",
+        "Deja secar todas las piezas sueltas boca abajo sobre un paño limpio antes de volver a montarlas."
+      ]
+    },
+    {
+      "id": "desinfeccion-mensual-bicarbonato-vinagre",
+      "heading": "Baño desinfectante mensual para eliminar olores persistentes",
+      "level": 2,
+      "paragraphs": [
+        "Si la silicona ya ha absorbido olor a leche agria o café rancio, un lavado superficial no bastará. Una vez al mes, sumerge las piezas desmontadas (tapa, deslizador y junta de goma) en un bol con agua tibia, una cucharada de bicarbonato sódico y un chorrito de vinagre blanco o ácido cítrico durante 20 minutos.",
+        "La efervescencia suave despega restos orgánicos sin corroer el Tritan ni resecar la silicona. Después aclara con abundante agua fría y seca al aire por completo."
+      ]
+    },
+    {
+      "id": "senales-para-reemplazar-junta-o-tapa",
+      "heading": "Cuándo conviene cambiar la junta de silicona o la tapa",
+      "level": 2,
+      "paragraphs": [
+        "Las juntas de silicona tienen una vida útil limitada si se exponen a café caliente todos los días. Si notas que la goma está pegajosa al tacto, ha perdido elasticidad, presenta grietas finas o conserva manchas negras que no desaparecen tras un baño con percarbonato, es momento de sustituirla por un repuesto económico de Amazon."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede romper el imán de la YETI MagSlider si la meto al lavavajillas?",
+      "answer": "No. El imán está encapsulado de forma estanca dentro del polímero y soporta la temperatura del lavavajillas. Lo importante es retirar el deslizador de la tapa antes de meter ambos en la cesta de cubiertos o bandeja superior para que el agua limpie ambas caras."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que desmontar la tapa Stanley FlowState?",
+      "answer": "Si solo bebes agua fría, basta con desmontarla una vez por semana. Si la usas con café con leche, matcha, bebidas isotónicas o infusiones azucaradas, conviene soltar el disco giratorio y la junta cada 2 o 3 días."
+    },
+    {
+      "question": "¿Es seguro usar lejía diluida para quitar el moho de la silicona?",
+      "answer": "No es recomendable. La lejía puede degradar y volver porosa la silicona alimentaria y dejar olor residual persistente. Es mucho más seguro y efectivo usar agua caliente con percarbonato sódico o bicarbonato y vinagre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vasos-termicos-asa-sorbete-tumblers",
+    "mejores-vasos-termicos-antifugas-para-coche",
+    "stanley-quencher-h20-flowstate-analisis-opiniones",
+    "stanley-quencher-protour-flip-straw-analisis"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": 205,
+  "slug": "como-quitar-olor-sopa-ajo-guiso-termo-comida",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "Cómo Quitar el Olor a Ajo, Cebolla o Guiso de un Termo de Comida",
+  "metaDescription": "Protocolo de limpieza profunda en tapa, rosca y cuerpo de acero con bicarbonato, vinagre tibio y secado al sol para dejar el food jar totalmente neutro.",
+  "primaryKeyword": "como quitar olor a comida ajo guiso de un termo",
+  "secondaryKeywords": [
+    "termo comida huele a guiso",
+    "quitar olor goma termo solidos",
+    "desodorizar food jar acero"
+  ],
+  "searchIntentSummary": "Tutorial específico de desodorización de termos de comida.",
+  "amazonBrandsModels": [
+    "OXO Good Grips Cepillo",
+    "Bottle Bright Pastillas"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "thermosSpecBadge": {
+    "capacitySpec": "Food jars y fiambreras térmicas",
+    "hotColdHours": "Limpieza profunda en 30–60 min",
+    "materialGrade": "Acero 18/8 + PP5 + juntas silicona",
+    "lidType": "Desmontaje de juntas tóricas",
+    "cupHolderFit": "No aplica"
+  },
+  "directAnswer": "El olor persistente a ajo, cebolla o guiso casi nunca viene del cuerpo de acero inoxidable, sino de las grasas y compuestos azufrados absorbidos por la junta de silicona y las roscas plásticas de la tapa. Para eliminarlo por completo, desmonta la goma, sumerge tapa y junta 30 minutos en agua tibia con bicarbonato (o pastilla limpiadora de oxígeno activo) y deja secar al aire libre o al sol.",
+  "products": [
+    {
+      "name": "Bottle Bright Pastillas Limpiadoras Naturales (12 uds)",
+      "badge": "Desodorizante sin frotar",
+      "bestFor": "Eliminar olores difíciles a guiso, curry o café en termos de comida y sus tapas sin dañar el acero.",
+      "capacitySpec": "1 pastilla por cada 500–1,000 ml de agua",
+      "thermalSpec": "Acción efervescente en 15–30 min",
+      "priceRange": "10–14 €",
+      "keySpecs": [
+        "Fórmula biodegradable libre de cloro basada en oxígeno activo y bicarbonato",
+        "Elimina biopelículas, grasas adheridas y pigmentos de tomate o cúrcuma",
+        "Segura para acero inoxidable 18/8, silicona y plásticos PP5"
+      ],
+      "pros": [
+        "Limpia el interior de válvulas de presión y roscas donde no llega el estropajo",
+        "Deja el food jar totalmente neutro sin olor a detergente perfumado"
+      ],
+      "cons": [
+        "Coste por uso mayor que el bicarbonato doméstico corriente"
+      ],
+      "analysis": "Las pastillas efervescentes Bottle Bright resultan especialmente prácticas cuando el olor a guiso o pescado se ha metido en las válvulas internas de un termo de comida (como los de Thermos o Zojirushi) donde no puedes meter un cepillo. Al disolverse en agua tibia, el oxígeno activo rompe los compuestos grasos y azufrados sin corroer la junta de silicona.",
+      "queryES": "Bottle Bright pastillas limpiadoras termo",
+      "queryUS": "Bottle Bright cleaning tablets"
+    },
+    {
+      "name": "OXO Good Grips Kit Cepillo Limpieza Juntas y Botellas",
+      "badge": "Mejor herramienta física",
+      "bestFor": "Limpiar las ranuras de la rosca y el canal oculto donde asienta la junta de silicona.",
+      "capacitySpec": "Set cepillo largo + limpiador de juntas y válvulas",
+      "thermalSpec": "Cerdas de nailon resistentes",
+      "priceRange": "12–17 €",
+      "keySpecs": [
+        "Incluye cepillo fino angulado específico para canales de tapas y roscas",
+        "Punta curva de goma para extraer juntas tóricas sin cortarlas",
+        "Cerdas firmes pero no abrasivas para no rayar el acero interior"
+      ],
+      "pros": [
+        "Saca la grasa invisible acumulada bajo la goma de la tapa",
+        "Evita usar cuchillos o tenedores para desmontar las juntas"
+      ],
+      "cons": [
+        "Requiere acompañamiento de jabón o bicarbonato para desodorizar por completo"
+      ],
+      "analysis": "Muchos termos huelen mal aunque se laven a diario porque la esponja de cocina nunca entra en el surco milimétrico de la junta de goma. El kit de OXO incluye una herramienta de limpieza de detalles pensada justo para ese surco, eliminando la película de aceite antes de que se enrancie.",
+      "queryES": "OXO Good Grips cepillo botellas juntas",
+      "queryUS": "OXO Good Grips Water Bottle Cleaning Set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "donde-se-esconde-el-olor",
+      "heading": "Por qué el acero no huele, pero la tapa y la junta sí",
+      "level": 2,
+      "paragraphs": [
+        "El acero inoxidable 18/8 (AISI 304) es un material no poroso: si lavas el vaso metálico con agua caliente y lavavajillas neutro y sigue oliendo a lentejas o sofrito, el olor casi siempre proviene de dos piezas: la junta tórica de silicona y la rosca de polipropileno de la tapa.",
+        "La silicona alimentaria es ligeramente lipofílica, lo que significa que atrae y retiene moléculas de grasa, aceite de oliva, alicina del ajo y especias como el comino o la cúrcuma cuando se someten a calor durante horas. Si además lavas la tapa sin quitar la goma, queda una fina capa de caldo atrapada en el canal oculto que fermenta en 24 horas."
+      ],
+      "bullets": [
+        "Acero 18/8: rara vez retiene olor salvo que tenga restos secos de almidón o grasa pegados.",
+        "Junta de silicona: principal responsable del 80 % de los malos olores persistentes.",
+        "Válvula de presión central: si tu food jar tiene botón liberador, el vapor graso se condensa dentro."
+      ]
+    },
+    {
+      "id": "protocolo-desodorizacion-paso-a-paso",
+      "heading": "Protocolo en 4 pasos para dejar el termo de comida 100 % neutro",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un lavado normal con jabón ya no basta, aplica este protocolo completo una vez al mes o tras llevar guisos muy aromáticos. No necesitas productos químicos agresivos ni lejía (la lejía ataca el acero inoxidable y puede picarlo por corrosión):",
+        "1. Desmonta por completo: retira la junta tórica de la tapa con un palillo de madera o herramienta de silicona. 2. Limpia la grasa primero: frota la goma, la rosca y el cuerpo con agua caliente y jabón desengrasante de platos. Si no quitas la película de aceite antes, el bicarbonato no penetra. 3. Baño de bicarbonato tibio (45 minutos): llena el termo con agua tibia-caliente (no hirviendo) y añade dos cucharadas soperas de bicarbonato sódico; mete la junta y la tapa boca abajo en un bol aparte con la misma solución. 4. Enjuague con vinagre suave y secado al sol: aclara bien, pasa un chorrito rápido de vinagre blanco diluido al 20 % para neutralizar restos alcalinos, vuelve a aclarar y deja todo abierto secando al aire libre."
+      ],
+      "table": {
+        "caption": "Eficacia de limpiadores caseros frente a olores de comida en termos",
+        "headers": [
+          "Agente limpiador",
+          "Eficacia en acero",
+          "Eficacia en junta silicona",
+          "Precaución"
+        ],
+        "rows": [
+          [
+            "Bicarbonato + agua tibia",
+            "Muy alta",
+            "Alta (en remojo 45 min)",
+            "Ninguna; 100 % seguro"
+          ],
+          [
+            "Pastilla oxígeno activo",
+            "Muy alta",
+            "Muy alta (penetra válvulas)",
+            "Aclarar abundante después"
+          ],
+          [
+            "Vinagre blanco diluido",
+            "Media-alta",
+            "Media (bueno tras bicarbonato)",
+            "No mezclar directo con bicarbonato en cerrado"
+          ],
+          [
+            "Lejía / Cloro",
+            "Peligrosa",
+            "Deteriora elasticidad",
+            "Prohibido: oxida y pica el acero 304"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-sol-y-congelador-silicona",
+      "heading": "El truco de la luz solar y el horneado suave para juntas de silicona",
+      "level": 2,
+      "paragraphs": [
+        "Si tras el baño de bicarbonato la junta de silicona sigue oliendo ligeramente a ajo o curry, coloca únicamente la goma extraída en un alféizar donde le dé luz solar directa durante 3 o 4 horas. La radiación ultravioleta natural descompone las moléculas orgánicas volátiles atrapadas en la superficie del elastómero sin deformarlo.",
+        "Otro recurso eficaz para gomas muy rebeldes (verificando antes que sean 100 % silicona y no plástico) es sumergirlas 10 minutos en agua hirviendo con una rodaja de limón fresco y dejarlas secar al aire toda la noche."
+      ],
+      "callout": {
+        "label": "Error que empeora el olor",
+        "text": "Nunca guardes el termo de comida cerrado en el armario tras lavarlo. Aunque parezca seco por fuera, la humedad residual encerrada activa bacterias anaerobias que multiplican el olor a comida rancia en cuestión de horas."
+      }
+    },
+    {
+      "id": "prevencion-en-el-dia-a-dia",
+      "heading": "Cómo evitar que el próximo guiso vuelva a impregnar la tapa",
+      "level": 2,
+      "paragraphs": [
+        "La prevención empieza al llegar a casa por la tarde: no dejes los restos del almuerzo fermentando en el termo hasta la mañana siguiente. Vacíalo nada más llegar y haz un enjuague rápido con agua tibia y una gota de jabón.",
+        "Si llevas comida con mucha salsa de tomate, ajo o especias de forma habitual, tener una junta de silicona de repuesto para alternar (una para guisos potentes y otra para cremas suaves o fruta) cuesta apenas unos euros en Amazon y alarga la vida útil del termo sin mezclar sabores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo mezclar bicarbonato y vinagre dentro del termo cerrado para limpiarlo?",
+      "answer": "No cierres jamás el termo si mezclas bicarbonato y vinagre: la reacción libera dióxido de carbono rápidamente y puede reventar la rosca o proyectar la tapa con fuerza. Además, al mezclarse se neutralizan entre sí; es mucho más efectivo usarlos en pasos separados."
+    },
+    {
+      "question": "¿El café molido seco quita el olor a comida de un termo?",
+      "answer": "El café molido absorbe olores ambientales, pero dejará olor a café impregnado en la junta de silicona. En un termo donde luego vas a llevar crema de calabacín o sopa de pollo, el bicarbonato o las pastillas de oxígeno activo son mucho mejores porque dejan olor neutro."
+    },
+    {
+      "question": "¿Cada cuánto conviene cambiar la junta de silicona de un termo de comida?",
+      "answer": "Si la limpias y la secas bien, una junta de silicona de buena calidad dura entre 1 y 3 años. Cámbiala si notas que se ha vuelto pegajosa, está agrietada, ha perdido elasticidad o conserva un olor imborrable tras varios ciclos de bicarbonato y sol."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "thermos-stainless-king-food-jar-analisis-opiniones",
+    "stanley-classic-food-jar-spork-analisis"
+  ]
+}

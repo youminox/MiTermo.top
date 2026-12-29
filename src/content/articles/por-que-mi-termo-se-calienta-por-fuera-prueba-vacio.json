@@ -1,0 +1,187 @@
+{
+  "id": 32,
+  "slug": "por-que-mi-termo-se-calienta-por-fuera-prueba-vacio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Por Qué mi Termo se Calienta por Fuera: Prueba de Pérdida de Vacío",
+  "metaDescription": "Diagnóstico definitivo en 3 minutos para comprobar si el vacío interno se ha roto tras un golpe o defecto de fábrica y cuándo aplica la garantía de por vida.",
+  "primaryKeyword": "por que mi termo se calienta por fuera solucion",
+  "secondaryKeywords": [
+    "termo quema por fuera",
+    "se rompio el vacio del termo",
+    "arreglar termo que no calienta"
+  ],
+  "searchIntentSummary": "Consulta urgente muy frecuente sobre fallos de aislamiento térmico.",
+  "amazonBrandsModels": [
+    "Stanley Classic Legendary",
+    "Thermos Stainless King"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Diagnóstico válido para cualquier tamaño",
+    "hotColdHours": "Fallo crítico si cae a <2–3 h",
+    "materialGrade": "Doble pared acero 18/8 al vacío",
+    "lidType": "Descarta primero fuga por el cuello/tapón",
+    "cupHolderFit": "N/A (guía de diagnóstico)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si la pared exterior de tu termo se calienta uniformemente (o suda con gotas de condensación al meter bebida fría), significa que el vacío entre las dos paredes de acero se ha roto y ha entrado aire. Puedes confirmarlo en 3 minutos llenándolo con agua hirviendo y tocando el cuerpo central: si quema o está tibio en la zona media-baja, el vacío es irrecuperable y debes tramitar garantía.",
+  "comparisonTable": {
+    "caption": "Guía rápida de síntomas para distinguir si el vacío está roto o solo falla el tapón",
+    "headers": [
+      "Zona donde notas calor exterior",
+      "Síntoma con bebida fría",
+      "Diagnóstico técnico",
+      "¿Tiene solución casera?"
+    ],
+    "rows": [
+      [
+        "Solo en el borde del cuello (1–2 cm superiores)",
+        "Sin condensación en el cuerpo",
+        "Normal: puente térmico donde se sueldan las dos paredes",
+        "Sí, es normal (no está roto)"
+      ],
+      [
+        "Solo en la tapa o junta con vapor saliendo",
+        "Gotea al tumbarlo",
+        "Junta de silicona mal colocada o desgastada",
+        "Sí: limpiar o cambiar junta/tapón"
+      ],
+      [
+        "Todo el cuerpo central o la base queman al tacto",
+        "Suda por fuera (condensación)",
+        "Vacío roto por golpe, abolladura o microfisura",
+        "No: irrecuperable, usar garantía"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stanley Classic Legendary 1L",
+      "badge": "Mejor garantía ante fallos",
+      "bestFor": "Quienes buscan respaldo de garantía de por vida si algún día falla el vacío",
+      "capacitySpec": "1,0 L (34 oz)",
+      "thermalSpec": "24 h calor / 24 h frío",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Garantía Built for Life contra pérdida espontánea de vacío",
+        "Pared exterior de acero grueso muy difícil de abollar",
+        "Tapón y juntas sustituibles fácilmente",
+        "Acabado martillado Hammertone"
+      ],
+      "pros": [
+        "Soporte oficial sólido en defectos térmicos de fábrica",
+        "Resiste caídas que rompen termos más ligeros"
+      ],
+      "cons": [
+        "Los golpes severos que hunden la chapa hasta tocar la pared interna pueden quedar excluidos",
+        "Peso de 807 g en vacío"
+      ],
+      "analysis": "Uno de los motivos por los que Stanley domina las recomendaciones frente a termos genéricos económicos es su política de garantía Built for Life. Si realizas la prueba del agua hirviendo y compruebas que el cuerpo exterior se calienta sin que el termo haya sufrido un aplastamiento destructivo, el servicio técnico oficial suele reemplazar la unidad completa. Además, su mayor espesor de acero reduce drásticamente el riesgo de que una caída cotidiana perfore o hunda la cámara de vacío.",
+      "queryES": "Stanley Classic Legendary 1L",
+      "queryUS": "Stanley Classic Legendary 1L"
+    },
+    {
+      "name": "Thermos Stainless King 1,2 L",
+      "badge": "Garantía 5 años Thermax",
+      "bestFor": "Reemplazar un termo averiado con máxima eficiencia térmica a buen precio",
+      "capacitySpec": "1,2 L (40 oz)",
+      "thermalSpec": "24 h calor / 24 h frío",
+      "priceRange": "35 € – 45 €",
+      "keySpecs": [
+        "Control de calidad de vacío Thermax en fábrica",
+        "Garantía limitada de 5 años ante defectos de aislamiento",
+        "Peso ligero de 680 g",
+        "Repuestos de tapón Twist and Pour disponibles"
+      ],
+      "pros": [
+        "Alta fiabilidad de sellado en fábrica",
+        "Excelente retención térmica y precio contenido"
+      ],
+      "cons": [
+        "La garantía no cubre abolladuras por caída fuerte",
+        "Pared exterior más fina que Stanley Classic"
+      ],
+      "analysis": "Si tu termo anterior ha perdido el vacío tras años de uso o era un modelo económico sin marca, el Thermos Stainless King de 1,2 L es uno de los reemplazos más fiables en Amazon. Su proceso de sellado al vacío Thermax ofrece una consistencia térmica muy alta y cuenta con 5 años de cobertura frente a defectos de fabricación.",
+      "queryES": "Thermos Stainless King 1.2L",
+      "queryUS": "Thermos Stainless King 1.2L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-definitiva-3-minutos",
+      "heading": "La prueba definitiva en 3 minutos para saber si se rompió el vacío",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tirar tu termo o abrir una reclamación, realiza esta comprobación objetiva en casa para descartar confusiones con el tapón o con la temperatura inicial del líquido:",
+        "Hierve agua (95–100 °C) y llena el termo por completo hasta el cuello. Ciérralo con su tapón y déjalo de pie sobre la encimera durante exactamente 3 a 5 minutos. Pasado ese tiempo, apoya la palma de la mano en el centro del cuerpo metálico y en la base inferior."
+      ],
+      "bullets": [
+        "Si el cuerpo central sigue frío o exactamente a temperatura ambiente: el vacío está perfecto. Si la bebida se enfría rápido, el problema está en el tapón, la junta o el precalentamiento.",
+        "Si notas una mancha caliente localizada o todo el cilindro está tibio/caliente al tacto: ha entrado aire en la cámara intermedia y el vacío está roto.",
+        "También puedes hacer la prueba inversa con agua y hielo: si aparecen gotas de condensación en el exterior del cuerpo (como una lata fría de refresco), el aislamiento ha fallado."
+      ]
+    },
+    {
+      "id": "causas-rotura-vacio",
+      "heading": "Por qué se pierde el vacío en un termo de acero inoxidable",
+      "level": 2,
+      "paragraphs": [
+        "En un termo nuevo, la causa suele ser un microporo en la soldadura láser del cuello o del sello inferior que deja entrar aire lentamente durante las primeras semanas. Por eso conviene hacer la prueba del agua hirviendo nada más recibir un pedido de Amazon.",
+        "En termos ya usados, la causa número uno es un golpe seco contra el suelo o una esquina metálica. Si la pared exterior se abolla hacia dentro lo suficiente como para tocar la pared interior (separadas por apenas 2 o 3 milímetros), se crea un puente metálico directo por conducción. Incluso sin tocarse, un impacto fuerte en la base puede agrietar el sello de vacío oculto bajo la tapa inferior."
+      ],
+      "callout": {
+        "label": "Por qué el calor en el borde superior es normal",
+        "text": "Es totalmente normal que el primer centímetro del cuello metálico (justo debajo de la rosca) se note tibio al tocarlo con agua hirviendo dentro. Ahí es donde se unen físicamente las dos paredes de acero y no existe vacío."
+      }
+    },
+    {
+      "id": "se-puede-arreglar-termo",
+      "heading": "¿Se puede arreglar un termo que ha perdido el vacío?",
+      "level": 2,
+      "paragraphs": [
+        "La respuesta corta es no. Volver a generar un vacío técnico inferior a 0,001 Pascales entre dos paredes selladas y resoldarlo sin fugas requiere hornos industriales de vacío a más de 1.000 °C. No existe ningún pegamento, masilla ni truco casero para restaurar el aislamiento perdido.",
+        "Lo único que sí tiene reparación sencilla y barata es cuando el problema viene de la tapa: si el cuerpo se mantiene frío al tacto pero el termo pierde calor por arriba o gotea al tumbarlo, basta con sustituir la junta de silicona o comprar un tapón de repuesto por menos de 10–12 €."
+      ]
+    },
+    {
+      "id": "cuando-cubre-garantia",
+      "heading": "Cuándo cubre la garantía y cómo reclamarla en Amazon o marca",
+      "level": 2,
+      "paragraphs": [
+        "Si tu termo tiene menos de 30 días en Amazon, solicita devolución o reemplazo inmediato adjuntando que el cuerpo exterior se calienta al tacto tras llenar con agua caliente. Pasado ese plazo, marcas como Stanley, Thermos, Hydro Flask, Klean Kanteen o YETI tramitan garantías térmicas directas desde sus webs oficiales.",
+        "Ten en cuenta una regla importante: la mayoría de marcas cubren la pérdida de vacío si el termo está intacto o tiene marcas leves de uso, pero suelen rechazar la garantía si presenta una abolladura profunda evidente provocada por una caída fuerte."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es peligroso seguir usando un termo al que se le ha roto el vacío?",
+      "answer": "No es tóxico ni peligroso para la salud, porque el aire entra solo en la cámara sellada intermedia y no entra en contacto con la bebida. Simplemente deja de aislar como termo y se comporta como una cantimplora metálica de pared simple que quema al cogerla con líquido caliente."
+    },
+    {
+      "question": "¿Meter el termo en el lavavajillas o en el congelador puede romper el vacío?",
+      "answer": "El congelador lleno de agua sí puede romperlo: al congelarse, el agua se expande con enorme fuerza y puede deformar la pared interior o reventar las soldaduras del vacío. En cuanto al lavavajillas, si entra agua caliente a presión por una microfisura en la placa base inferior, arruinará el aislamiento."
+    },
+    {
+      "question": "¿Qué hago si solo se calienta la tapa de plástico y el cuerpo sigue frío?",
+      "answer": "Eso indica que el vacío del cuerpo está intacto, pero el tapón es fino, tiene poca espuma aislante o su junta de silicona está mal asentada dejando escapar vapor. Revisa y limpia la goma de silicona o reemplaza el tapón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "stanley-classic-legendary-bottle-analisis-opiniones",
+    "thermos-stainless-king-1-2l-analisis-opiniones"
+  ]
+}

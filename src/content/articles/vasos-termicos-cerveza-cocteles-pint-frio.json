@@ -1,0 +1,266 @@
+{
+  "id": 274,
+  "slug": "vasos-termicos-cerveza-cocteles-pint-frio",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "vasos-termicos-tumblers",
+  "title": "Vasos Térmicos para Cerveza, Latas y Cócteles Fríos en Terraza",
+  "metaDescription": "Comparativa de pintas térmicas y enfriadores 3-en-1 de acero inoxidable para conservar cerveza, tónica y combinados helados en verano sin aguarlos.",
+  "primaryKeyword": "vasos termicos cerveza cocteles pint frio",
+  "secondaryKeywords": [
+    "vaso termico cerveza fria",
+    "enfriador latas acero inoxidable",
+    "yeti pint opiniones"
+  ],
+  "searchIntentSummary": "Subcategoría de pintas térmicas y enfriadores de latas.",
+  "amazonBrandsModels": [
+    "YETI Rambler Stackable Pint",
+    "Stanley Stacking Beer Pint",
+    "BrüMate Hopsulator Trio",
+    "Corkcicle Tumbler"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "473 ml (16 oz pinta) / 355 ml – 473 ml latas",
+    "hotColdHours": "4–12 h frío sin condensación exterior",
+    "materialGrade": "Acero inoxidable 18/8 doble pared al vacío",
+    "lidType": "Abierto, tapa presión MagSlider o adaptador de lata",
+    "cupHolderFit": "Sí en base cónica (76–85 mm según modelo)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "10 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para mantener la cerveza o un gin-tonic helados al aire libre sin que el hielo se derrita y agüe la copa, las mejores opciones se dividen en dos formatos: si prefieres servir directamente en vaso tipo pinta con el borde fino, la YETI Rambler Stackable Pint (473 ml) y la Stanley Stacking Beer Pint (muy económica y apilable) son las más cómodas. Si bebes directamente de lata de 330 o 500 ml, el BrüMate Hopsulator Trio funciona como funda térmica 3-en-1 y también como vaso convencional.",
+  "comparisonTable": {
+    "caption": "Comparativa de pintas térmicas y enfriadores de lata en Amazon",
+    "headers": [
+      "Modelo",
+      "Formato",
+      "Capacidad",
+      "¿Incluye tapa?",
+      "Apilable",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "YETI Rambler Stackable Pint 16 oz",
+        "Vaso pinta con tapa MagSlider",
+        "473 ml",
+        "Sí (MagSlider)",
+        "Sí",
+        "28 € – 35 €"
+      ],
+      [
+        "Stanley Stacking Beer Pint",
+        "Vaso pinta abierto",
+        "473 ml",
+        "No (abierto)",
+        "Sí",
+        "18 € – 24 €"
+      ],
+      [
+        "BrüMate Hopsulator Trio",
+        "Enfriador 3-en-1 (latas + vaso)",
+        "355 / 473 ml",
+        "Sí (tapa bebida + anillo lata)",
+        "No",
+        "30 € – 38 €"
+      ],
+      [
+        "Corkcicle Classic Tumbler",
+        "Vaso cóctel caras planas",
+        "473 ml",
+        "Sí (deslizante)",
+        "No",
+        "28 € – 36 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "YETI Rambler Stackable Pint",
+      "badge": "Mejor vaso pinta con tapa",
+      "bestFor": "Cerveza artesanal, combinados con hielo grande y acampada apilando varios vasos",
+      "capacitySpec": "473 ml (16 oz)",
+      "thermalSpec": "6–12 h frío con hielo / 4 h calor",
+      "priceRange": "28 € – 35 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 grueso con acabado DuraCoat apto para lavavajillas",
+        "Incluye tapa a presión MagSlider con deslizador imantado extraíble",
+        "Diseño escalonado para apilar varios vasos sin que se atasquen",
+        "Compatible con portavasos estándar"
+      ],
+      "pros": [
+        "La tapa evita avispas, polvo y salpicaduras en terraza o barco",
+        "Mantiene la espuma y la carbonatación frías durante más de una hora al sol",
+        "Muy fácil de apilar y guardar en cajones o cajas de camping"
+      ],
+      "cons": [
+        "La tapa MagSlider es antisalpicaduras, no estanca para mochila",
+        "Precio superior al de la pinta Stanley"
+      ],
+      "analysis": "En verano, una cerveza en vaso de cristal convencional sube de 4 °C a 14 °C en apenas veinte minutos bajo el sol de una terraza, y un combinado con hielo se agua por completo. La YETI Rambler Stackable Pint de 473 ml corta ese intercambio térmico gracias a su doble pared al vacío y añade una tapa MagSlider transparente que protege la bebida de insectos o ceniza sin obligarte a beber de un borde plástico grueso si prefieres quitarla. Su rebaje inferior permite apilar cuatro o cinco vasos sin que se queden encajados por vacío, y el recubrimiento DuraCoat aguanta el lavavajillas semanal sin pelarse.",
+      "queryES": "YETI Rambler Stackable Pint 16 oz",
+      "queryUS": "YETI Rambler Stackable Pint 16 oz"
+    },
+    {
+      "name": "Stanley Stacking Beer Pint",
+      "badge": "Mejor relación calidad-precio",
+      "bestFor": "Barbacoas, piscina y reuniones donde quieres comprar 2 o 4 vasos iguales sin gastar mucho",
+      "capacitySpec": "473 ml (16 oz)",
+      "thermalSpec": "4 h frío / 17 h con hielo / 45 min calor",
+      "priceRange": "18 € – 24 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 reciclado sin BPA",
+        "Borde superior pulido y fino agradable al beber cerveza",
+        "Diseño apilable ligero (230 g vacío)",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "Muy ligera en mano y con tacto clásico de vaso de pinta",
+        "Cuesta casi la mitad que otras pintas térmicas de gama alta",
+        "Cero condensación sobre manteles o mesas de madera"
+      ],
+      "cons": [
+        "Se vende sin tapa (siempre abierto)",
+        "Sin tapa, el hielo se derrite antes que en un tumbler cerrado"
+      ],
+      "analysis": "Si buscas vasos de acero para servir cerveza o tinto de verano en el jardín sustituyendo al cristal (que siempre acaba rompiéndose junto a la piscina), la Stanley Stacking Beer Pint es la compra más lógica. Al no llevar tapa, se siente exactamente como una pinta tradicional, pesa solo 230 g en vacío y cuesta en torno a 20 €. Además, no deja cercos de humedad en las mesas.",
+      "queryES": "Stanley Stacking Beer Pint 473 ml",
+      "queryUS": "Stanley Stacking Beer Pint 16 oz"
+    },
+    {
+      "name": "BrüMate Hopsulator Trio",
+      "badge": "Mejor enfriador 3-en-1 para latas",
+      "bestFor": "Quien bebe directamente de latas frías (330 o 500 ml) en playa, festival o camping",
+      "capacitySpec": "Latas 355 ml / 473–500 ml / Vaso 473 ml",
+      "thermalSpec": "4–8 h fría la lata (tecnología BevGuard)",
+      "priceRange": "30 € – 38 €",
+      "keySpecs": [
+        "Aloja latas altas de 473–500 ml directamente mediante anillo roscado de silicona",
+        "Incluye disco congelable inferior (Arctic Adapter) para elevar latas de 330–355 ml",
+        "Incluye tapa BevLock antifugas para usarlo como vaso térmico independiente"
+      ],
+      "pros": [
+        "Tres usos reales en un solo cilindro de acero 18/8",
+        "El adaptador congelable mantiene fría la base de latas pequeñas de 330 ml",
+        "Cero sudoración en la mano al sujetar la lata"
+      ],
+      "cons": [
+        "En latas europeas estrechas (Sleek Can de 330 ml) queda algo holgado",
+        "No es apilable"
+      ],
+      "analysis": "El BrüMate Hopsulator Trio resuelve el clásico problema de la cerveza en lata que se calienta a los diez minutos de sacarla de la nevera portátil. Introduces la lata dentro del cilindro al vacío, enroscas el collar de goma superior para fijarla y puedes beber directo del aluminio sabiendo que la última gota estará igual de fría que la primera. Cuando no llevas latas, quitas el collar y pones la tapa hermética para usarlo como vaso de cóctel.",
+      "queryES": "BrüMate Hopsulator Trio",
+      "queryUS": "BrüMate Hopsulator Trio"
+    },
+    {
+      "name": "Corkcicle Classic Tumbler 16 oz",
+      "badge": "Mejor agarre ergonómico",
+      "bestFor": "Cócteles en terraza y sobremesa con laterales planos antideslizantes",
+      "capacitySpec": "473 ml (16 oz)",
+      "thermalSpec": "9 h frío / 3 h calor",
+      "priceRange": "28 € – 36 €",
+      "keySpecs": [
+        "Laterales planos patentados de agarre muy cómodo",
+        "Base de silicona antideslizante integrada",
+        "Tapa transparente irrompible con cierre deslizante"
+      ],
+      "pros": [
+        "No resbala aunque tengas las manos húmedas de piscina o crema solar",
+        "Base silenciosa que no raya mesas"
+      ],
+      "cons": [
+        "Menor retención de hielo que YETI en días de calor extremo",
+        "Acabados brillantes más sensibles al lavavajillas"
+      ],
+      "analysis": "El Corkcicle Tumbler destaca por su ergonomía: sus dos caras planas laterales permiten sujetarlo con firmeza sin necesidad de asa, ideal para combinados en barra o jardín. Su base de goma evita que se deslice sobre mesas inclinadas.",
+      "queryES": "Corkcicle Tumbler 16 oz",
+      "queryUS": "Corkcicle Classic Tumbler 16 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-se-agua-coctel",
+      "heading": "Por qué un vaso térmico evita que el hielo agüe tu combinado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando sirves un gin-tonic o un whisky con hielo en un vaso de vidrio a 32 °C en verano, el calor exterior atraviesa el cristal al instante y funde el hielo a toda velocidad. Esa agua derretida diluye la bebida en menos de 15 minutos, arruinando tanto el sabor como la burbuja de la tónica.",
+        "En un vaso térmico de acero 18/8 al vacío, la bebida queda aislada del aire cálido exterior. Como el hielo apenas recibe calor desde los lados o el fondo, se funde muchísimo más despacio: la bebida permanece cerca de 0–2 °C durante más de una hora con apenas dilución."
+      ],
+      "callout": {
+        "label": "Regla para conservar el gas de la cerveza",
+        "text": "Vierte la cerveza suavemente inclinando el vaso térmico (mejor si está previamente enfriado 5 minutos en nevera) para no perder carbónico al chocar contra acero templado."
+      }
+    },
+    {
+      "id": "pinta-abierta-vs-enfriador-lata",
+      "heading": "Vaso tipo pinta frente a enfriador de latas: qué formato conviene más",
+      "level": 2,
+      "paragraphs": [
+        "La pinta abierta (YETI o Stanley) ofrece la experiencia sensorial más cercana a beber en copa o jarra: sientes el aroma del lúpulo al acercar la nariz y puedes añadir hielo grande o rodajas de cítrico. Es la mejor opción para cócteles y cerveza servida de botella o barril.",
+        "El enfriador de latas (BrüMate Hopsulator) brilla en playa, camping o festivales donde no quieres fregar vasos: metes la lata, la terminas y metes la siguiente en segundos sin lavar el interior."
+      ]
+    },
+    {
+      "id": "compatibilidad-latas-europeas",
+      "heading": "Ojo con el tamaño de las latas españolas y europeas de 330 ml",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de enfriadores de lata estadounidenses están calibrados para latas estándar de 12 oz (355 ml, 66 mm de diámetro) y 16 oz (473 ml). En España y Europa, las latas clásicas de cerveza de 330 ml miden también 66 mm de diámetro pero son algo más bajas (115 mm frente a 122 mm).",
+        "Con el adaptador congelable inferior del BrüMate Hopsulator Trio, esas latas de 330 ml quedan a la altura justa para beber. Sin embargo, las latas altas y finas tipo 'Sleek Can' de 330 ml (como algunas tónicas o refrescos de 58 mm de ancho) bailan dentro si no usas un modelo específico Slim."
+      ]
+    },
+    {
+      "id": "limpieza-borde-y-olores-lupulo",
+      "heading": "Limpieza de restos de cerveza, cítricos y tapas deslizantes",
+      "level": 2,
+      "paragraphs": [
+        "Los restos de cerveza fermentada o zumo de lima generan olor rápido si dejas el vaso sin enjuagar toda la noche al aire libre. Aclara siempre con agua tibia al terminar y desmonta el deslizador magnético (en YETI) o el collar de silicona (en BrüMate) para lavar debajo."
+      ],
+      "bullets": [
+        "Usa cubos de hielo grandes para reducir aún más la dilución en combinados.",
+        "Evita estropajos metálicos en el interior para mantener el acero liso sin perder espuma.",
+        "En acabados brillantes de Corkcicle, prioriza el lavado a mano."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu vaso térmico de terraza o camping",
+    "paragraphs": [
+      "Si sueles disfrutar cócteles con hielo y cerveza de botella en terraza o barco, la YETI Rambler Stackable Pint de 473 ml es la opción más polivalente gracias a su tapa antisalpicaduras y su diseño apilable resistente al lavavajillas.",
+      "Si buscas equipar una barbacoa o zona de piscina con varios vasos económicos e irrompibles, la Stanley Stacking Beer Pint cumple a la perfección por unos 20 €. Y si lo tuyo es beber directamente de lata fría durante horas bajo el sol, el BrüMate Hopsulator Trio te ofrece tres configuraciones en un solo producto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cambia el sabor de la cerveza o del gin-tonic en un vaso de acero inoxidable?",
+      "answer": "No. El acero inoxidable 18/8 de grado alimentario es completamente neutro e inerte frente a alcohol, tónica y cítricos, por lo que no cede sabor metálico mientras la bebida está fría."
+    },
+    {
+      "question": "¿Caben las latas españolas de cerveza de 330 ml en el BrüMate Hopsulator Trio?",
+      "answer": "Sí, las latas estándar de 330 ml (66 mm de ancho) encajan bien utilizando el adaptador inferior incluido. En cambio, las latas altas y estrechas (58 mm, formato Sleek) quedan sueltas."
+    },
+    {
+      "question": "¿Se pueden meter las pintas térmicas en el congelador antes de servir la cerveza?",
+      "answer": "No hace falta y no es recomendable en modelos al vacío. Al tener cámara de vacío, el frío del congelador no llega rápido a la pared interior y puedes dañar la pintura. Es más rápido enfriarlas por dentro con un cubito de hielo 2 minutos antes de servir."
+    },
+    {
+      "question": "¿Suda por fuera el vaso térmico con hielo en verano?",
+      "answer": "No. La doble pared al vacío mantiene la pared exterior a temperatura ambiente, evitando por completo las gotas de condensación sobre mesas de madera o en las manos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vasos-termicos-asa-sorbete-tumblers",
+    "mejores-vasos-termicos-antifugas-para-coche",
+    "tienen-plomo-vasos-stanley-sello-vacio-explicacion",
+    "que-hacer-si-se-cae-disco-base-termo"
+  ]
+}

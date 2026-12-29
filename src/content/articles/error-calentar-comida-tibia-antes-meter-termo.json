@@ -1,0 +1,172 @@
+{
+  "id": 317,
+  "slug": "error-calentar-comida-tibia-antes-meter-termo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "El Error de Meter Comida Tibia en el Termo (Temperatura Mínima)",
+  "metaDescription": "Por qué un termo no calienta sino que conserva la energía inicial: debes envasar guisos y sopas a 90–98 °C recién retirados del fuego para superar 65 °C al mediodía.",
+  "primaryKeyword": "a que temperatura meter comida en termo para que aguante",
+  "secondaryKeywords": [
+    "por que se enfria comida en termo",
+    "hervir comida antes de termo",
+    "temperatura llenado food jar"
+  ],
+  "searchIntentSummary": "Guía correctiva del error más común al estrenar un termo de comida.",
+  "amazonBrandsModels": [
+    "Thermos Stainless King 470 ml",
+    "Stanley Classic Food Jar"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Food jars de 350 ml a 700 ml",
+    "hotColdHours": "Llenado óptimo: 90–98 °C tras precalentado",
+    "materialGrade": "Acero inoxidable 18/8 al vacío",
+    "lidType": "Zona de seguridad alimentaria: > 60 °C al comer",
+    "cupHolderFit": "Protocolo de 3 pasos para 7–9 h de calor"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un termo de comida no genera calor: únicamente ralentiza la pérdida de la energía térmica con la que entra el alimento. Si metes unas lentejas o pasta tibias a 60 °C en un termo frío, cinco horas después habrán bajado a 38–42 °C (frías y en zona de riesgo bacteriano). Debes precalentar el termo con agua hirviendo y envasar la comida recién retirada del fuego entre 90 °C y 98 °C para que llegue por encima de 65 °C al mediodía.",
+  "products": [
+    {
+      "name": "Thermos Stainless King 470 ml",
+      "badge": "Máxima retención 7–9 h",
+      "bestFor": "Conservar guisos, cremas y pasta por encima de 60 °C hasta la hora de comer",
+      "category": "Termo porta-alimentos 470 ml",
+      "capacitySpec": "470 ml (16 oz)",
+      "thermalSpec": "9 horas caliente / 14 horas frío",
+      "priceRange": "26 € – 34 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 de doble pared al vacío Thermax",
+        "Boca de 7 cm que reduce la fuga térmica por la tapa",
+        "Cuchara plegable alojada en la tapa exterior"
+      ],
+      "pros": [
+        "Mantiene la temperatura segura por encima de 60 °C tras 7–8 horas si se precalienta",
+        "Tamaño exacto para una ración completa sin dejar cámara de aire"
+      ],
+      "cons": [
+        "Si se llena solo hasta la mitad o con comida tibia, pierde calor mucho antes"
+      ],
+      "analysis": "Muchas reseñas negativas injustas sobre el Thermos Stainless King provienen de usuarios que calientan un tupper 90 segundos en el microondas (dejando el centro a 55 °C) y lo vuelcan en el termo frío. Aplicando el protocolo de hervido en cazo y precalentamiento previo, este modelo supera con holgura las 7 horas por encima de 65 °C.",
+      "queryES": "Thermos Stainless King Food Jar 470 ml",
+      "queryUS": "Thermos Stainless King 16 oz Food Jar"
+    },
+    {
+      "name": "Stanley Classic Food Jar",
+      "badge": "Ideal raciones grandes 700 ml",
+      "bestFor": "Jornadas largas al aire libre con guisos muy calientes",
+      "category": "Termo porta-alimentos clásico",
+      "capacitySpec": "400 ml / 700 ml",
+      "thermalSpec": "7 h (400 ml) / 15 h (700 ml)",
+      "priceRange": "30 € – 52 €",
+      "keySpecs": [
+        "Acero grueso 18/8 que requiere precalentado previo para no robar calor",
+        "Apto para lavavajillas completo",
+        "Tapa roscada hermética de gran espesor"
+      ],
+      "pros": [
+        "La versión de 700 ml tiene gran masa térmica y aguanta hasta 12–15 h caliente",
+        "Resistencia extrema para trabajo en obra o montaña"
+      ],
+      "cons": [
+        "Su acero interior grueso absorbe bastante calor inicial si olvidas precalentarlo"
+      ],
+      "analysis": "En termos robustos como el Stanley Classic Food Jar, el precalentado con agua hirviendo es todavía más importante porque la pared interna de acero grueso está fría al sacarla del armario y roba entre 8 °C y 12 °C al alimento en los primeros dos minutos si no la templas antes.",
+      "queryES": "Stanley Classic Food Jar",
+      "queryUS": "Stanley Classic Legendary Food Jar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "curva-enfriamiento-comida-tibia-vs-hirviendo",
+      "heading": "Qué ocurre hora a hora si metes comida tibia frente a comida hirviendo",
+      "level": 2,
+      "paragraphs": [
+        "Los alimentos pierden temperatura dentro de un termo a un ritmo aproximado de 4 °C a 6 °C por hora (dependiendo del modelo y del ambiente exterior). Además, el propio metal frío de la pared interior absorbe de golpe otros 8–10 °C si no has precalentado el termo.",
+        "Por eso, la temperatura inicial de envasado lo decide todo: si partes de 60 °C en un termo frío, al cabo de 5 horas la comida estará a 30–35 °C, tibia y dentro de la zona de peligro microbiológico (entre 5 °C y 60 °C)."
+      ],
+      "table": {
+        "caption": "Evolución térmica estimada en un food jar de 470 ml según preparación inicial",
+        "headers": [
+          "Temperatura al meter",
+          "¿Precalentado con agua?",
+          "Temperatura a las 5 h",
+          "Resultado al comer"
+        ],
+        "rows": [
+          ["60 °C (tibia de microondas)", "No (termo a 20 °C)", "34 – 38 °C", "Fría / riesgo bacteriano"],
+          ["75 °C (caliente sin hervir)", "No (termo a 20 °C)", "45 – 50 °C", "Templada / justa"],
+          ["92–96 °C (recién hervida)", "Sí (3 min agua hirviendo)", "66 – 72 °C", "Bien caliente y segura (> 60 °C)"]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-3-pasos-para-7-horas",
+      "heading": "El protocolo exacto en 3 pasos para que llegue ardiendo a mediodía",
+      "level": 2,
+      "paragraphs": [
+        "Seguir este método cada mañana apenas añade dos minutos mientras preparas el desayuno y multiplica el rendimiento real de cualquier termo sólido."
+      ],
+      "bullets": [
+        "1. Hierve agua (en hervidor eléctrico o cazo), llena el termo vacío hasta el borde, cierra la tapa sin apretar y deja reposar 3–5 minutos.",
+        "2. Mientras tanto, calienta la comida en un cazo removiendo hasta que alcance ebullición suave (90–98 °C) de forma uniforme —evita calentar solo en microondas porque deja bolsas frías.",
+        "3. Vacía el agua caliente del termo, introduce la comida hirviendo al instante llenando al menos el 85 % del volumen y cierra hermético."
+      ]
+    },
+    {
+      "id": "por-que-microondas-engana-en-termos",
+      "heading": "Por qué calentar en microondas suele arruinar el resultado del termo",
+      "level": 2,
+      "paragraphs": [
+        "El microondas calienta de forma desigual por bolsas de agua y grasa: la salsa exterior puede burbujear a 90 °C mientras el centro de un trozo de patata, pollo o albóndiga sigue a 45 °C. Al mezclar todo dentro del termo, la temperatura media cae en picado a los diez minutos.",
+        "Si no tienes tiempo de usar cazo y debes recurrir al microondas, calienta en dos tandas de 90 segundos removiendo bien entre medias para igualar la temperatura de todo el plato por encima de 85–90 °C."
+      ],
+      "callout": {
+        "label": "Seguridad alimentaria (zona > 60 °C)",
+        "text": "Las agencias de seguridad alimentaria recomiendan mantener la comida caliente por encima de 60 °C hasta el momento del consumo para impedir la proliferación de bacterias como Bacillus cereus en arroz o pasta."
+      }
+    },
+    {
+      "id": "comida-seca-vs-comida-con-caldo",
+      "heading": "El otro secreto: la densidad térmica de guisos frente a comida seca",
+      "level": 2,
+      "paragraphs": [
+        "El agua retiene muchísima más energía térmica por gramo que el aire. Un plato seco (como pechuga empanada o arroz blanco suelto) deja cientos de huecos de aire entre trozos y se enfría mucho antes que unas lentejas, crema de calabaza, garbanzos o pasta con abundante salsa de tomate."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se enfría mi comida en el termo en solo 3 horas si el termo es bueno?",
+      "answer": "En el 90 % de los casos se debe a dos errores: no haber precalentado el acero interior con agua hirviendo antes de llenar, o haber metido la comida tibia (~60–70 °C) desde un microondas en lugar de hirviendo (> 90 °C)."
+    },
+    {
+      "question": "¿Se puede meter arroz o pasta en un termo de comida?",
+      "answer": "Sí, pero procura que lleven salsa o caldo caliente y mételos recién hervidos tras precalentar el termo para que se mantengan por encima de 60 °C hasta la hora de comer."
+    },
+    {
+      "question": "¿Es malo dejar la comida en un termo más de 6 horas si bajó de 60 °C?",
+      "answer": "Si la comida ha pasado más de 2 horas en la franja tibia entre 5 °C y 60 °C, aumenta el riesgo de crecimiento bacteriano. Si sabes que comerás 8–9 horas después, usa un termo de boca media (7 cm) lleno al 90 % con alimento hirviendo."
+    },
+    {
+      "question": "¿Qué hago si mi termo nuevo no mantiene el calor ni precalentándolo?",
+      "answer": "Comprueba si la pared exterior del termo se calienta al tacto tras llenarlo de agua hirviendo: si el metal exterior quema, el sello de vacío está defectuoso y debes tramitar la garantía."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "thermos-stainless-king-food-jar-analisis-opiniones",
+    "stanley-classic-food-jar-spork-analisis"
+  ]
+}

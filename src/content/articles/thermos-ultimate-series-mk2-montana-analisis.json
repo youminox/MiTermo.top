@@ -1,0 +1,267 @@
+{
+  "id": 204,
+  "slug": "thermos-ultimate-series-mk2-montana-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termos-clasicos-montana-mate",
+  "title": "Thermos Ultimate Series MK2: Análisis de Alpinismo Ultraligero",
+  "metaDescription": "Análisis del termo técnico de montaña Thermos Ultimate Series (500 y 900 ml): peso récord de 390 g, protectores de silicona para guantes y retención extrema bajo cero.",
+  "primaryKeyword": "thermos ultimate series mk2 montana analisis",
+  "secondaryKeywords": [
+    "termo alpinismo ligero",
+    "thermos ultimate opiniones",
+    "mejor termo nieve alta montaña"
+  ],
+  "searchIntentSummary": "Análisis comercial del Thermos Ultimate Series MK2.",
+  "amazonBrandsModels": [
+    "Thermos Ultimate Series MK2",
+    "Montbell Alpine Thermo",
+    "Esbit VF1000ML"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1430,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "thermosSpecBadge": {
+    "capacitySpec": "900 ml (también 500 ml)",
+    "hotColdHours": "24 h caliente / 24 h frío (extremo)",
+    "materialGrade": "Acero 18/8 pared fina + aros silicona",
+    "lidType": "Tapón rosca doble paso sin muelle",
+    "cupHolderFit": "No (diámetro 80 mm)"
+  },
+  "directAnswer": "El Thermos Ultimate Series MK2 de 900 ml es el referente técnico para alpinismo, esquí de travesía y alta montaña invernal: pesa solo 390 gramos vacío (un 26 % menos que un termo clásico de 1 L), mantiene bebidas calientes 24 horas bajo cero y prescinde de botones con muelles que puedan congelarse, sustituyéndolos por un tapón roscado de alta fricción manipulable con manoplas.",
+  "comparisonTable": {
+    "caption": "Thermos Ultimate Series MK2 (900 ml) frente a sus rivales de alta montaña",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Peso vacío",
+      "Aros silicona / guantes",
+      "Tipo de tapón",
+      "Precio Amazon"
+    ],
+    "rows": [
+      [
+        "Thermos Ultimate Series MK2",
+        "900 ml",
+        "390 g",
+        "Sí (cuerpo + base + tapa)",
+        "Rosca simple media vuelta",
+        "44–52 €"
+      ],
+      [
+        "Montbell Alpine Thermo Bottle",
+        "900 ml",
+        "380 g",
+        "Opcional (base goma)",
+        "Rosca hexagonal alto agarre",
+        "48–60 €"
+      ],
+      [
+        "Esbit VF1000ML Vacuum Flask",
+        "1,000 ml",
+        "590 g",
+        "No (acabado rugoso)",
+        "Botón + rosca secundaria",
+        "28–36 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos Ultimate Series MK2 (900 ml)",
+      "badge": "Estándar de alpinismo ligero",
+      "bestFor": "Alpinistas, esquiadores de montaña y senderistas invernales que cuentan cada gramo y operan con guantes a temperaturas bajo cero.",
+      "capacitySpec": "900 ml (disponible también en 500 ml con 280 g)",
+      "thermalSpec": "24 h caliente / 24 h frío incluso en ambiente gélido",
+      "priceRange": "44–52 €",
+      "keySpecs": [
+        "Peso ultraligero de 390 g vacío en 900 ml (sin aros protectores baja aún más)",
+        "Dos anillos de silicona amortiguadores en cuerpo y base + tapa antideslizante",
+        "Tapón de rosca de doble paso de media vuelta: sin resortes que se congelen",
+        "Doble taza/vaso o taza exterior con banda de goma para agarrar con guantes gruesos"
+      ],
+      "pros": [
+        "Relación peso-rendimiento térmico difícil de igualar en 900 ml",
+        "Se abre y se sirve fácilmente con guantes o manoplas de nieve sin que resbale",
+        "Cero piezas mecánicas complejas propensas a congelarse por escarcha"
+      ],
+      "cons": [
+        "Precio notablemente superior a un termo de senderismo convencional",
+        "Al usar chapa de acero más delgada para ahorrar peso, conviene no quitar los aros de silicona"
+      ],
+      "analysis": "El Thermos Ultimate Series MK2 (conocido en algunos mercados como Yamasen o FFX-901) no es un termo urbano maquillado para la montaña: nació de la colaboración con alpinistas japoneses que necesitaban hidratación caliente en invernales sin cargar 750 gramos de metal vacío. Para lograr los 390 gramos en 900 ml, Thermos adelgazó las paredes de acero 18/8 manteniendo una cámara de vacío de altísima eficiencia con recubrimiento interno reflectante. Como contrapartida a esa ligereza, añadió anillos desmontables de silicona en la base y el cuello que absorben golpes contra crampones, piolets o roca dentro de la mochila y evitan que el metal helado resbale en tus manos. Su tapón es otra obra maestra de simplicidad: una rosca de doble entrada que gira suave incluso con hielo en los guantes y tiene canales laterales para servir el líquido sin desmontarlo por completo. No tiene botones ni muelles internos que puedan bloquearse a -15 °C. Si subes a la nieve de verdad, cada euro extra se amortiza en peso y fiabilidad.",
+      "queryES": "Thermos Ultimate Series 900 ml",
+      "queryUS": "Thermos Ultimate Flask 900ml"
+    },
+    {
+      "name": "Montbell Alpine Thermo Bottle (0.9 L)",
+      "badge": "Rival directo japonés",
+      "bestFor": "Alpinistas minimalistas que buscan el peso más bajo posible (380 g) y un tapón hexagonal de fácil giro.",
+      "capacitySpec": "900 ml (también 500 ml y 750 ml)",
+      "thermalSpec": "24 h caliente (desde 95 °C hasta >60 °C a las 24 h)",
+      "priceRange": "48–60 €",
+      "keySpecs": [
+        "Peso de 380 g en 900 ml con paredes ultraligeras",
+        "Tapón hexagonal de 6 caras diseñado para girar con manoplas",
+        "Bandeja interna de silicona en la base y acabado mate antideslizante"
+      ],
+      "pros": [
+        "Ligereza extrema equivalente al Thermos Ultimate",
+        "Retención térmica sobresaliente en pruebas de frío intenso"
+      ],
+      "cons": [
+        "Disponibilidad más limitada y precio algo mayor en Amazon España",
+        "Sin aro protector de silicona en el cuerpo superior"
+      ],
+      "analysis": "El Montbell Alpine Thermo Bottle es el único competidor que mira de tú a tú al Thermos Ultimate Series MK2 en peso y rendimiento bajo cero. Su diseño hexagonal en la taza superior facilita mucho hacer palanca con manoplas húmedas. Sin embargo, el Thermos Ultimate resulta más fácil de encontrar en Amazon Europa y sus anillos de silicona integrados ofrecen mejor protección lateral en mochilas cargadas de material duro.",
+      "queryES": "Montbell Alpine Thermo Bottle 0.9L",
+      "queryUS": "Montbell Alpine Thermo Bottle 900ml"
+    },
+    {
+      "name": "Esbit Vacuum Flask VF1000ML (1 L)",
+      "badge": "Alternativa económica",
+      "bestFor": "Excursionistas de fin de semana o raquetas de nieve con presupuesto ajustado que no necesitan ahorrar 200 g.",
+      "capacitySpec": "1,000 ml",
+      "thermalSpec": "24 h caliente",
+      "priceRange": "28–36 €",
+      "keySpecs": [
+        "Incluye dos tapones (botón y rosca clásica) y dos tazas apilables",
+        "Acabado negro rugoso antideslizante",
+        "Acero inoxidable 18/8 libre de BPA"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que el Thermos Ultimate",
+        "Viene muy completo con dos tapones y doble vaso"
+      ],
+      "cons": [
+        "Pesa 590 g vacío (200 g más que el Thermos Ultimate)",
+        "Sin protecciones de goma en la base"
+      ],
+      "analysis": "Si tus salidas invernales son rutas de un día sin grandes desniveles técnicos, el Esbit de 1 litro ofrece una retención térmica muy digna por unos 30 euros. Eso sí, carga con 200 gramos extra de acero en comparación con el Thermos Ultimate Series MK2 y carece de las bandas de silicona específicas para guantes.",
+      "queryES": "Esbit termo 1 litro VF1000ML",
+      "queryUS": "Esbit Vacuum Flask 1L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-390g-importan",
+      "heading": "Por qué bajar de 550 g a 390 g cambia tu mochila de invierno",
+      "level": 2,
+      "paragraphs": [
+        "En rutas estivales cargamos agua en bolsas flexibles o botellas de plástico de 35 gramos, pero en invierno el agua en tubos o botellas simples se congela en menos de dos horas. Un termo metálico pasa a ser obligatorio para hidratarse y evitar hipotermia, pero los modelos clásicos de 1 litro pesan entre 550 y 800 gramos vacíos.",
+        "El Thermos Ultimate Series MK2 reduce ese lastre a 390 gramos en la versión de 900 ml (y apenas 280 gramos en la de 500 ml). En una jornada de esquí de montaña o corredor invernal donde ya llevas crampones, piolet, pala y ARVA, ahorrar 250-350 gramos en el termo equivale a eliminar peso muerto sin sacrificar un grado de calor."
+      ],
+      "bullets": [
+        "Versión 900 ml: 390 g con protectores de silicona (~360 g si se retiran).",
+        "Versión 500 ml: 280 g, ideal para salidas rápidas o como segundo termo individual.",
+        "Diámetro estrecho de 80 mm: encaja en bolsillos laterales o fundas porta-botellas de mochila."
+      ]
+    },
+    {
+      "id": "diseno-para-guantes-y-hielo",
+      "heading": "Operativa con guantes gruesos y tapón libre de congelación",
+      "level": 2,
+      "paragraphs": [
+        "Cualquiera que haya intentado pulsar un botón pequeño de termo en una arista ventosa a -12 °C sabe dos cosas: primero, con manoplas es casi imposible acertar; segundo, si quedó una gota de té en el muelle interior del pulsador, se congela y bloquea el mecanismo hasta que vuelves al refugio.",
+        "El Ultimate Series MK2 elimina ese riesgo con un tapón de rosca de dos piezas y canales de vertido laterales. Basta girar media vuelta la tapa-taza exterior (rodeada de una banda de silicona antideslizante) y luego media vuelta el tapón interno (también texturizado) para servir un chorro limpio sin quitar el tapón entero ni exponer las manos al frío."
+      ],
+      "callout": {
+        "label": "Tip de alta montaña",
+        "text": "Si vas a vivaquear o hacer travesía de varios días, lleva el termo dentro de la mochila rodeado por la chaqueta de plumas o un calcetín grueso de lana: el aislamiento adicional del tejido reduce aún más el gradiente térmico exterior a -20 °C."
+      }
+    },
+    {
+      "id": "proteccion-silicona-paredes-finas",
+      "heading": "Paredes finas y aros de silicona: el equilibrio entre peso y dureza",
+      "level": 2,
+      "paragraphs": [
+        "No hay magia en metalurgia: para bajar 150 gramos respecto al Thermos Light & Compact manteniendo el mismo volumen, el acero exterior del Ultimate Series es más delgado. Eso lo hace ligeramente más sensible a abolladuras puntuales si golpea una roca viva sin protección.",
+        "Por eso los anillos de silicona de la base y del cuerpo superior no son un adorno estético: absorben los impactos en los puntos de apoyo críticos y evitan que el cilindro se deslice sobre hielo o nieve dura cuando lo apoyas para servir."
+      ],
+      "table": {
+        "caption": "Comparativa interna Thermos: Light & Compact vs Ultimate Series MK2",
+        "headers": [
+          "Característica",
+          "Thermos Light & Compact 1 L",
+          "Thermos Ultimate MK2 900 ml"
+        ],
+        "rows": [
+          [
+            "Peso vacío",
+            "530 g",
+            "390 g"
+          ],
+          [
+            "Capacidad",
+            "1,000 ml",
+            "900 ml"
+          ],
+          [
+            "Tipo de tapón",
+            "Botón pulsador Push-Button",
+            "Rosca media vuelta (sin muelle)"
+          ],
+          [
+            "Protección antigolpes",
+            "Acero desnudo",
+            "2 anillos silicona + banda en tapa"
+          ],
+          [
+            "Entorno óptimo",
+            "Senderismo, coche, familia",
+            "Alpinismo, esquí travesía, frío extremo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mantenimiento-y-juntas",
+      "heading": "Limpieza de juntas y repuestos disponibles",
+      "level": 2,
+      "paragraphs": [
+        "Al carecer de muelles y válvulas complejas, el mantenimiento del Ultimate Series MK2 es rapidísimo. Solo debes retirar las juntas de silicona del tapón roscado tras usar caldos o infusiones dulces, lavar a mano con agua tibia y jabón neutro, y dejar secar boca abajo.",
+        "Nunca lo metas en el lavavajillas ni uses estropajos metálicos sobre la pared interior para no comprometer el acabado reflectante interno ni las soldaduras."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre 500 ml y 900 ml (o un termo clásico)",
+    "paragraphs": [
+      "El Thermos Ultimate Series MK2 es una herramienta técnica especializada. Si buscas un termo para llevar en el maletero del coche, ir de picnic o hacer rutas sencillas de bosque, el Thermos Light & Compact de 1 litro cuesta menos dinero y su tapón de botón es más cómodo en el día a día.",
+      "En cambio, si practicas esquí de montaña, raquetas de alta cota, cascadas de hielo o ascensiones invernales donde el peso de la mochila y la fiabilidad bajo cero son críticos, el Ultimate Series MK2 de 900 ml es una de las mejores inversiones de equipo que puedes hacer.",
+      "El tamaño de 900 ml es el estándar ideal para una jornada invernal individual (permite dos o tres paradas de té o caldo caliente), mientras que el de 500 ml encaja en salidas rápidas de medio día o carreras de trail invernal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Thermos Ultimate Series MK2 sirve para llevar en bici o portavasos?",
+      "answer": "Su diámetro exterior es de unos 80 mm (contando el aro de silicona), por lo que es ligeramente ancho para portabidones estándar de bicicleta de carretera (74 mm) y portavasos estrechos de coche, aunque entra en portabidones ajustables de bikepacking."
+    },
+    {
+      "question": "¿Se puede quitar el tapón interior por completo para limpiarlo?",
+      "answer": "Sí, el tapón de doble paso se desenrosca por completo en apenas dos vueltas, dejando una boca limpia para enjuagar o meter un cepillo de botellas sin obstáculos."
+    },
+    {
+      "question": "¿Cuánto baja la temperatura del agua en 24 horas a -10 °C?",
+      "answer": "Si precalientas el termo con agua hirviendo durante 2 minutos y lo llenas al máximo con líquido a 95 °C, tras 12 horas en ambiente bajo cero el líquido se mantiene en torno a 75 °C y a las 24 horas sigue cerca de 55-60 °C."
+    },
+    {
+      "question": "¿Se venden tapones o anillos de silicona de repuesto?",
+      "answer": "Sí, Thermos ofrece tapones de recambio y juntas compatibles para la serie Ultimate / FFX en distribuidores de montaña y Amazon."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-clasicos-1-litro-montana",
+    "mejores-termos-para-mate-pico-cebador-amazon",
+    "como-funciona-aislamiento-al-vacio-doble-pared",
+    "como-precalentar-templar-termo-ganar-horas-calor"
+  ]
+}

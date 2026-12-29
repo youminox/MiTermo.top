@@ -1,0 +1,185 @@
+{
+  "id": 23,
+  "slug": "temperatura-exacta-echar-cafe-en-termo-viaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-cafe-viaje",
+  "title": "A Qué Temperatura Echar el Café en un Termo para No Quemarte",
+  "metaDescription": "Por qué un termo de alto rendimiento como Zojirushi mantiene el café a > 80 °C durante horas y el rango ideal (62–68 °C) para beberlo con todo su sabor.",
+  "primaryKeyword": "temperatura ideal cafe en termo de viaje",
+  "secondaryKeywords": [
+    "termo mantiene demasiado caliente cafe",
+    "grados ideales cafe especialidad",
+    "enfriar cafe antes cerrar termo"
+  ],
+  "searchIntentSummary": "Guía práctica de temperatura óptima de consumo en termos.",
+  "amazonBrandsModels": [
+    "Zojirushi SM-SD48",
+    "Fellow Carter Move"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Válido para 350 ml a 600 ml",
+    "hotColdHours": "Llenado ideal: 72–76 °C · Consumo óptimo: 60–66 °C",
+    "materialGrade": "Acero 18/8 al vacío / Cerámico",
+    "lidType": "Tapas de boquilla directa o rosca",
+    "cupHolderFit": "No aplica"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La temperatura ideal para echar el café en un termo de viaje moderno es entre 72 °C y 76 °C si vas a beberlo durante las próximas 3 o 4 horas, y entre 82 °C y 86 °C únicamente si planeas tomarlo más de 6 horas después. El rango óptimo de degustación humana está entre 60 °C y 66 °C; cerrar un termo como Zojirushi con café a 92 °C provoca quemaduras y acelera el sabor amargo.",
+  "comparisonTable": {
+    "caption": "Temperatura recomendada de llenado según cuándo vayas a beber el café",
+    "headers": [
+      "Momento de consumo",
+      "Temperatura al cerrar el termo",
+      "Temperatura estimada al beber",
+      "Consejo práctico"
+    ],
+    "rows": [
+      [
+        "En los próximos 30–90 min (coche/metro)",
+        "68 °C – 72 °C",
+        "62 °C – 66 °C",
+        "Dejar destapado 3–4 min tras extraer"
+      ],
+      [
+        "Entre 2 y 5 horas después (oficina)",
+        "74 °C – 78 °C",
+        "61 °C – 67 °C",
+        "Sin precalentar el termo previamente"
+      ],
+      [
+        "Más de 6–8 horas después (viaje/turno)",
+        "85 °C – 90 °C",
+        "65 °C – 72 °C",
+        "Precalentar el termo con agua caliente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zojirushi SM-SD48 One-Touch (480 ml)",
+      "badge": "Máxima retención térmica",
+      "bestFor": "Quienes necesitan beber café caliente 8 a 12 horas después de prepararlo",
+      "capacitySpec": "480 ml",
+      "thermalSpec": "≥ 71 °C tras 6 horas",
+      "priceRange": "36 € – 44 €",
+      "keySpecs": [
+        "Pared de vacío de 1 mm que pierde apenas 2–3 °C por hora",
+        "Apertura en dos tiempos para liberar presión de vapor",
+        "Peso ligero de 205 gramos"
+      ],
+      "pros": [
+        "Mantiene temperatura de consumo incluso al final de la jornada laboral",
+        "Boquilla de plástico suave que no quema los labios como el acero"
+      ],
+      "cons": [
+        "Si lo llenas a 92 °C para beberlo en una hora, te quemarás el paladar",
+        "Exige dejar enfriar el café antes de cerrar si lo tomas pronto"
+      ],
+      "analysis": "El Zojirushi SM-SD48 es el ejemplo perfecto de por qué la temperatura de llenado importa tanto. Al perder apenas entre 2 y 3 °C por hora, si viertes café recién hecho en cafetera de filtro a 90 °C y cierras la tapa de inmediato, dos horas después seguirá a 84 °C, una temperatura dolorosa para la lengua. Ajustando el llenado a unos 74 °C disfrutarás del café en su punto exacto durante toda la mañana.",
+      "queryES": "Zojirushi SM-SD48",
+      "queryUS": "Zojirushi SM-SD48"
+    },
+    {
+      "name": "Fellow Carter Move Mug (355 ml)",
+      "badge": "Mejor control sensorial",
+      "bestFor": "Beber café de especialidad a temperatura óptima sin notas amargas",
+      "capacitySpec": "355 ml (12 oz) / 473 ml (16 oz)",
+      "thermalSpec": "12 h caliente / 24 h frío",
+      "priceRange": "34 € – 40 €",
+      "keySpecs": [
+        "Interior cerámico True Taste que protege los aromas dulces",
+        "Boca ancha desenroscable que facilita enfriar el café al abrir",
+        "Rejilla Snap-In antisalpicaduras"
+      ],
+      "pros": [
+        "Al desenroscar la tapa en la oficina, libera calor rápido si quedó muy caliente",
+        "No altera la percepción del dulzor al bajar de 65 °C"
+      ],
+      "cons": [
+        "Requiere dos manos para abrir la tapa de rosca",
+        "Algo más pesado que el Zojirushi"
+      ],
+      "analysis": "La boca ancha de la Fellow Carter Move Mug ofrece una ventaja práctica frente a los termos de boquilla estrecha: cuando llegas al trabajo, puedes desenroscar la tapa y dejarla apoyada dos minutos para que la superficie líquida disipe el exceso de calor y baje al rango de 62–65 °C donde el café expresa mejor su dulzor.",
+      "queryES": "Fellow Carter Move Mug",
+      "queryUS": "Fellow Carter Move Mug"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-te-quemas-con-termos-modernos",
+      "heading": "Por qué los termos actuales mantienen el café demasiado caliente",
+      "level": 2,
+      "paragraphs": [
+        "Una cafetera de filtro o una italiana moka extrae el café entre 90 °C y 96 °C, mientras que un espresso sale del portafiltro alrededor de 88 °C. En una taza abierta de porcelana, la evaporación y la convección bajan esa temperatura unos 15 °C en apenas cuatro minutos, dejándola lista para beber.",
+        "Cuando viertes ese mismo líquido en un termo de doble pared al vacío con recubrimiento de cobre interno y cierras la tapa al instante, cortas de golpe la evaporación. Los modelos de gama alta apenas pierden entre 2 °C y 4 °C por hora, manteniendo la bebida en zona de quemadura (por encima de 70 °C) durante medio día."
+      ]
+    },
+    {
+      "id": "rango-ideal-para-salud-y-sabor",
+      "heading": "El rango exacto de 60 °C a 66 °C: mejor sabor y seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Las papilas gustativas humanas pierden sensibilidad por encima de 68 °C; a partir de esa cifra el cerebro prioriza la alerta térmica sobre los matices aromáticos, por eso el café ardiendo sabe plano y amargo. Además, beber habitualmente líquidos por encima de 65 °C irrita la mucosa del esófago.",
+        "Los catadores profesionales evalúan el café cuando desciende entre 65 °C y 55 °C, porque es el intervalo donde emergen los azúcares naturales del grano, la acidez frutal resulta equilibrada y puedes dar un sorbo normal sin aspirar aire para enfriarlo."
+      ],
+      "bullets": [
+        "Por encima de 72 °C: riesgo de quemadura en lengua y aceleración de sabor amargo.",
+        "Entre 60 °C y 66 °C: punto dulce ideal para beber directo de la boquilla.",
+        "Entre 50 °C y 59 °C: excelente para apreciar notas florales en café filtrado."
+      ]
+    },
+    {
+      "id": "metodos-rapidos-para-ajustar-temperatura-sin-termometro",
+      "heading": "Cómo acertar con la temperatura cada mañana sin termómetro",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta medir grados con un termómetro digital antes de salir de casa. Basta con aplicar tres ajustes sencillos según tu termo y el tiempo que tardarás en beberlo:",
+        "Si vas a tomar el café en los siguientes 60 a 90 minutos, deja el termo destapado entre 3 y 5 minutos sobre la encimera mientras recoges tus cosas, o añade un solo cubito de hielo pequeño (unos 15 g) justo antes de cerrar la tapa. Ese cubito fundido rebaja la temperatura inicial unos 8 °C sin aguar apenas un café de 350–400 ml."
+      ],
+      "callout": {
+        "label": "Evita el efecto geiser en tapas de botón",
+        "text": "Si cierras un termo antifugas con café a 92 °C, el vapor saturado aumenta la presión interna. Espera al menos 60 segundos con la tapa abierta o abre la boquilla mirando hacia un lado para evitar microsalpicaduras."
+      }
+    },
+    {
+      "id": "cuando-si-conviene-precalentar-el-termo",
+      "heading": "Cuándo sí conviene precalentar el termo con agua hirviendo",
+      "level": 2,
+      "paragraphs": [
+        "El clásico consejo de llenar el termo con agua hirviendo 2 minutos antes de echar el café solo tiene sentido en invierno al aire libre, en excursiones de montaña o cuando vas a tardar más de 6 horas en beberlo.",
+        "Para el trayecto diario en coche u oficina, omitir el precalentamiento juega a tu favor: la pared interior de acero frío absorbe de forma natural entre 4 °C y 6 °C iniciales, acercando el café más rápido a su temperatura óptima de consumo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es malo echar agua o café hirviendo en un termo de acero inoxidable?",
+      "answer": "El acero inoxidable 18/8 y la silicona alimentaria soportan perfectamente los 100 °C sin dañarse. El único problema de cerrar el termo con líquido hirviendo es la sobrepresión interna de vapor y el riesgo de quemarte al beber horas después."
+    },
+    {
+      "question": "¿Cómo enfrío el café dentro del termo si ya estoy en la oficina y sigue ardiendo?",
+      "answer": "Deja la tapa completamente desenroscada durante 5 minutos en tu escritorio. Al retirar el tapón, el calor escapa por convección mucho más rápido que bebiendo a sorbos por la boquilla estrecha."
+    },
+    {
+      "question": "¿Cuánto baja la temperatura al añadir leche fría del frigorífico?",
+      "answer": "Añadir 50 ml de leche fría (a 5 °C) a 250 ml de café recién hecho (a 88 °C) estabiliza la mezcla alrededor de 74 °C, dejándola en un punto excelente para cerrar el termo y beber durante las próximas 3 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "contigo-west-loop-autoseal-analisis-opiniones",
+    "zojirushi-sm-sd-one-touch-analisis-opiniones"
+  ]
+}

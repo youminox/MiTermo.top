@@ -1,0 +1,226 @@
+{
+  "id": 52,
+  "slug": "chillys-original-bottle-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "botellas-diseno-materiales-especiales",
+  "title": "Chilly's Original Bottle: Análisis del Clásico Estampado",
+  "metaDescription": "Evaluación de la botella Chilly's Original de cuello estrecho y estampados icónicos: retención 24 h frío / 12 h calor, packaging regalo y durabilidad.",
+  "primaryKeyword": "chillys original bottle analisis opiniones",
+  "secondaryKeywords": [
+    "chillys original opiniones",
+    "botella chillys regalo",
+    "chillys 500 ml cuello estrecho"
+  ],
+  "searchIntentSummary": "Reseña individual de la Chilly's Original Bottle.",
+  "amazonBrandsModels": [
+    "Chilly's Original Bottle",
+    "Chilly's Series 2",
+    "S'well Original"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "260 ml / 500 ml / 750 ml",
+    "hotColdHours": "12 h calor / 24 h frío",
+    "materialGrade": "Acero inoxidable 18/8 (AISI 304) sin BPA",
+    "lidType": "Tapón metálico de rosca estanca (cuello 33 mm)",
+    "cupHolderFit": "Sí en 260 ml y 500 ml (70 mm de diámetro)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Chilly's Original Bottle sigue siendo la mejor opción si buscas una botella térmica con estampados artísticos icónicos, presentación en tubo rígido lista para regalar y un diámetro esbelto de 70 mm que cabe en portabidones de bicicleta y mochilas ajustadas. Ofrece las mismas 24 horas de frío y 12 de calor que la Series 2 a un precio inferior, aunque su acabado lacado es más sensible a los golpes y carece de asa y base de goma.",
+  "comparisonTable": {
+    "caption": "Chilly's Original frente a Chilly's Series 2 y S'well Original (500 ml)",
+    "headers": [
+      "Modelo",
+      "Diámetro base",
+      "Boca / cuello",
+      "Retención térmica",
+      "Acabado exterior",
+      "Packaging regalo"
+    ],
+    "rows": [
+      [
+        "Chilly's Original (500 ml)",
+        "70 mm",
+        "Estrecha (33 mm)",
+        "12 h calor / 24 h frío",
+        "Lacado o mate + estampados",
+        "Sí (tubo cilíndrico rígido)"
+      ],
+      [
+        "Chilly's Series 2 (500 ml)",
+        "75 mm",
+        "Media con collarín suave",
+        "12 h calor / 24 h frío",
+        "Pintura en polvo texturizada",
+        "Caja minimalista reciclable"
+      ],
+      [
+        "S'well Original (500 ml)",
+        "71 mm",
+        "Estrecha (33 mm)",
+        "18 h calor / 36 h frío",
+        "Lacado brillante / madera / piedra",
+        "Caja cartón estándar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chilly's Original Bottle (500 ml)",
+      "badge": "Icono de regalo y estampados",
+      "bestFor": "Regalos elegantes, uso en bicicleta urbana y amantes de diseños ilustrados",
+      "capacitySpec": "500 ml (disponible 260 ml y 750 ml)",
+      "thermalSpec": "12 h calor / 24 h frío (doble pared acero 18/8)",
+      "priceRange": "24 € – 32 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 (304) interior y exterior libre de BPA",
+        "Diámetro estrecho de 70 mm compatible con portabidones de bici",
+        "Cuello estrecho de 33 mm antiderrames al beber en movimiento",
+        "Más de 40 diseños (Emma Bridgewater, tropical, mármol, pastel y neón)"
+      ],
+      "pros": [
+        "Presentación impecable en cilindro de cartón grueso ideal para regalar sin envolver",
+        "Más económica que la Series 2 manteniendo idéntica capacidad térmica",
+        "Cierre 100 % hermético incluso con bebidas con gas"
+      ],
+      "cons": [
+        "La boca de 33 mm no admite cubitos de hielo grandes",
+        "Los modelos estampados con barniz brillante se rayan con facilidad si rozan llaves"
+      ],
+      "analysis": "La Chilly's Original fue la botella que popularizó el formato térmico de cuello estrecho en toda Europa. Su éxito no es casualidad: el diámetro de 70 mm se adapta con naturalidad a manos pequeñas, portavasos estrechos de coches antiguos y jaulas de bicicleta, mientras que la boca de 33 mm permite beber caminando sin mojarse la camisa. A nivel térmico cumple con nota: llena de agua con hielo picado a las ocho de la mañana, conserva el agua fresca hasta la mañana siguiente sin una gota de condensación exterior. Sus puntos débiles frente a diseños más modernos son la ausencia de asa de transporte, el golpe metálico seco al apoyarla sobre mesas y una pintura exterior que requiere algo de mimo en los modelos ilustrados.",
+      "queryES": "Chillys Original Bottle 500 ml",
+      "queryUS": "Chillys Original Bottle 500ml"
+    },
+    {
+      "name": "Chilly's Series 2 Bottle (500 ml)",
+      "badge": "Evolución ergonómica",
+      "bestFor": "Uso intensivo diario en oficina donde prima la comodidad al beber",
+      "capacitySpec": "500 ml",
+      "thermalSpec": "12 h calor / 24 h frío",
+      "priceRange": "34 € – 42 €",
+      "keySpecs": [
+        "Collarín antimicrobiano BioCote",
+        "Base de goma silenciosa y asa integrada",
+        "Pintura en polvo mate ultrarresistente"
+      ],
+      "pros": [
+        "Mucho más resistente a arañazos que los estampados lacados de la Original",
+        "No suena al posarla sobre escritorios"
+      ],
+      "cons": [
+        "Catálogo de estampados artísticos más reducido",
+        "Cuesta unos 10 € más que la Original"
+      ],
+      "analysis": "Si vas a usar la botella cada día en el trabajo y no te importan los estampados ilustrados, la Series 2 corrige los roces de la Original gracias a su pintura en polvo, su base de goma y su asa integrada. Sin embargo, para regalar o para portabidones estrechos de 70 mm, la Original conserva todo su sentido.",
+      "queryES": "Chillys Series 2 500 ml",
+      "queryUS": "Chillys Series 2 500ml"
+    },
+    {
+      "name": "S'well Original Bottle (500 ml)",
+      "badge": "Alternativa con triple pared",
+      "bestFor": "Quienes buscan máxima retención de frío en verano (36 horas)",
+      "capacitySpec": "500 ml (17 oz)",
+      "thermalSpec": "18 h calor / 36 h frío (triple capa con cobre)",
+      "priceRange": "35 € – 45 €",
+      "keySpecs": [
+        "Tecnología Therma-S'well de triple capa con revestimiento de cobre",
+        "Silueta tipo botella clásica de 71 mm de diámetro",
+        "Acabados efecto mármol, madera y lacados premium"
+      ],
+      "pros": [
+        "Supera en 12 horas de frío a la Chilly's Original gracias a su capa de cobre",
+        "Estética muy elegante para escritorio o gimnasio"
+      ],
+      "cons": [
+        "Precio más alto y menor disponibilidad de recambios en España",
+        "Misma boca estrecha difícil de cepillar por dentro sin cepillo largo"
+      ],
+      "analysis": "La S'well Original comparte la silueta clásica de cuello estrecho con Chilly's, pero añade una lámina de cobre en la cámara de vacío que estira el frío hasta las 36 horas. Es una gran alternativa si priorizas la retención térmica extrema en verano, aunque su precio suele ser superior y ofrece menos estampados juveniles.",
+      "queryES": "Swell botella termica 500 ml",
+      "queryUS": "Swell Original 17 oz insulated bottle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuello-estrecho-33-mm-pros-y-contras",
+      "heading": "La realidad del cuello estrecho de 33 mm: hielo y limpieza",
+      "level": 2,
+      "paragraphs": [
+        "El cuello estrecho de la Chilly's Original es su mayor virtud al beber en marcha y su principal limitación al prepararla en casa. Con 33 mm de diámetro interior, los cubitos de hielo cúbicos grandes del congelador doméstico no caben por la boca; necesitarás hielo picado, cubitos pequeños de silicona o enfriar el agua previamente en una jarra de nevera.",
+        "Para limpiarla a fondo, una esponja normal no entra por el cuello. Necesitarás un cepillo limpiabotellas de mango largo y cerdas suaves de nylon (o silicona) para alcanzar la base y evitar que queden restos si alguna vez metes té o café."
+      ],
+      "callout": {
+        "label": "Compatibilidad con hielo",
+        "text": "Si quieres usar cubitos grandes de gasolinera o bandeja estándar, elige botellas de boca media/ancha (como Hydro Flask Standard Mouth o Chilly's Series 2, aunque en esta última también entran justos los cubitos medianos)."
+      }
+    },
+    {
+      "id": "pintura-estampados-vs-mate",
+      "heading": "Durabilidad del acabado: estampados lacados frente a colores mate",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la propia gama Chilly's Original hay dos mundos en resistencia superficial. Las ediciones con estampados artísticos (flores, cactus, mármol, dinosaurios) llevan una transferencia gráfica protegida por barniz. Si se caen sobre asfalto o viajan sueltas con llaves metálicas, el barniz puede saltar dejando ver el acero plateado.",
+        "En cambio, los modelos lisos de la línea Matte (negro mate, azul marino mate, verde oliva) resisten mucho mejor los roces diarios en mochilas escolares o de oficina. Si la compras para un niño o para llevarla en bici, los acabados mate envejecen bastante mejor."
+      ]
+    },
+    {
+      "id": "bebidas-con-gas-y-hermeticidad",
+      "heading": "Estanqueidad con agua con gas y bebidas carbonatadas",
+      "level": 2,
+      "paragraphs": [
+        "Gracias a su tapón macizo con rosca externa de paso fino y junta tórica gruesa de silicona, la Chilly's Original sella de maravilla incluso con agua con gas o refrescos fríos. Al no tener pulsadores ni pajitas con válvulas de escape, la presión interna no fuerza fugas en el bolso.",
+        "Eso sí, llena la botella dejando unos 3 cm libres hasta el borde si llevas bebidas carbonatadas y desenrosca el tapón despacio para liberar el exceso de gas sin salpicaduras."
+      ]
+    },
+    {
+      "id": "accesorios-mosqueton-y-cepillo",
+      "heading": "Accesorios prácticos: fundas, mosquetones y cepillo limpiador",
+      "level": 2,
+      "paragraphs": [
+        "Como la Chilly's Original carece de asa en el tapón, uno de los accesorios más útiles en Amazon es el collarín de silicona con mosquetón que se ajusta bajo el cuello estrecho para colgar la botella de la mochila o el carrito.",
+        "También merece la pena añadir una bota protectora inferior de silicona de 70 mm si quieres evitar que la base pintada se raye o suene sobre la mesa de la oficina."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos de compra para acertar con tu Chilly's Original",
+    "paragraphs": [
+      "El formato de 500 ml (26 cm de alto x 7 cm de diámetro) es el más equilibrado para la mayoría de adultos y adolescentes. El tamaño de 260 ml resulta ideal para bolsos diminutos de paseo o para niños de primaria que solo necesitan un sorbo puntual, mientras que el de 750 ml (30 cm de alto) está pensado para jornadas largas fuera de casa sin perder la compatibilidad con el ancho estándar de mochilas.",
+      "Si vas a comprarla como regalo, la Chilly's Original destaca sobre casi toda la competencia porque llega en un tubo cilíndrico decorado muy robusto que no necesita papel de regalo. Solo recuerda añadir un cepillo limpiabotellas largo si la persona destinataria suele tomar infusiones o café dentro de la botella."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi Chilly's Original no lleva el collarín de la Series 2?",
+      "answer": "Porque pertenecen a dos generaciones distintas. La Chilly's Original mantiene el diseño clásico de cuello estrecho metálico de 33 mm y tapón de rosca exterior, lo que permite que sea más estrecha (70 mm) y más económica que la renovada Series 2."
+    },
+    {
+      "question": "¿Se puede meter café o bebidas calientes en la Chilly's Original?",
+      "answer": "Sí, conserva bebidas calientes hasta 12 horas gracias a su doble pared al vacío de acero 18/8. Sin embargo, ten precaución al beber directamente del cuello metálico si el líquido está por encima de 65 °C, porque el borde de acero se calienta rápido al inclinar la botella."
+    },
+    {
+      "question": "¿Cuánto pesa la Chilly's Original de 500 ml vacía?",
+      "answer": "Pesa aproximadamente 360 gramos vacía y alrededor de 860 gramos llena con medio litro de agua. Es un peso estándar en botellas térmicas de acero inoxidable 18/8 de espesor resistente."
+    },
+    {
+      "question": "¿Se venden tapones de repuesto si pierdo el original?",
+      "answer": "Sí. Tanto en Amazon como en la web oficial de Chilly's existen tapones de recambio de rosca estándar compatibles con los modelos Original de 260 ml, 500 ml y 750 ml, así como juntas tóricas de silicona."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-diseno-ultraligeras-uv",
+    "mejores-botellas-termicas-titanio-vidrio-ceramica",
+    "acero-inoxidable-18-8-vs-18-10-vs-316-termos",
+    "botellas-titanio-vs-acero-inoxidable-comparativa"
+  ]
+}

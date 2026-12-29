@@ -1,0 +1,179 @@
+{
+  "id": 227,
+  "slug": "por-que-no-cerrar-termo-con-cafe-hirviendo-vapor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-cafe-viaje",
+  "title": "Por Qué Nunca Debes Cerrar Herméticamente Café Recién Hervido",
+  "metaDescription": "Física de la presión de vapor de agua a 95 °C dentro de tapas con botón (Autoseal / One-Touch) y el hábito de esperar 60 segundos para evitar quemaduras.",
+  "primaryKeyword": "por que salta liquido al abrir termo cafe muy caliente",
+  "secondaryKeywords": [
+    "presion vapor termo cafe",
+    "termo salpica al apretar boton",
+    "esperar cerrar tapa termo"
+  ],
+  "searchIntentSummary": "Guía de uso seguro para mugs de botón con líquidos hirviendo.",
+  "amazonBrandsModels": [
+    "Contigo West Loop Autoseal",
+    "Zojirushi SM-SD"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Crítico en termos herméticos de 350 a 600 ml",
+    "hotColdHours": "Esperar 60–90 s antes de cerrar la tapa",
+    "materialGrade": "Acero 18/8 con válvula de botón o abatible",
+    "lidType": "Autoseal / One-Touch / Quick Press",
+    "cupHolderFit": "No aplica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando viertes café recién hervido (92–98 °C) en un termo hermético y cierras la tapa al instante, el vapor de agua saturado calienta el aire atrapado arriba y genera sobrepresión positiva. Al pulsar después el botón de una tapa Autoseal o One-Touch, esa presión busca salir de golpe por la boquilla estrecha y puede proyectar gotas hirviendo hacia tu cara o ropa. Esperar 60 segundos con la tapa abierta evita el problema.",
+  "comparisonTable": {
+    "caption": "Comportamiento según la temperatura de cierre y tipo de tapa de café",
+    "headers": [
+      "Tipo de tapa",
+      "Riesgo si cierras a 95 °C inmediato",
+      "Mecanismo de alivio incluido",
+      "Hábito recomendado"
+    ],
+    "rows": [
+      [
+        "Válvula de botón (Contigo Autoseal / Emsa)",
+        "Alto (puede escupir gotas al pulsar)",
+        "Ninguno en reposo",
+        "Esperar 60 s o pulsar lejos de la cara"
+      ],
+      [
+        "Abatible One-Touch (Zojirushi SM-SD)",
+        "Bajo-medio (microsalpicadura en junta)",
+        "Apertura en 2 tiempos con alivio de vapor",
+        "Esperar 60 s y abrir con tapa inclinada"
+      ],
+      [
+        "Rosca simple (Fellow Carter Move)",
+        "Bajo (silbido suave al desenroscar)",
+        "Liberación gradual por rosca",
+        "Desenroscar despacio la primera media vuelta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zojirushi SM-SD48 One-Touch (480 ml)",
+      "badge": "Mejor sistema antigeiser en 2 tiempos",
+      "bestFor": "Evitar salpicaduras de vapor al abrir la tapa en la oficina o el tren",
+      "capacitySpec": "480 ml",
+      "thermalSpec": "12 h caliente (> 71 °C a las 6 h)",
+      "priceRange": "36 € – 44 €",
+      "keySpecs": [
+        "Tapa con liberación escalonada en 2 tiempos que disipa el vapor antes de saltar",
+        "Peso pluma de 205 gramos",
+        "Interior SlickSteel fácil de lavar"
+      ],
+      "pros": [
+        "Reduce al mínimo el riesgo de que salten gotas calientes al pulsar el botón",
+        "Bloqueo lateral seguro para mochila"
+      ],
+      "cons": [
+        "Mantiene el café muy caliente si no lo dejas templar antes",
+        "Lavado a mano recomendado"
+      ],
+      "analysis": "Zojirushi diseñó la bisagra de su tapa One-Touch precisamente para combatir la condensación y la presión de vapor: al presionar el botón, la tapa se levanta primero apenas un milímetro permitiendo que el exceso de presión escape hacia arriba, y un instante después libera la apertura completa de forma suave.",
+      "queryES": "Zojirushi SM-SD48 480 ml",
+      "queryUS": "Zojirushi SM-SD48 16 oz"
+    },
+    {
+      "name": "Contigo West Loop Autoseal 2.0 (470 ml)",
+      "badge": "Más vendido para conducción",
+      "bestFor": "Beber con una mano en coche recordando purgar presión tras el llenado",
+      "capacitySpec": "470 ml",
+      "thermalSpec": "5–7 h caliente / 12 h frío",
+      "priceRange": "26 € – 32 €",
+      "keySpecs": [
+        "Válvula Autoseal automática",
+        "Seguro superior deslizante",
+        "Tapa Easy-Clean abatible"
+      ],
+      "pros": [
+        "Cero derrames si vuelca en el coche",
+        "Muy cómodo para conducir"
+      ],
+      "cons": [
+        "Si se cierra con café hirviendo a 95 °C, retiene presión hasta el primer clic",
+        "Retención térmica moderada frente a Zojirushi"
+      ],
+      "analysis": "En las reseñas de Amazon del Contigo West Loop, casi todas las quejas de 'me salpicó al pulsar el botón' ocurren por el mismo motivo: cerrar la tapa justo al terminar la cafetera italiana o el hervidor y agitarlo caminando. Dejando pasar un minuto antes de enroscar la tapa, la válvula Autoseal funciona sin sobresaltos.",
+      "queryES": "Contigo West Loop Autoseal 470 ml",
+      "queryUS": "Contigo West Loop Autoseal 16 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-de-la-sobrepresion-y-ley-de-gases",
+      "heading": "Por qué se crea presión dentro del termo en apenas 10 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando llenas un termo con café a 93 °C, queda una pequeña cámara de aire a 20 °C entre la superficie del líquido y la tapa. En cuanto cierras herméticamente la rosca, ocurren dos fenómenos físicos a la vez: el aire atrapado se calienta rápidamente y se expande, y el café emite vapor de agua saturado que aumenta la presión parcial dentro del recinto cerrado.",
+        "Si además caminas o agitas el termo en la mochila, el líquido caliente entra en contacto con todo el aire superior, disparando la presión interna en cuestión de segundos."
+      ]
+    },
+    {
+      "id": "efecto-geiser-en-tapas-de-boton",
+      "heading": "Qué ocurre al apretar el botón de una tapa Autoseal o One-Touch",
+      "level": 2,
+      "paragraphs": [
+        "En un termo con tapa de rosca tradicional, al girar media vuelta el aire a presión silba suavemente por los filetes de la rosca y se disipa sin mover el líquido. Pero en una tapa con pulsador o válvula sumergida, el único punto de escape es el pequeño orificio de bebida.",
+        "Si inclinas el termo hacia tu boca y pulsas el botón con sobrepresión dentro, el aire comprimido empuja el café que está justo detrás de la válvula y lo proyecta en forma de chorro caliente."
+      ],
+      "callout": {
+        "label": "Hábito de seguridad de 60 segundos",
+        "text": "Deja siempre el termo destapado durante 60 segundos tras verter café o agua recién hervida, y pulsa el botón una vez en posición vertical lejos de la cara antes de beber el primer sorbo."
+      }
+    },
+    {
+      "id": "el-caso-opuesto-vacio-al-enfriarse",
+      "heading": "El fenómeno inverso: por qué a veces cuesta abrir la tapa horas después",
+      "level": 2,
+      "paragraphs": [
+        "En termos de comida o tapas de rosca ancha puede suceder justo lo contrario: si cierras con el aire muy caliente y la comida se enfría 25 °C durante la mañana, el vapor se condensa y se genera un ligero vacío negativo que 'chupa' la tapa hacia abajo.",
+        "En ese caso no fuerces la muñeca; basta con presionar suavemente el borde de la junta de silicona o usar un paño seco para ganar agarre."
+      ]
+    },
+    {
+      "id": "ventaja-extra-de-esperar-un-minuto",
+      "heading": "Doble beneficio: cero salpicaduras y mejor sabor del café",
+      "level": 2,
+      "paragraphs": [
+        "Esperar entre 60 segundos y 3 minutos antes de cerrar la tapa no solo elimina la sobrepresión de vapor, sino que permite que el café baje hacia los 75–80 °C, frenando la hidrólisis de los ácidos clorogénicos que vuelven amarga la bebida y evitando quemaduras en la lengua."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi termo Contigo hace un ruido de aire o silba al pulsar el botón?",
+      "answer": "Es el aire caliente y el vapor a presión escapando por la válvula de ventilación. Es normal si cerraste la tapa con el líquido muy caliente; espera 1 minuto antes de cerrar la próxima vez."
+    },
+    {
+      "question": "¿Puede explotar un termo cerrado con café hirviendo?",
+      "answer": "Un termo de acero con café sin gas no explota porque la presión de vapor por debajo de 100 °C es moderada, pero sí puede expulsar un chorro caliente al abrir la válvula o dañar juntas en termos baratos."
+    },
+    {
+      "question": "¿Pasa lo mismo con agua fría con gas dentro de un termo?",
+      "answer": "Sí, pero peor: las bebidas carbonatadas liberan CO2 continuamente al agitarse y pueden reventar tapas a presión o disparar el tapón. Nunca uses termos con botón para refrescos con gas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "contigo-west-loop-autoseal-analisis-opiniones",
+    "zojirushi-sm-sd-one-touch-analisis-opiniones"
+  ]
+}

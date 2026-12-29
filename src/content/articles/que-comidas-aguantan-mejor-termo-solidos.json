@@ -1,0 +1,213 @@
+{
+  "id": 39,
+  "slug": "que-comidas-aguantan-mejor-termo-solidos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-comida-porta-alimentos",
+  "title": "Qué Comidas Aguantan Mejor en un Termo de Sólidos (y Cuáles No)",
+  "metaDescription": "Por qué los guisos con caldo, lentejas, cremas y currys conservan calor mucho mejor que filetes a la plancha o fritos, con tabla de retención por alimento.",
+  "primaryKeyword": "que comidas llevar en termo para solidos oficina",
+  "secondaryKeywords": [
+    "recetas para termo de comida",
+    "alimentos ideales termo solidos",
+    "comida caliente sin microondas"
+  ],
+  "searchIntentSummary": "Guía práctica de selección de platos para termos de comida.",
+  "amazonBrandsModels": [
+    "Thermos Stainless King 470 ml",
+    "Stanley Classic Food Jar"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "470 ml – 710 ml (boca ancha ≥ 68 mm)",
+    "hotColdHours": "6–9 h en platos húmedos / 3–4 h en sólidos secos",
+    "materialGrade": "Acero inoxidable 18/8 (AISI 304) doble pared al vacío",
+    "lidType": "Tapón roscado estanco de boca ancha",
+    "cupHolderFit": "No aplica (guía culinaria y física térmica)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los platos que mejor aguantan el calor y conservan su textura en un termo para sólidos son las preparaciones húmedas de alta densidad: legumbres estofadas, cremas de verduras, guisos de carne con salsa, currys, chili y sopas densas. En cambio, los filetes a la plancha, empanados, fritos y verduras al vapor sin salsa pierden temperatura mucho más rápido por las bolsas de aire entre piezas y se reblandecen por la condensación del vapor atrapado.",
+  "comparisonTable": {
+    "caption": "Comportamiento térmico y de textura según el tipo de plato en termo (6 horas)",
+    "headers": [
+      "Tipo de alimento",
+      "Calor específico / densidad",
+      "Retención tras 6 h (termo precalentado)",
+      "Textura al abrir",
+      "Veredicto"
+    ],
+    "rows": [
+      [
+        "Lentejas, fabada o potaje",
+        "Muy alta (caldo espeso + legumbre)",
+        "65 °C – 70 °C",
+        "Igual o mejor (asienta sabor)",
+        "Excelente"
+      ],
+      [
+        "Cremas de verduras y caldos",
+        "Muy alta (fase líquida continua)",
+        "66 °C – 72 °C",
+        "Homogénea (remover antes)",
+        "Excelente"
+      ],
+      [
+        "Curry, estofado o albóndigas en salsa",
+        "Alta (salsa rellena huecos de aire)",
+        "63 °C – 68 °C",
+        "Jugosa y tierna",
+        "Muy buena"
+      ],
+      [
+        "Pasta o arroz con salsa",
+        "Media-alta",
+        "60 °C – 64 °C",
+        "Riesgo de pasarse si no va al dente",
+        "Aceptable con truco"
+      ],
+      [
+        "Pechuga a la plancha o salteado seco",
+        "Baja (mucho aire entre trozos)",
+        "48 °C – 55 °C",
+        "Seca por dentro, húmeda por fuera",
+        "Poco recomendable"
+      ],
+      [
+        "Croquetas, milanesas o patatas fritas",
+        "Baja",
+        "45 °C – 52 °C",
+        "Rebozado blando y empapado",
+        "Evitar siempre"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos Stainless King Food Jar 470 ml",
+      "badge": "Ideal para cremas, legumbres y currys",
+      "bestFor": "Raciones individuales de cuchara con cuchara plegable integrada",
+      "capacitySpec": "470 ml (16 oz)",
+      "thermalSpec": "9 h calor / 14 h frío",
+      "priceRange": "28 € – 38 €",
+      "keySpecs": [
+        "Boca ancha de 70 mm para servir guisos espesos sin manchar la rosca",
+        "Tapa exterior reutilizable como bol de 220 ml",
+        "Acero 18/8 libre de BPA con cuchara metálica en el tapón"
+      ],
+      "pros": [
+        "El volumen de 470 ml se llena casi al completo con una ración estándar, evitando bolsas de aire",
+        "Cierre estanco 100 % seguro incluso con caldos calientes"
+      ],
+      "cons": [
+        "Algo justo para menús muy abundantes de más de 500 g"
+      ],
+      "analysis": "Para platos de cuchara y estofados, el Thermos Stainless King de 470 ml aprovecha al máximo la densidad del alimento: una ración normal de lentejas o crema ocupa el 90 % del bote, reduciendo la cámara de aire superior y manteniendo la temperatura por encima de 62–65 °C durante seis horas sin esfuerzo.",
+      "queryES": "Thermos Stainless King 470 ml",
+      "queryUS": "Thermos Stainless King 16 oz"
+    },
+    {
+      "name": "Stanley Classic Food Jar + Spork (700 ml)",
+      "badge": "Ideal para estofados con trozos grandes",
+      "bestFor": "Platos sólidos con salsa, albóndigas, chili o pasta en jornadas largas",
+      "capacitySpec": "700 ml (24 oz)",
+      "thermalSpec": "15 h calor / 18 h frío",
+      "priceRange": "35 € – 48 €",
+      "keySpecs": [
+        "Spork metálico rígido ideal para pinchar carne, patata o pasta",
+        "Aislamiento de doble pared gruesa para aguantar hasta 15 h nominales",
+        "Apto para lavavajillas completo"
+      ],
+      "pros": [
+        "El cubierto spork permite comer fácilmente guisos con trozos sólidos grandes",
+        "Capacidad amplia para combinar proteína, salsa y guarnición"
+      ],
+      "cons": [
+        "Peso en vacío elevado (615 g) para trayectos a pie largos"
+      ],
+      "analysis": "Cuando el menú consiste en estofados con patata, carne guisada o chili con arroz, la boca ancha de 700 ml y el spork rígido del Stanley Classic resultan mucho más cómodos que una cuchara plegable corta, y su masa térmica mantiene el plato caliente hasta bien entrada la tarde.",
+      "queryES": "Stanley Classic Food Jar 700 ml",
+      "queryUS": "Stanley Classic Food Jar 24 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-calor-especifico-agua-vs-aire",
+      "heading": "Por qué el agua y las salsas retienen el calor mucho mejor que los sólidos secos",
+      "level": 2,
+      "paragraphs": [
+        "El rendimiento de un termo no depende solo de su cámara de vacío; depende igual o más de la capacidad calorífica de lo que metes dentro. El agua tiene un calor específico muy alto (4,18 kJ/kg·K), lo que significa que almacena mucha energía térmica por cada grado de temperatura. Por eso una crema de calabaza o unas lentejas con caldo ceden calor lentamente.",
+        "Cuando metes trozos secos —como pechuga a la plancha cortada o brócoli al vapor—, más de la mitad del volumen del termo queda ocupado por aire atrapado entre los trozos. El aire apenas almacena calor y acelera el enfriamiento del conjunto en menos de tres horas."
+      ]
+    },
+    {
+      "id": "mejores-platos-termo-oficina",
+      "heading": "Siete recetas ganadoras que mejoran o aguantan intactas 6 horas",
+      "level": 2,
+      "paragraphs": [
+        "Los mejores candidatos para un termo de sólidos son aquellos platos que tradicionalmente se benefician de reposar un rato en la olla tras apagar el fuego. Al mantenerlos calientes varias horas, los sabores terminan de integrarse sin resecar el ingrediente principal.",
+        "Si te apetece llevar proteína magra (pollo, pavo o pescado blanco), la clave está en cocinarla sumergida en una salsa ligera o caldo, nunca a la plancha seca."
+      ],
+      "bullets": [
+        "Legumbres de cuchara: lentejas con verduras, garbanzos con espinacas, alubias blancas o fabada.",
+        "Cremas y purés: crema de calabaza y jengibre, puré de calabacín con queso o vichyssoise fría en verano.",
+        "Guisos internacionales: curry de pollo con leche de coco, chili con carne o ternera estofada al vino.",
+        "Sopas completas: ramen (llevando el caldo aparte si quieres fideos firmes) o sopa de miso con tofu."
+      ]
+    },
+    {
+      "id": "que-comidas-no-llevar-en-termo",
+      "heading": "Alimentos que debes descartar en un termo hermético",
+      "level": 2,
+      "paragraphs": [
+        "El enemigo número uno de ciertos platos dentro de un termo es la condensación. Al cerrar un recipiente estanco con comida caliente, el vapor de agua no tiene escapatoria: choca contra la parte interior de la tapa, se condensa en gotas y cae de nuevo sobre el alimento.",
+        "Ese baño continuo de vapor destruye al instante cualquier corteza crujiente. Empanados, croquetas, patatas fritas, empanadillas o tostadas salen blandos, gomosos y tibios. Del mismo modo, las verduras verdes delicadas como el brócoli o los espárragos pasan de verde brillante a color oliva apagado y textura pasada por exceso de cocción residual."
+      ],
+      "callout": {
+        "label": "Alternativa para fritos o plancha",
+        "text": "Si quieres comer filetes a la plancha, ensalada templada o empanados en la oficina y tienes microondas o freidora de aire allí, usa una bolsa porta-alimentos con tápers ventilados en lugar de un termo al vacío."
+      }
+    },
+    {
+      "id": "truco-llenar-termo-sin-huecos",
+      "heading": "Cómo emplatar en el termo para maximizar las horas de calor",
+      "level": 2,
+      "paragraphs": [
+        "El volumen de llenado importa casi tanto como la receta. Un termo de 700 ml lleno solo hasta la mitad se enfriará mucho antes que un termo de 470 ml lleno al 90 %, porque el aire de la parte superior actúa como sumidero térmico.",
+        "Escoge siempre un food jar ajustado a tu ración real, precaliéntalo con agua hirviendo 3 minutos y añade un chorrito extra de caldo o salsa al calentar el guiso en casa para compensar la pequeña evaporación que absorberá el plato durante la mañana."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede llevar tortilla de patatas o huevos revueltos en un termo?",
+      "answer": "No es buena idea. Los huevos revueltos quedan gomosos por el vapor atrapado y pierden temperatura rápido si van secos. En cuanto a la tortilla, es más seguro y sabroso llevarla en un táper normal a temperatura fresca o ambiente controlada que encerrada en un termo tibio."
+    },
+    {
+      "question": "¿Qué pasa si llevo pollo a la plancha cortado en dados?",
+      "answer": "Si va seco, se enfriará por debajo de 55 °C en 3 horas y quedará correoso. En cambio, si lo preparas en salsa (pollo al curry, en pepitoria o con tomate natural), aguantará jugoso y por encima de 62 °C durante 6 horas."
+    },
+    {
+      "question": "¿Las cremas con nata o queso se cortan dentro del termo?",
+      "answer": "Las cremas con mucha nata líquida o quesos frescos pueden separarse ligeramente si pasan muchas horas a 70 °C. Funciona mucho mejor ligar la crema con patata, calabaza, zanahoria o leche de coco y añadir un quesito o yogur aparte justo antes de comer."
+    },
+    {
+      "question": "¿Puedo llevar gazpacho o ensalada de legumbres fría en el mismo termo?",
+      "answer": "Sí. Un termo al vacío aísla en ambos sentidos: preenfriándolo 5 minutos con agua y hielo y metiendo el gazpacho recién salido de la nevera, se mantendrá por debajo de 6 °C durante 8–12 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-comida-caliente-oficina",
+    "mejores-fiambreras-termicas-compartimentos-trabajo",
+    "thermos-stainless-king-food-jar-analisis-opiniones",
+    "stanley-classic-food-jar-spork-analisis"
+  ]
+}

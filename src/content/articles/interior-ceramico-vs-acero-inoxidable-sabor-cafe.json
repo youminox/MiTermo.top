@@ -1,0 +1,208 @@
+{
+  "id": 24,
+  "slug": "interior-ceramico-vs-acero-inoxidable-sabor-cafe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termos-cafe-viaje",
+  "title": "Interior Cerámico vs Acero Inoxidable 18/8: ¿Realmente se Nota?",
+  "metaDescription": "Comparativa honesta de neutralidad de sabor, retención térmica, resistencia a golpes o cucharas metálicas y limpieza de aceites de café entre ambos revestimientos.",
+  "primaryKeyword": "termo interior ceramico vs acero inoxidable cafe",
+  "secondaryKeywords": [
+    "ventajas recubrimiento ceramico termo",
+    "se raya el interior ceramico",
+    "acero electropulido vs ceramica"
+  ],
+  "searchIntentSummary": "Comparativa técnica de materiales interiores para café y té.",
+  "amazonBrandsModels": [
+    "Fellow Carter Move Mug",
+    "Zojirushi SlickSteel"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "355 ml – 480 ml (vasos de viaje)",
+    "hotColdHours": "6–12 h calor / 18–24 h frío",
+    "materialGrade": "Cerámico Sol-Gel / PTFE vs Acero 18/8 (AISI 304)",
+    "lidType": "Rosca estanca o apertura One-Touch",
+    "cupHolderFit": "72–77 mm estándar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí se nota, pero sobre todo en cafés de especialidad, filtrados suaves, tés verdes y bebidas ácidas consumidas sin leche ni azúcar. El acero inoxidable 18/8 estándar tiene porosidad microscópica que retiene aceites oxidados del café y libera trazas iónicas metálicas tras 2 o 3 horas a 70 °C. El recubrimiento cerámico o el electropulido tipo SlickSteel eliminan ese regusto, aunque la cerámica requiere evitar cucharas metálicas y pastillas abrasivas.",
+  "comparisonTable": {
+    "caption": "Diferencias físicas y prácticas entre acero 18/8, acero electropulido e interior cerámico",
+    "headers": [
+      "Criterio técnico",
+      "Acero 18/8 estándar",
+      "Acero electropulido (SlickSteel)",
+      "Recubrimiento cerámico (True Taste)"
+    ],
+    "rows": [
+      [
+        "Neutralidad en café filtrado",
+        "Media (regusto metálico tras 2–3 h)",
+        "Alta (superficie especular sin poros)",
+        "Muy alta (cero transferencia metálica)"
+      ],
+      [
+        "Resistencia a cucharas metálicas",
+        "Total (indestructible)",
+        "Muy alta (misma dureza del acero 304)",
+        "Media-baja (puede rayarse con metal)"
+      ],
+      [
+        "Retención de olores de café/leche",
+        "Alta si no se limpia con bicarbonato",
+        "Baja (los aceites resbalan mejor)",
+        "Muy baja (no absorbe compuestos)"
+      ],
+      [
+        "Impacto en retención térmica",
+        "Referencia base (sin pérdida)",
+        "Idéntica al acero 18/8",
+        "Idéntica (capa micrométrica sobre 18/8)"
+      ],
+      [
+        "Peso añadido",
+        "0 g",
+        "0 g",
+        "15–25 g según espesor del esmalte"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fellow Carter Move Mug (355 / 473 ml)",
+      "badge": "Mejor interior cerámico",
+      "bestFor": "Amantes del café de especialidad, V60, Aeropress o té verde que buscan sabor intacto",
+      "capacitySpec": "355 ml (12 oz) / 473 ml (16 oz)",
+      "thermalSpec": "12 h calor / 24 h frío",
+      "priceRange": "32 € – 40 €",
+      "keySpecs": [
+        "Recubrimiento cerámico True Taste sobre acero 18/8",
+        "Protector antisalpicaduras Snap-In extraíble",
+        "Diámetro de 77 mm compatible con portavasos",
+        "Tapa de rosca 100 % estanca para mochila"
+      ],
+      "pros": [
+        "Preserva notas florales y frutales sin notas metálicas",
+        "Boca ancha de 62 mm que permite oler el café al beber"
+      ],
+      "cons": [
+        "No admite lavavajillas ni estropajos metálicos",
+        "Requiere remover con cuchara de madera o silicona"
+      ],
+      "analysis": "El Fellow Carter Move Mug demuestra en uso diario por qué los baristas prefieren el revestimiento cerámico frente al acero desnudo. Su capa interna True Taste es una fina película cerámica aplicada por proyección sobre una pared doble de acero inoxidable 18/8 al vacío, de modo que mantiene 12 horas de calor sin añadir fragilidad estructural ante caídas externas. Al verter un café lavado de Etiopía o un té oolong a 75 °C y probarlo tres horas después, la acidez permanece limpia y sin el matiz astringente que aparece en vasos metálicos sin tratar. Su punto débil es el cuidado mecánico: remover azúcar con una cucharilla de acero inoxidable acaba micro-rayando la superficie cerámica.",
+      "queryES": "Fellow Carter Move Mug",
+      "queryUS": "Fellow Carter Move Mug"
+    },
+    {
+      "name": "Zojirushi SM-SD48 / SM-TA48 SlickSteel",
+      "badge": "Mejor acero electropulido",
+      "bestFor": "Quienes quieren neutralidad de sabor con durabilidad total sin recubrimientos frágiles",
+      "capacitySpec": "480 ml (16 oz)",
+      "thermalSpec": "6 h a >71 °C / 6 h a <8 °C",
+      "priceRange": "30 € – 38 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 con acabado interior SlickSteel electropulido",
+        "Sin recubrimiento antiadherente PTFE ni esmalte cerámico",
+        "Cierre One-Touch con bloqueo de seguridad",
+        "Peso ultraligero de apenas 205 g"
+      ],
+      "pros": [
+        "No se descascarilla ni se raya con el uso intensivo",
+        "Retención térmica líder en menos de medio litro"
+      ],
+      "cons": [
+        "Boquilla estrecha pensada para beber directo, no para oler",
+        "Las juntas de silicona de la tapa requieren limpieza semanal"
+      ],
+      "analysis": "Zojirushi resolvió la controversia de los recubrimientos interiores sustituyendo su antiguo antiadherente por la tecnología SlickSteel en modelos como el SM-SD y el SM-TA. En lugar de añadir una capa pintada o cerámica, el fabricante somete la pared interior de acero AISI 304 a un proceso electroquímico que alisa las crestas microscópicas del metal hasta dejar una superficie casi especular. Al reducir la rugosidad superficial, los aceites rancios del espresso y los taninos del té apenas encuentran anclaje donde adherirse. Frente a la cerámica pura de Fellow, ofrece una ventaja clara: puedes usar cepillos normales o hielo macizo sin miedo a levantar ningún revestimiento.",
+      "queryES": "Zojirushi SM-SD48 SlickSteel",
+      "queryUS": "Zojirushi SM-SD48 SlickSteel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-acero-cambia-sabor",
+      "heading": "Por qué el acero inoxidable 18/8 altera el sabor del café",
+      "level": 2,
+      "paragraphs": [
+        "El acero inoxidable alimentario 18/8 (AISI 304) contiene un 18 % de cromo y un 8 % de níquel, formando una capa pasiva de óxido de cromo muy estable. Sin embargo, cuando el café permanece entre 65 °C y 85 °C durante varias horas, su pH ligeramente ácido (entre 4,8 y 5,2) acelera pequeñas reacciones electroquímicas con la superficie metálica y con los restos microscópicos de aceites oxidados de usos anteriores.",
+        "A nivel microscópico, el acero laminado o cepillado presenta valles y picos de entre 0,5 y 2 micras. En esos surcos quedan atrapados lípidos del grano tostado (especialmente en tuestes oscuros o espresso) que se enrancian con el oxígeno. Al verter café recién hecho al día siguiente, el líquido caliente disuelve parte de esos residuos y libera un aroma metálico-amargo fácil de detectar si bebes solo."
+      ],
+      "callout": {
+        "label": "Dato sensorial clave",
+        "text": "Si tomas café con leche o bebida vegetal, las proteínas y grasas enmascaran casi por completo el sabor metálico del acero 18/8. La diferencia real del interior cerámico aparece en café solo, filtrado V60, americano o té verde delicado."
+      }
+    },
+    {
+      "id": "que-es-recubrimiento-ceramico",
+      "heading": "Cómo funciona el recubrimiento cerámico y qué tipos existen",
+      "level": 2,
+      "paragraphs": [
+        "Casi ningún termo portátil de viaje está hecho de cerámica maciza, porque pesaría más de 600 gramos en vacío y se rompería al primer golpe. Lo que incorporan marcas como Fellow, Kyocera o Frank Green es una base estructural de acero 18/8 con doble pared al vacío, recubierta por dentro con una película cerámica vitrificada o Sol-Gel de entre 20 y 40 micras de espesor.",
+        "Al ser un material mineral inerte y no poroso, el revestimiento cerámico actúa como una taza de porcelana: ni cede iones metálicos ni retiene aromas tras un enjuague con agua templada. Eso sí, conviene distinguir entre cerámica auténtica aplicada por proyección y recubrimientos híbridos antiadherentes tipo PTFE o silicona modificada, que algunos fabricantes económicos comercializan erróneamente como efecto cerámico."
+      ]
+    },
+    {
+      "id": "durabilidad-golpes-cucharas",
+      "heading": "Resistencia real a rayaduras, golpes y lavavajillas",
+      "level": 2,
+      "paragraphs": [
+        "La principal pega del interior cerámico es su vulnerabilidad a la abrasión puntual. Aunque soporta perfectamente el agua hirviendo y el choque térmico, rascar el fondo con una cuchara metálica para disolver azúcar o usar estropajos verdes abrasivos acaba creando surcos visibles. Si la capa llega a levantarse por un golpe fuerte en el borde o una grieta interna, el líquido entra en contacto con el acero base y la ventaja sensorial desaparece.",
+        "Por su parte, el acero electropulido (como el SlickSteel de Zojirushi o el interior pulido de Klean Kanteen) no tiene ninguna capa que pueda pelarse. Su acabado espejo nace del propio metal tratado electroquímicamente, de modo que aguanta cubiertos de metal, cubitos de hielo angulosos y limpiezas profundas con percarbonato sódico sin degradarse con los años."
+      ],
+      "bullets": [
+        "Usa siempre cucharillas de silicona, madera o bambú en termos con interior cerámico.",
+        "Evita las pastillas efervescentes con oxígeno activo muy concentrado si el fabricante prohíbe agentes blanqueantes sobre el esmalte.",
+        "Para eliminar aceites de café en acero 18/8 sin dañar juntas, remoja 20 minutos con agua a 60 °C y una cucharadita de bicarbonato sódico."
+      ]
+    },
+    {
+      "id": "impacto-retencion-termica",
+      "heading": "¿Aísla mejor la cerámica que el acero inoxidable?",
+      "level": 2,
+      "paragraphs": [
+        "En términos de conservación de temperatura, la diferencia entre un termo de acero 18/8 y otro con revestimiento cerámico es prácticamente nula. La capacidad térmica del vaso depende casi en un 95 % de la calidad del vacío entre la pared interior y la exterior, del baño de cobre reflectante interno y del diseño aislante de la tapa.",
+        "La fina capa cerámica de 30 micras apenas altera la conductividad del conjunto. De hecho, una taza térmica de porcelana maciza con pared de aire convencional pierde el calor mucho antes (en 1 a 2 horas) que cualquier vaso metálico al vacío. El revestimiento cerámico busca exclusivamente pureza organoléptica, no ganar horas extra en el termómetro."
+      ]
+    },
+    {
+      "id": "cuando-elegir-cada-uno",
+      "heading": "Cuándo merece la pena pagar más por interior cerámico",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre cerámica y acero 18/8 depende de tres factores concretos: qué bebes, cuánto tiempo pasa dentro del termo y cómo lo lavas. Si preparas café de tueste ligero o té blanco a las 8:00 para beberlo a sorbos hasta las 12:00, el revestimiento cerámico marca una diferencia clara en limpieza de sabor desde el primer sorbo hasta el último.",
+        "En cambio, si buscas un termo todoterreno para llevar café con leche al trabajo, caldo en montaña o agua fría al gimnasio, el acero inoxidable 18/8 —y mejor aún si es electropulido— ofrece una vida útil superior sin tener que vigilar con qué utensilios lo remueves o lo limpias."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El recubrimiento cerámico de los termos lleva teflón o PFOA?",
+      "answer": "Los recubrimientos cerámicos auténticos (como True Taste de Fellow o los esmaltes Sol-Gel certificados) están libres de PTFE, PFOA y PFAS, ya que se basan en óxidos minerales de sílice y titanio curados al horno. Conviene evitar modelos sin marca clara que prometen interior antiadherente sin especificar si es cerámica mineral o fluoropolímero."
+    },
+    {
+      "question": "¿Se puede meter un termo con interior cerámico en el lavavajillas?",
+      "answer": "La mayoría de fabricantes lo desaconsejan. Los detergentes alcalinos agresivos y los ciclos de 70 °C acaban opacando el esmalte cerámico, reduciendo su suavidad anti-olores y degradando la pintura exterior del termo. Basta con lavar a mano con agua tibia, jabón neutro y una esponja blanda tras cada uso."
+    },
+    {
+      "question": "¿Por qué mi termo de acero huele a café rancio aunque lo lave con jabón?",
+      "answer": "El jabón lavavajillas convencional no disuelve por completo los aceites tostados adheridos a los microporos del acero 18/8 ni los residuos acumulados en la junta de silicona del tapón. Desmonta todas las gomas y aplica un remojo de 30 minutos con agua caliente y bicarbonato sódico o ácido cítrico para neutralizar el olor por completo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "contigo-west-loop-autoseal-analisis-opiniones",
+    "zojirushi-sm-sd-one-touch-analisis-opiniones"
+  ]
+}

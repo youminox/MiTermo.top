@@ -1,0 +1,187 @@
+{
+  "id": 90,
+  "slug": "cuanto-dura-hielo-vaso-pajita-vs-botella-cerrada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "vasos-termicos-tumblers",
+  "title": "Cuánto Dura el Hielo en un Tumbler con Pajita vs Botella Cerrada",
+  "metaDescription": "Diferencia física real entre una tapa perforada con sorbete y un tapón hermético de rosca a 22 °C y 32 °C ambiente, con tabla comparativa por horas.",
+  "primaryKeyword": "cuanto dura hielo vaso con pajita vs botella cerrada",
+  "secondaryKeywords": [
+    "pierde frio vaso con pajita",
+    "retencion hielo 48 horas real",
+    "termo o tumbler para frio"
+  ],
+  "searchIntentSummary": "Comparativa térmica entre formato tumbler abierto y botella sellada.",
+  "amazonBrandsModels": [
+    "YETI Rambler Chug",
+    "Stanley Quencher H2.0"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "750 ml – 1,18 L (comparativa por formato)",
+    "hotColdHours": "24–36 h tumbler vs 48–72 h botella cerrada",
+    "materialGrade": "Acero inoxidable 18/8 doble pared al vacío",
+    "lidType": "Tapa perforada con pajita vs rosca hermética",
+    "cupHolderFit": "Depende del modelo (74–77 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una botella térmica con tapón hermético de rosca conserva el hielo sólido aproximadamente el doble de tiempo que un vaso tumbler con tapa perforada y pajita de igual capacidad. A 22 °C ambiente, un tumbler de 1 L lleno de hielo aguanta unas 28–36 horas con hielo sólido, mientras que una botella cerrada supera las 55–72 horas; a 32 °C en verano la diferencia pasa de ~18 horas en tumbler a ~38 horas en botella cerrada.",
+  "comparisonTable": {
+    "caption": "Retención real de hielo sólido (recipiente ~900–1.180 ml lleno al 80 % de hielo + agua fría)",
+    "headers": [
+      "Condición ambiental",
+      "Tumbler con pajita (ej. Stanley Quencher)",
+      "Botella cerrada de rosca (ej. YETI Chug)",
+      "Diferencia térmica práctica"
+    ],
+    "rows": [
+      [
+        "Interior oficina (22 °C)",
+        "28 – 36 horas con hielo",
+        "55 – 72 horas con hielo",
+        "~2× más autonomía en botella cerrada"
+      ],
+      [
+        "Verano exterior / sombra (32 °C)",
+        "16 – 22 horas con hielo",
+        "36 – 48 horas con hielo",
+        "Agua fría todo el fin de semana"
+      ],
+      [
+        "Coche aparcado al sol (45 °C+)",
+        "6 – 9 horas con hielo",
+        "16 – 22 horas con hielo",
+        "La tapa plástica ancha del tumbler cede rápido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "YETI Rambler 26 oz / 36 oz con Chug Cap",
+      "badge": "Máxima retención de hielo",
+      "bestFor": "Playa, coche al sol, camping y rutas de verano donde quieres hielo durante 2 días seguidos",
+      "capacitySpec": "769 ml (26 oz) / 1,06 L (36 oz)",
+      "thermalSpec": "48–72 h hielo cerrado",
+      "priceRange": "40 € – 52 €",
+      "keySpecs": [
+        "Tapón hermético de rosca con doble junta de goma gruesa",
+        "Acero 18/8 de gran espesor con doble pared al vacío",
+        "Boca ancha para meter cubitos grandes macizos",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "Cero intercambio de aire caliente por la tapa cuando está cerrada",
+        "Se puede tumbar en la mochila o bolsa de playa sin derramar"
+      ],
+      "cons": [
+        "Hay que desenroscar el tapón cada vez que bebes",
+        "La talla de 36 oz no cabe en portavasos de coche"
+      ],
+      "analysis": "La YETI Rambler con Chug Cap demuestra por qué el cierre hermético sigue siendo imbatible cuando hace calor extremo. Al sellar por completo la boca con una junta gruesa y un tapón de rosca robusto, elimina la entrada de aire cálido por la parte superior, logrando conservar hielo sólido durante dos días completos incluso en excursiones estivales.",
+      "queryES": "YETI Rambler 26 oz Chug Cap",
+      "queryUS": "YETI Rambler 26 oz Chug Cap"
+    },
+    {
+      "name": "Stanley Quencher H2.0 FlowState 40 oz (1,18 L)",
+      "badge": "Máxima comodidad con pajita",
+      "bestFor": "Escritorio, gimnasio y viajes en coche donde prima beber rápido sin soltar el volante",
+      "capacitySpec": "1,18 L (40 oz)",
+      "thermalSpec": "48 h hielo (en interior 22 °C)",
+      "priceRange": "42 € – 52 €",
+      "keySpecs": [
+        "Base cónica compatible con portavasos pese a sus 1,18 L",
+        "Tapa FlowState de 3 posiciones con sello de silicona alrededor de la pajita",
+        "Asa lateral Comfort-Grip",
+        "Acero 18/8 reciclado al vacío"
+      ],
+      "pros": [
+        "Beber con pajita incita a hidratarse mucho más a menudo",
+        "Gran volumen de hielo que compensa parte de la pérdida de la tapa"
+      ],
+      "cons": [
+        "A 32 °C al aire libre el hielo se funde el doble de rápido que en una botella cerrada",
+        "No es hermético si se vuelca"
+      ],
+      "analysis": "El Stanley Quencher H2.0 compensa la inevitable fuga térmica de su boca ancha (95 mm) con un volumen enorme de 1,18 litros. En una oficina a 22 °C mantiene hielo hasta el día siguiente sin problema, pero en playa o coche al sol la tapa fina de plástico y el hueco de la pajita aceleran el deshielo respecto a una botella cerrada.",
+      "queryES": "Stanley Quencher H2.0 40 oz",
+      "queryUS": "Stanley Quencher H2.0 40 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tres-vias-de-fuga-tumbler",
+      "heading": "Por qué un tumbler con pajita pierde el frío mucho antes",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el cuerpo de acero inoxidable al vacío de un Stanley Quencher o un Simple Modern Trek aísla exactamente igual de bien por los laterales que el de una botella térmica, la batalla térmica se pierde en la parte superior por tres motivos físicos.",
+        "Primero, la superficie de la tapa es enorme (90–100 mm de diámetro frente a 45–63 mm en una botella), y esa tapa es una lámina fina de plástico transparente sin cámara de vacío. Segundo, el orificio de la pajita comunica el interior frío con el aire cálido exterior. Tercero, la propia pajita actúa como puente térmico directo desde el exterior hasta el fondo helado."
+      ],
+      "callout": {
+        "label": "Dato curioso sobre las 48 horas anunciadas",
+        "text": "Cuando un tumbler anuncia '48 horas de hielo', esa prueba se realiza en laboratorio a 20–22 °C con el vaso lleno al 100 % de cubitos sólidos desde el fondo hasta la tapa, sin beber ni rellenar agua tibia."
+      }
+    },
+    {
+      "id": "efecto-tamano-hielo-y-preenfriado",
+      "heading": "Cómo influye el tipo de hielo y el tamaño de los cubitos",
+      "level": 2,
+      "paragraphs": [
+        "No todo el hielo dura lo mismo. El hielo picado o los cubitos huecos de máquina de bar tienen mucha superficie expuesta y se derriten en menos de la mitad de tiempo que los cubitos macizos grandes de silicona.",
+        "Además, si echas agua del grifo a 24 °C sobre unos pocos cubitos, la mitad del hielo se consume solo para bajar el agua a 0 °C. Si rellenas con agua ya enfriada de nevera, duplicas la duración del hielo restante tanto en tumbler como en botella."
+      ],
+      "bullets": [
+        "Usa cubitos macizos grandes (3–4 cm) o barras cilíndricas para maximizar las horas.",
+        "Pre-enfría la botella o tumbler 2 minutos con agua fría antes de cargar el hielo definitivo.",
+        "No dejes el tumbler bajo el sol directo del parabrisas: la tapa oscura absorbe radiación solar rápido."
+      ]
+    },
+    {
+      "id": "botella-con-pajita-cerrada-punto-medio",
+      "heading": "El punto intermedio: botellas con pajita oculta bajo tapa hermética",
+      "level": 2,
+      "paragraphs": [
+        "Si te gusta la comodidad de beber con pajita pero no quieres renunciar a la retención térmica de una botella cerrada ni arriesgarte a derrames, existen modelos híbridos como la Owala FreeSip o la CamelBak Eddy+.",
+        "Al plegar la boquilla o cerrar la tapa abatible, eliminan la entrada continua de aire caliente por el sorbete, situándose justo a medio camino entre un tumbler abierto (28–36 h) y una botella de rosca maciza (55–72 h)."
+      ]
+    },
+    {
+      "id": "cual-elegir-segun-escenario",
+      "heading": "Cuándo elegir tumbler con pajita y cuándo botella cerrada",
+      "level": 2,
+      "paragraphs": [
+        "Elige tumbler con pajita si trabajas en oficina, estudias o conduces en trayectos diarios donde el vaso va en el portavasos: 18 a 30 horas de hielo son más que suficientes para beber agua helada todo el día con máxima comodidad.",
+        "Elige botella cerrada de rosca si vas a la playa, haces senderismo de verano, dejas el agua en el coche al sol o necesitas que el hielo siga intacto de un viernes a un domingo en camping."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Mejora mucho la retención de hielo si pongo un tapón de silicona en la pajita del tumbler?",
+      "answer": "Ayuda a evitar polvo y pequeñas salpicaduras, y frena algo la entrada de aire por el tubo, pero la mejora térmica es modesta (1 a 2 horas extra) porque la mayor pérdida de frío ocurre a través de toda la tapa ancha de plástico fino."
+    },
+    {
+      "question": "¿Por qué suda la tapa transparente de mi tumbler si el cuerpo está perfecto?",
+      "answer": "Porque la tapa de plástico Tritan o polipropileno no tiene cámara de vacío al ser de una sola capa. En días muy húmedos de verano, el aire cálido condensa pequeñas gotas de agua fría sobre la superficie superior de la tapa aunque el cuerpo metálico siga seco."
+    },
+    {
+      "question": "¿Cuántas horas dura el agua fría (sin hielo) en un tumbler frente a una botella cerrada?",
+      "answer": "Sin cubitos de hielo (solo agua de nevera a 5 °C), un tumbler mantiene el agua fresca (<12 °C) unas 8 a 11 horas en oficina, mientras que una botella cerrada de rosca conserva esa frescura entre 18 y 24 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vasos-termicos-asa-sorbete-tumblers",
+    "mejores-vasos-termicos-antifugas-para-coche",
+    "stanley-quencher-h20-flowstate-analisis-opiniones",
+    "stanley-quencher-protour-flip-straw-analisis"
+  ]
+}

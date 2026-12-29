@@ -1,0 +1,174 @@
+{
+  "id": 313,
+  "slug": "huella-carbono-botella-acero-vs-plastico-desechable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "botellas-termicas-deportivas",
+  "title": "Sostenibilidad Real: Cuándo Compensa una Botella de Acero al Plástico",
+  "metaDescription": "Análisis basado en ciclos de vida (LCA): cuántos usos necesita una botella térmica de acero inoxidable para amortizar su huella frente al PET desechable.",
+  "primaryKeyword": "cuanto tarda botella acero compensar huella carbono plastico",
+  "secondaryKeywords": [
+    "botella acero impacto ambiental",
+    "cuantos usos amortiza termo",
+    "acero reciclado 90 botellas"
+  ],
+  "searchIntentSummary": "Guía informativa sobre sostenibilidad y análisis de ciclo de vida.",
+  "amazonBrandsModels": [
+    "24Bottles Clima Bottle",
+    "Klean Kanteen TKWide"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "Botella térmica 500 ml vs. botella PET 500 ml",
+    "hotColdHours": "Amortización CO2: ~65 a 110 rellenos",
+    "materialGrade": "Acero 18/8 virgen vs. acero 90 % reciclado",
+    "lidType": "Análisis de ciclo de vida (LCA)",
+    "cupHolderFit": "Impacto de lavado a mano vs. lavavajillas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Fabricar una botella térmica de acero inoxidable de 500 ml genera entre 3,5 y 5,5 kg de CO2 equivalente, mientras que una botella de plástico PET desechable de 500 ml genera unos 80–100 gramos (incluyendo transporte y refrigeración). Según estudios de Análisis de Ciclo de Vida (LCA), una botella de acero amortiza su huella de carbono tras 65 a 110 rellenos —entre 2 y 4 meses de uso diario—, momento a partir del cual cada uso ahorra plástico y emisiones.",
+  "products": [
+    {
+      "name": "24Bottles Clima Bottle",
+      "badge": "Huella neutra certificada",
+      "bestFor": "Reducir impacto ambiental con peso ligero (274 g) en ciudad",
+      "category": "Botella térmica urbana sostenible",
+      "capacitySpec": "500 ml",
+      "thermalSpec": "24 h frío / 12 h calor",
+      "priceRange": "30 € – 38 €",
+      "keySpecs": [
+        "Indica en la propia botella los gramos de CO2 ahorrados por cada relleno (-80 g)",
+        "Peso contenido de 274 g que emplea menos acero bruto por unidad",
+        "Certificación Carbon Neutral en fabricación y empaque sin plásticos"
+      ],
+      "pros": [
+        "Menor consumo de acero por botella gracias a sus paredes ligeras",
+        "Transparencia real en su programa de compensación climática"
+      ],
+      "cons": [
+        "Requiere cuidado frente a golpes fuertes para alargar su vida útil muchos años"
+      ],
+      "analysis": "La 24Bottles Clima Bottle de 500 ml es un buen ejemplo de diseño orientado a reducir la mochila ecológica de fabricación: al utilizar 274 g de acero frente a los más de 400 g de botellas gruesas, necesita menos energía de fundición desde el origen y se amortiza en apenas dos meses de uso cotidiano.",
+      "queryES": "24Bottles Clima Bottle 500 ml",
+      "queryUS": "24Bottles Clima Bottle 500 ml"
+    },
+    {
+      "name": "Klean Kanteen TKWide",
+      "badge": "90 % acero reciclado posconsumo",
+      "bestFor": "Minimizar emisiones de fabricación mediante acero reciclado certificado",
+      "category": "Botella térmica acero reciclado",
+      "capacitySpec": "592 ml (20 oz)",
+      "thermalSpec": "17 h calor / 66 h helado",
+      "priceRange": "32 € – 42 €",
+      "keySpecs": [
+        "Fabricada con 90 % de acero inoxidable reciclado posconsumo certificado",
+        "Reduce alrededor de un 50 % las emisiones de producción frente al acero virgen",
+        "Piezas de repuesto sueltas para durar más de 10 años"
+      ],
+      "pros": [
+        "Punto de amortización ambiental mucho más rápido (~40–60 usos)",
+        "Empresa B Corp con garantía de por vida y repuestos accesibles"
+      ],
+      "cons": [
+        "Algo más pesada que botellas ultrafinas de ciudad"
+      ],
+      "analysis": "Elegir botellas fabricadas con acero reciclado certificado como Klean Kanteen TKWide o Stanley Quencher H2.0 recorta drásticamente el pico inicial de emisiones de fundición minera. A esto se suma la disponibilidad de juntas y tapas de repuesto para no desechar el cilindro entero.",
+      "queryES": "Klean Kanteen TKWide 592 ml",
+      "queryUS": "Klean Kanteen TKWide 20 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-real-ciclo-vida-lca",
+      "heading": "Los números reales: cuánto CO2 cuesta fabricar cada botella",
+      "level": 2,
+      "paragraphs": [
+        "A menudo se idealizan las botellas reutilizables sin tener en cuenta que la metalurgia del acero inoxidable 18/8 (extracción de hierro, cromo y níquel, fundición a 1.500 °C, embutición y soldadura al vacío) consume mucha más energía inicial que soplar una botella de plástico PET de 18 gramos.",
+        "Sin embargo, esa inversión energética inicial se hace una sola vez. Cuando sustituyes botellas desechables compradas en máquinas expendedoras o supermercados (que suman fabricación, embotellado, transporte en camión y neveras encendidas), la balanza se invierte en pocos meses."
+      ],
+      "table": {
+        "caption": "Comparativa aproximada de Análisis de Ciclo de Vida (formato 500 ml)",
+        "headers": [
+          "Tipo de envase",
+          "Peso del envase",
+          "Huella de fabricación",
+          "Usos para amortizar vs. PET"
+        ],
+        "rows": [
+          ["Botella PET desechable (1 uso)", "18 g", "~80–100 g CO2e (por unidad)", "Referencia (0 ahorro)"],
+          ["Botella acero 18/8 virgen (350 g)", "350 g", "~4,5–5,5 kg CO2e", "65 – 90 rellenos (~3 meses)"],
+          ["Botella acero 90 % reciclado", "350 g", "~2,2–3,0 kg CO2e", "35 – 50 rellenos (~6 semanas)"],
+          ["Botella acero grueso (600 g)", "600 g", "~7,5–9,0 kg CO2e", "100 – 130 rellenos (~4 meses)"]
+        ]
+      }
+    },
+    {
+      "id": "trampa-coleccionar-termos",
+      "heading": "La trampa del coleccionismo: el impacto oculto de tener diez termos",
+      "level": 2,
+      "paragraphs": [
+        "El mayor enemigo de la sostenibilidad en el mercado actual de botellas térmicas no es el acero inoxidable, sino el consumo por moda. Comprar ocho o diez vasos Stanley, Owala o Chilly's de distintos colores para combinar con la ropa multiplica la huella de fabricación inicial hasta los 50 kg de CO2.",
+        "Si un termo apenas sale de la estantería cinco veces al año, jamás amortizará su coste ambiental frente al plástico. La regla ecológica real es sencilla: tener una o dos botellas versátiles y usarlas durante 5 a 10 años."
+      ],
+      "callout": {
+        "label": "Impacto del lavado diario",
+        "text": "Lavar una botella térmica en lavavajillas cada día con agua muy caliente también añade huella energética (~20–30 g CO2 por lavado si va en carga parcial). En botellas usadas solo con agua, basta enjuagar con agua fría a diario y lavar con jabón una o dos veces por semana."
+      }
+    },
+    {
+      "id": "acero-reciclado-y-reparabilidad",
+      "heading": "Cómo elegir una botella verdaderamente sostenible",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres maximizar el beneficio ambiental desde la compra, fíjate en tres criterios técnicos concretos que van más allá del marketing verde: porcentaje de acero reciclado posconsumo, peso ajustado sin exceso de metal innecesario y disponibilidad de juntas y tapas de repuesto.",
+        "Cuando una botella pierde su junta tórica a los dos años, poder comprar un recambio de 5 euros evita desechar 400 gramos de acero perfectamente funcional."
+      ],
+      "bullets": [
+        "Prioriza marcas que declaren acero 90 % reciclado (Klean Kanteen, Stanley H2.0).",
+        "Usa la misma botella al menos 3–5 años antes de plantear renovarla.",
+        "Si se rompe el vacío por golpe, recíclala en el punto limpio de chatarra metálica."
+      ]
+    },
+    {
+      "id": "ahorro-economico-ademas-de-ecologico",
+      "heading": "El ahorro paralelo en el bolsillo: en cuántas semanas se paga sola",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de los kilogramos de CO2, una botella térmica de 30 euros se amortiza económicamente todavía más rápido que ecológicamente. Si evitas comprar una botella de agua fría de 1,00 € o un café para llevar con recargo de vaso cada día laborable, en apenas un mes y medio has recuperado el coste completo del termo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos usos necesita una botella de acero inoxidable para compensar al plástico?",
+      "answer": "Entre 40 y 110 rellenos dependiendo de si está fabricada con acero reciclado (más rápido) o acero virgen grueso. Con un uso diario de lunes a viernes, se amortiza entre 2 y 4 meses."
+    },
+    {
+      "question": "¿Contamina más una botella de acero que una reutilizable de Tritan?",
+      "answer": "Fabricar una botella de plástico Tritan genera menos CO2 inicial (~0,8 kg frente a ~4 kg del acero), pero el Tritan se raya, coge olores antes y dura menos años, mientras que el acero 18/8 es infinitamente reciclable y suele durar más de una década."
+    },
+    {
+      "question": "¿Por qué el agua del grifo en termo es mucho más sostenible que rellenar con garrafas de 5 L?",
+      "answer": "Aunque las garrafas grandes usan menos plástico por litro que los botellines de 500 ml, siguen implicando transporte pesado de agua y residuo plástico. Usar agua del grifo filtrada en casa reduce casi a cero las emisiones por litro."
+    },
+    {
+      "question": "¿Qué hago con mi botella térmica vieja cuando ya no aísla?",
+      "answer": "Llévala a un punto limpio municipal para reciclaje de metales (separando primero la tapa de plástico). El acero inoxidable 18/8 conserva su valor metalúrgico y se recicla sin perder calidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-botellas-termicas-acero-inoxidable",
+    "mejores-botellas-termicas-deportivas-gimnasio-ciclismo",
+    "owala-freesip-analisis-opiniones",
+    "yeti-rambler-chug-bottle-analisis-opiniones"
+  ]
+}

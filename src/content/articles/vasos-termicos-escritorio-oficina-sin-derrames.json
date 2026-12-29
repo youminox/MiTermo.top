@@ -1,0 +1,258 @@
+{
+  "id": 258,
+  "slug": "vasos-termicos-escritorio-oficina-sin-derrames",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "vasos-termicos-tumblers",
+  "title": "Vasos Térmicos de Escritorio para Oficina y Teletrabajo",
+  "metaDescription": "Comparativa de vasos y tazas térmicas con base silenciosa antideslizante para mantener agua fría o café junto al portátil sin condensación ni vuelcos.",
+  "primaryKeyword": "vasos termicos escritorio oficina sin derrames",
+  "secondaryKeywords": [
+    "vaso termico escritorio ordenador",
+    "taza termica oficina sin condensacion",
+    "vaso agua mesa estudio"
+  ],
+  "searchIntentSummary": "Subcategoría orientada a escritorio, estudio y teletrabajo.",
+  "amazonBrandsModels": [
+    "YETI Rambler 14 oz Mug",
+    "Contigo Streeterville",
+    "Stanley Quencher 30 oz",
+    "Ember Mug 2"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "414 ml (14 oz) a 887 ml (30 oz)",
+    "hotColdHours": "4–9 h calor / 12–40 h frío",
+    "materialGrade": "Acero inoxidable 18/8 sin condensación exterior",
+    "lidType": "Tapa antisalpicaduras MagSlider / FlowState / corredera",
+    "cupHolderFit": "Sí en formatos cónicos (Contigo, Stanley)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Trabajar junto a un teclado y un ordenador portátil exige vasos térmicos que no suden sobre los documentos y resistan golpes accidentales del codo. Para café caliente de oficina sin enchufes, el YETI Rambler 14 oz Mug (base ancha antivuelco) y el Contigo Streeterville (con base de silicona silenciosa) son las mejores opciones en Amazon. Si prefieres tener casi un litro de agua helada toda la jornada sin levantarte, el Stanley Quencher 30 oz manda; y para temperatura exacta al grado, la Ember Mug 2.",
+  "comparisonTable": {
+    "caption": "Comparativa de vasos térmicos de escritorio frente a vuelcos y condensación",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Estabilidad en mesa",
+      "Base silenciosa",
+      "Retención térmica",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "YETI Rambler 14 oz Mug",
+        "414 ml",
+        "Muy alta (base ancha 89 mm)",
+        "No (acero visto)",
+        "4–5 h calor / 12 h frío",
+        "Café largo, sopas y té"
+      ],
+      [
+        "Contigo Streeterville",
+        "414 ml / 590 ml",
+        "Alta (base goma)",
+        "Sí (integrada)",
+        "5 h calor / 15 h frío",
+        "Oficina silenciosa y café"
+      ],
+      [
+        "Stanley Quencher 30 oz",
+        "887 ml",
+        "Media-alta (asa lateral)",
+        "No (requiere bota)",
+        "40 h hielo / 9 h frío",
+        "Agua fría toda la jornada"
+      ],
+      [
+        "Ember Mug 2 (eléctrica)",
+        "295 ml / 414 ml",
+        "Muy alta (posavasos)",
+        "Sí (base carga)",
+        "Ilimitada a 58–62 °C",
+        "Café caliente lento sin prisas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Contigo Streeterville Desk Mug (414 ml / 14 oz)",
+      "badge": "Mejor taza silenciosa de oficina",
+      "bestFor": "Mesas de trabajo compartidas y videollamadas donde quieres cero ruidos",
+      "capacitySpec": "414 ml (14 oz) / también versión tumbler 590 ml",
+      "thermalSpec": "5 h calor / 15 h frío (acero 18/8)",
+      "priceRange": "21 € – 28 €",
+      "keySpecs": [
+        "Base de goma antideslizante integrada que evita patinazos y golpes secos",
+        "Tapa corredera antisalpicaduras desmontable para lavar",
+        "Asa metálica ancha cómoda para cuatro dedos",
+        "Doble pared sin condensación exterior sobre papeles"
+      ],
+      "pros": [
+        "Precio muy accesible frente a YETI o Ember",
+        "La base engomada frena el deslizamiento si golpeas el escritorio",
+        "Se lava fácil y entra en la bandeja superior del lavavajillas"
+      ],
+      "cons": [
+        "La tapa antisalpicaduras no es hermética si se cae tumbada por completo"
+      ],
+      "analysis": "La Contigo Streeterville fue pensada específicamente para el escritorio. Su detalle más agradecido es la suela de goma integrada en el fondo: evita que la taza haga ruido metálico cada vez que la posas durante una reunión por videollamada y ofrece fricción extra sobre mesas lisas de melanina o cristal para evitar accidentes junto al portátil.",
+      "queryES": "Contigo Streeterville taza termica 414 ml",
+      "queryUS": "Contigo Streeterville Stainless Steel Desk Mug 14 oz"
+    },
+    {
+      "name": "YETI Rambler 14 oz Mug (414 ml)",
+      "badge": "Más estable contra vuelcos",
+      "bestFor": "Quienes tienen tendencia a volcar vasos altos cerca del teclado",
+      "capacitySpec": "414 ml (14 oz)",
+      "thermalSpec": "4–5 h calor / 12 h frío (acero 18/8)",
+      "priceRange": "32 € – 38 €",
+      "keySpecs": [
+        "Centro de gravedad muy bajo con base ancha de 89 mm",
+        "Tapa transparente MagSlider magnética desmontable",
+        "Asa robusta soldada en acero",
+        "Apta para lavavajillas"
+      ],
+      "pros": [
+        "Casi imposible de volcar por un roce accidental del brazo sobre la mesa",
+        "Boca amplísima muy cómoda para café, infusiones o incluso crema caliente",
+        "La tapa MagSlider se desmonta en un segundo para limpiar"
+      ],
+      "cons": [
+        "Por su base ancha de 89 mm no entra en portavasos estándar de coche",
+        "No trae goma inferior de serie"
+      ],
+      "analysis": "Si alguna vez has estropeado un teclado mecánico o un portátil por golpear un vaso alto y estrecho, el YETI Rambler de 14 oz es tu seguro de vida. Su geometría baja y ancha le da una estabilidad física insuperable en el escritorio, mientras que la tapa MagSlider frena cualquier salpicadura.",
+      "queryES": "YETI Rambler 14 oz Mug taza",
+      "queryUS": "YETI Rambler 14 oz Mug MagSlider"
+    },
+    {
+      "name": "Stanley Quencher H2.0 30 oz (887 ml)",
+      "badge": "Mejor para hidratación fría continua",
+      "bestFor": "Beber agua fría todo el día sin levantarse a rellenar cada hora",
+      "capacitySpec": "887 ml (30 oz)",
+      "thermalSpec": "40 h hielo / 9 h frío",
+      "priceRange": "39 € – 46 €",
+      "keySpecs": [
+        "Tapa FlowState de 3 posiciones con pajita fija de silicona/Tritan",
+        "Asa lateral ergonómica con inserto suave",
+        "Base escalonada compatible con portavasos de coche",
+        "Acero inoxidable 18/8 reciclado sin sudoración"
+      ],
+      "pros": [
+        "El formato de 30 oz es mucho más manejable sobre la mesa que el gigante de 40 oz",
+        "Beber con pajita mientras lees o escribes te hace beber más agua sin perder foco"
+      ],
+      "cons": [
+        "Si se vuelca del todo con la pajita puesta, gotea por la junta del sorbete"
+      ],
+      "analysis": "La versión de 30 oz (887 ml) del Stanley Quencher es el punto dulce para la mesa de trabajo: pesa bastante menos que la de 40 oz cuando está llena, ocupa menos espacio visual junto al monitor y te garantiza agua helada durante toda la jornada laboral sin dejar ni un cerco de agua sobre los apuntes.",
+      "queryES": "Stanley Quencher 30 oz 887 ml",
+      "queryUS": "Stanley Quencher H2.0 FlowState 30 oz"
+    },
+    {
+      "name": "Ember Mug 2 (295 ml / 414 ml)",
+      "badge": "Control exacto por grados",
+      "bestFor": "Teletrabajo para quienes tardan dos horas en acabarse un café",
+      "capacitySpec": "295 ml / 414 ml",
+      "thermalSpec": "Mantiene 50–62,5 °C de forma indefinida sobre su base",
+      "priceRange": "125 € – 155 €",
+      "keySpecs": [
+        "Posavasos cargador de escritorio incluido",
+        "Control térmico de precisión de ±0,5 °C",
+        "Revestimiento cerámico interior sin sabor metálico"
+      ],
+      "pros": [
+        "El café permanece exactamente a 60 °C durante toda la mañana sin recalentarlo",
+        "Se apaga automáticamente cuando detecta que está vacía"
+      ],
+      "cons": [
+        "Precio muy superior al de cualquier taza pasiva",
+        "No incluye tapa de serie en la caja"
+      ],
+      "analysis": "En teletrabajo con un enchufe fijo junto al monitor, la Ember Mug 2 convierte el café matutino en una experiencia constante de principio a fin. Eso sí, requiere asumir su precio premium frente a tazas pasivas de 25–35 euros.",
+      "queryES": "Ember Mug 2 taza escritorio",
+      "queryUS": "Ember Smart Mug 2 14 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-estabilidad-centro-gravedad-teclado",
+      "heading": "Centro de gravedad y base: cómo evitar derrames sobre el portátil",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de accidentes con líquidos en oficinas ocurren con vasos altos y estrechos apoyados a la derecha del ratón. Un vaso de 24 cm de alto con base de 70 mm tiene un centro de gravedad elevado: un golpe lateral ligero con la mano basta para tumbarlo.",
+        "Para reducir ese riesgo, aplica dos criterios: elige tazas bajas de base ancha (como el YETI Rambler 14 oz) o asegúrate de que el vaso cuente con suela de goma antideslizante (Contigo Streeterville o una bota de silicona añadida) y colócalo siempre detrás de la línea del monitor o a la izquierda si eres diestro."
+      ],
+      "callout": {
+        "label": "Cero cercos de agua en documentos",
+        "text": "Cualquier vaso térmico de doble pared al vacío elimina al 100 % la condensación exterior. Puedes apoyarlo directamente sobre contratos en papel o libretas sin necesidad de posavasos."
+      }
+    },
+    {
+      "id": "tapa-antisalpicaduras-vs-hermetica-escritorio",
+      "heading": "Tapa antisalpicaduras frente a tapa hermética en la oficina",
+      "level": 2,
+      "paragraphs": [
+        "En una mesa fija no siempre necesitas una tapa de rosca hermética incómoda que exija usar dos manos cada cinco minutos. Las tapas correderas magnéticas (MagSlider) o giratorias con pajita (FlowState) permiten beber al instante sin apartar la vista de la pantalla.",
+        "Eso sí, ten presente que si el vaso cae por completo en horizontal, las tapas antisalpicaduras frenan el chorro inicial durante dos segundos pero acaban goteando por el respiradero de aire. Si te mueves mucho por salas de reuniones con el portátil en la misma mano, prioriza un cierre hermético real."
+      ]
+    },
+    {
+      "id": "ruido-metalico-videollamadas",
+      "heading": "El detalle del ruido metálico en salas de juntas y videollamadas",
+      "level": 2,
+      "paragraphs": [
+        "Los micrófonos de condensador de portátiles y auriculares captan con mucha nitidez el golpe seco del acero inoxidable contra mesas de cristal o madera dura. Si pasas horas en reuniones online, busca modelos con base de silicona integrada o añade una bota protectora de goma de 5 euros en el fondo."
+      ]
+    },
+    {
+      "id": "tamano-ideal-agua-vs-cafe",
+      "heading": "Capacidad recomendada: 400 ml para café vs 900 ml para agua",
+      "level": 2,
+      "paragraphs": [
+        "Para café caliente o té, no compres un vaso gigante de un litro: la cámara de aire vacía enfriará el café más rápido y perderá aroma antes de que lo termines. Entre 350 ml y 420 ml es la talla perfecta. En cambio, para agua fría con hielo durante toda la jornada, 880–900 ml (30 oz) te evita interrumpir tu concentración cada hora."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu vaso térmico de escritorio según tu puesto de trabajo",
+    "paragraphs": [
+      "Si tu prioridad es el café o té caliente y buscas silencio y agarre seguro sobre la mesa sin gastar mucho, el Contigo Streeterville de 414 ml ofrece base de goma de serie y tapa corredera desmontable por unos 25 €. Si eres propenso a golpes accidentales con el codo, el YETI Rambler 14 oz tiene la base más ancha y estable.",
+      "Para hidratación continua con agua fría durante jornadas de ocho horas, el Stanley Quencher de 30 oz es más cómodo y manejable en el escritorio que la versión gigante de 40 oz."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los vasos térmicos de escritorio dejan marca de humedad sobre la mesa de madera?",
+      "answer": "No. Al tener doble pared de acero inoxidable al vacío, la pared exterior se mantiene a la temperatura de la habitación y no genera condensación ni con agua helada."
+    },
+    {
+      "question": "¿El YETI Rambler 14 oz cabe debajo de una cafetera espresso o de cápsulas?",
+      "answer": "Mide unos 9,5 cm de altura sin tapa, por lo que cabe debajo de casi todas las cafeteras de cápsulas y superautomáticas. Su único límite es el diámetro de la base (89 mm), que no entra en portavasos estrechos de coche."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una taza de escritorio y un termo de viaje antifugas?",
+      "answer": "La taza de escritorio prioriza la comodidad de beber rápido con tapa corredera o pajita y una base estable, pero gotea si se tumba en una mochila. El termo de viaje sella al 100 % con rosca o válvula para transportarse tumbado."
+    },
+    {
+      "question": "¿Puedo meter el Stanley Quencher o el YETI en el lavavajillas?",
+      "answer": "Sí, tanto YETI Rambler como Stanley Quencher H2.0 son aptos para lavavajillas. En modelos con base de goma integrada como Contigo Streeterville conviene revisar las instrucciones del fabricante (la tapa sí va arriba; el cuerpo pintado dura más a mano)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-vasos-termicos-asa-sorbete-tumblers",
+    "mejores-vasos-termicos-antifugas-para-coche",
+    "tienen-plomo-vasos-stanley-sello-vacio-explicacion",
+    "que-hacer-si-se-cae-disco-base-termo"
+  ]
+}

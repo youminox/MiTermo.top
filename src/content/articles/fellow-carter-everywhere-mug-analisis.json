@@ -1,0 +1,229 @@
+{
+  "id": 67,
+  "slug": "fellow-carter-everywhere-mug-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termos-cafe-viaje",
+  "title": "Fellow Carter Everywhere Mug: Análisis para Filtros V60 y AeroPress",
+  "metaDescription": "Revisión del Fellow Carter Everywhere de boca ancha (69 mm): compatibilidad directa con AeroPress y V60, aroma de taza abierta y comparativa frente al Move Mug.",
+  "primaryKeyword": "fellow carter everywhere mug analisis",
+  "secondaryKeywords": [
+    "fellow carter everywhere vs move",
+    "vaso termico compatible aeropress",
+    "fellow carter v60"
+  ],
+  "searchIntentSummary": "Reseña individual del Fellow Carter Everywhere Mug.",
+  "amazonBrandsModels": [
+    "Fellow Carter Everywhere Mug",
+    "Fellow Carter Move Mug",
+    "Kinto Travel Tumbler"
+  ],
+  "thermosSpecBadge": {
+    "capacitySpec": "355 ml (12 oz) / 473 ml (16 oz)",
+    "hotColdHours": "12 h calor / 24 h frío",
+    "materialGrade": "Acero 18/8 + revestimiento cerámico True Taste",
+    "lidType": "Rosca 100 % estanca (sin rejilla Snap-In incluida)",
+    "cupHolderFit": "No (diámetro exterior de 86 mm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Fellow Carter Everywhere Mug es el mejor termo de viaje para quienes preparan café de especialidad con cafetera AeroPress, Hario V60 o Kalita Wave directamente sobre el vaso. Su boca ancha de 69 mm interiores (86 mm exteriores) encaja con estos métodos sin adaptadores, y su esmalte cerámico True Taste conserva el aroma intacto durante 12 horas. Eso sí: no cabe en portavasos de coche, donde conviene elegir el Carter Move.",
+  "comparisonTable": {
+    "caption": "Fellow Carter Everywhere Mug frente a Carter Move y Kinto Travel Tumbler",
+    "headers": [
+      "Modelo",
+      "Diámetro exterior",
+      "Compatibilidad AeroPress / V60",
+      "Interior",
+      "Portavasos coche",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Fellow Carter Everywhere Mug",
+        "86 mm",
+        "Directa (V60, AeroPress, Stagg)",
+        "Cerámico True Taste",
+        "No",
+        "32 € – 38 €"
+      ],
+      [
+        "Fellow Carter Move Mug",
+        "77 mm",
+        "Solo V60 (AeroPress no entra)",
+        "Cerámico True Taste",
+        "Sí",
+        "34 € – 40 €"
+      ],
+      [
+        "Kinto Travel Tumbler",
+        "74 mm",
+        "No (boca estrecha)",
+        "Acero 18/8",
+        "Sí",
+        "32 € – 38 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fellow Carter Everywhere Mug (473 ml)",
+      "badge": "Favorito de baristas y filtro",
+      "bestFor": "Extraer café directamente con AeroPress o V60 y beber en oficina o excursión",
+      "capacitySpec": "355 ml (12 oz) / 473 ml (16 oz)",
+      "thermalSpec": "12 h caliente / 24 h frío",
+      "priceRange": "32 € – 38 €",
+      "keySpecs": [
+        "Boca ancha de 69 mm internos (86 mm externos) compatible con métodos manuales",
+        "Revestimiento cerámico True Taste libre de PTFE y sabores metálicos",
+        "Cierre de rosca 100 % estanco para llevar tumbado en mochila"
+      ],
+      "pros": [
+        "Experiencia olfativa casi idéntica a una taza ancha de cerámica",
+        "Estanqueidad total para transportar en mochila de trabajo o senderismo"
+      ],
+      "cons": [
+        "Demasiado ancho (86 mm) para la mayoría de portavasos de coche",
+        "No incluye el protector antisalpicaduras Snap-In del modelo Move"
+      ],
+      "analysis": "El Fellow Carter Everywhere Mug nació con un objetivo muy concreto: que no tengas que enfriar tu café de filtro trasvasándolo desde una jarra de cristal hasta un termo estrecho. Su diámetro interno de 69 mm admite directamente el cilindro de una AeroPress estándar y permite apoyar un portafiltros Hario V60 o Kalita Wave con total estabilidad. Al llevar el mismo revestimiento cerámico True Taste que toda la gama Carter, los aceites del café no reaccionan con el acero y el aroma floral llega íntegro al olfato gracias al borde fino de 1,5 mm. Su tapa roscada con junta gruesa de silicona garantiza cero fugas en mochila, aunque al no tener rejilla antisalpicaduras conviene detenerse un segundo al beber caminando para no salpicar.",
+      "queryES": "Fellow Carter Everywhere Mug",
+      "queryUS": "Fellow Carter Everywhere Mug"
+    },
+    {
+      "name": "Fellow Carter Move Mug (473 ml)",
+      "badge": "Versión estrecha para coche",
+      "bestFor": "Conductores y desplazamientos caminando gracias a su base de 77 mm y rejilla",
+      "capacitySpec": "355 ml / 473 ml",
+      "thermalSpec": "12 h caliente / 24 h frío",
+      "priceRange": "34 € – 40 €",
+      "keySpecs": [
+        "Diámetro de 77 mm compatible con portavasos de coche",
+        "Incluye rejilla antisalpicaduras Snap-In",
+        "Mismo esmalte cerámico interior True Taste"
+      ],
+      "pros": [
+        "Entra en el portavasos del coche sin adaptadores",
+        "La rejilla interior evita derrames al beber en movimiento"
+      ],
+      "cons": [
+        "Su boca más estrecha impide apoyar directamente una AeroPress",
+        "Cuesta ligeramente más que el Everywhere"
+      ],
+      "analysis": "Si tu prioridad es conducir cada mañana con el café en la consola central o beber mientras caminas hacia la estación, el Carter Move Mug es más práctico que el Everywhere. Mantiene las 12 horas de calor y el interior cerámico neutro, pero sacrifica compatibilidad con AeroPress para reducir el diámetro exterior a 77 mm e incorporar el protector Snap-In.",
+      "queryES": "Fellow Carter Move Mug",
+      "queryUS": "Fellow Carter Move Mug"
+    },
+    {
+      "name": "Kinto Travel Tumbler (500 ml)",
+      "badge": "Alternativa japonesa de acero",
+      "bestFor": "Diseño minimalista de 360 grados con acabado en acero electropulido",
+      "capacitySpec": "350 ml / 500 ml",
+      "thermalSpec": "6 h caliente / 6 h frío",
+      "priceRange": "32 € – 38 €",
+      "keySpecs": [
+        "Acero inoxidable 18/8 con interior liso sin recubrimientos",
+        "Tapa de dos piezas con retenedor de hielo y hojas de té",
+        "Diámetro estrecho de 74 mm"
+      ],
+      "pros": [
+        "Muy cómodo para beber por cualquier ángulo sin roscas en los labios",
+        "Más resistente a golpes internos con cucharas metálicas al no llevar esmalte"
+      ],
+      "cons": [
+        "Aislamiento térmico de 6 horas, la mitad que Fellow Carter",
+        "No admite extracción directa con AeroPress"
+      ],
+      "analysis": "El Kinto Travel Tumbler es el rival estético natural de Fellow para quienes buscan un objeto minimalista en la oficina. Su tapa secundaria oculta la rosca al beber, ofreciendo una sensación suave en boca. Pierde en retención térmica (6 horas frente a 12) y en pureza cerámica, pero gana en resistencia al lavado sin cuidados especiales.",
+      "queryES": "Kinto Travel Tumbler 500 ml",
+      "queryUS": "Kinto Travel Tumbler 17 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "compatibilidad-aeropress-v60-kalita",
+      "heading": "Compatibilidad real con AeroPress, Hario V60 y Kalita Wave",
+      "level": 2,
+      "paragraphs": [
+        "El motivo principal para elegir el Carter Everywhere frente al Carter Move es su geometría superior. Con 86 mm de diámetro exterior y 69 mm de abertura libre, un gotero V60 talla 01 o 02 asienta plano sin riesgo de volcar al verter agua desde el hervidor.",
+        "En el caso de la AeroPress, el cuerpo hexagonal apoya sobre el borde de acero de forma centrada para prensar directamente dentro del termo. Eso evita usar una jarra intermedia que roba entre 5 °C y 8 °C de temperatura al café."
+      ],
+      "bullets": [
+        "Hario V60 (01 y 02): apoyo estable directo sobre la boca.",
+        "AeroPress original y Clear: compatible sin el embudo adaptador.",
+        "Fellow Stagg X / XF y Kalita Wave 155/185: encaje perfecto."
+      ]
+    },
+    {
+      "id": "aroma-de-taza-abierta-y-borde-fino",
+      "heading": "Por qué el ancho de boca mejora el aroma del café",
+      "level": 2,
+      "paragraphs": [
+        "Más del 70 % de lo que percibimos como sabor al beber café proviene del olfato retronasal y ortonasal. Los termos estrechos con boquilla pequeña concentran el vapor en un chorro caliente e impiden oler la bebida mientras das el sorbo.",
+        "Al desenroscar la tapa del Carter Everywhere, los 69 mm de abertura permiten que la nariz entre en la zona aromática del café, igual que ocurre en una taza ancha de cerámica de cafetería. Además, su labio metálico adelgazado evita la sensación tosca de las roscas gruesas."
+      ]
+    },
+    {
+      "id": "aislamiento-termico-y-estanqueidad",
+      "heading": "Aislamiento de 12 horas y pruebas de estanqueidad en mochila",
+      "level": 2,
+      "paragraphs": [
+        "A pesar de tener una boca más ancha que el promedio, la tapa gruesa con aislamiento interno y el vacío de doble pared permiten conservar el café caliente hasta 12 horas y las bebidas frías con hielo durante 24 horas.",
+        "La junta de silicona perimetral cierra con media vuelta firme. Puedes transportar el termo tumbado en una mochila de portátil sin fugas, siempre que el borde de acero esté limpio de posos antes de enroscar."
+      ],
+      "callout": {
+        "label": "Nota sobre el modelo de 355 ml vs 473 ml",
+        "text": "Para una dosis estándar de AeroPress o V60 (250–300 ml), la talla de 355 ml (12 oz) deja menos cámara de aire arriba y conserva el calor más estable que la de 473 ml."
+      }
+    },
+    {
+      "id": "cuidado-del-esmalte-ceramico-true-taste",
+      "heading": "Cuidados del interior cerámico True Taste",
+      "level": 2,
+      "paragraphs": [
+        "Como en toda la familia Carter, el revestimiento cerámico interior debe lavarse a mano con agua tibia, jabón suave y esponja blanda. Meter el cuerpo en el lavavajillas o remover con cucharas de acero inoxidable puede deteriorar el esmalte mate exterior y rayar la cerámica interna."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Carter Everywhere vs Carter Move: cuál comprar según tu rutina",
+    "paragraphs": [
+      "La elección entre los dos modelos de Fellow es binaria y muy fácil si respondes dos preguntas: ¿conduces con el vaso en el portavasos del coche? y ¿usas AeroPress directamente sobre la taza? Si conduces a diario, el Carter Everywhere de 86 mm no entrará en tu consola central salvo que uses un expansor; en ese caso elige el Carter Move de 77 mm.",
+      "Por el contrario, si preparas tu café en casa o en la oficina con AeroPress o V60, caminas o vas en tren y bebes sentado frente al ordenador, el Carter Everywhere ofrece una experiencia aromática superior y te ahorra fregar una jarra adicional cada mañana.",
+      "También conviene revisar la talla: 355 ml (12 oz) es ideal para una extracción individual de filtro o un latte mediano, mientras que 473 ml (16 oz) resulta perfecta si preparas dos tazas para compartir o te gusta el café largo con hielo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Fellow Carter Everywhere cabe en el portavasos del coche?",
+      "answer": "No en portavasos estándar europeos ni en la mayoría de americanos, ya que su base mide 86 mm de diámetro exterior. Para uso en coche debes elegir el Fellow Carter Move Mug (77 mm) o usar un expansor de portavasos."
+    },
+    {
+      "question": "¿Sirve el protector antisalpicaduras Snap-In en el Carter Everywhere?",
+      "answer": "No. La rejilla Snap-In está diseñada específicamente para el diámetro interno más estrecho del Carter Move Mug y no encaja en el Everywhere."
+    },
+    {
+      "question": "¿Es seguro presionar la AeroPress directamente encima del vaso?",
+      "answer": "Sí, el acero inoxidable 18/8 de doble pared soporta sin deformarse la presión manual de la AeroPress, aunque conviene hacerlo sobre una mesa firme y sin movimientos laterales."
+    },
+    {
+      "question": "¿El cierre es hermético para llevarlo tumbado en la mochila?",
+      "answer": "Sí, su tapa de rosca con junta de silicona es 100 % estanca y no gotea aunque el termo viaje en posición horizontal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-termos-para-cafe-antifugas",
+    "mejores-tazas-termicas-interior-ceramico-cafe",
+    "por-que-cafe-cambia-sabor-acido-termo-acero",
+    "temperatura-exacta-echar-cafe-en-termo-viaje"
+  ]
+}
