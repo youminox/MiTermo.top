@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelThermosScrollFilm from "@/components/home/RavelThermosScrollFilm";
 import RavelThermosShowcaseSection from "@/components/home/RavelThermosShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import ThermosRecommender from "@/components/ThermosRecommender";
 
 export const revalidate = 86400;
@@ -99,6 +100,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Thermos & Insulated Bottle Recommender */}
       <ThermosRecommender publishedSlugs={publishedSlugs} />
+
+      {/* 3b. Live Amazon España Flagship Thermos Showcase */}
+      <AmazonHomeShowcase publishedSlugs={publishedSlugs} />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (

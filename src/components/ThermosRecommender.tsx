@@ -1,8 +1,18 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import AmazonButton from "@/components/AmazonButton";
+import {
+  detectUserAmazonRegion,
+  REGION_EVENT,
+  type AmazonRegion,
+} from "@/lib/amazon";
+import {
+  fetchAmazonBundle,
+  pickBestLiveItem,
+  type AmazonLiveItem,
+} from "@/lib/amazon-creators-client";
 import {
   THERMOS_RECOMMENDER_MODELS,
   type RecommenderThermosModel,
@@ -10,6 +20,12 @@ import {
   type ThermosMaterial,
   type ThermosUseCase,
 } from "@/lib/thermos-recommender-data";
+
+const TIER_LABELS: Record<Exclude<ThermosBudget, "all">, string> = {
+  economico: "Gama económica",
+  medio: "Gama media",
+  premium: "Gama premium",
+};
 
 const USE_OPTIONS: { id: ThermosUseCase; label: string; icon: string }[] = [
   { id: "all", label: "Cualquier uso", icon: "✨" },
@@ -50,6 +66,18 @@ export default function ThermosRecommender({
   const [mustFitCupHolder, setMustFitCupHolder] = useState<boolean>(false);
   const [mustBeLeakproof, setMustBeLeakproof] = useState<boolean>(true);
   const [mustFitEspresso, setMustFitEspresso] = useState<boolean>(false);
+  const [region, setRegion] = useState<AmazonRegion>("ES");
+  const [liveSearches, setLiveSearches] = useState<Record<string, AmazonLiveItem[]>>({});
+
+  useEffect(() => {
+    setRegion(detectUserAmazonRegion());
+    const onRegion = (e: Event) => {
+      const custom = e as CustomEvent<AmazonRegion>;
+      if (custom.detail === "ES" || custom.detail === "US") setRegion(custom.detail);
+    };
+    window.addEventListener(REGION_EVENT, onRegion);
+    return () => window.removeEventListener(REGION_EVENT, onRegion);
+  }, []);
 
   const publishedSet = useMemo(() => new Set(publishedSlugs), [publishedSlugs]);
 
@@ -156,6 +184,30 @@ export default function ThermosRecommender({
   ]);
 
   const topWinner = rankedResults[0];
+  const rankedQueryKey = rankedResults.map((r) => r.model.queryES).join("|");
+
+  useEffect(() => {
+    if (region !== "ES" || rankedResults.length === 0) {
+      setLiveSearches({});
+      return;
+    }
+    let cancelled = false;
+    fetchAmazonBundle({
+      searchQueries: rankedResults.map((r) => r.model.queryES),
+      country: "ES",
+    }).then((res) => {
+      if (!cancelled) setLiveSearches(res.searches || {});
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [region, rankedQueryKey]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const topWinnerLive =
+    region === "ES" && topWinner
+      ? pickBestLiveItem(liveSearches[topWinner.model.queryES])
+      : null;
+
   const fullWeightKg = topWinner
     ? ((topWinner.model.emptyWeightG + topWinner.model.capacityMl) / 1000).toFixed(2)
     : "0.00";
@@ -327,15 +379,15 @@ export default function ThermosRecommender({
 
             <div>
               <p className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#ece0d8]/75">
-                5. Presupuesto orientativo
+                5. Gama orientativa
               </p>
               <div className="mt-2.5 grid grid-cols-4 gap-2">
                 {(
                   [
-                    { id: "all", label: "Todos" },
-                    { id: "economico", label: "≤ 28 €/$" },
-                    { id: "medio", label: "28–45 €/$" },
-                    { id: "premium", label: "45 €/$+" },
+                    { id: "all", label: "Todas" },
+                    { id: "economico", label: "Económica" },
+                    { id: "medio", label: "Media" },
+                    { id: "premium", label: "Premium" },
                   ] as const
                 ).map((b) => (
                   <button
@@ -391,9 +443,17 @@ export default function ThermosRecommender({
                   <span className="rounded-lg bg-white/10 px-2.5 py-1 text-[#ece0d8]">
                     Base {topWinner.model.baseDiameterCm} cm · Alto {topWinner.model.heightCm} cm
                   </span>
-                  <span className="rounded-lg bg-emerald-500/20 px-2.5 py-1 text-emerald-200">
-                    {topWinner.model.priceRange}
+                  <span className="rounded-lg bg-white/10 px-2.5 py-1 text-[#ece0d8]">
+                    {TIER_LABELS[topWinner.model.priceTier]}
                   </span>
+                  {region === "ES" && topWinnerLive?.price_display && (
+                    <span className="rounded-lg bg-emerald-500/25 px-2.5 py-1 font-black text-emerald-200">
+                      {topWinnerLive.price_display}
+                      {topWinnerLive.in_stock && !topWinnerLive.is_out_of_stock
+                        ? " · ✓ En stock"
+                        : ""}
+                    </span>
+                  )}
                 </div>
 
                 <p className="mt-3 text-xs text-[#ece0d8]/75">
@@ -405,6 +465,9 @@ export default function ThermosRecommender({
                   <AmazonButton
                     queryES={topWinner.model.queryES}
                     queryUS={topWinner.model.queryUS}
+                    asinES={topWinnerLive?.asin}
+                    directUrlES={region === "ES" ? topWinnerLive?.detail_page_url : null}
+                    regionOverride={region}
                   />
                   {publishedSet.has(topWinner.model.articleSlug) && (
                     <Link
@@ -419,7 +482,10 @@ export default function ThermosRecommender({
             )}
 
             <div className="grid gap-4 sm:grid-cols-3">
-              {rankedResults.slice(1).map((item, idx) => (
+              {rankedResults.slice(1).map((item, idx) => {
+                const altLive =
+                  region === "ES" ? pickBestLiveItem(liveSearches[item.model.queryES]) : null;
+                return (
                 <div
                   key={item.model.id}
                   className="flex flex-col justify-between rounded-[1.5rem] border border-white/12 bg-white/[0.04] p-5"
@@ -436,14 +502,23 @@ export default function ThermosRecommender({
                       {item.model.highlight}
                     </p>
                     <p className="mt-3 font-mono text-[11px] text-[#ece0d8]/65">
-                      {item.model.capacityLabel} · {item.model.priceRange}
+                      {item.model.capacityLabel} · {TIER_LABELS[item.model.priceTier]}
                     </p>
+                    {region === "ES" && altLive?.price_display && (
+                      <p className="mt-1.5 font-mono text-xs font-black text-emerald-300">
+                        {altLive.price_display}
+                        {altLive.in_stock && !altLive.is_out_of_stock ? " · ✓ En stock" : ""}
+                      </p>
+                    )}
                   </div>
 
                   <div className="mt-4 flex flex-col gap-2">
                     <AmazonButton
                       queryES={item.model.queryES}
                       queryUS={item.model.queryUS}
+                      asinES={altLive?.asin}
+                      directUrlES={region === "ES" ? altLive?.detail_page_url : null}
+                      regionOverride={region}
                       compact
                       label="Ver en Amazon"
                       className="w-full"
@@ -458,7 +533,8 @@ export default function ThermosRecommender({
                     )}
                   </div>
                 </div>
-              ))}
+                );
+              })}
             </div>
           </div>
         </div>
