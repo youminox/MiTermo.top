@@ -11,7 +11,8 @@ export const metadata: Metadata = {
 export default function AffiliateDisclosurePage() {
   return (
     <section className="pb-24 pt-28 sm:pt-32">
-      <div className="wrap max-w-4xl space-y-6 rounded-[2rem] border border-[#100d0c]/12 bg-white p-7 sm:p-10">
+      <div className="wrap max-w-4xl">
+        <div className="space-y-6 rounded-[2rem] border border-[#100d0c]/12 bg-white p-5 sm:p-10 break-words">
         <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#c8101a]">
           Transparencia Comercial
         </span>
@@ -53,6 +54,7 @@ export default function AffiliateDisclosurePage() {
             pueden variar en tiempo real dentro de la plataforma oficial de Amazon.
           </li>
         </ul>
+      </div>
       </div>
     </section>
   );

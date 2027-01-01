@@ -11,7 +11,8 @@ export const metadata: Metadata = {
 export default function TermsPage() {
   return (
     <section className="pb-24 pt-28 sm:pt-32">
-      <div className="wrap max-w-4xl space-y-5 rounded-[2rem] border border-[#100d0c]/12 bg-white p-7 sm:p-10">
+      <div className="wrap max-w-4xl">
+        <div className="space-y-5 rounded-[2rem] border border-[#100d0c]/12 bg-white p-5 sm:p-10 break-words">
         <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#7a4a00]">
           Condiciones de Uso
         </span>
@@ -43,6 +44,7 @@ export default function TermsPage() {
           YETI, Thermos, Hydro Flask, Contigo, Owala, Zojirushi y demás fabricantes) pertenecen a
           sus respectivos titulares y se citan únicamente con fines descriptivos y comparativos.
         </p>
+      </div>
       </div>
     </section>
   );

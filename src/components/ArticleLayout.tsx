@@ -176,7 +176,7 @@ export default function ArticleLayout({
           {hasPhoto && article.image ? (
             <header className="overflow-hidden rounded-[2.25rem] border border-[#100d0c]/15 bg-white shadow-sm">
               <div className="grid items-center gap-6 md:grid-cols-12">
-                <div className="space-y-4 p-7 sm:p-10 md:col-span-7">
+                <div className="min-w-0 space-y-4 p-7 sm:p-10 md:col-span-7">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded-full bg-[#c8101a] px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-wider text-white">
                       {article.transactionalSubtype
@@ -211,7 +211,7 @@ export default function ArticleLayout({
                   </div>
                 </div>
 
-                <div className="h-full min-h-[260px] bg-[#e0d4ce] md:col-span-5">
+                <div className="min-w-0 h-full min-h-[260px] bg-[#e0d4ce] md:col-span-5">
                   <img
                     src={article.image}
                     alt={article.imageAlt || article.title}
@@ -560,7 +560,7 @@ export default function ArticleLayout({
 
           {/* E-E-A-T Author & Recommender Banner */}
           <aside className="mt-12 grid gap-6 rounded-[2rem] border border-[#100d0c]/15 bg-[#100d0c] p-7 text-[#ece0d8] sm:grid-cols-12 sm:items-center sm:p-9">
-            <div className="space-y-2 sm:col-span-8">
+            <div className="min-w-0 space-y-2 sm:col-span-8">
               <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#c8101a]">
                 Autoría Verificada · E-E-A-T
               </p>
@@ -579,7 +579,7 @@ export default function ArticleLayout({
                 contacto alimentario antes de recomendar cada modelo.
               </p>
             </div>
-            <div className="sm:col-span-4 sm:text-right">
+            <div className="min-w-0 sm:col-span-4 sm:text-right">
               <Link href="/recomendador-termos/" className="btn w-full text-base sm:w-auto">
                 Usar recomendador
               </Link>

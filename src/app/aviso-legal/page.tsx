@@ -11,7 +11,8 @@ export const metadata: Metadata = {
 export default function LegalNoticePage() {
   return (
     <section className="pb-24 pt-28 sm:pt-32">
-      <div className="wrap max-w-4xl space-y-5 rounded-[2rem] border border-[#100d0c]/12 bg-white p-7 sm:p-10">
+      <div className="wrap max-w-4xl">
+        <div className="space-y-5 rounded-[2rem] border border-[#100d0c]/12 bg-white p-5 sm:p-10 break-words">
         <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#c8101a]">
           Identificación Legal y Contacto
         </span>
@@ -43,6 +44,7 @@ export default function LegalNoticePage() {
           de rectificación, derechos de privacidad o consultas editoriales, escríbenos directamente
           al correo indicado.
         </p>
+      </div>
       </div>
     </section>
   );
